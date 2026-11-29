@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:04,062
+How can a machine know what a word means?
+
+2
+00:00:13,933 --> 00:00:25,302
+To a computer, a word is only letters, and letters say nothing about meaning. King and kind are one letter apart. King and queen share a single one.
+
+3
+00:00:25,466 --> 00:00:33,374
+So an embedding model swaps the letters for numbers. This is king: three hundred of them, learned from text.
+
+4
+00:00:33,666 --> 00:00:43,112
+Read them as coordinates, and the word becomes a point, in a space with three hundred directions. A drawing can only keep three.
+
+5
+00:00:43,266 --> 00:00:55,789
+Do it for every word. Nobody tells the model where they belong: it reads six billion words of text, and words that keep the same company drift to the same place.
+
+6
+00:00:56,266 --> 00:01:06,866
+And a map appears. Animals here, countries there, music over there. And right around king: queen, prince, monarch, throne. Close in space means close in meaning.
+
+7
+00:01:08,197 --> 00:01:14,567
+Pull four words out of the map, and lay them flat: man, woman, king, queen.
+
+8
+00:01:15,064 --> 00:01:22,203
+The step from man to woman and the step from king to queen point the same way.
+
+9
+00:01:22,331 --> 00:01:32,161
+So do prince to princess, uncle to aunt, actor to actress. That direction no longer belongs to a word. It carries an idea: gender.
+
+10
+00:01:32,264 --> 00:01:46,710
+Which means you can calculate with meaning. King, minus man, plus woman: start at king, and take that step. You land on an empty spot, and the nearest word, besides the three you used, is queen.
+
+11
+00:01:46,864 --> 00:02:06,310
+Other directions carry other ideas. Take the step from France to Paris, and start it from forty-three other countries: it lands on the capital thirty-five times. And when it misses, it usually finds the biggest city instead: Sydney, Toronto, Istanbul. A direction in space is a relation between meanings.
+
+12
+00:02:07,661 --> 00:02:19,415
+Sentences work the same way. An embedding model reads a sentence or a page, and returns one point. Here are the hundred and twenty pages of a company handbook.
+
+13
+00:02:19,728 --> 00:02:26,867
+A question is a text too. Embed it the same way, and it lands among the pages.
+
+14
+00:02:26,995 --> 00:02:35,287
+Searching is now a measurement. How far is each page from the question? Sort by distance, and keep the closest.
+
+15
+00:02:35,395 --> 00:02:45,226
+The winner shares no word with the question. The page that shares three of them comes second. It matched the meaning, not the words.
+
+16
+00:02:46,593 --> 00:02:53,732
+Hand the closest pages to a language model, and it answers from your own documents: retrieval-augmented generation.
+
+17
+00:02:53,860 --> 00:03:00,614
+Measure from a page instead of a question, and you get recommendations: what to read next.
+
+18
+00:03:00,727 --> 00:03:06,711
+An embedding turns meaning into geometry. And geometry is something a machine can compute.
