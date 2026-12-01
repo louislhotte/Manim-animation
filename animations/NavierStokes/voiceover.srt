@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:13,677
+In September 2026, an AI system built a fluid flow that, pushed by a smooth, tuned force, breaks down in finite time. Here is that flow, and what it does and does not settle.
+
+2
+00:00:14,883 --> 00:00:30,099
+Water, and air at everyday speeds, obey the Navier–Stokes equations. Each bit of fluid is carried along by the flow, pushed by pressure, slowed by friction, and moved by any outside force. And the fluid cannot be squeezed.
+
+3
+00:00:30,200 --> 00:00:41,569
+Start from a smooth flow. Can its speed become infinite in a finite time? That is a blow-up. For over ninety years, nobody could say whether it happens.
+
+4
+00:00:42,050 --> 00:00:59,573
+The Clay Institute offers a million dollars for a proof of any one of four answers. Two say the flow always stays smooth. Two say it can break, and those two allow a stir: an outside force, as long as it is smooth itself.
+
+5
+00:01:01,783 --> 00:01:16,999
+On the eighth of September, OpenAI posted a paper of a hundred and sixty-six pages that builds such a breakdown. It starts from still fluid that the force alone sets moving. This is the flow at its heart.
+
+6
+00:01:18,317 --> 00:01:32,378
+Near the middle, fluid spirals inward and spins faster and faster, like a skater pulling in their arms. It cannot pile up at the centre, so it shoots out along the axis, stretching the vortex.
+
+7
+00:01:32,783 --> 00:01:44,153
+Then time runs out. The core shrinks, its width like the square root of the time left, its height a little more slowly, and its speed keeps climbing.
+
+8
+00:01:44,267 --> 00:01:55,636
+The core's energy, though, falls toward zero: it gets faster, but smaller. As the clock reaches one, the top speed, squeezed into an ever smaller spot, becomes unbounded.
+
+9
+00:01:57,850 --> 00:02:10,758
+The catch is in the rules. Put any flow into the equations: whatever fails to balance is, by definition, the outside force. Each term grows without bound; their sum must stay smooth.
+
+10
+00:02:10,867 --> 00:02:21,467
+Inside the core, they cancel. But in the ring where the core meets the slower swirl outside, they do not, and the leftover grows without bound.
+
+11
+00:02:21,867 --> 00:02:35,544
+So the construction adds pulses: rings of waves that average to zero, but carry spin outward. Each starts from a tiny nudge, feeds on the shear, and dies by friction, on ever finer scales.
+
+12
+00:02:35,950 --> 00:02:50,012
+Their push, with a chain of smaller corrections, cancels the leftover. What remains is a force that is smooth, stays in one bounded region, and eventually switches off. It never blows up. The velocity does.
+
+13
+00:02:52,217 --> 00:03:03,971
+It was built not by a person, nor by the ChatGPT you can use, but by an internal OpenAI system: about ten thousand AI agents, working for eighty-eight hours.
+
+14
+00:03:06,000 --> 00:03:16,985
+Seventeen more hours, with GPT-6 Astra, turned the proof into Lean, a language in which a computer checks every step: about two hundred and thirty thousand lines.
+
+15
+00:03:17,117 --> 00:03:36,178
+But Lean checks the Lean, not the paper. In October, three mathematicians found steps where the two part ways: where the paper uses four derivatives, the Lean proves a weaker step that needs five. The Lean still reaches the theorem; it just does not vouch for the paper.
+
+16
+00:03:38,383 --> 00:03:57,060
+So, is it cracked? Not officially, not yet. By Clay's rules, one breakdown statement is enough, but only once it is published and, two years later, generally accepted. OpenAI will not claim the prize. Lean checks the theorem, but no one has yet independently verified the paper.
+
+17
+00:03:57,166 --> 00:04:16,228
+Credit is disputed, too. Tristan Buckmaster and Levent Alpöge had found forced blow-ups for the frictionless Euler equations in August. Buckmaster suspects their work reached OpenAI, possibly through his use of OpenAI's Codex. OpenAI says nothing users typed after the third of July could have influenced the run.
+
+18
+00:04:16,333 --> 00:04:31,933
+And the question most people mean is still open: left alone, with no force at all, can a fluid blow up? On the twentieth of November, Buckmaster and Alpöge claimed that it can. No one has confirmed it yet.
