@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:10,985
+In 1859, Bernhard Riemann made a guess that holds the key to how the primes are spread out. It became the most famous open problem in mathematics.
+
+2
+00:00:14,883 --> 00:00:24,329
+Primes are whole numbers above one, divisible only by one and themselves: two, three, five, seven, eleven. They are the atoms of arithmetic.
+
+3
+00:00:24,433 --> 00:00:33,495
+Count them as you go, and each prime adds a step to a staircase: twenty-five steps below one hundred, at uneven gaps.
+
+4
+00:00:33,600 --> 00:00:41,892
+Zoom out to a million, and the steps melt into a smooth curve. Gauss guessed its shape as a teenager.
+
+5
+00:00:42,000 --> 00:00:51,831
+His curve is off by only a hundred and thirty primes, out of seventy-eight thousand. Up close, they look random. From far away, smooth.
+
+6
+00:00:54,033 --> 00:01:05,018
+Riemann's 1859 paper rests on one function, zeta: one, plus one over two to the s, plus one over three to the s, and so on, forever.
+
+7
+00:01:05,133 --> 00:01:15,349
+Put in s equals two. The terms shrink, a quarter, a ninth, a sixteenth, and the total settles on one point six four four nine.
+
+8
+00:01:15,450 --> 00:01:27,588
+Euler found a second road to the same number: multiply one factor for each prime, two, three, five, seven, and so on. Same total. The primes are built into zeta.
+
+9
+00:01:30,317 --> 00:01:41,686
+The sum only works for some s, but Riemann extended zeta to a whole plane of numbers. Feed it any point except one, and a point comes out.
+
+10
+00:01:42,100 --> 00:01:51,162
+Where the output is exactly zero, we have a zero. Some are easy: minus two, minus four, minus six, and so on.
+
+11
+00:01:51,267 --> 00:02:00,328
+All the others hide in a narrow band between zero and one, around the line where the real part is one half.
+
+12
+00:02:00,433 --> 00:02:10,264
+Walk up that line and watch the output. Each pass through zero is a zero: at height fourteen point one, then twenty-one, then twenty-five.
+
+13
+00:02:10,367 --> 00:02:19,428
+Count every zero in the band up to height fifty, and you find exactly these ten. Every one sits on the line.
+
+14
+00:02:21,633 --> 00:02:28,772
+The Riemann hypothesis says all the zeros in the band, infinitely many, sit exactly on that line.
+
+15
+00:02:28,883 --> 00:02:36,022
+Why care? Riemann wrote the prime staircase as a smooth curve, plus one wave for every zero.
+
+16
+00:02:36,133 --> 00:02:44,810
+Add the first zero's wave, and the curve bends. With ten, it finds the steps. With a hundred, it climbs them.
+
+17
+00:02:44,917 --> 00:03:01,671
+Where a zero sits sets how fast its wave grows. On the line, the waves grow as slowly as they can. A zero off the line would make a far bigger wave, and the primes would stray much further from their curve.
+
+18
+00:03:03,883 --> 00:03:14,099
+For a hundred and sixty-seven years, no one could prove it. Hilbert listed it in 1900; in 2000, the Clay Institute offered a million dollars.
+
+19
+00:03:14,200 --> 00:03:20,569
+Computers checked over twelve trillion zeros, all on the line. But checking is not proving.
+
+20
+00:03:20,683 --> 00:03:31,668
+On the twentieth of November 2026, Levent Alpöge, an Anthropic mathematician working with Claude, released a proof in Lean, a language where a computer checks every step.
+
+21
+00:03:31,783 --> 00:03:45,845
+Its statement is the one in Mathlib, Lean's library of mathematics: if zeta of s is zero, s is not an easy zero, and s is not one, then its real part is one half.
+
+22
+00:03:45,933 --> 00:03:55,764
+The next day, the teams behind Lean and Mathlib certified it: seventeen million lines, checked by Lean's own kernel and by several other checkers.
+
+23
+00:03:55,867 --> 00:04:04,928
+As of November twenty-eighth, it has not been refereed, and no complete human-readable proof exists yet. Mathematicians are now working through it.
