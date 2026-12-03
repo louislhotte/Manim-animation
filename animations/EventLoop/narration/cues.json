@@ -1,0 +1,480 @@
+{
+ "fps": 60,
+ "wps": 3.02,
+ "voiced": true,
+ "scenes": [
+  {
+   "scene": "Intro",
+   "length": 13.9833,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "How can one thread serve a thousand requests at once? With an event loop. Here is how it works.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Waiting",
+   "length": 26.5167,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "A web server spends most of its time waiting. One request: a fraction of a millisecond of work, then a hundred milliseconds waiting for its database.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "One request",
+       "word": 9,
+       "t": 3.5333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "fraction",
+       "word": 12,
+       "t": 5.032,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "waiting for",
+       "word": 22,
+       "t": 8.3167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 10.9833,
+     "text": "If the thread waits along with it, three requests take three hundred milliseconds, one after the other.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "three requests",
+       "word": 7,
+       "t": 12.8167,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "other",
+       "word": 16,
+       "t": 16.4083,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 17.6833,
+     "text": "But waiting doesn't need the thread. An event loop starts all three waits, and answers all three in about a hundred.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "starts all",
+       "word": 9,
+       "t": 20.65,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "about a hundred",
+       "word": 18,
+       "t": 23.6083,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "length": 38.2333,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Inside, an event loop is one thread, a queue, and a loop: wait for something to happen, then run each ready callback, to the end.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "one thread",
+       "word": 5,
+       "t": 1.9,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a queue",
+       "word": 7,
+       "t": 2.75,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a loop",
+       "word": 10,
+       "t": 3.5333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "wait for",
+       "word": 12,
+       "t": 4.4667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "run each",
+       "word": 18,
+       "t": 6.1833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 9.05,
+     "text": "A request arrives. Its callback joins the queue, and the loop runs it.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "arrives",
+       "word": 2,
+       "t": 9.55,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "queue",
+       "word": 7,
+       "t": 11.8167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "runs it",
+       "word": 11,
+       "t": 12.7667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 14.2167,
+     "text": "It sends a query to the database, and returns at once. The operating system watches the socket: the thread is free.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "query",
+       "word": 3,
+       "t": 14.6167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "returns",
+       "word": 8,
+       "t": 16.0833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "free",
+       "word": 20,
+       "t": 21.0,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 22.3,
+     "text": "Two more requests, same thing. Three waits now, and no thread is holding them.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Two more",
+       "word": 0,
+       "t": 22.3,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Three waits",
+       "word": 5,
+       "t": 24.3667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 27.7833,
+     "text": "About a hundred milliseconds later, the replies arrive. Each callback joins the queue, and the loop runs them, one at a time.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "hundred milliseconds",
+       "word": 2,
+       "t": 28.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "replies arrive",
+       "word": 6,
+       "t": 29.6,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "joins the queue",
+       "word": 10,
+       "t": 31.95,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "one at a time",
+       "word": 18,
+       "t": 34.2333,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Order",
+   "length": 26.8167,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "The loop also decides what runs next. What will this print?",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "What will",
+       "word": 7,
+       "t": 3.26,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "What will",
+       "word": 7,
+       "t": 3.2667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 4.9833,
+     "text": "The script runs from top to bottom: it prints A, sets a timer, queues a promise callback, and prints D.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "runs",
+       "word": 2,
+       "t": 5.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "prints A",
+       "word": 8,
+       "t": 7.25,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "timer",
+       "word": 12,
+       "t": 8.35,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "promise",
+       "word": 15,
+       "t": 9.3667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "prints D",
+       "word": 18,
+       "t": 10.4667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 12.0167,
+     "text": "Then C. Once the stack is empty, promise callbacks run first, before the loop moves on.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Then C",
+       "word": 0,
+       "t": 12.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "before the loop",
+       "word": 11,
+       "t": 15.8167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 17.95,
+     "text": "B comes last: even at zero milliseconds, a timer waits until the loop comes round to its timers.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "comes round",
+       "word": 13,
+       "t": 22.9167,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Block",
+   "length": 20.85,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "That gives the event loop its one rule: never block it.",
+     "anchors": []
+    },
+    {
+     "t0": 4.9667,
+     "text": "Here a fourth request computes for three hundred milliseconds, on the same thread. The three replies arrive at about a hundred, and wait until it is done.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "fourth request",
+       "word": 2,
+       "t": 5.2167,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "replies arrive",
+       "word": 15,
+       "t": 10.4167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "replies arrive",
+       "word": 15,
+       "t": 10.4167,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "done",
+       "word": 26,
+       "t": 13.5417,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 14.8333,
+     "text": "One slow callback, and everyone else is two hundred milliseconds late.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "everyone else",
+       "word": 4,
+       "t": 16.3667,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Scale",
+   "length": 23.1,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Now a thousand requests at once, each waiting a hundred milliseconds for its database.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "each waiting",
+       "word": 6,
+       "t": 2.75,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 6.8667,
+     "text": "One thread answers all of them in 218 milliseconds.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "answers",
+       "word": 2,
+       "t": 7.4167,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "milliseconds",
+       "word": 8,
+       "t": 9.7417,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 11.4167,
+     "text": "A server whose thread waits would need a hundred seconds, or a thousand threads.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "whose thread",
+       "word": 2,
+       "t": 11.8833,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "hundred",
+       "word": 8,
+       "t": 13.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "thousand threads",
+       "word": 12,
+       "t": 14.6167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 16.4667,
+     "text": "That is the event loop: never wait. Let the loop do the waiting for you.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "length": 11.6667,
+   "lines": []
+  }
+ ]
+}

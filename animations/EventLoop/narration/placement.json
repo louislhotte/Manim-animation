@@ -1,0 +1,886 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "film_seconds": 161.167,
+ "speech_seconds": 115.2,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {
+   "Intro": 1.8
+  },
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "How can one thread serve a thousand requests at once? With an event loop. Here is how it works.",
+   "at": 1.74,
+   "pieces": [
+    {
+     "start": 1.74,
+     "end": 4.688,
+     "text": "How can one thread serve a thousand requests at once?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 4.922,
+     "end": 6.17,
+     "text": "With an event loop.",
+     "extra_pause": 0.235
+    },
+    {
+     "start": 6.42,
+     "end": 7.82,
+     "text": "Here is how it works.",
+     "extra_pause": 0.25
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Waiting",
+   "text": "A web server spends most of its time waiting. One request: a fraction of a millisecond of work, then a hundred milliseconds waiting for its database.",
+   "at": 14.675,
+   "pieces": [
+    {
+     "start": 14.675,
+     "end": 17.537,
+     "text": "A web server spends most of its time waiting.",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 17.566,
+     "end": 18.958,
+     "text": "One request:",
+     "extra_pause": 0.028
+    },
+    {
+     "start": 19.028,
+     "end": 21.168,
+     "text": "a fraction of a millisecond of work,",
+     "extra_pause": 0.07
+    },
+    {
+     "start": 21.172,
+     "end": 24.179,
+     "text": "then a hundred milliseconds waiting for its database.",
+     "extra_pause": 0.004
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "One request",
+     "kind": "cue",
+     "picture": 17.517,
+     "word": 17.813,
+     "after_picture": 0.297
+    },
+    {
+     "phrase": "fraction",
+     "kind": "span",
+     "picture": 19.015,
+     "word": 19.32,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "waiting for",
+     "kind": "cue",
+     "picture": 22.3,
+     "word": 22.599,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Waiting",
+   "text": "If the thread waits along with it, three requests take three hundred milliseconds, one after the other.",
+   "at": 25.157,
+   "pieces": [
+    {
+     "start": 25.157,
+     "end": 26.954,
+     "text": "If the thread waits along with it,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 26.954,
+     "end": 29.684,
+     "text": "three requests take three hundred milliseconds,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 29.684,
+     "end": 31.179,
+     "text": "one after the other.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "three requests",
+     "kind": "cue",
+     "picture": 26.8,
+     "word": 27.104,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "other",
+     "kind": "span",
+     "picture": 30.392,
+     "word": 30.691,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Waiting",
+   "text": "But waiting doesn't need the thread. An event loop starts all three waits, and answers all three in about a hundred.",
+   "at": 31.86,
+   "pieces": [
+    {
+     "start": 31.86,
+     "end": 33.83,
+     "text": "But waiting doesn't need the thread.",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 33.936,
+     "end": 36.426,
+     "text": "An event loop starts all three waits,",
+     "extra_pause": 0.106
+    },
+    {
+     "start": 36.426,
+     "end": 38.814,
+     "text": "and answers all three in about a hundred.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "starts all",
+     "kind": "cue",
+     "picture": 34.633,
+     "word": 34.926,
+     "after_picture": 0.293
+    },
+    {
+     "phrase": "about a hundred",
+     "kind": "span",
+     "picture": 37.592,
+     "word": 37.901,
+     "after_picture": 0.31
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "text": "Inside, an event loop is one thread, a queue, and a loop: wait for something to happen, then run each ready callback, to the end.",
+   "at": 41.19,
+   "pieces": [
+    {
+     "start": 41.19,
+     "end": 43.49,
+     "text": "Inside, an event loop is one thread,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 43.49,
+     "end": 44.228,
+     "text": "a queue,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 44.228,
+     "end": 45.04,
+     "text": "and a loop:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 45.04,
+     "end": 46.728,
+     "text": "wait for something to happen,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 46.734,
+     "end": 49.064,
+     "text": "then run each ready callback, to the end.",
+     "extra_pause": 0.007
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "one thread",
+     "kind": "cue",
+     "picture": 42.4,
+     "word": 42.712,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "a queue",
+     "kind": "cue",
+     "picture": 43.25,
+     "word": 43.55,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "a loop",
+     "kind": "cue",
+     "picture": 44.033,
+     "word": 44.337,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "wait for",
+     "kind": "cue",
+     "picture": 44.967,
+     "word": 45.275,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "run each",
+     "kind": "cue",
+     "picture": 46.683,
+     "word": 46.982,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "text": "A request arrives. Its callback joins the queue, and the loop runs it.",
+   "at": 49.75,
+   "pieces": [
+    {
+     "start": 49.75,
+     "end": 51.12,
+     "text": "A request arrives.",
+     "extra_pause": 0.01
+    },
+    {
+     "start": 51.34,
+     "end": 53.162,
+     "text": "Its callback joins the queue,",
+     "extra_pause": 0.22
+    },
+    {
+     "start": 53.162,
+     "end": 54.255,
+     "text": "and the loop runs it.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "arrives",
+     "kind": "cue",
+     "picture": 50.05,
+     "word": 50.31,
+     "after_picture": 0.26
+    },
+    {
+     "phrase": "queue",
+     "kind": "cue",
+     "picture": 52.317,
+     "word": 52.642,
+     "after_picture": 0.326
+    },
+    {
+     "phrase": "runs it",
+     "kind": "cue",
+     "picture": 53.267,
+     "word": 53.58,
+     "after_picture": 0.313
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "text": "It sends a query to the database, and returns at once. The operating system watches the socket: the thread is free.",
+   "at": 54.907,
+   "pieces": [
+    {
+     "start": 54.907,
+     "end": 56.762,
+     "text": "It sends a query to the database,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 56.762,
+     "end": 58.232,
+     "text": "and returns at once.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 58.292,
+     "end": 60.865,
+     "text": "The operating system watches the socket:",
+     "extra_pause": 0.06
+    },
+    {
+     "start": 61.05,
+     "end": 62.33,
+     "text": "the thread is free.",
+     "extra_pause": 0.185
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "query",
+     "kind": "cue",
+     "picture": 55.117,
+     "word": 55.429,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "returns",
+     "kind": "cue",
+     "picture": 56.583,
+     "word": 56.892,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "free",
+     "kind": "cue",
+     "picture": 61.5,
+     "word": 61.8,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "text": "Two more requests, same thing. Three waits now, and no thread is holding them.",
+   "at": 63.01,
+   "pieces": [
+    {
+     "start": 63.01,
+     "end": 64.865,
+     "text": "Two more requests, same thing.",
+     "extra_pause": 0.02
+    },
+    {
+     "start": 65.015,
+     "end": 66.122,
+     "text": "Three waits now,",
+     "extra_pause": 0.15
+    },
+    {
+     "start": 66.122,
+     "end": 67.507,
+     "text": "and no thread is holding them.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Two more",
+     "kind": "cue",
+     "picture": 62.8,
+     "word": 63.07,
+     "after_picture": 0.27
+    },
+    {
+     "phrase": "Three waits",
+     "kind": "cue",
+     "picture": 64.867,
+     "word": 65.195,
+     "after_picture": 0.328
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "text": "About a hundred milliseconds later, the replies arrive. Each callback joins the queue, and the loop runs them, one at a time.",
+   "at": 68.473,
+   "pieces": [
+    {
+     "start": 68.473,
+     "end": 70.313,
+     "text": "About a hundred milliseconds later,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 70.313,
+     "end": 71.736,
+     "text": "the replies arrive.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 71.771,
+     "end": 74.981,
+     "text": "Each callback joins the queue, and the loop runs them,",
+     "extra_pause": 0.035
+    },
+    {
+     "start": 74.981,
+     "end": 75.919,
+     "text": "one at a time.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "hundred milliseconds",
+     "kind": "cue",
+     "picture": 68.517,
+     "word": 68.821,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "replies arrive",
+     "kind": "cue",
+     "picture": 70.1,
+     "word": 70.408,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "joins the queue",
+     "kind": "cue",
+     "picture": 72.45,
+     "word": 72.756,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "one at a time",
+     "kind": "cue",
+     "picture": 74.733,
+     "word": 75.043,
+     "after_picture": 0.31
+    }
+   ]
+  },
+  {
+   "scene": "Order",
+   "text": "The loop also decides what runs next. What will this print?",
+   "at": 79.425,
+   "pieces": [
+    {
+     "start": 79.425,
+     "end": 81.897,
+     "text": "The loop also decides what runs next.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 82.185,
+     "end": 83.232,
+     "text": "What will this print?",
+     "extra_pause": 0.288
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "What will",
+     "kind": "span",
+     "picture": 81.993,
+     "word": 82.297,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "What will",
+     "kind": "cue",
+     "picture": 82.0,
+     "word": 82.297,
+     "after_picture": 0.297
+    }
+   ]
+  },
+  {
+   "scene": "Order",
+   "text": "The script runs from top to bottom: it prints A, sets a timer, queues a promise callback, and prints D.",
+   "at": 83.907,
+   "pieces": [
+    {
+     "start": 83.907,
+     "end": 85.939,
+     "text": "The script runs from top to bottom:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 85.964,
+     "end": 87.032,
+     "text": "it prints A,",
+     "extra_pause": 0.025
+    },
+    {
+     "start": 87.032,
+     "end": 88.019,
+     "text": "sets a timer,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 88.019,
+     "end": 90.268,
+     "text": "queues a promise callback, and prints D.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "runs",
+     "kind": "cue",
+     "picture": 84.133,
+     "word": 84.441,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "prints A",
+     "kind": "cue",
+     "picture": 85.983,
+     "word": 86.291,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "timer",
+     "kind": "cue",
+     "picture": 87.083,
+     "word": 87.391,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "promise",
+     "kind": "cue",
+     "picture": 88.1,
+     "word": 88.416,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "prints D",
+     "kind": "cue",
+     "picture": 89.2,
+     "word": 89.516,
+     "after_picture": 0.317
+    }
+   ]
+  },
+  {
+   "scene": "Order",
+   "text": "Then C. Once the stack is empty, promise callbacks run first, before the loop moves on.",
+   "at": 90.964,
+   "pieces": [
+    {
+     "start": 90.964,
+     "end": 92.971,
+     "text": "Then C. Once the stack is empty,",
+     "extra_pause": 0.024
+    },
+    {
+     "start": 92.971,
+     "end": 94.846,
+     "text": "promise callbacks run first,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 94.846,
+     "end": 96.224,
+     "text": "before the loop moves on.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Then C",
+     "kind": "cue",
+     "picture": 90.75,
+     "word": 91.024,
+     "after_picture": 0.274
+    },
+    {
+     "phrase": "before the loop",
+     "kind": "cue",
+     "picture": 94.55,
+     "word": 94.874,
+     "after_picture": 0.324
+    }
+   ]
+  },
+  {
+   "scene": "Order",
+   "text": "B comes last: even at zero milliseconds, a timer waits until the loop comes round to its timers.",
+   "at": 96.874,
+   "pieces": [
+    {
+     "start": 96.874,
+     "end": 98.164,
+     "text": "B comes last:",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 98.205,
+     "end": 100.225,
+     "text": "even at zero milliseconds,",
+     "extra_pause": 0.041
+    },
+    {
+     "start": 100.225,
+     "end": 103.512,
+     "text": "a timer waits until the loop comes round to its timers.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "comes round",
+     "kind": "cue",
+     "picture": 101.65,
+     "word": 101.95,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Block",
+   "text": "That gives the event loop its one rule: never block it.",
+   "at": 106.24,
+   "pieces": [
+    {
+     "start": 106.24,
+     "end": 108.447,
+     "text": "That gives the event loop its one rule:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 108.612,
+     "end": 109.728,
+     "text": "never block it.",
+     "extra_pause": 0.165
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Block",
+   "text": "Here a fourth request computes for three hundred milliseconds, on the same thread. The three replies arrive at about a hundred, and wait until it is done.",
+   "at": 110.707,
+   "pieces": [
+    {
+     "start": 110.707,
+     "end": 114.124,
+     "text": "Here a fourth request computes for three hundred milliseconds,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 114.124,
+     "end": 115.552,
+     "text": "on the same thread.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 115.552,
+     "end": 118.259,
+     "text": "The three replies arrive at about a hundred,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 118.259,
+     "end": 119.892,
+     "text": "and wait until it is done.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "fourth request",
+     "kind": "cue",
+     "picture": 110.767,
+     "word": 111.067,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "replies arrive",
+     "kind": "span",
+     "picture": 115.967,
+     "word": 116.267,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "replies arrive",
+     "kind": "cue",
+     "picture": 115.967,
+     "word": 116.267,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "done",
+     "kind": "span",
+     "picture": 119.092,
+     "word": 119.392,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Block",
+   "text": "One slow callback, and everyone else is two hundred milliseconds late.",
+   "at": 120.573,
+   "pieces": [
+    {
+     "start": 120.573,
+     "end": 121.996,
+     "text": "One slow callback,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 121.996,
+     "end": 124.708,
+     "text": "and everyone else is two hundred milliseconds late.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "everyone else",
+     "kind": "cue",
+     "picture": 121.917,
+     "word": 122.233,
+     "after_picture": 0.317
+    }
+   ]
+  },
+  {
+   "scene": "Scale",
+   "text": "Now a thousand requests at once, each waiting a hundred milliseconds for its database.",
+   "at": 127.09,
+   "pieces": [
+    {
+     "start": 127.09,
+     "end": 129.315,
+     "text": "Now a thousand requests at once,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 129.315,
+     "end": 132.471,
+     "text": "each waiting a hundred milliseconds for its database.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "each waiting",
+     "kind": "cue",
+     "picture": 129.15,
+     "word": 129.462,
+     "after_picture": 0.312
+    }
+   ]
+  },
+  {
+   "scene": "Scale",
+   "text": "One thread answers all of them in 218 milliseconds.",
+   "at": 133.457,
+   "pieces": [
+    {
+     "start": 133.457,
+     "end": 137.336,
+     "text": "One thread answers all of them in 218 milliseconds.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "answers",
+     "kind": "cue",
+     "picture": 133.817,
+     "word": 134.129,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "milliseconds",
+     "kind": "span",
+     "picture": 136.142,
+     "word": 136.442,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Scale",
+   "text": "A server whose thread waits would need a hundred seconds, or a thousand threads.",
+   "at": 138.091,
+   "pieces": [
+    {
+     "start": 138.091,
+     "end": 141.086,
+     "text": "A server whose thread waits would need a hundred seconds,",
+     "extra_pause": 0.084
+    },
+    {
+     "start": 141.086,
+     "end": 142.47,
+     "text": "or a thousand threads.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "whose thread",
+     "kind": "cue",
+     "picture": 138.283,
+     "word": 138.676,
+     "after_picture": 0.393
+    },
+    {
+     "phrase": "hundred",
+     "kind": "span",
+     "picture": 139.983,
+     "word": 140.001,
+     "after_picture": 0.018
+    },
+    {
+     "phrase": "thousand threads",
+     "kind": "cue",
+     "picture": 141.017,
+     "word": 141.413,
+     "after_picture": 0.397
+    }
+   ]
+  },
+  {
+   "scene": "Scale",
+   "text": "That is the event loop: never wait. Let the loop do the waiting for you.",
+   "at": 143.057,
+   "pieces": [
+    {
+     "start": 143.057,
+     "end": 144.354,
+     "text": "That is the event loop:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 144.619,
+     "end": 145.622,
+     "text": "never wait.",
+     "extra_pause": 0.265
+    },
+    {
+     "start": 145.882,
+     "end": 147.806,
+     "text": "Let the loop do the waiting for you.",
+     "extra_pause": 0.26
+    }
+   ],
+   "cues": []
+  }
+ ],
+ "video": {
+  "file": "media/EventLoop_1080p60-narrated.mp4",
+  "seconds": 161.2,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.02,
+  "true_peak_db": -1.98
+ }
+}

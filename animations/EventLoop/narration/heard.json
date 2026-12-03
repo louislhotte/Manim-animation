@@ -1,0 +1,284 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "EventLoop_1080p60-narrated.mp4",
+ "script_words": 344,
+ "heard_words": 343,
+ "differences": [
+  {
+   "script": "a thousand",
+   "heard": "1000",
+   "at": 141.31
+  }
+ ],
+ "written_over_silence": [],
+ "word_median_offset": -0.014,
+ "word_95pct_spread": 0.12,
+ "word_max_spread": 0.353,
+ "cues": [
+  {
+   "phrase": "One request",
+   "picture": 17.517,
+   "placed": 17.813,
+   "heard": 17.805
+  },
+  {
+   "phrase": "fraction",
+   "picture": 19.015,
+   "placed": 19.32,
+   "heard": 19.32
+  },
+  {
+   "phrase": "waiting for",
+   "picture": 22.3,
+   "placed": 22.599,
+   "heard": 22.4
+  },
+  {
+   "phrase": "three requests",
+   "picture": 26.8,
+   "placed": 27.104,
+   "heard": 27.062
+  },
+  {
+   "phrase": "other",
+   "picture": 30.392,
+   "placed": 30.691,
+   "heard": 30.7
+  },
+  {
+   "phrase": "starts all",
+   "picture": 34.633,
+   "placed": 34.926,
+   "heard": 34.84
+  },
+  {
+   "phrase": "about a hundred",
+   "picture": 37.592,
+   "placed": 37.901,
+   "heard": 37.9
+  },
+  {
+   "phrase": "one thread",
+   "picture": 42.4,
+   "placed": 42.712,
+   "heard": 42.7
+  },
+  {
+   "phrase": "a queue",
+   "picture": 43.25,
+   "placed": 43.55,
+   "heard": 43.595
+  },
+  {
+   "phrase": "a loop",
+   "picture": 44.033,
+   "placed": 44.337,
+   "heard": 44.34
+  },
+  {
+   "phrase": "wait for",
+   "picture": 44.967,
+   "placed": 45.275,
+   "heard": 45.24
+  },
+  {
+   "phrase": "run each",
+   "picture": 46.683,
+   "placed": 46.982,
+   "heard": 46.94
+  },
+  {
+   "phrase": "arrives",
+   "picture": 50.05,
+   "placed": 50.31,
+   "heard": 50.26
+  },
+  {
+   "phrase": "queue",
+   "picture": 52.317,
+   "placed": 52.642,
+   "heard": 52.66
+  },
+  {
+   "phrase": "runs it",
+   "picture": 53.267,
+   "placed": 53.58,
+   "heard": 53.58
+  },
+  {
+   "phrase": "query",
+   "picture": 55.117,
+   "placed": 55.429,
+   "heard": 55.46
+  },
+  {
+   "phrase": "returns",
+   "picture": 56.583,
+   "placed": 56.892,
+   "heard": 56.9
+  },
+  {
+   "phrase": "free",
+   "picture": 61.5,
+   "placed": 61.8,
+   "heard": 61.8
+  },
+  {
+   "phrase": "Two more",
+   "picture": 62.8,
+   "placed": 63.07,
+   "heard": 63.045
+  },
+  {
+   "phrase": "Three waits",
+   "picture": 64.867,
+   "placed": 65.195,
+   "heard": 65.17
+  },
+  {
+   "phrase": "hundred milliseconds",
+   "picture": 68.517,
+   "placed": 68.821,
+   "heard": 68.76
+  },
+  {
+   "phrase": "replies arrive",
+   "picture": 70.1,
+   "placed": 70.408,
+   "heard": 70.44
+  },
+  {
+   "phrase": "joins the queue",
+   "picture": 72.45,
+   "placed": 72.756,
+   "heard": 72.7
+  },
+  {
+   "phrase": "one at a time",
+   "picture": 74.733,
+   "placed": 75.043,
+   "heard": 75.052
+  },
+  {
+   "phrase": "What will",
+   "picture": 81.993,
+   "placed": 82.297,
+   "heard": 82.322
+  },
+  {
+   "phrase": "What will",
+   "picture": 82.0,
+   "placed": 82.297,
+   "heard": 82.322
+  },
+  {
+   "phrase": "runs",
+   "picture": 84.133,
+   "placed": 84.441,
+   "heard": 84.34
+  },
+  {
+   "phrase": "prints A",
+   "picture": 85.983,
+   "placed": 86.291,
+   "heard": 86.32
+  },
+  {
+   "phrase": "timer",
+   "picture": 87.083,
+   "placed": 87.391,
+   "heard": 87.46
+  },
+  {
+   "phrase": "promise",
+   "picture": 88.1,
+   "placed": 88.416,
+   "heard": 88.46
+  },
+  {
+   "phrase": "prints D",
+   "picture": 89.2,
+   "placed": 89.516,
+   "heard": 89.52
+  },
+  {
+   "phrase": "Then C",
+   "picture": 90.75,
+   "placed": 91.024,
+   "heard": 91.008
+  },
+  {
+   "phrase": "before the loop",
+   "picture": 94.55,
+   "placed": 94.874,
+   "heard": 94.813
+  },
+  {
+   "phrase": "comes round",
+   "picture": 101.65,
+   "placed": 101.95,
+   "heard": 101.92
+  },
+  {
+   "phrase": "fourth request",
+   "picture": 110.767,
+   "placed": 111.067,
+   "heard": 111.1
+  },
+  {
+   "phrase": "replies arrive",
+   "picture": 115.967,
+   "placed": 116.267,
+   "heard": 116.2
+  },
+  {
+   "phrase": "replies arrive",
+   "picture": 115.967,
+   "placed": 116.267,
+   "heard": 116.2
+  },
+  {
+   "phrase": "done",
+   "picture": 119.092,
+   "placed": 119.392,
+   "heard": 119.4
+  },
+  {
+   "phrase": "everyone else",
+   "picture": 121.917,
+   "placed": 122.233,
+   "heard": 122.26
+  },
+  {
+   "phrase": "each waiting",
+   "picture": 129.15,
+   "placed": 129.462,
+   "heard": 129.414
+  },
+  {
+   "phrase": "answers",
+   "picture": 133.817,
+   "placed": 134.129,
+   "heard": 134.0
+  },
+  {
+   "phrase": "milliseconds",
+   "picture": 136.142,
+   "placed": 136.442,
+   "heard": 136.28
+  },
+  {
+   "phrase": "whose thread",
+   "picture": 138.283,
+   "placed": 138.676,
+   "heard": 138.62
+  },
+  {
+   "phrase": "hundred",
+   "picture": 139.983,
+   "placed": 140.001,
+   "heard": 139.94
+  }
+ ],
+ "text": "How can one thread serve a thousand requests at once? With an event loop. Here is how it works. A web server spends most of its time waiting. One request. A fraction of a millisecond of work, then a hundred milliseconds waiting for its database. If the thread waits along with it, three requests take 300 milliseconds, one after the other. But waiting doesn't need the thread. An event loop starts all three waits and answers all three in about 100. Inside an event loop is one thread, a queue, and a loop. Wait for something to happen, then run each ready callback to the end. A request arrives. Its callback joins the queue and the loop runs it. It sends a query to the database and returns at once. The operating system watches the socket. The thread is free. Two more requests, same thing. Three waits now and no thread is holding them. About 100 milliseconds later, the replies arrive. Each callback joins the queue and the loop runs them, one at a time. The loop also decides what runs next. What will this print? The script runs from top to bottom. It prints A, sets a timer, queues a promise callback, and prints D. Then C once the stack is empty, promise callbacks run first, before the loop moves on. B comes last. Even at 0 milliseconds, a timer waits until the loop comes round to its timers. That gives the event loop its one rule. Never block it. Here a fourth request computes for 300 milliseconds on the same thread. The three replies arrive at about 100 and wait until it is done. One slow callback, and everyone else is 200 milliseconds late. Now a thousand requests at once, each waiting 100 milliseconds for its database. One thread answers all of them in 218 milliseconds. A server whose thread waits would need 100 seconds or 1000 threads. That is the event loop. Never wait. Let the loop do the waiting for you."
+}

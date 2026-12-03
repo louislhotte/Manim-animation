@@ -1,0 +1,15 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "card_start": {
+  "Intro": 1.8
+ },
+ "spoken": {},
+ "numbers": {
+  "100": "a hundred",
+  "200": "two hundred",
+  "300": "three hundred",
+  "0": "zero"
+ },
+ "title": "The Event Loop (narrated)"
+}
