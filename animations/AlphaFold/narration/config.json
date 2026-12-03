@@ -1,0 +1,19 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "card_start": {
+  "Intro": 1.8
+ },
+ "spoken": {
+  "ångströms": "angstroms",
+  "ångström": "angstrom",
+  "CASP": "Casp"
+ },
+ "numbers": {
+  "20": "twenty",
+  "10": "ten",
+  "64": "sixty four",
+  "48": "forty eight"
+ },
+ "title": "AlphaFold (narrated)"
+}

@@ -1,0 +1,175 @@
+1
+00:00:01,800 --> 00:00:05,285
+AlphaFold predicts the shape of a protein from its sequence.
+
+2
+00:00:05,325 --> 00:00:07,000
+Here is how it works.
+
+3
+00:00:14,754 --> 00:00:20,114
+This is part of a real protein, from a bacterium that causes urinary infections:
+
+4
+00:00:20,154 --> 00:00:25,157
+a chain of 134 amino acids, written as letters.
+
+5
+00:00:25,317 --> 00:00:26,839
+There are twenty kinds.
+
+6
+00:00:26,879 --> 00:00:31,264
+All share the same backbone; each has its own side chain, small or large,
+
+7
+00:00:31,304 --> 00:00:32,992
+oily or charged.
+
+8
+00:00:33,417 --> 00:00:38,644
+In the cell, the chain folds into one precise shape: coils called helices,
+
+9
+00:00:38,684 --> 00:00:41,009
+and strands that pair into sheets.
+
+10
+00:00:41,207 --> 00:00:43,096
+And the shape does the work.
+
+11
+00:00:43,136 --> 00:00:46,509
+This one grips a zinc ion between three histidines,
+
+12
+00:00:46,549 --> 00:00:49,749
+and needs it to help the bacteria build a biofilm.
+
+13
+00:00:52,517 --> 00:00:54,842
+But the letters do not show the shape.
+
+14
+00:00:54,882 --> 00:00:57,892
+If each amino acid could bend just three ways,
+
+15
+00:00:57,932 --> 00:01:01,107
+this chain could take ten to the sixty-four shapes.
+
+16
+00:01:01,567 --> 00:01:06,714
+So shapes are measured, often with crystals and X-rays, over months of work.
+
+17
+00:01:06,754 --> 00:01:08,600
+For every structure measured,
+
+18
+00:01:08,640 --> 00:01:12,152
+more than a thousand proteins were known only as letters.
+
+19
+00:01:14,950 --> 00:01:17,925
+AlphaFold starts from the protein's relatives.
+
+20
+00:01:17,965 --> 00:01:24,065
+One search today finds 292 related sequences, lined up letter by letter.
+
+21
+00:01:24,467 --> 00:01:28,039
+Look at positions 48, 50 and 93.
+
+22
+00:01:28,079 --> 00:01:33,602
+In 198 relatives, all three are histidines; in 28, none is.
+
+23
+00:01:33,642 --> 00:01:36,887
+They change together: a clue that they touch.
+
+24
+00:01:36,929 --> 00:01:38,416
+They hold the zinc.
+
+25
+00:01:38,902 --> 00:01:42,887
+Clues like this fill a table of every pair of amino acids.
+
+26
+00:01:42,927 --> 00:01:46,116
+Forty-eight layers of the network refine that table,
+
+27
+00:01:46,156 --> 00:01:48,781
+until it says which pairs sit close.
+
+28
+00:01:48,967 --> 00:01:53,799
+Then each amino acid becomes a triangle, its three backbone atoms.
+
+29
+00:01:53,839 --> 00:01:57,802
+All start at one point, and eight steps move them into place.
+
+30
+00:02:03,350 --> 00:02:07,935
+In 2020, a blind contest called CASP released this sequence,
+
+31
+00:02:07,975 --> 00:02:11,031
+and 111 groups sent in predictions.
+
+32
+00:02:11,071 --> 00:02:15,987
+The real structure stayed secret, and its fold had never been seen before.
+
+33
+00:02:16,383 --> 00:02:19,937
+Here is AlphaFold's answer, laid over the crystal.
+
+34
+00:02:19,977 --> 00:02:25,414
+Apart from the loose tail, their backbones are typically 0.9 ångströms apart.
+
+35
+00:02:25,966 --> 00:02:28,801
+CASP scored it 93 out of 100.
+
+36
+00:02:28,841 --> 00:02:31,541
+The next best group scored 71.
+
+37
+00:02:31,867 --> 00:02:36,314
+Across the whole contest, its typical error was under one ångström,
+
+38
+00:02:36,354 --> 00:02:38,742
+less than the width of a carbon atom.
+
+39
+00:02:40,833 --> 00:02:46,358
+By 2022, its database held over 200 million predicted structures:
+
+40
+00:02:46,494 --> 00:02:48,794
+nearly every known protein.
+
+41
+00:02:48,919 --> 00:02:50,393
+In 2024,
+
+42
+00:02:50,433 --> 00:02:56,070
+Demis Hassabis and John Jumper won a share of the Nobel Prize in Chemistry for it.
+
+43
+00:02:56,474 --> 00:03:00,106
+A prediction still needs checking, and proteins move.
+
+44
+00:03:00,146 --> 00:03:03,546
+But a first look at a shape now takes minutes, not months.

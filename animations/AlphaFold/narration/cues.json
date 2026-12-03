@@ -1,0 +1,456 @@
+{
+ "fps": 60,
+ "wps": 2.65,
+ "voiced": true,
+ "scenes": [
+  {
+   "scene": "Intro",
+   "length": 13.9833,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "AlphaFold predicts the shape of a protein from its sequence. Here is how it works.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Protein",
+   "length": 37.7833,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "This is part of a real protein, from a bacterium that causes urinary infections: a chain of 134 amino acids, written as letters.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "134",
+       "word": 17,
+       "t": 6.425,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "letters",
+       "word": 22,
+       "t": 9.8167,
+       "lead": 0.0
+      }
+     ]
+    },
+    {
+     "t0": 11.0833,
+     "text": "There are twenty kinds. All share the same backbone; each has its own side chain, small or large, oily or charged.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "backbone",
+       "word": 8,
+       "t": 13.3333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "backbone",
+       "word": 8,
+       "t": 13.3333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "side chain",
+       "word": 13,
+       "t": 14.9333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 19.1833,
+     "text": "In the cell, the chain folds into one precise shape: coils called helices, and strands that pair into sheets.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "folds",
+       "word": 5,
+       "t": 20.1833,
+       "lead": 0.5
+      },
+      {
+       "kind": "span",
+       "phrase": "coils",
+       "word": 10,
+       "t": 22.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "helices",
+       "word": 12,
+       "t": 23.5833,
+       "lead": 0.2
+      },
+      {
+       "kind": "cue",
+       "phrase": "strands",
+       "word": 14,
+       "t": 24.6833,
+       "lead": 0.2
+      },
+      {
+       "kind": "cue",
+       "phrase": "sheets",
+       "word": 18,
+       "t": 25.45,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 26.9333,
+     "text": "And the shape does the work. This one grips a zinc ion between three histidines, and needs it to help the bacteria build a biofilm.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "This one",
+       "word": 6,
+       "t": 28.6333,
+       "lead": 0.4
+      },
+      {
+       "kind": "cue",
+       "phrase": "zinc",
+       "word": 10,
+       "t": 30.2333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "histidines",
+       "word": 14,
+       "t": 31.0333,
+       "lead": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Problem",
+   "length": 22.4333,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "But the letters do not show the shape. If each amino acid could bend just three ways, this chain could take ten to the sixty-four shapes.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "bend just three",
+       "word": 13,
+       "t": 4.2,
+       "lead": 0.4
+      },
+      {
+       "kind": "cue",
+       "phrase": "ten to the",
+       "word": 21,
+       "t": 6.75,
+       "lead": 0.4
+      }
+     ]
+    },
+    {
+     "t0": 9.55,
+     "text": "So shapes are measured, often with crystals and X-rays, over months of work. For every structure measured, more than a thousand proteins were known only as letters.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "For every",
+       "word": 13,
+       "t": 14.4,
+       "lead": 0.6
+      },
+      {
+       "kind": "cue",
+       "phrase": "more than a thousand",
+       "word": 17,
+       "t": 16.6,
+       "lead": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Inside",
+   "length": 48.4,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "AlphaFold starts from the protein's relatives. One search today finds 292 related sequences, lined up letter by letter.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "lined up",
+       "word": 13,
+       "t": 7.577,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 10.0167,
+     "text": "Look at positions 48, 50 and 93. In 198 relatives, all three are histidines; in 28, none is. They change together: a clue that they touch. They hold the zinc.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "positions",
+       "word": 2,
+       "t": 10.1,
+       "lead": 0.4
+      },
+      {
+       "kind": "cue",
+       "phrase": "198",
+       "word": 8,
+       "t": 13.5167,
+       "lead": 0.5
+      },
+      {
+       "kind": "cue",
+       "phrase": "28",
+       "word": 15,
+       "t": 17.2167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "touch",
+       "word": 25,
+       "t": 21.1833,
+       "lead": 0.5
+      },
+      {
+       "kind": "cue",
+       "phrase": "hold the zinc",
+       "word": 27,
+       "t": 22.6167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 24.3833,
+     "text": "Clues like this fill a table of every pair of amino acids. Forty-eight layers of the network refine that table, until it says which pairs sit close.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "every pair",
+       "word": 7,
+       "t": 26.0833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Forty-eight",
+       "word": 12,
+       "t": 28.3667,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "sit close",
+       "word": 25,
+       "t": 33.0703,
+       "lead": 0.0
+      }
+     ]
+    },
+    {
+     "t0": 34.5167,
+     "text": "Then each amino acid becomes a triangle, its three backbone atoms. All start at one point, and eight steps move them into place.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "eight steps",
+       "word": 17,
+       "t": 40.9,
+       "lead": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Test",
+   "length": 37.4833,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "In 2020, a blind contest called CASP released this sequence, and 111 groups sent in predictions. The real structure stayed secret, and its fold had never been seen before.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "CASP",
+       "word": 6,
+       "t": 3.1,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "111",
+       "word": 11,
+       "t": 5.1167,
+       "lead": 0.4
+      },
+      {
+       "kind": "cue",
+       "phrase": "stayed secret",
+       "word": 19,
+       "t": 9.0833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "never been seen",
+       "word": 25,
+       "t": 11.25,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 13.5333,
+     "text": "Here is AlphaFold's answer, laid over the crystal. Apart from the loose tail, their backbones are typically 0.9 \u00e5ngstr\u00f6ms apart.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "crystal",
+       "word": 7,
+       "t": 15.9583,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "loose tail",
+       "word": 11,
+       "t": 17.6667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "typically",
+       "word": 16,
+       "t": 19.5,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 23.0167,
+     "text": "CASP scored it 93 out of 100. The next best group scored 71.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "93",
+       "word": 3,
+       "t": 24.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "71",
+       "word": 12,
+       "t": 27.2333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 29.0167,
+     "text": "Across the whole contest, its typical error was under one \u00e5ngstr\u00f6m, less than the width of a carbon atom.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "under one",
+       "word": 8,
+       "t": 31.9333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "carbon atom",
+       "word": 17,
+       "t": 34.4,
+       "lead": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Impact",
+   "length": 24.7667,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "By 2022, its database held over 200 million predicted structures: nearly every known protein.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "200 million",
+       "word": 6,
+       "t": 2.9333,
+       "lead": 0.6
+      },
+      {
+       "kind": "span",
+       "phrase": "known protein",
+       "word": 12,
+       "t": 6.965,
+       "lead": 0.0
+      }
+     ]
+    },
+    {
+     "t0": 8.5833,
+     "text": "In 2024, Demis Hassabis and John Jumper won a share of the Nobel Prize in Chemistry for it.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Demis",
+       "word": 2,
+       "t": 10.05,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 16.1333,
+     "text": "A prediction still needs checking, and proteins move. But a first look at a shape now takes minutes, not months.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "proteins move",
+       "word": 6,
+       "t": 18.1167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "But",
+       "word": 8,
+       "t": 19.7667,
+       "lead": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "length": 11.6667,
+   "lines": []
+  }
+ ]
+}

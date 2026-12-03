@@ -1,0 +1,292 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "AlphaFold_1080p60-narrated.mp4",
+ "script_words": 391,
+ "heard_words": 395,
+ "differences": [
+  {
+   "script": "alphafold",
+   "heard": "alpha fold",
+   "at": 74.95
+  },
+  {
+   "script": "0.9",
+   "heard": "0 .9",
+   "at": 142.89
+  },
+  {
+   "script": "it",
+   "heard": "at",
+   "at": 146.65
+  },
+  {
+   "script": "demis",
+   "heard": "demi's",
+   "at": 170.43
+  }
+ ],
+ "written_over_silence": [
+  {
+   "heard": "thank you",
+   "at": 192.34
+  }
+ ],
+ "word_median_offset": -0.027,
+ "word_95pct_spread": 0.112,
+ "word_max_spread": 0.373,
+ "cues": [
+  {
+   "phrase": "134",
+   "picture": 20.408,
+   "placed": 20.767,
+   "heard": 20.78
+  },
+  {
+   "phrase": "letters",
+   "picture": 23.8,
+   "placed": 24.057,
+   "heard": 24.08
+  },
+  {
+   "phrase": "backbone",
+   "picture": 27.317,
+   "placed": 27.616,
+   "heard": 27.6
+  },
+  {
+   "phrase": "backbone",
+   "picture": 27.317,
+   "placed": 27.616,
+   "heard": 27.6
+  },
+  {
+   "phrase": "side chain",
+   "picture": 28.917,
+   "placed": 29.216,
+   "heard": 29.18
+  },
+  {
+   "phrase": "folds",
+   "picture": 34.167,
+   "placed": 34.529,
+   "heard": 34.44
+  },
+  {
+   "phrase": "coils",
+   "picture": 36.667,
+   "placed": 36.996,
+   "heard": 36.962
+  },
+  {
+   "phrase": "helices",
+   "picture": 37.567,
+   "placed": 37.708,
+   "heard": 37.7
+  },
+  {
+   "phrase": "strands",
+   "picture": 38.667,
+   "placed": 38.821,
+   "heard": 38.82
+  },
+  {
+   "phrase": "sheets",
+   "picture": 39.433,
+   "placed": 39.996,
+   "heard": 39.96
+  },
+  {
+   "phrase": "This one",
+   "picture": 42.617,
+   "placed": 43.136,
+   "heard": 43.142
+  },
+  {
+   "phrase": "zinc",
+   "picture": 44.217,
+   "placed": 44.086,
+   "heard": 44.08
+  },
+  {
+   "phrase": "histidines",
+   "picture": 45.017,
+   "placed": 45.523,
+   "heard": 45.48
+  },
+  {
+   "phrase": "bend just three",
+   "picture": 55.967,
+   "placed": 56.357,
+   "heard": 56.34
+  },
+  {
+   "phrase": "ten to the",
+   "picture": 58.517,
+   "placed": 58.907,
+   "heard": 58.84
+  },
+  {
+   "phrase": "For every",
+   "picture": 66.167,
+   "placed": 66.755,
+   "heard": 66.74
+  },
+  {
+   "phrase": "more than a thousand",
+   "picture": 68.367,
+   "placed": 68.64,
+   "heard": 68.615
+  },
+  {
+   "phrase": "lined up",
+   "picture": 81.777,
+   "placed": 82.077,
+   "heard": 82.05
+  },
+  {
+   "phrase": "positions",
+   "picture": 84.3,
+   "placed": 84.692,
+   "heard": 84.72
+  },
+  {
+   "phrase": "198",
+   "picture": 87.717,
+   "placed": 88.217,
+   "heard": 88.24
+  },
+  {
+   "phrase": "28",
+   "picture": 91.417,
+   "placed": 91.717,
+   "heard": 91.74
+  },
+  {
+   "phrase": "touch",
+   "picture": 95.383,
+   "placed": 95.874,
+   "heard": 95.86
+  },
+  {
+   "phrase": "hold the zinc",
+   "picture": 96.817,
+   "placed": 97.116,
+   "heard": 97.1
+  },
+  {
+   "phrase": "every pair",
+   "picture": 100.283,
+   "placed": 100.552,
+   "heard": 100.52
+  },
+  {
+   "phrase": "Forty-eight",
+   "picture": 102.567,
+   "placed": 102.927,
+   "heard": 102.77
+  },
+  {
+   "phrase": "sit close",
+   "picture": 107.27,
+   "placed": 107.519,
+   "heard": 107.42
+  },
+  {
+   "phrase": "eight steps",
+   "picture": 115.1,
+   "placed": 115.489,
+   "heard": 115.46
+  },
+  {
+   "phrase": "CASP",
+   "picture": 125.7,
+   "placed": 125.988,
+   "heard": 125.94
+  },
+  {
+   "phrase": "111",
+   "picture": 127.717,
+   "placed": 128.1,
+   "heard": 128.12
+  },
+  {
+   "phrase": "stayed secret",
+   "picture": 131.683,
+   "placed": 131.984,
+   "heard": 131.9
+  },
+  {
+   "phrase": "never been seen",
+   "picture": 133.85,
+   "placed": 134.149,
+   "heard": 134.12
+  },
+  {
+   "phrase": "crystal",
+   "picture": 138.558,
+   "placed": 138.859,
+   "heard": 138.9
+  },
+  {
+   "phrase": "loose tail",
+   "picture": 140.267,
+   "placed": 140.564,
+   "heard": 140.6
+  },
+  {
+   "phrase": "typically",
+   "picture": 142.1,
+   "placed": 142.402,
+   "heard": 142.38
+  },
+  {
+   "phrase": "93",
+   "picture": 146.617,
+   "placed": 146.766,
+   "heard": 146.78
+  },
+  {
+   "phrase": "71",
+   "picture": 149.833,
+   "placed": 150.229,
+   "heard": 150.18
+  },
+  {
+   "phrase": "under one",
+   "picture": 154.533,
+   "placed": 154.817,
+   "heard": 154.84
+  },
+  {
+   "phrase": "carbon atom",
+   "picture": 157.0,
+   "placed": 157.392,
+   "heard": 157.44
+  },
+  {
+   "phrase": "200 million",
+   "picture": 163.016,
+   "placed": 163.608,
+   "heard": 163.56
+  },
+  {
+   "phrase": "known protein",
+   "picture": 167.048,
+   "placed": 167.319,
+   "heard": 167.26
+  },
+  {
+   "phrase": "proteins move",
+   "picture": 178.2,
+   "placed": 178.503,
+   "heard": 178.52
+  },
+  {
+   "phrase": "But",
+   "picture": 179.85,
+   "placed": 180.145,
+   "heard": 180.163
+  }
+ ],
+ "text": "AlphaFold predicts the shape of a protein from its sequence. Here is how it works. This is part of a real protein from a bacterium that causes urinary infections, a chain of 134 amino acids written as letters. There are 20 kinds. All share the same backbone. Each has its own side chain, small or large, oily or charged. In the cell, the chain folds into one precise shape, coils called helices, and strands that pair into sheets. And the shape does the work. This one grips a zinc ion between three histidines and needs it to help the bacteria build a biofilm. But the letters do not show the shape. If each amino acid could bend just three ways, this chain could take 10 to the 64 shapes. So shapes are measured, often with crystals and x-rays, over months of work. For every structure measured, more than a thousand proteins were known only as letters. Alpha-fold starts from the protein's relatives. One search today finds 292 related sequences, lined up letter by letter. Look at positions 48, 50, and 93. In 198 relatives, all three are histidines, in 28 none is. They change together. A clue that they touch. They hold the zinc. Clues like this fill a table of every pair of amino acids. 48 layers of the network refine that table until it says which pairs sit close. Then each amino acid becomes a triangle, its three backbone atoms. All start at one point and eight steps move them into place. In 2020, a blind contest called CASP released this sequence and 111 groups sent in predictions. The real structure stayed secret, and its fold had never been seen before. Here is AlphaFold's answer, laid over the crystal. Apart from the loose tail, their backbones are typically 0.9 angstroms apart. CASP scored at 93 out of 100. The next best group scored 71. Across the whole contest, its typical error was under one angstrom, less than the width of a carbon atom. By 2022, its database held over 200 million predicted structures, nearly every known protein. In 2024, Demi's Hassabis and John Jumper won a share of the Nobel Prize in chemistry for it. A prediction still needs checking, and proteins move. But a first look at a shape now takes minutes, not months. Thank you."
+}
