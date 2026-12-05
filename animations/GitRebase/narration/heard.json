@@ -1,0 +1,241 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "GitRebase_1080p60-narrated.mp4",
+ "script_words": 247,
+ "heard_words": 249,
+ "differences": [],
+ "written_over_silence": [
+  {
+   "heard": "thank you",
+   "at": 119.82
+  }
+ ],
+ "word_median_offset": -0.01,
+ "word_95pct_spread": 0.07,
+ "word_max_spread": 0.285,
+ "cues": [
+  {
+   "phrase": "branches",
+   "picture": 16.9,
+   "placed": 17.2,
+   "heard": 17.14
+  },
+  {
+   "phrase": "three",
+   "picture": 18.617,
+   "placed": 18.916,
+   "heard": 18.86
+  },
+  {
+   "phrase": "two commits",
+   "picture": 22.983,
+   "placed": 23.284,
+   "heard": 23.2
+  },
+  {
+   "phrase": "fetches",
+   "picture": 24.617,
+   "placed": 24.915,
+   "heard": 24.88
+  },
+  {
+   "phrase": "forked",
+   "picture": 26.75,
+   "placed": 27.049,
+   "heard": 27.02
+  },
+  {
+   "phrase": "merge",
+   "picture": 29.683,
+   "placed": 29.983,
+   "heard": 29.96
+  },
+  {
+   "phrase": "ties",
+   "picture": 31.467,
+   "placed": 31.766,
+   "heard": 31.76
+  },
+  {
+   "phrase": "rebase",
+   "picture": 34.45,
+   "placed": 34.738,
+   "heard": 34.74
+  },
+  {
+   "phrase": "runs",
+   "picture": 38.467,
+   "placed": 38.761,
+   "heard": 38.7
+  },
+  {
+   "phrase": "finds",
+   "picture": 41.917,
+   "placed": 42.221,
+   "heard": 42.18
+  },
+  {
+   "phrase": "change",
+   "picture": 44.917,
+   "placed": 45.212,
+   "heard": 45.22
+  },
+  {
+   "phrase": "aside",
+   "picture": 46.983,
+   "placed": 47.287,
+   "heard": 47.3
+  },
+  {
+   "phrase": "tip",
+   "picture": 49.083,
+   "placed": 49.379,
+   "heard": 49.4
+  },
+  {
+   "phrase": "replays",
+   "picture": 50.0,
+   "placed": 50.304,
+   "heard": 50.32
+  },
+  {
+   "phrase": "brand new",
+   "picture": 53.683,
+   "placed": 53.983,
+   "heard": 54.02
+  },
+  {
+   "phrase": "new name",
+   "picture": 55.033,
+   "placed": 55.333,
+   "heard": 55.38
+  },
+  {
+   "phrase": "branch label",
+   "picture": 56.917,
+   "placed": 57.217,
+   "heard": 57.26
+  },
+  {
+   "phrase": "straight line",
+   "picture": 59.5,
+   "placed": 59.8,
+   "heard": 59.78
+  },
+  {
+   "phrase": "hash",
+   "picture": 65.983,
+   "placed": 66.285,
+   "heard": 66.3
+  },
+  {
+   "phrase": "snapshot",
+   "picture": 68.133,
+   "placed": 68.447,
+   "heard": 68.46
+  },
+  {
+   "phrase": "parent",
+   "picture": 69.033,
+   "placed": 69.335,
+   "heard": 69.36
+  },
+  {
+   "phrase": "author",
+   "picture": 69.633,
+   "placed": 69.947,
+   "heard": 69.94
+  },
+  {
+   "phrase": "committer",
+   "picture": 70.233,
+   "placed": 70.535,
+   "heard": 70.56
+  },
+  {
+   "phrase": "message",
+   "picture": 70.833,
+   "placed": 71.135,
+   "heard": 71.16
+  },
+  {
+   "phrase": "new parent",
+   "picture": 73.783,
+   "placed": 74.092,
+   "heard": 74.14
+  },
+  {
+   "phrase": "new snapshot",
+   "picture": 74.783,
+   "placed": 75.092,
+   "heard": 75.1
+  },
+  {
+   "phrase": "commit time",
+   "picture": 76.1,
+   "placed": 76.417,
+   "heard": 76.42
+  },
+  {
+   "phrase": "Same author",
+   "picture": 77.767,
+   "placed": 78.037,
+   "heard": 78.03
+  },
+  {
+   "phrase": "different hash",
+   "picture": 80.9,
+   "placed": 81.227,
+   "heard": 81.26
+  },
+  {
+   "phrase": "pushed",
+   "picture": 86.883,
+   "placed": 87.181,
+   "heard": 87.14
+  },
+  {
+   "phrase": "Sam",
+   "picture": 88.467,
+   "placed": 88.768,
+   "heard": 88.78
+  },
+  {
+   "phrase": "refuses",
+   "picture": 92.65,
+   "placed": 92.95,
+   "heard": 92.92
+  },
+  {
+   "phrase": "forces",
+   "picture": 94.6,
+   "placed": 94.9,
+   "heard": 94.9
+  },
+  {
+   "phrase": "fetches",
+   "picture": 97.317,
+   "placed": 97.625,
+   "heard": 97.6
+  },
+  {
+   "phrase": "merges",
+   "picture": 99.067,
+   "placed": 99.358,
+   "heard": 99.36
+  },
+  {
+   "phrase": "history",
+   "picture": 101.55,
+   "placed": 101.85,
+   "heard": 101.84
+  },
+  {
+   "phrase": "twice",
+   "picture": 103.7,
+   "placed": 104.0,
+   "heard": 103.9
+  }
+ ],
+ "text": "Your branch has fallen behind main. Here is what git rebase really does to your commits. This is a real repository. Ana branches off main and makes three commits of her own. Meanwhile, Ben pushes two commits to main and Ana fetches them. The two lines have forked. To catch up, Ana could merge, a new commit that ties the two lines together. Or she can rebase. Ana runs git rebase origin main. First, git finds where her branch left main. It takes the change each commit made and sets them aside. Then it moves to the tip of main and replays them, one by one. Each replay is a brand new commit, with a new name. last the branch label moves to the new tip one straight line why a new name a commit is named by a hash of its own contents the snapshot the parent the author the committer the message rebase gives the change a new parent a new snapshot and a new commit time same author same message but new bytes so a different hash But Ana had already pushed her old commits, and Sam built on them. The server still has the old ones, so Git refuses her rewrite. She forces it through. Sam fetches the rewritten branch and merges it into his own. Now his history holds every one of Ana's changes twice, under two names. So the rule, rebase only what nobody else has, once it is shared merge. Thank you."
+}
