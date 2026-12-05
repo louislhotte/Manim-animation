@@ -1,0 +1,111 @@
+1
+00:00:01,800 --> 00:00:04,150
+Your branch has fallen behind main.
+
+2
+00:00:04,190 --> 00:00:07,440
+Here is what git rebase really does to your commits.
+
+3
+00:00:14,736 --> 00:00:16,873
+This is a real repository.
+
+4
+00:00:16,913 --> 00:00:20,603
+Ana branches off main, and makes three commits of her own.
+
+5
+00:00:22,022 --> 00:00:26,122
+Meanwhile, Ben pushes two commits to main, and Ana fetches them.
+
+6
+00:00:26,162 --> 00:00:28,062
+The two lines have forked.
+
+7
+00:00:28,784 --> 00:00:33,779
+To catch up, Ana could merge: a new commit that ties the two lines together.
+
+8
+00:00:34,214 --> 00:00:35,864
+Or she can rebase.
+
+9
+00:00:38,511 --> 00:00:41,256
+Ana runs git rebase origin main.
+
+10
+00:00:41,296 --> 00:00:44,346
+First, git finds where her branch left main.
+
+11
+00:00:44,675 --> 00:00:48,325
+It takes the change each commit made, and sets them aside.
+
+12
+00:00:48,654 --> 00:00:52,679
+Then it moves to the tip of main, and replays them, one by one.
+
+13
+00:00:53,108 --> 00:00:56,458
+Each replay is a brand new commit, with a new name.
+
+14
+00:00:56,767 --> 00:00:59,467
+Last, the branch label moves to the new tip.
+
+15
+00:00:59,537 --> 00:01:01,075
+One straight line.
+
+16
+00:01:03,650 --> 00:01:04,982
+Why a new name?
+
+17
+00:01:05,023 --> 00:01:09,758
+A commit is named by a hash of its own contents: the snapshot, the parent,
+
+18
+00:01:09,798 --> 00:01:12,160
+the author, the committer, the message.
+
+19
+00:01:12,917 --> 00:01:17,717
+Rebase gives the change a new parent, a new snapshot, and a new commit time.
+
+20
+00:01:18,037 --> 00:01:20,737
+Same author, same message, but new bytes.
+
+21
+00:01:20,827 --> 00:01:22,502
+So, a different hash.
+
+22
+00:01:26,256 --> 00:01:30,331
+But Ana had already pushed her old commits, and Sam built on them.
+
+23
+00:01:30,622 --> 00:01:34,685
+The server still has the old ones, so git refuses her rewrite.
+
+24
+00:01:34,725 --> 00:01:36,387
+She forces it through.
+
+25
+00:01:37,312 --> 00:01:41,108
+Sam fetches the rewritten branch, and merges it into his own.
+
+26
+00:01:41,375 --> 00:01:46,275
+Now his history holds every one of Ana's changes twice, under two names.
+
+27
+00:01:46,600 --> 00:01:50,150
+So the rule: rebase only what nobody else has.
+
+28
+00:01:50,198 --> 00:01:51,935
+Once it is shared, merge.
