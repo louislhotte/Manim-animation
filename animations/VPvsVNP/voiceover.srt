@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:10,215
+In nineteen seventy-nine, Leslie Valiant asked an algebra version of P versus NP. It comes down to two formulas that differ only in their signs.
+
+2
+00:00:14,883 --> 00:00:23,945
+Take a square of numbers. Pick one number in every row and every column: for three by three, there are six ways.
+
+3
+00:00:24,083 --> 00:00:30,453
+Multiply each pick, and add up the six products. That is the permanent: here, seventy-five.
+
+4
+00:00:30,683 --> 00:00:40,129
+The determinant uses the same six products, but subtracts three of them. Add them up with their signs, and it comes to five.
+
+5
+00:00:40,233 --> 00:00:45,064
+Same ingredients, different signs. That small difference is the whole story.
+
+6
+00:00:48,067 --> 00:00:57,513
+Subtract twice the first row from the second. Every product changes, but the determinant stays at five. The permanent drops to minus thirteen.
+
+7
+00:00:57,617 --> 00:01:07,447
+Repeat this, row after row, until the square becomes a triangle. Five products are now zero, and the determinant is just the diagonal: five.
+
+8
+00:01:07,550 --> 00:01:16,612
+The permanent got lost along the way: it ends at five, not seventy-five. For the permanent, no shortcut like this is known.
+
+9
+00:01:17,067 --> 00:01:28,436
+So the costs split. Elimination takes about n cubed steps. For the permanent, Ryser's method takes more than two to the n, and nothing much faster is known.
+
+10
+00:01:28,550 --> 00:01:36,073
+At fifty by fifty, that is a hundred and twenty-five thousand steps, against more than a million billion.
+
+11
+00:01:38,283 --> 00:01:48,114
+Valiant made this precise. A circuit only adds, subtracts and multiplies, and its size counts the operations. This one computes the determinant with fourteen.
+
+12
+00:01:49,717 --> 00:02:06,855
+Turn its minus signs into plus signs, and the same circuit computes the permanent. That works on slow circuits like this one. The fast ones we know rely on the minus signs to cancel terms: flip them, and you don't get the permanent.
+
+13
+00:02:06,967 --> 00:02:16,028
+VP collects the polynomials whose circuits stay small, growing at most like a power of n. The determinant is one of them.
+
+14
+00:02:16,517 --> 00:02:25,194
+VNP collects huge sums of easy terms, like the products of the permanent: six, then twenty-four, then a hundred and twenty.
+
+15
+00:02:26,067 --> 00:02:39,359
+Valiant proved that, over the usual numbers, the permanent is the hardest family in VNP: if it had small circuits, all of VNP would. His conjecture: it does not. VP is not VNP.
+
+16
+00:02:44,267 --> 00:02:53,328
+Here is the question as a picture. Can a permanent be written as a determinant, using only its own entries and constants?
+
+17
+00:02:53,433 --> 00:03:02,495
+For two by two, yes: flip one sign. a d plus b c is the determinant of a, minus b, c, d.
+
+18
+00:03:02,600 --> 00:03:17,046
+For three by three, no choice of signs works. Each number sits in two picks, so a flip changes two signs at once: the number of minus signs, three at the start, stays odd, never zero.
+
+19
+00:03:17,150 --> 00:03:26,212
+A bigger square can do it. This seven by seven determinant equals the three by three permanent, and no smaller square can.
+
+20
+00:03:27,317 --> 00:03:39,455
+The same method needs fifteen for four by four, thirty-one for five: about double each time. If VP is not VNP, the smallest square must outgrow every power of n.
+
+21
+00:03:42,817 --> 00:03:55,724
+On the twenty-third of November, twenty twenty-six, Anthropic posted a seventy-page paper credited to Claude, claiming VP is not VNP over every field. The same day, OpenAI posted its own claimed proof.
+
+22
+00:03:57,750 --> 00:04:12,581
+Anthropic's claim: over the real numbers, a circuit for a large m by m permanent needs more than m to the power c times the cube root of log m gates, for some fixed c above zero.
+
+23
+00:04:12,683 --> 00:04:23,283
+That exponent keeps growing, so eventually it beats every power of m. Before this, no one had proven more than about m squared times log m.
+
+24
+00:04:23,400 --> 00:04:34,769
+Both proofs come in Lean, a language in which a computer checks every step. Here is the permanent, as Anthropic's files define it, and the statement they prove.
+
+25
+00:04:34,883 --> 00:04:47,022
+But no computer checks that it means what Valiant meant. Anthropic says no human mathematician has checked the proof, and as of November twenty-eighth, no independent check has been published.
+
+26
+00:04:47,133 --> 00:04:52,733
+If it holds, the signs truly matter. P versus NP, though, stays open.

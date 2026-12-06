@@ -91,6 +91,7 @@ from .scene import (
     ExplainerMixin,
     ExplainerScene,
     NarratedMixin,
+    load_voice,
     rule_under,
 )
 from .three_d import (
@@ -158,6 +159,7 @@ __all__ = [
     "quick_mode",
     "ExplainerMixin",
     "NarratedMixin",
+    "load_voice",
     "ExplainerScene",
     "Explainer3DScene",
     "ExplainerCameraScene",

@@ -70,6 +70,16 @@ from .text import Text, clamp_width, txt
 BYLINE = "Created by Ptolémé"
 
 
+def load_voice(path, prefix="MX"):
+    """The rhythm of a recorded voice-over (``voice.json``, written by
+    ``tools/narration/speak.py``) for ``NarratedMixin.VOICE``; ``None`` when the
+    file is missing or ``<prefix>_VOICE=0`` (pace the film for a reader instead)."""
+    path = Path(path)
+    if not path.exists() or os.environ.get(f"{prefix}_VOICE", "1") == "0":
+        return None
+    return json.loads(path.read_text())
+
+
 def rule_under(header, color=GOLD, pad=1.0, drop=0.45):
     """The house title rule: runs ``pad`` past both ends of ``header``."""
     return Line(
@@ -516,6 +526,46 @@ class NarratedMixin(ExplainerMixin):
 
     CAPTION_FS: float = 27
     END_BREATH: float = 1.3  # at least this long on the finished picture
+    # The recorded voice (``load_voice``): when set, a line lasts as long as its take
+    # and a cue waits for its word as it is really said, instead of words / WPS.
+    # Lines missing from it (a script edited since the voice was made) fall back to
+    # the word count.
+    VOICE: dict | None = None
+
+    def _voice_line(self, vo):
+        return self.VOICE["lines"].get(vo) if self.VOICE else None
+
+    def _voice_need(self, said):
+        return self.VOICE["lead_in"] + said["length"] + self.VO_PAD
+
+    def tell(self, caption, vo, **kw):
+        said = self._voice_line(vo)
+        if said is None:
+            return super().tell(caption, vo, **kw)
+        self._vo = vo
+        self._vo_t0 = self.renderer.time + kw.get("at", 0.0)
+        need = max(len(caption) / self.READ_CPS + self.READ_BASE, self._voice_need(said))
+        return self.cap(caption, need=need, note=vo, **kw)
+
+    def voice(self, vo, at=0.0):
+        said = self._voice_line(vo)
+        if said is None:
+            return super().voice(vo, at)
+        old = self._cap
+        if old is not None and old in self.mobjects:
+            self.play(FadeOut(old, shift=UP * 0.1), run_time=0.35)
+        self._cap = None
+        self._vo = vo
+        self._vo_t0 = self._cap_t0 = self.renderer.time + at
+        self._cap_need = self._voice_need(said)
+        self._note("", at, vo)
+
+    def until(self, phrase, lead=0.3):
+        said = self._voice_line(self._vo)
+        if said is None:
+            return super().until(phrase, lead)
+        word = len(self._vo[: self._vo.index(phrase)].split())
+        return self._vo_t0 + self.VOICE["lead_in"] + said["words"][word] - lead - self.renderer.time
 
     def say(self, text, color=INK, fs=None, y=CAPTION_Y, weight="MEDIUM"):
         m = txt(text, fs=fs or self.CAPTION_FS, color=color, weight=weight)
@@ -531,7 +581,10 @@ class NarratedMixin(ExplainerMixin):
 
     def over_card(self, vo):
         """A line to say over a title card (it has no caption of its own)."""
-        self.narrate(vo, need=len(vo.split()) / self.WPS + self.VO_PAD)
+        said = self._voice_line(vo)
+        self._vo = vo
+        need = self._voice_need(said) if said else len(vo.split()) / self.WPS + self.VO_PAD
+        self.narrate(vo, need=need)
 
     def header(self, label, color=GOLD):
         """The section header, brought in as a HUD element."""
@@ -544,6 +597,17 @@ class NarratedMixin(ExplainerMixin):
         c = self.pin(self.cite(s))
         c.set_z_index(20)
         return c
+
+    def keep(self, text, **kw):
+        """The scene's one caption, its takeaway, as an animation to play under the
+        motion. It arrives on the sentence that says it and stays to the end; the
+        narration's own clock is left alone, so the scene still ends on the
+        narrator's last word (``settle``)."""
+        new = self.say(text, **kw)
+        new.set_z_index(20)
+        self.pin(new)
+        self._cap = new
+        return Succession(FadeIn(new, shift=UP * 0.1, run_time=0.6))
 
 
 class ExplainerScene(ExplainerMixin, Scene):
