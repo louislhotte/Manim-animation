@@ -1,0 +1,352 @@
+{
+ "model": "mlx-community/Kokoro-82M-bf16",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lead_in": 0.25,
+ "min_pause": {
+  ".": 0.6,
+  "!": 0.6,
+  "?": 0.6,
+  ":": 0.5
+ },
+ "words_a_second": 3.19,
+ "lines": {
+  "Your branch has fallen behind main. Here is what git rebase really does to your commits.": {
+   "length": 5.14,
+   "words": [
+    0.0,
+    0.125,
+    0.487,
+    0.662,
+    1.025,
+    1.425,
+    2.39,
+    2.715,
+    2.865,
+    3.04,
+    3.24,
+    3.815,
+    4.115,
+    4.39,
+    4.477,
+    4.59
+   ]
+  },
+  "This is a real repository. Ana branches off main, and makes three commits of her own.": {
+   "length": 5.315,
+   "words": [
+    0.0,
+    0.2,
+    0.35,
+    0.475,
+    0.8,
+    2.172,
+    2.46,
+    2.885,
+    3.11,
+    3.76,
+    3.873,
+    4.172,
+    4.435,
+    4.747,
+    4.822,
+    4.935
+   ]
+  },
+  "Meanwhile, Ben pushes two commits to main, and Ana fetches them. The two lines have forked.": {
+   "length": 5.513,
+   "words": [
+    0.0,
+    0.6,
+    0.85,
+    1.262,
+    1.475,
+    1.8,
+    1.9,
+    2.425,
+    2.587,
+    2.887,
+    3.3,
+    4.13,
+    4.268,
+    4.48,
+    4.843,
+    5.018
+   ]
+  },
+  "To catch up, Ana could merge: a new commit that ties the two lines together.": {
+   "length": 4.452,
+   "words": [
+    0.0,
+    0.1,
+    0.375,
+    0.738,
+    1.025,
+    1.2,
+    2.103,
+    2.228,
+    2.44,
+    2.815,
+    2.978,
+    3.303,
+    3.39,
+    3.59,
+    3.965
+   ]
+  },
+  "Or she can rebase.": {
+   "length": 1.15,
+   "words": [
+    0.0,
+    0.187,
+    0.35,
+    0.525
+   ]
+  },
+  "Ana runs git rebase origin main. First, git finds where her branch left main.": {
+   "length": 5.303,
+   "words": [
+    0.0,
+    0.25,
+    0.637,
+    0.875,
+    1.338,
+    1.8,
+    2.785,
+    3.472,
+    3.71,
+    4.022,
+    4.147,
+    4.26,
+    4.635,
+    4.885
+   ]
+  },
+  "It takes the change each commit made, and sets them aside.": {
+   "length": 3.13,
+   "words": [
+    0.0,
+    0.125,
+    0.425,
+    0.537,
+    0.925,
+    1.15,
+    1.425,
+    2.075,
+    2.212,
+    2.488,
+    2.613
+   ]
+  },
+  "Then it moves to the tip of main, and replays them, one by one.": {
+   "length": 3.504,
+   "words": [
+    0.0,
+    0.112,
+    0.2,
+    0.55,
+    0.637,
+    0.725,
+    0.938,
+    1.025,
+    1.525,
+    1.65,
+    2.175,
+    2.725,
+    2.95,
+    3.15
+   ]
+  },
+  "Each replay is a brand new commit, with a new name.": {
+   "length": 2.814,
+   "words": [
+    0.0,
+    0.225,
+    0.7,
+    0.812,
+    0.875,
+    1.2,
+    1.375,
+    2.025,
+    2.163,
+    2.225,
+    2.4
+   ]
+  },
+  "Last, the branch label moves to the new tip. One straight line.": {
+   "length": 3.78,
+   "words": [
+    0.0,
+    0.363,
+    0.45,
+    0.825,
+    1.15,
+    1.5,
+    1.587,
+    1.675,
+    1.85,
+    2.763,
+    3.025,
+    3.325
+   ]
+  },
+  "Why a new name? A commit is named by a hash of its own contents: the snapshot, the parent, the author, the committer, the message.": {
+   "length": 8.021,
+   "words": [
+    0.0,
+    0.188,
+    0.25,
+    0.425,
+    1.373,
+    1.485,
+    1.86,
+    2.01,
+    2.36,
+    2.535,
+    2.635,
+    2.973,
+    3.048,
+    3.185,
+    3.435,
+    4.648,
+    4.798,
+    5.585,
+    5.685,
+    6.148,
+    6.298,
+    6.785,
+    6.885,
+    7.385,
+    7.485
+   ]
+  },
+  "Rebase gives the change a new parent, a new snapshot, and a new commit time.": {
+   "length": 4.256,
+   "words": [
+    0.0,
+    0.425,
+    0.663,
+    0.762,
+    1.113,
+    1.175,
+    1.35,
+    2.075,
+    2.175,
+    2.35,
+    3.15,
+    3.263,
+    3.325,
+    3.5,
+    3.825
+   ]
+  },
+  "Same author, same message, but new bytes. So, a different hash.": {
+   "length": 3.966,
+   "words": [
+    0.0,
+    0.25,
+    0.725,
+    0.95,
+    1.4,
+    1.55,
+    1.725,
+    2.79,
+    3.127,
+    3.19,
+    3.49
+   ]
+  },
+  "But Ana had already pushed her old commits, and Sam built on them.": {
+   "length": 3.504,
+   "words": [
+    0.0,
+    0.137,
+    0.425,
+    0.55,
+    0.925,
+    1.188,
+    1.325,
+    1.575,
+    2.375,
+    2.513,
+    2.85,
+    3.087,
+    3.238
+   ]
+  },
+  "The server still has the old ones, so git refuses her rewrite. She forces it through.": {
+   "length": 5.236,
+   "words": [
+    0.0,
+    0.112,
+    0.537,
+    0.825,
+    1.013,
+    1.125,
+    1.35,
+    1.875,
+    2.062,
+    2.325,
+    2.888,
+    3.025,
+    4.093,
+    4.267,
+    4.705,
+    4.867
+   ]
+  },
+  "Sam fetches the rewritten branch, and merges it into his own.": {
+   "length": 3.205,
+   "words": [
+    0.0,
+    0.312,
+    0.725,
+    0.825,
+    1.175,
+    1.875,
+    2.0,
+    2.375,
+    2.462,
+    2.712,
+    2.85
+   ]
+  },
+  "Now his history holds every one of Ana's changes twice, under two names.": {
+   "length": 4.38,
+   "words": [
+    0.0,
+    0.275,
+    0.475,
+    0.925,
+    1.263,
+    1.562,
+    1.688,
+    1.812,
+    2.2,
+    2.625,
+    3.45,
+    3.675,
+    3.875
+   ]
+  },
+  "So the rule: rebase only what nobody else has. Once it is shared, merge.": {
+   "length": 4.842,
+   "words": [
+    0.0,
+    0.138,
+    0.263,
+    1.125,
+    1.575,
+    1.875,
+    2.025,
+    2.363,
+    2.6,
+    3.598,
+    3.822,
+    3.897,
+    4.048,
+    4.41
+   ]
+  }
+ }
+}
