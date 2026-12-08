@@ -1,0 +1,1492 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "film_seconds": 217.333,
+ "speech_seconds": 158.4,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {
+   "Intro": 1.8
+  },
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "When Python runs, it keeps two things in memory: a stack of frames, for the functions that are running, and a heap, for the objects they make.",
+   "at": 1.74,
+   "pieces": [
+    {
+     "start": 1.74,
+     "end": 3.008,
+     "text": "When Python runs,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 3.008,
+     "end": 4.922,
+     "text": "it keeps two things in memory:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 4.922,
+     "end": 6.442,
+     "text": "a stack of frames,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 6.442,
+     "end": 8.638,
+     "text": "for the functions that are running, and a heap,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 8.638,
+     "end": 9.988,
+     "text": "for the objects they make.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Names",
+   "text": "This file runs in a frame, the first on the stack. Calling main pushes a second one.",
+   "at": 15.499,
+   "pieces": [
+    {
+     "start": 15.499,
+     "end": 17.354,
+     "text": "This file runs in a frame,",
+     "extra_pause": 0.026
+    },
+    {
+     "start": 17.354,
+     "end": 18.757,
+     "text": "the first on the stack.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 18.882,
+     "end": 20.991,
+     "text": "Calling main pushes a second one.",
+     "extra_pause": 0.125
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "This file",
+     "kind": "cue",
+     "picture": 15.283,
+     "word": 15.559,
+     "after_picture": 0.276
+    },
+    {
+     "phrase": "Calling main",
+     "kind": "cue",
+     "picture": 18.75,
+     "word": 19.071,
+     "after_picture": 0.322
+    }
+   ]
+  },
+  {
+   "scene": "Names",
+   "text": "Its first line builds a list. Like the objects your code makes, the list lives on the heap, at its own address.",
+   "at": 21.64,
+   "pieces": [
+    {
+     "start": 21.64,
+     "end": 23.598,
+     "text": "Its first line builds a list.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 23.727,
+     "end": 25.707,
+     "text": "Like the objects your code makes,",
+     "extra_pause": 0.13
+    },
+    {
+     "start": 25.709,
+     "end": 27.089,
+     "text": "the list lives on the heap,",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 27.089,
+     "end": 28.225,
+     "text": "at its own address.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "first line",
+     "kind": "cue",
+     "picture": 21.617,
+     "word": 21.925,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "builds a list",
+     "kind": "cue",
+     "picture": 22.267,
+     "word": 22.575,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "on the heap",
+     "kind": "cue",
+     "picture": 26.15,
+     "word": 26.443,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "own address",
+     "kind": "cue",
+     "picture": 27.05,
+     "word": 27.356,
+     "after_picture": 0.306
+    }
+   ]
+  },
+  {
+   "scene": "Names",
+   "text": "The frame's slot for team now holds that address, and nothing else: a reference.",
+   "at": 28.873,
+   "pieces": [
+    {
+     "start": 28.873,
+     "end": 31.313,
+     "text": "The frame's slot for team now holds that address,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 31.314,
+     "end": 32.316,
+     "text": "and nothing else:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 32.412,
+     "end": 33.39,
+     "text": "a reference.",
+     "extra_pause": 0.096
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "slot for team",
+     "kind": "cue",
+     "picture": 29.117,
+     "word": 29.433,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "that address",
+     "kind": "cue",
+     "picture": 30.283,
+     "word": 30.595,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "a reference",
+     "kind": "cue",
+     "picture": 32.267,
+     "word": 32.566,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Names",
+   "text": "The list holds references too: one to each string, and each string is an object.",
+   "at": 34.057,
+   "pieces": [
+    {
+     "start": 34.057,
+     "end": 35.882,
+     "text": "The list holds references too:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 35.977,
+     "end": 37.357,
+     "text": "one to each string,",
+     "extra_pause": 0.095
+    },
+    {
+     "start": 37.364,
+     "end": 39.115,
+     "text": "and each string is an object.",
+     "extra_pause": 0.008
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "references too",
+     "kind": "cue",
+     "picture": 34.433,
+     "word": 34.741,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "each string",
+     "kind": "cue",
+     "picture": 36.2,
+     "word": 36.511,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "an object",
+     "kind": "cue",
+     "picture": 38.033,
+     "word": 38.331,
+     "after_picture": 0.298
+    }
+   ]
+  },
+  {
+   "scene": "Names",
+   "text": "crew equals team copies the reference, not the list: two names, one object, and a reference count of two.",
+   "at": 39.798,
+   "pieces": [
+    {
+     "start": 39.798,
+     "end": 42.851,
+     "text": "crew equals team copies the reference, not the list:",
+     "extra_pause": 0.025
+    },
+    {
+     "start": 42.899,
+     "end": 44.691,
+     "text": "two names, one object,",
+     "extra_pause": 0.048
+    },
+    {
+     "start": 44.691,
+     "end": 46.267,
+     "text": "and a reference count of two.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "crew equals",
+     "kind": "cue",
+     "picture": 39.583,
+     "word": 39.858,
+     "after_picture": 0.275
+    },
+    {
+     "phrase": "copies",
+     "kind": "cue",
+     "picture": 40.483,
+     "word": 40.808,
+     "after_picture": 0.325
+    },
+    {
+     "phrase": "two names",
+     "kind": "cue",
+     "picture": 42.75,
+     "word": 43.093,
+     "after_picture": 0.344
+    },
+    {
+     "phrase": "one object",
+     "kind": "cue",
+     "picture": 43.65,
+     "word": 43.831,
+     "after_picture": 0.181
+    },
+    {
+     "phrase": "count of two",
+     "kind": "cue",
+     "picture": 45.033,
+     "word": 45.406,
+     "after_picture": 0.373
+    }
+   ]
+  },
+  {
+   "scene": "Names",
+   "text": "So when crew appends Grace, team sees it too.",
+   "at": 46.89,
+   "pieces": [
+    {
+     "start": 46.89,
+     "end": 48.332,
+     "text": "So when crew appends Grace,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 48.332,
+     "end": 49.62,
+     "text": "team sees it too.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "crew appends",
+     "kind": "cue",
+     "picture": 46.9,
+     "word": 47.2,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "team sees",
+     "kind": "cue",
+     "picture": 48.067,
+     "word": 48.375,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Bytes",
+   "text": "Here are the forty bytes at the list's address.",
+   "at": 53.172,
+   "pieces": [
+    {
+     "start": 53.172,
+     "end": 55.506,
+     "text": "Here are the forty bytes at the list's address.",
+     "extra_pause": 0.016
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "forty bytes",
+     "kind": "cue",
+     "picture": 53.383,
+     "word": 53.708,
+     "after_picture": 0.324
+    },
+    {
+     "phrase": "list's address",
+     "kind": "cue",
+     "picture": 54.283,
+     "word": 54.558,
+     "after_picture": 0.274
+    }
+   ]
+  },
+  {
+   "scene": "Bytes",
+   "text": "The first four count its references: two. After four bytes of flags, the next eight point to its type, list. Then its length: three.",
+   "at": 56.157,
+   "pieces": [
+    {
+     "start": 56.157,
+     "end": 58.187,
+     "text": "The first four count its references:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 58.469,
+     "end": 59.149,
+     "text": "two.",
+     "extra_pause": 0.283
+    },
+    {
+     "start": 59.339,
+     "end": 62.999,
+     "text": "After four bytes of flags, the next eight point to its type, list.",
+     "extra_pause": 0.189
+    },
+    {
+     "start": 63.184,
+     "end": 64.226,
+     "text": "Then its length:",
+     "extra_pause": 0.185
+    },
+    {
+     "start": 64.611,
+     "end": 65.135,
+     "text": "three.",
+     "extra_pause": 0.385
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "count its references",
+     "kind": "cue",
+     "picture": 56.65,
+     "word": 56.955,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "its type",
+     "kind": "cue",
+     "picture": 61.683,
+     "word": 61.976,
+     "after_picture": 0.293
+    },
+    {
+     "phrase": "length",
+     "kind": "cue",
+     "picture": 63.467,
+     "word": 63.774,
+     "after_picture": 0.307
+    }
+   ]
+  },
+  {
+   "scene": "Bytes",
+   "text": "Then the address of its items, with room for eight: the next five appends need no new memory.",
+   "at": 65.807,
+   "pieces": [
+    {
+     "start": 65.807,
+     "end": 67.354,
+     "text": "Then the address of its items,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 67.354,
+     "end": 68.612,
+     "text": "with room for eight:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 68.662,
+     "end": 71.202,
+     "text": "the next five appends need no new memory.",
+     "extra_pause": 0.05
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "address of its items",
+     "kind": "cue",
+     "picture": 65.867,
+     "word": 66.167,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "room for eight",
+     "kind": "cue",
+     "picture": 67.283,
+     "word": 67.592,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "next five",
+     "kind": "cue",
+     "picture": 68.633,
+     "word": 68.942,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Bytes",
+   "text": "And at that address, three more addresses: Ada, Alan and Grace.",
+   "at": 71.873,
+   "pieces": [
+    {
+     "start": 71.873,
+     "end": 72.848,
+     "text": "And at that address,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 72.848,
+     "end": 74.106,
+     "text": "three more addresses:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 74.265,
+     "end": 74.913,
+     "text": "Ada,",
+     "extra_pause": 0.16
+    },
+    {
+     "start": 75.119,
+     "end": 76.229,
+     "text": "Alan and Grace.",
+     "extra_pause": 0.206
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "three more addresses",
+     "kind": "cue",
+     "picture": 72.533,
+     "word": 72.846,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "Ada",
+     "kind": "cue",
+     "picture": 74.067,
+     "word": 74.406,
+     "after_picture": 0.339
+    },
+    {
+     "phrase": "Grace",
+     "kind": "span",
+     "picture": 75.358,
+     "word": 75.6,
+     "after_picture": 0.241
+    }
+   ]
+  },
+  {
+   "scene": "Greet",
+   "text": "Here main holds who, a reference to the string Ada.",
+   "at": 79.457,
+   "pieces": [
+    {
+     "start": 79.457,
+     "end": 80.767,
+     "text": "Here main holds who,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 80.767,
+     "end": 82.46,
+     "text": "a reference to the string Ada.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "main holds",
+     "kind": "cue",
+     "picture": 79.4,
+     "word": 79.717,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "who",
+     "kind": "cue",
+     "picture": 80.017,
+     "word": 80.317,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "the string",
+     "kind": "cue",
+     "picture": 81.25,
+     "word": 81.554,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Greet",
+   "text": "Calling greet pushes its own frame, where name refers to the very same string: a call hands over references, never copies.",
+   "at": 83.134,
+   "pieces": [
+    {
+     "start": 83.134,
+     "end": 85.347,
+     "text": "Calling greet pushes its own frame,",
+     "extra_pause": 0.011
+    },
+    {
+     "start": 85.347,
+     "end": 88.084,
+     "text": "where name refers to the very same string:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 88.084,
+     "end": 90.18,
+     "text": "a call hands over references,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 90.18,
+     "end": 91.167,
+     "text": "never copies.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Calling greet",
+     "kind": "cue",
+     "picture": 82.933,
+     "word": 83.195,
+     "after_picture": 0.261
+    },
+    {
+     "phrase": "where name",
+     "kind": "cue",
+     "picture": 85.133,
+     "word": 85.445,
+     "after_picture": 0.311
+    },
+    {
+     "phrase": "very same",
+     "kind": "cue",
+     "picture": 86.317,
+     "word": 86.632,
+     "after_picture": 0.315
+    },
+    {
+     "phrase": "references, never",
+     "kind": "cue",
+     "picture": 89.083,
+     "word": 89.395,
+     "after_picture": 0.311
+    }
+   ]
+  },
+  {
+   "scene": "Greet",
+   "text": "Its next line builds a new string on the heap.",
+   "at": 91.84,
+   "pieces": [
+    {
+     "start": 91.84,
+     "end": 94.382,
+     "text": "Its next line builds a new string on the heap.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "next line",
+     "kind": "cue",
+     "picture": 91.817,
+     "word": 92.125,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "builds",
+     "kind": "cue",
+     "picture": 92.45,
+     "word": 92.763,
+     "after_picture": 0.312
+    }
+   ]
+  },
+  {
+   "scene": "Greet",
+   "text": "When greet returns, its frame is popped and its names are gone. The new string stays: text, in main, now refers to it.",
+   "at": 95.24,
+   "pieces": [
+    {
+     "start": 95.24,
+     "end": 96.332,
+     "text": "When greet returns,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 96.338,
+     "end": 98.685,
+     "text": "its frame is popped and its names are gone.",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 98.725,
+     "end": 100.263,
+     "text": "The new string stays:",
+     "extra_pause": 0.04
+    },
+    {
+     "start": 100.428,
+     "end": 102.649,
+     "text": "text, in main, now refers to it.",
+     "extra_pause": 0.165
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "returns",
+     "kind": "cue",
+     "picture": 95.367,
+     "word": 95.675,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "popped",
+     "kind": "cue",
+     "picture": 96.633,
+     "word": 96.943,
+     "after_picture": 0.309
+    },
+    {
+     "phrase": "names are gone",
+     "kind": "cue",
+     "picture": 97.333,
+     "word": 97.606,
+     "after_picture": 0.272
+    },
+    {
+     "phrase": "new string stays",
+     "kind": "cue",
+     "picture": 98.767,
+     "word": 99.071,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "text",
+     "kind": "cue",
+     "picture": 100.233,
+     "word": 100.548,
+     "after_picture": 0.314
+    }
+   ]
+  },
+  {
+   "scene": "Greet",
+   "text": "And main carries on, on the next line.",
+   "at": 103.673,
+   "pieces": [
+    {
+     "start": 103.673,
+     "end": 104.973,
+     "text": "And main carries on,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 104.973,
+     "end": 105.965,
+     "text": "on the next line.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "carries on",
+     "kind": "cue",
+     "picture": 103.867,
+     "word": 104.184,
+     "after_picture": 0.317
+    }
+   ]
+  },
+  {
+   "scene": "Down",
+   "text": "A function that calls itself pushes a new frame each time, each with its own n.",
+   "at": 109.14,
+   "pieces": [
+    {
+     "start": 109.14,
+     "end": 112.337,
+     "text": "A function that calls itself pushes a new frame each time,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 112.337,
+     "end": 113.685,
+     "text": "each with its own n.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "calls itself",
+     "kind": "cue",
+     "picture": 109.517,
+     "word": 109.825,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "own n",
+     "kind": "cue",
+     "picture": 112.717,
+     "word": 113.025,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Down",
+   "text": "Nothing here returns, so the frames pile up: ten, a hundred, nine hundred ninety-nine.",
+   "at": 114.34,
+   "pieces": [
+    {
+     "start": 114.34,
+     "end": 116.92,
+     "text": "Nothing here returns, so the frames pile up:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 116.951,
+     "end": 117.671,
+     "text": "ten,",
+     "extra_pause": 0.031
+    },
+    {
+     "start": 117.671,
+     "end": 119.682,
+     "text": "a hundred, nine hundred ninety-nine.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "pile up",
+     "kind": "cue",
+     "picture": 115.85,
+     "word": 116.15,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "ten",
+     "kind": "cue",
+     "picture": 116.85,
+     "word": 117.144,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "a hundred",
+     "kind": "span",
+     "picture": 117.412,
+     "word": 117.719,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "a hundred",
+     "kind": "cue",
+     "picture": 117.417,
+     "word": 117.719,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "nine hundred",
+     "kind": "span",
+     "picture": 118.038,
+     "word": 118.344,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "nine hundred",
+     "kind": "cue",
+     "picture": 118.05,
+     "word": 118.344,
+     "after_picture": 0.294
+    }
+   ]
+  },
+  {
+   "scene": "Down",
+   "text": "With the file's own frame, that is a thousand: the limit. The next call raises a RecursionError.",
+   "at": 120.657,
+   "pieces": [
+    {
+     "start": 120.657,
+     "end": 122.272,
+     "text": "With the file's own frame,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 122.272,
+     "end": 123.437,
+     "text": "that is a thousand:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 123.637,
+     "end": 124.562,
+     "text": "the limit.",
+     "extra_pause": 0.2
+    },
+    {
+     "start": 124.712,
+     "end": 127.096,
+     "text": "The next call raises a RecursionError.",
+     "extra_pause": 0.15
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "file's own frame",
+     "kind": "cue",
+     "picture": 120.7,
+     "word": 121.004,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "a thousand",
+     "kind": "cue",
+     "picture": 122.267,
+     "word": 122.579,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "next call",
+     "kind": "cue",
+     "picture": 124.683,
+     "word": 124.992,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "RecursionError",
+     "kind": "cue",
+     "picture": 125.8,
+     "word": 126.117,
+     "after_picture": 0.317
+    }
+   ]
+  },
+  {
+   "scene": "Free",
+   "text": "Python frees memory by counting references. This list has two: team and crew.",
+   "at": 131.397,
+   "pieces": [
+    {
+     "start": 131.397,
+     "end": 134.224,
+     "text": "Python frees memory by counting references.",
+     "extra_pause": 0.007
+    },
+    {
+     "start": 134.349,
+     "end": 135.659,
+     "text": "This list has two:",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 135.899,
+     "end": 137.009,
+     "text": "team and crew.",
+     "extra_pause": 0.24
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "counting references",
+     "kind": "cue",
+     "picture": 132.583,
+     "word": 132.882,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "team and crew",
+     "kind": "cue",
+     "picture": 135.683,
+     "word": 135.984,
+     "after_picture": 0.301
+    }
+   ]
+  },
+  {
+   "scene": "Free",
+   "text": "del removes a name, not the object: the count drops to one.",
+   "at": 137.684,
+   "pieces": [
+    {
+     "start": 137.684,
+     "end": 139.868,
+     "text": "del removes a name, not the object:",
+     "extra_pause": 0.01
+    },
+    {
+     "start": 140.028,
+     "end": 141.504,
+     "text": "the count drops to one.",
+     "extra_pause": 0.16
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "del removes",
+     "kind": "cue",
+     "picture": 137.483,
+     "word": 137.744,
+     "after_picture": 0.26
+    },
+    {
+     "phrase": "not the object",
+     "kind": "cue",
+     "picture": 138.517,
+     "word": 138.844,
+     "after_picture": 0.327
+    },
+    {
+     "phrase": "drops to one",
+     "kind": "cue",
+     "picture": 140.267,
+     "word": 140.579,
+     "after_picture": 0.312
+    }
+   ]
+  },
+  {
+   "scene": "Free",
+   "text": "Remove the last one, and at zero, Python frees the list at once. Its strings stay: the code still refers to them.",
+   "at": 142.173,
+   "pieces": [
+    {
+     "start": 142.173,
+     "end": 143.463,
+     "text": "Remove the last one,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 143.463,
+     "end": 144.296,
+     "text": "and at zero,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 144.296,
+     "end": 146.366,
+     "text": "Python frees the list at once.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 146.441,
+     "end": 147.861,
+     "text": "Its strings stay:",
+     "extra_pause": 0.075
+    },
+    {
+     "start": 148.026,
+     "end": 149.874,
+     "text": "the code still refers to them.",
+     "extra_pause": 0.165
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "last one",
+     "kind": "cue",
+     "picture": 142.4,
+     "word": 142.708,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "frees the list",
+     "kind": "cue",
+     "picture": 144.567,
+     "word": 144.871,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "strings stay",
+     "kind": "cue",
+     "picture": 146.55,
+     "word": 146.858,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "code still refers",
+     "kind": "cue",
+     "picture": 147.983,
+     "word": 148.286,
+     "after_picture": 0.302
+    }
+   ]
+  },
+  {
+   "scene": "Free",
+   "text": "Python keeps the freed spot for the next list, and the next new list lands at that very address.",
+   "at": 150.557,
+   "pieces": [
+    {
+     "start": 150.557,
+     "end": 153.402,
+     "text": "Python keeps the freed spot for the next list,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 153.402,
+     "end": 156.296,
+     "text": "and the next new list lands at that very address.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "keeps the freed spot",
+     "kind": "cue",
+     "picture": 150.867,
+     "word": 151.167,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "next new list",
+     "kind": "cue",
+     "picture": 153.467,
+     "word": 153.767,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "that very address",
+     "kind": "cue",
+     "picture": 154.767,
+     "word": 155.067,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Free",
+   "text": "But counting misses cycles. This list refers to itself, so with no name left, its count is still one.",
+   "at": 156.973,
+   "pieces": [
+    {
+     "start": 156.973,
+     "end": 158.806,
+     "text": "But counting misses cycles.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 158.931,
+     "end": 160.896,
+     "text": "This list refers to itself,",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 160.896,
+     "end": 162.293,
+     "text": "so with no name left,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 162.293,
+     "end": 163.64,
+     "text": "its count is still one.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "misses cycles",
+     "kind": "cue",
+     "picture": 157.35,
+     "word": 157.658,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "refers to itself",
+     "kind": "cue",
+     "picture": 159.333,
+     "word": 159.633,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "no name left",
+     "kind": "cue",
+     "picture": 161.017,
+     "word": 161.321,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "still one",
+     "kind": "cue",
+     "picture": 162.633,
+     "word": 162.933,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Free",
+   "text": "For those, Python has a garbage collector: it finds objects kept alive only by their own cycles, and frees them.",
+   "at": 164.323,
+   "pieces": [
+    {
+     "start": 164.323,
+     "end": 165.103,
+     "text": "For those,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 165.103,
+     "end": 167.143,
+     "text": "Python has a garbage collector:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 167.143,
+     "end": 170.856,
+     "text": "it finds objects kept alive only by their own cycles,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 170.856,
+     "end": 171.768,
+     "text": "and frees them.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "garbage collector",
+     "kind": "cue",
+     "picture": 165.6,
+     "word": 165.908,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "own cycles",
+     "kind": "span",
+     "picture": 169.558,
+     "word": 169.858,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "frees them",
+     "kind": "cue",
+     "picture": 170.733,
+     "word": 171.046,
+     "after_picture": 0.313
+    }
+   ]
+  },
+  {
+   "scene": "Default",
+   "text": "One last puzzle. What will the second call print?",
+   "at": 175.327,
+   "pieces": [
+    {
+     "start": 175.327,
+     "end": 176.52,
+     "text": "One last puzzle.",
+     "extra_pause": 0.004
+    },
+    {
+     "start": 176.853,
+     "end": 178.446,
+     "text": "What will the second call print?",
+     "extra_pause": 0.333
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "second call",
+     "kind": "cue",
+     "picture": 177.033,
+     "word": 177.333,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Default",
+   "text": "def runs once: it builds the default list, then the function, which keeps it.",
+   "at": 179.11,
+   "pieces": [
+    {
+     "start": 179.11,
+     "end": 180.425,
+     "text": "def runs once:",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 180.515,
+     "end": 182.067,
+     "text": "it builds the default list,",
+     "extra_pause": 0.09
+    },
+    {
+     "start": 182.067,
+     "end": 183.72,
+     "text": "then the function, which keeps it.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "def runs once",
+     "kind": "cue",
+     "picture": 178.917,
+     "word": 179.17,
+     "after_picture": 0.253
+    },
+    {
+     "phrase": "default list",
+     "kind": "cue",
+     "picture": 180.917,
+     "word": 181.235,
+     "after_picture": 0.318
+    },
+    {
+     "phrase": "then the function",
+     "kind": "cue",
+     "picture": 181.767,
+     "word": 182.085,
+     "after_picture": 0.318
+    },
+    {
+     "phrase": "keeps it",
+     "kind": "cue",
+     "picture": 182.75,
+     "word": 183.06,
+     "after_picture": 0.31
+    }
+   ]
+  },
+  {
+   "scene": "Default",
+   "text": "Each call pushes a frame whose team refers to that same list, and appends to it. The frame goes, the list stays, with Ada in it.",
+   "at": 184.393,
+   "pieces": [
+    {
+     "start": 184.393,
+     "end": 187.636,
+     "text": "Each call pushes a frame whose team refers to that same list,",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 187.636,
+     "end": 188.756,
+     "text": "and appends to it.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 188.816,
+     "end": 190.133,
+     "text": "The frame goes,",
+     "extra_pause": 0.06
+    },
+    {
+     "start": 190.133,
+     "end": 192.151,
+     "text": "the list stays, with Ada in it.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Each call",
+     "kind": "cue",
+     "picture": 184.2,
+     "word": 184.453,
+     "after_picture": 0.253
+    },
+    {
+     "phrase": "team refers",
+     "kind": "cue",
+     "picture": 185.583,
+     "word": 185.891,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "appends to it",
+     "kind": "cue",
+     "picture": 187.45,
+     "word": 187.766,
+     "after_picture": 0.316
+    },
+    {
+     "phrase": "frame goes",
+     "kind": "cue",
+     "picture": 188.833,
+     "word": 189.138,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "Ada in it",
+     "kind": "cue",
+     "picture": 191.033,
+     "word": 191.351,
+     "after_picture": 0.318
+    }
+   ]
+  },
+  {
+   "scene": "Default",
+   "text": "So the second call appends Alan to that same list, and prints Ada and Alan.",
+   "at": 192.824,
+   "pieces": [
+    {
+     "start": 192.824,
+     "end": 195.594,
+     "text": "So the second call appends Alan to that same list,",
+     "extra_pause": 0.017
+    },
+    {
+     "start": 195.594,
+     "end": 197.241,
+     "text": "and prints Ada and Alan.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "the second call",
+     "kind": "cue",
+     "picture": 192.716,
+     "word": 193.046,
+     "after_picture": 0.33
+    },
+    {
+     "phrase": "appends Alan",
+     "kind": "cue",
+     "picture": 193.567,
+     "word": 193.809,
+     "after_picture": 0.242
+    },
+    {
+     "phrase": "and prints",
+     "kind": "cue",
+     "picture": 195.383,
+     "word": 195.709,
+     "after_picture": 0.326
+    }
+   ]
+  },
+  {
+   "scene": "Default",
+   "text": "For a fresh list each time, default to None and build it inside: now each call gets its own.",
+   "at": 198.257,
+   "pieces": [
+    {
+     "start": 198.257,
+     "end": 199.884,
+     "text": "For a fresh list each time,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 199.884,
+     "end": 202.104,
+     "text": "default to None and build it inside:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 202.119,
+     "end": 203.982,
+     "text": "now each call gets its own.",
+     "extra_pause": 0.015
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "default to None",
+     "kind": "cue",
+     "picture": 199.617,
+     "word": 199.916,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "gets its own",
+     "kind": "cue",
+     "picture": 202.8,
+     "word": 203.106,
+     "after_picture": 0.307
+    }
+   ]
+  }
+ ],
+ "video": {
+  "file": "media/StackHeap_1080p60-narrated.mp4",
+  "seconds": 217.4,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.01,
+  "true_peak_db": -1.96
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "card_start": {
+  "Intro": 1.8
+ },
+ "spoken": {
+  "del removes": "dell removes",
+  "def runs": "deff runs",
+  "own n.": "own en.",
+  "RecursionError.": "recursion-error."
+ },
+ "numbers": {
+  "999": "nine hundred ninety nine",
+  "1000": "thousand",
+  "100": "hundred",
+  "40": "forty",
+  "10": "ten",
+  "8": "eight",
+  "5": "five",
+  "3": "three",
+  "2": "two",
+  "1": "one",
+  "0": "zero"
+ },
+ "title": "The Stack and the Heap (narrated)"
+}

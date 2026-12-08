@@ -1,0 +1,581 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "StackHeap_1080p60-narrated.mp4",
+ "script_words": 493,
+ "heard_words": 492,
+ "differences": [
+  {
+   "script": "",
+   "heard": "address",
+   "at": 28.93
+  },
+  {
+   "script": "frame's",
+   "heard": "frame",
+   "at": 29.05
+  },
+  {
+   "script": "team now",
+   "heard": "teamnow",
+   "at": 29.88
+  },
+  {
+   "script": "ada",
+   "heard": "eta",
+   "at": 81.97
+  },
+  {
+   "script": "a",
+   "heard": "",
+   "at": 117.72
+  },
+  {
+   "script": "a",
+   "heard": "",
+   "at": 122.58
+  },
+  {
+   "script": "recursionerror",
+   "heard": "recursion error",
+   "at": 126.12
+  },
+  {
+   "script": "del",
+   "heard": "dell",
+   "at": 137.74
+  },
+  {
+   "script": "alan",
+   "heard": "allen",
+   "at": 194.12
+  },
+  {
+   "script": "alan",
+   "heard": "allen",
+   "at": 196.73
+  }
+ ],
+ "written_over_silence": [],
+ "word_median_offset": -0.014,
+ "word_95pct_spread": 0.1,
+ "word_max_spread": 0.588,
+ "cues": [
+  {
+   "phrase": "This file",
+   "picture": 15.283,
+   "placed": 15.559,
+   "heard": 15.535
+  },
+  {
+   "phrase": "Calling main",
+   "picture": 18.75,
+   "placed": 19.071,
+   "heard": 19.048
+  },
+  {
+   "phrase": "first line",
+   "picture": 21.617,
+   "placed": 21.925,
+   "heard": 21.92
+  },
+  {
+   "phrase": "builds a list",
+   "picture": 22.267,
+   "placed": 22.575,
+   "heard": 22.5
+  },
+  {
+   "phrase": "on the heap",
+   "picture": 26.15,
+   "placed": 26.443,
+   "heard": 26.42
+  },
+  {
+   "phrase": "own address",
+   "picture": 27.05,
+   "placed": 27.356,
+   "heard": 27.38
+  },
+  {
+   "phrase": "slot for team",
+   "picture": 29.117,
+   "placed": 29.433,
+   "heard": 29.34
+  },
+  {
+   "phrase": "that address",
+   "picture": 30.283,
+   "placed": 30.595,
+   "heard": 30.6
+  },
+  {
+   "phrase": "a reference",
+   "picture": 32.267,
+   "placed": 32.566,
+   "heard": 32.588
+  },
+  {
+   "phrase": "references too",
+   "picture": 34.433,
+   "placed": 34.741,
+   "heard": 34.72
+  },
+  {
+   "phrase": "each string",
+   "picture": 36.2,
+   "placed": 36.511,
+   "heard": 36.5
+  },
+  {
+   "phrase": "an object",
+   "picture": 38.033,
+   "placed": 38.331,
+   "heard": 38.34
+  },
+  {
+   "phrase": "crew equals",
+   "picture": 39.583,
+   "placed": 39.858,
+   "heard": 39.815
+  },
+  {
+   "phrase": "copies",
+   "picture": 40.483,
+   "placed": 40.808,
+   "heard": 40.7
+  },
+  {
+   "phrase": "two names",
+   "picture": 42.75,
+   "placed": 43.093,
+   "heard": 43.088
+  },
+  {
+   "phrase": "one object",
+   "picture": 43.65,
+   "placed": 43.831,
+   "heard": 43.815
+  },
+  {
+   "phrase": "count of two",
+   "picture": 45.033,
+   "placed": 45.406,
+   "heard": 45.36
+  },
+  {
+   "phrase": "crew appends",
+   "picture": 46.9,
+   "placed": 47.2,
+   "heard": 47.24
+  },
+  {
+   "phrase": "team sees",
+   "picture": 48.067,
+   "placed": 48.375,
+   "heard": 48.327
+  },
+  {
+   "phrase": "forty bytes",
+   "picture": 53.383,
+   "placed": 53.708,
+   "heard": 53.7
+  },
+  {
+   "phrase": "list's address",
+   "picture": 54.283,
+   "placed": 54.558,
+   "heard": 54.58
+  },
+  {
+   "phrase": "count its references",
+   "picture": 56.65,
+   "placed": 56.955,
+   "heard": 56.86
+  },
+  {
+   "phrase": "its type",
+   "picture": 61.683,
+   "placed": 61.976,
+   "heard": 61.98
+  },
+  {
+   "phrase": "length",
+   "picture": 63.467,
+   "placed": 63.774,
+   "heard": 63.76
+  },
+  {
+   "phrase": "address of its items",
+   "picture": 65.867,
+   "placed": 66.167,
+   "heard": 66.16
+  },
+  {
+   "phrase": "room for eight",
+   "picture": 67.283,
+   "placed": 67.592,
+   "heard": 67.58
+  },
+  {
+   "phrase": "next five",
+   "picture": 68.633,
+   "placed": 68.942,
+   "heard": 68.98
+  },
+  {
+   "phrase": "three more addresses",
+   "picture": 72.533,
+   "placed": 72.846,
+   "heard": 72.803
+  },
+  {
+   "phrase": "Ada",
+   "picture": 74.067,
+   "placed": 74.406,
+   "heard": 74.287
+  },
+  {
+   "phrase": "Grace",
+   "picture": 75.358,
+   "placed": 75.6,
+   "heard": 75.62
+  },
+  {
+   "phrase": "main holds",
+   "picture": 79.4,
+   "placed": 79.717,
+   "heard": 79.7
+  },
+  {
+   "phrase": "who",
+   "picture": 80.017,
+   "placed": 80.317,
+   "heard": 80.32
+  },
+  {
+   "phrase": "the string",
+   "picture": 81.25,
+   "placed": 81.554,
+   "heard": 81.58
+  },
+  {
+   "phrase": "Calling greet",
+   "picture": 82.933,
+   "placed": 83.195,
+   "heard": 83.157
+  },
+  {
+   "phrase": "where name",
+   "picture": 85.133,
+   "placed": 85.445,
+   "heard": 85.445
+  },
+  {
+   "phrase": "very same",
+   "picture": 86.317,
+   "placed": 86.632,
+   "heard": 86.64
+  },
+  {
+   "phrase": "references, never",
+   "picture": 89.083,
+   "placed": 89.395,
+   "heard": 89.38
+  },
+  {
+   "phrase": "next line",
+   "picture": 91.817,
+   "placed": 92.125,
+   "heard": 92.12
+  },
+  {
+   "phrase": "builds",
+   "picture": 92.45,
+   "placed": 92.763,
+   "heard": 92.66
+  },
+  {
+   "phrase": "returns",
+   "picture": 95.367,
+   "placed": 95.675,
+   "heard": 95.66
+  },
+  {
+   "phrase": "popped",
+   "picture": 96.633,
+   "placed": 96.943,
+   "heard": 96.92
+  },
+  {
+   "phrase": "names are gone",
+   "picture": 97.333,
+   "placed": 97.606,
+   "heard": 97.6
+  },
+  {
+   "phrase": "new string stays",
+   "picture": 98.767,
+   "placed": 99.071,
+   "heard": 99.1
+  },
+  {
+   "phrase": "text",
+   "picture": 100.233,
+   "placed": 100.548,
+   "heard": 100.578
+  },
+  {
+   "phrase": "carries on",
+   "picture": 103.867,
+   "placed": 104.184,
+   "heard": 104.14
+  },
+  {
+   "phrase": "calls itself",
+   "picture": 109.517,
+   "placed": 109.825,
+   "heard": 109.82
+  },
+  {
+   "phrase": "own n",
+   "picture": 112.717,
+   "placed": 113.025,
+   "heard": 113.04
+  },
+  {
+   "phrase": "pile up",
+   "picture": 115.85,
+   "placed": 116.15,
+   "heard": 116.1
+  },
+  {
+   "phrase": "ten",
+   "picture": 116.85,
+   "placed": 117.144,
+   "heard": 116.978
+  },
+  {
+   "phrase": "nine hundred",
+   "picture": 118.038,
+   "placed": 118.344,
+   "heard": 118.918
+  },
+  {
+   "phrase": "nine hundred",
+   "picture": 118.05,
+   "placed": 118.344,
+   "heard": 118.918
+  },
+  {
+   "phrase": "file's own frame",
+   "picture": 120.7,
+   "placed": 121.004,
+   "heard": 121.02
+  },
+  {
+   "phrase": "next call",
+   "picture": 124.683,
+   "placed": 124.992,
+   "heard": 125.02
+  },
+  {
+   "phrase": "counting references",
+   "picture": 132.583,
+   "placed": 132.882,
+   "heard": 132.86
+  },
+  {
+   "phrase": "team and crew",
+   "picture": 135.683,
+   "placed": 135.984,
+   "heard": 135.937
+  },
+  {
+   "phrase": "not the object",
+   "picture": 138.517,
+   "placed": 138.844,
+   "heard": 138.837
+  },
+  {
+   "phrase": "drops to one",
+   "picture": 140.267,
+   "placed": 140.579,
+   "heard": 140.54
+  },
+  {
+   "phrase": "last one",
+   "picture": 142.4,
+   "placed": 142.708,
+   "heard": 142.72
+  },
+  {
+   "phrase": "frees the list",
+   "picture": 144.567,
+   "placed": 144.871,
+   "heard": 144.7
+  },
+  {
+   "phrase": "strings stay",
+   "picture": 146.55,
+   "placed": 146.858,
+   "heard": 146.88
+  },
+  {
+   "phrase": "code still refers",
+   "picture": 147.983,
+   "placed": 148.286,
+   "heard": 148.3
+  },
+  {
+   "phrase": "keeps the freed spot",
+   "picture": 150.867,
+   "placed": 151.167,
+   "heard": 150.98
+  },
+  {
+   "phrase": "next new list",
+   "picture": 153.467,
+   "placed": 153.767,
+   "heard": 153.8
+  },
+  {
+   "phrase": "that very address",
+   "picture": 154.767,
+   "placed": 155.067,
+   "heard": 155.1
+  },
+  {
+   "phrase": "misses cycles",
+   "picture": 157.35,
+   "placed": 157.658,
+   "heard": 157.58
+  },
+  {
+   "phrase": "refers to itself",
+   "picture": 159.333,
+   "placed": 159.633,
+   "heard": 159.6
+  },
+  {
+   "phrase": "no name left",
+   "picture": 161.017,
+   "placed": 161.321,
+   "heard": 161.3
+  },
+  {
+   "phrase": "still one",
+   "picture": 162.633,
+   "placed": 162.933,
+   "heard": 162.96
+  },
+  {
+   "phrase": "garbage collector",
+   "picture": 165.6,
+   "placed": 165.908,
+   "heard": 165.94
+  },
+  {
+   "phrase": "own cycles",
+   "picture": 169.558,
+   "placed": 169.858,
+   "heard": 169.86
+  },
+  {
+   "phrase": "frees them",
+   "picture": 170.733,
+   "placed": 171.046,
+   "heard": 171.04
+  },
+  {
+   "phrase": "second call",
+   "picture": 177.033,
+   "placed": 177.333,
+   "heard": 177.36
+  },
+  {
+   "phrase": "def runs once",
+   "picture": 178.917,
+   "placed": 179.17,
+   "heard": 179.15
+  },
+  {
+   "phrase": "default list",
+   "picture": 180.917,
+   "placed": 181.235,
+   "heard": 181.26
+  },
+  {
+   "phrase": "then the function",
+   "picture": 181.767,
+   "placed": 182.085,
+   "heard": 182.103
+  },
+  {
+   "phrase": "keeps it",
+   "picture": 182.75,
+   "placed": 183.06,
+   "heard": 183.04
+  },
+  {
+   "phrase": "Each call",
+   "picture": 184.2,
+   "placed": 184.453,
+   "heard": 184.435
+  },
+  {
+   "phrase": "team refers",
+   "picture": 185.583,
+   "placed": 185.891,
+   "heard": 185.86
+  },
+  {
+   "phrase": "appends to it",
+   "picture": 187.45,
+   "placed": 187.766,
+   "heard": 187.76
+  },
+  {
+   "phrase": "frame goes",
+   "picture": 188.833,
+   "placed": 189.138,
+   "heard": 189.18
+  },
+  {
+   "phrase": "Ada in it",
+   "picture": 191.033,
+   "placed": 191.351,
+   "heard": 191.34
+  },
+  {
+   "phrase": "the second call",
+   "picture": 192.716,
+   "placed": 193.046,
+   "heard": 193.02
+  },
+  {
+   "phrase": "appends Alan",
+   "picture": 193.567,
+   "placed": 193.809,
+   "heard": 193.76
+  },
+  {
+   "phrase": "and prints",
+   "picture": 195.383,
+   "placed": 195.709,
+   "heard": 195.715
+  },
+  {
+   "phrase": "default to None",
+   "picture": 199.617,
+   "placed": 199.916,
+   "heard": 199.874
+  },
+  {
+   "phrase": "gets its own",
+   "picture": 202.8,
+   "placed": 203.106,
+   "heard": 203.08
+  }
+ ],
+ "text": "When Python runs, it keeps two things in memory. A stack of frames for the functions that are running and a heap for the objects they make. This file runs in a frame, the first on the stack. Calling main pushes a second one. Its first line builds a list. Like the objects your code makes, the list lives on the heap at its own address. address. The frame slot for TeamNow holds that address and nothing else. A reference. The list holds references too. One to each string, and each string is an object. Crew equals Team copies the reference, not the list. Two names, one object, and a reference count of two. So when Crew appends Grace, Team sees it too. Here are the 40 bytes at the list's address. The first four count its references, 2. After four bytes of flags, the next eight point to its type list, then its length, 3. Then the address of its items, with room for eight. The next five appends need no new memory. And at that address, three more addresses, Ada, Alan, and Grace. Here main holds who, a reference to the string eta. Calling greet pushes its own frame, where name refers to the very same string. A call hands over references, never copies. Its next line builds a new string on the heap. When greet returns, its frame is popped and its names are gone. The new string stays, text in main now refers to it. And main carries on, on the next line. A function that calls itself pushes a new frame each time, each with its own n. Nothing here returns, so the frames pile up. 10, 100, 999. With the file's own frame, that is 1000. The limit. The next call raises a recursion error. Python frees memory by counting references. This list has two, team and crew. Dell removes a name, not the object. The count drops to one. Remove the last one, and at zero, Python frees the list at once. Its strings stay. The code still refers to them. Python keeps the freed spot for the next list, and the next new list lands at that very address. But counting misses cycles. This list refers to itself, so with no name left, its count is still one. For those, Python has a garbage collector. It finds objects kept alive only by their own cycles and frees them. One last puzzle. What will the second call print? Def runs once. It builds the default list, then the function which keeps it. Each call pushes a frame whose team refers to that same list and appends to it. The frame goes, the list stays, with Ada in it. So the second call appends Allen to that same list and prints Ada and Allen. For a fresh list each time, default to none and build it inside. Now each call gets its own."
+}
