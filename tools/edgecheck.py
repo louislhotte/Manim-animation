@@ -29,7 +29,9 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-BG = np.array([14, 17, 23])  # house background #0E1117 — change if a scene differs
+# house background #0E1117; a film on a white page (MX_THEME=light) is #FFFFFF
+BG = np.array([255, 255, 255] if os.environ.get("MX_THEME", "").strip().lower() == "light"
+              else [14, 17, 23])
 MARGIN = 9  # px border strip to inspect
 # channel distance from BG to count a pixel as "content"
 COLOR_THRESH = int(os.environ.get("MX_EDGE_THRESH", 34))
