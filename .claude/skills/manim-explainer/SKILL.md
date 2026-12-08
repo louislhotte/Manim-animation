@@ -111,7 +111,7 @@ class _Base(ExplainerScene):              # Explainer3DScene for 3D; ExplainerMi
 | Code | `code_panel(spec, t2c_table, title)` -> `(panel, lines)`, then `self.focus(panel, lines, [i])` |
 | Layout | `keep_inside(m)`, `fit_in_frame(m)`, `put(m, x, y)` (left edge at x, middle at y), `SAFE`, `CAPTION_Y`, `HEADER_CLEAR_Y` |
 | Cards | `play_intro()` / `play_outro()` from `TITLE SUBTITLE TAGLINE RECAP`; `intro_emblem()` hook |
-| Palette | `BG PANEL INK MUTED FAINT GOLD GOOD BAD` + hues `SKY MINT LILAC AMBER` (alias them: `Q_C = SKY`) |
+| Palette | `BG PANEL INK MUTED FAINT GOLD GOOD BAD` + hues `SKY MINT LILAC AMBER` (alias them: `Q_C = SKY`); a film on a white page sets `MX_THEME=light` before importing `manimx` and exports it in its render.sh (`animations/AirplaneSeat`) |
 
 Override any method in the film's base class when a film genuinely needs its own.
 If you change `manimx` itself, prove no film changed (§5.4).
