@@ -1,0 +1,200 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "AirplaneSeat_1080p60-narrated.mp4",
+ "script_words": 428,
+ "heard_words": 433,
+ "differences": [
+  {
+   "script": "1",
+   "heard": "one",
+   "at": 16.18
+  },
+  {
+   "script": "4b",
+   "heard": "four b",
+   "at": 50.5
+  },
+  {
+   "script": "1's",
+   "heard": "one",
+   "at": 51.48
+  },
+  {
+   "script": "26j",
+   "heard": "26 j",
+   "at": 52.23
+  },
+  {
+   "script": "seat's",
+   "heard": "seats",
+   "at": 108.87
+  },
+  {
+   "script": "4",
+   "heard": "four",
+   "at": 114.35
+  },
+  {
+   "script": "251's",
+   "heard": "251s",
+   "at": 137.79
+  },
+  {
+   "script": "1",
+   "heard": "one",
+   "at": 152.92
+  },
+  {
+   "script": "1",
+   "heard": "one",
+   "at": 154.81
+  },
+  {
+   "script": "50.02 percent",
+   "heard": "50 .02",
+   "at": 175.38
+  },
+  {
+   "script": "pass",
+   "heard": "past",
+   "at": 209.62
+  },
+  {
+   "script": "5.3",
+   "heard": "5 .3",
+   "at": 210.2
+  }
+ ],
+ "written_over_silence": [
+  {
+   "heard": "thank you",
+   "at": 224.94
+  }
+ ],
+ "word_median_offset": -0.012,
+ "word_95pct_spread": 0.122,
+ "word_max_spread": 0.409,
+ "cues": [
+  {
+   "phrase": "you.",
+   "picture": 32.183,
+   "placed": 32.483,
+   "heard": 32.245
+  },
+  {
+   "phrase": "8A",
+   "picture": 55.892,
+   "placed": 56.191,
+   "heard": 56.22
+  },
+  {
+   "phrase": "25A.",
+   "picture": 66.26,
+   "placed": 66.56,
+   "heard": 66.198
+  },
+  {
+   "phrase": "So 153",
+   "picture": 70.8,
+   "placed": 71.037,
+   "heard": 71.032
+  },
+  {
+   "phrase": "13H.",
+   "picture": 73.2,
+   "placed": 73.55,
+   "heard": 73.52
+  },
+  {
+   "phrase": "And 251",
+   "picture": 77.558,
+   "placed": 78.191,
+   "heard": 78.217
+  },
+  {
+   "phrase": "26J",
+   "picture": 79.967,
+   "placed": 79.716,
+   "heard": 79.7
+  },
+  {
+   "phrase": "When you board",
+   "picture": 84.117,
+   "placed": 84.266,
+   "heard": 84.282
+  },
+  {
+   "phrase": "one seat",
+   "picture": 84.917,
+   "placed": 84.916,
+   "heard": 84.895
+  },
+  {
+   "phrase": "You lose",
+   "picture": 90.067,
+   "placed": 90.351,
+   "heard": 90.335
+  },
+  {
+   "phrase": "Never",
+   "picture": 104.933,
+   "placed": 105.127,
+   "heard": 105.097
+  },
+  {
+   "phrase": "148 free",
+   "picture": 121.817,
+   "placed": 122.117,
+   "heard": 122.12
+  },
+  {
+   "phrase": "If they pick 26J",
+   "picture": 130.067,
+   "placed": 130.367,
+   "heard": 130.385
+  },
+  {
+   "phrase": "here, 13H",
+   "picture": 135.567,
+   "placed": 135.867,
+   "heard": 135.777
+  },
+  {
+   "phrase": "You get",
+   "picture": 160.85,
+   "placed": 161.143,
+   "heard": 161.155
+  },
+  {
+   "phrase": "a coin toss",
+   "picture": 162.876,
+   "placed": 163.186,
+   "heard": 163.215
+  },
+  {
+   "phrase": "land on",
+   "picture": 192.271,
+   "placed": 192.571,
+   "heard": 192.51
+  },
+  {
+   "phrase": "1 in 300",
+   "picture": 196.9,
+   "placed": 197.2,
+   "heard": 197.203
+  },
+  {
+   "phrase": "1 in 3",
+   "picture": 200.933,
+   "placed": 201.231,
+   "heard": 201.222
+  },
+  {
+   "phrase": "1 in 2",
+   "picture": 203.917,
+   "placed": 204.218,
+   "heard": 204.22
+  }
+ ],
+ "text": "300 passengers, one lost boarding pass. Will your seat be free? This is passenger one, first in line. Their boarding pass for seat 4B is gone. So they sit in any seat at random, maybe even 4B. Behind them, 299 passengers who know their seats and at the very back you each takes their own seat or a free one at random if theirs is taken when you board what is the chance your seat is free one simulated flight 300 seats watch two four b passenger one seat and 26 j yours Passenger 1 sits at random, in 8A, passenger 64's seat. Passengers 2 to 63 find their seats free. 64 finds 8A taken and picks at random, 25A. That is 153's seat. So 153 is bumped and picks 13H. 13H is 251's. And 251 picks 26J? Your seat. Everyone else sits. When you board, one seat is left. 4B. 26J is taken, so you sit in 4B you lose. One lost pass, three strangers bumped, then you. Twelve more flights all at once. Which seat is free when you board? Always 4B or 26J, never any other seat. Any other seats owner boarded before you, they sat in it or found it taken. You got your seat four times in 12, too few to judge. Back to 153, bumped, with 148 free seats. If they pick 4B, the chain stops. Everyone after you included finds their seat. If they pick 26J, you lose. Any other seat bumps its owner next. Here, 13H, passenger 251s. These are the free seats at every pick of our flight. The strips shrink, but 4B and 26J stay free. Taking either ends the chain. And at every pick, the two are equally likely. One in 300 each, then one in 237. So the chain is as likely to end on 4B as on 26J you get your seat, or 4B. A coin toss. Is it really one half? A million simulated flights. Your seat was free in 50.02% of them. Exactly one half for a plane of any size. The 300 never mattered. Who pays for the mistake? Each passenger's chance of finding their seat taken. The dots from a million flights land on the exact chances. Early boarders are almost safe. 1 in 300 for passenger 2. Then it climbs. 1 in 3 for passenger 299 and 1 in 2 for you. Half of all bumps hit the last 20 to board. One lost past bumps 5.3 passengers, on average. One mistake, a chain of random picks and a fair coin. Thank you."
+}

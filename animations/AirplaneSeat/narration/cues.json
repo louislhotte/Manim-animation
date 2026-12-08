@@ -1,0 +1,429 @@
+{
+ "fps": 60,
+ "wps": 2.74,
+ "voiced": true,
+ "scenes": [
+  {
+   "scene": "Intro",
+   "length": 14.6333,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "300 passengers, one lost boarding pass. Will your seat be free?",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Queue",
+   "length": 29.55,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "This is passenger 1, first in line.",
+     "anchors": []
+    },
+    {
+     "t0": 3.6667,
+     "text": "Their boarding pass, for seat 4B, is gone.",
+     "anchors": []
+    },
+    {
+     "t0": 7.2,
+     "text": "So they sit in any seat, at random. Maybe even 4B.",
+     "anchors": []
+    },
+    {
+     "t0": 11.5333,
+     "text": "Behind them, 299 passengers who know their seats.",
+     "anchors": []
+    },
+    {
+     "t0": 16.1,
+     "text": "And at the very back: you.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "you.",
+       "word": 5,
+       "t": 17.55,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 19.3167,
+     "text": "Each takes their own seat, or a free one at random if theirs is taken.",
+     "anchors": []
+    },
+    {
+     "t0": 23.95,
+     "text": "When you board, what is the chance your seat is free?",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Flight",
+   "length": 52.1,
+   "lines": [
+    {
+     "t0": 1.1,
+     "text": "One simulated flight: 300 seats.",
+     "anchors": []
+    },
+    {
+     "t0": 4.95,
+     "text": "Watch two: 4B, passenger 1's seat, and 26J, yours.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "4B",
+       "word": 2,
+       "t": 6.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "26J",
+       "word": 7,
+       "t": 7.75,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 9.9833,
+     "text": "Passenger 1 sits at random, in 8A: passenger 64's seat.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "8A",
+       "word": 6,
+       "t": 11.7083,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 15.15,
+     "text": "Passengers 2 to 63 find their seats free.",
+     "anchors": []
+    },
+    {
+     "t0": 18.95,
+     "text": "64 finds 8A taken, and picks at random: 25A.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "25A.",
+       "word": 8,
+       "t": 22.077,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 23.9667,
+     "text": "That is 153's seat. So 153 is bumped, and picks 13H.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "So 153",
+       "word": 4,
+       "t": 26.6167,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "13H.",
+       "word": 10,
+       "t": 29.0167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 30.6,
+     "text": "13H is 251's. And 251 picks 26J: your seat.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "And 251",
+       "word": 3,
+       "t": 33.375,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "26J",
+       "word": 6,
+       "t": 35.7833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 37.8833,
+     "text": "Everyone else sits. When you board, one seat is left: 4B.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "When you board",
+       "word": 3,
+       "t": 39.9333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "one seat",
+       "word": 6,
+       "t": 40.7333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 43.0333,
+     "text": "26J is taken, so you sit in 4B. You lose.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "You lose",
+       "word": 8,
+       "t": 45.8833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 47.1833,
+     "text": "One lost pass, three strangers bumped, then you.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Twelve",
+   "length": 22.5333,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Twelve more flights, all at once. Which seat is free when you board?",
+     "anchors": []
+    },
+    {
+     "t0": 5.8,
+     "text": "Always 4B or 26J. Never any other seat.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "Never",
+       "word": 4,
+       "t": 8.65,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 11.85,
+     "text": "Any other seat's owner boarded before you: they sat in it, or found it taken.",
+     "anchors": []
+    },
+    {
+     "t0": 17.1333,
+     "text": "You got your seat 4 times in 12: too few to judge.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "CoinScene",
+   "length": 47.8,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Back to 153, bumped, with 148 free seats.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "148 free",
+       "word": 5,
+       "t": 3.0,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 5.7333,
+     "text": "If they pick 4B, the chain stops: everyone after, you included, finds their seat. If they pick 26J, you lose.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "If they pick 26J",
+       "word": 14,
+       "t": 11.25,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 14.2833,
+     "text": "Any other seat bumps its owner next: here, 13H, passenger 251's.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "here, 13H",
+       "word": 7,
+       "t": 16.75,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 20.7833,
+     "text": "These are the free seats at every pick of our flight.",
+     "anchors": []
+    },
+    {
+     "t0": 24.3833,
+     "text": "The strips shrink, but 4B and 26J stay free: taking either ends the chain.",
+     "anchors": []
+    },
+    {
+     "t0": 30.7333,
+     "text": "And at every pick, the two are equally likely: 1 in 300 each, then 1 in 237.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "1 in 300",
+       "word": 9,
+       "t": 33.8,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "1 in 237",
+       "word": 14,
+       "t": 35.7,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 38.3167,
+     "text": "So the chain is as likely to end on 4B as on 26J. You get your seat, or 4B: a coin toss.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "You get",
+       "word": 13,
+       "t": 42.0333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "a coin toss",
+       "word": 19,
+       "t": 44.0597,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Million",
+   "length": 17.9167,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Is it really one half? A million simulated flights.",
+     "anchors": []
+    },
+    {
+     "t0": 7.1,
+     "text": "Your seat was free in 50.02 percent of them.",
+     "anchors": []
+    },
+    {
+     "t0": 11.2833,
+     "text": "Exactly one half, for a plane of any size. The 300 never mattered.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Chaos",
+   "length": 33.6333,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Who pays for the mistake? Each passenger's chance of finding their seat taken.",
+     "anchors": []
+    },
+    {
+     "t0": 6.0,
+     "text": "The dots, from a million flights, land on the exact chances.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "land on",
+       "word": 6,
+       "t": 7.738,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 10.2333,
+     "text": "Early boarders are almost safe: 1 in 300 for passenger 2.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "1 in 300",
+       "word": 5,
+       "t": 12.3667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 15.2,
+     "text": "Then it climbs: 1 in 3 for passenger 299, and 1 in 2 for you. Half of all bumps hit the last 20 to board.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "1 in 3",
+       "word": 3,
+       "t": 16.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "1 in 2",
+       "word": 10,
+       "t": 19.3833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 24.2833,
+     "text": "One lost pass bumps 5.3 passengers, on average.",
+     "anchors": []
+    },
+    {
+     "t0": 28.6167,
+     "text": "One mistake, a chain of random picks, and a fair coin.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "length": 12.15,
+   "lines": []
+  }
+ ]
+}

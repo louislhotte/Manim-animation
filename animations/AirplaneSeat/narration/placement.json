@@ -1,0 +1,1069 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "film_seconds": 230.317,
+ "speech_seconds": 158.6,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {
+   "Intro": 1.8
+  },
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "300 passengers, one lost boarding pass. Will your seat be free?",
+   "at": 1.74,
+   "pieces": [
+    {
+     "start": 1.74,
+     "end": 3.082,
+     "text": "300 passengers,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 3.082,
+     "end": 4.632,
+     "text": "one lost boarding pass.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 4.858,
+     "end": 6.16,
+     "text": "Will your seat be free?",
+     "extra_pause": 0.225
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Queue",
+   "text": "This is passenger 1, first in line.",
+   "at": 15.323,
+   "pieces": [
+    {
+     "start": 15.323,
+     "end": 16.606,
+     "text": "This is passenger 1,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 16.606,
+     "end": 17.67,
+     "text": "first in line.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Queue",
+   "text": "Their boarding pass, for seat 4B, is gone.",
+   "at": 18.49,
+   "pieces": [
+    {
+     "start": 18.49,
+     "end": 19.522,
+     "text": "Their boarding pass,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 19.522,
+     "end": 20.452,
+     "text": "for seat 4B,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 20.452,
+     "end": 21.158,
+     "text": "is gone.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Queue",
+   "text": "So they sit in any seat, at random. Maybe even 4B.",
+   "at": 22.023,
+   "pieces": [
+    {
+     "start": 22.023,
+     "end": 23.968,
+     "text": "So they sit in any seat, at random.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 24.218,
+     "end": 25.676,
+     "text": "Maybe even 4B.",
+     "extra_pause": 0.25
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Queue",
+   "text": "Behind them, 299 passengers who know their seats.",
+   "at": 26.357,
+   "pieces": [
+    {
+     "start": 26.357,
+     "end": 27.254,
+     "text": "Behind them,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 27.254,
+     "end": 30.246,
+     "text": "299 passengers who know their seats.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Queue",
+   "text": "And at the very back: you.",
+   "at": 30.925,
+   "pieces": [
+    {
+     "start": 30.925,
+     "end": 32.06,
+     "text": "And at the very back:",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 32.433,
+     "end": 32.96,
+     "text": "you.",
+     "extra_pause": 0.373
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "you.",
+     "kind": "cue",
+     "picture": 32.183,
+     "word": 32.483,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Queue",
+   "text": "Each takes their own seat, or a free one at random if theirs is taken.",
+   "at": 34.14,
+   "pieces": [
+    {
+     "start": 34.14,
+     "end": 35.615,
+     "text": "Each takes their own seat,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 35.615,
+     "end": 38.102,
+     "text": "or a free one at random if theirs is taken.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Queue",
+   "text": "When you board, what is the chance your seat is free?",
+   "at": 38.773,
+   "pieces": [
+    {
+     "start": 38.773,
+     "end": 39.731,
+     "text": "When you board,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 39.731,
+     "end": 41.527,
+     "text": "what is the chance your seat is free?",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Flight",
+   "text": "One simulated flight: 300 seats.",
+   "at": 45.473,
+   "pieces": [
+    {
+     "start": 45.473,
+     "end": 46.898,
+     "text": "One simulated flight:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 47.158,
+     "end": 48.412,
+     "text": "300 seats.",
+     "extra_pause": 0.26
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Flight",
+   "text": "Watch two: 4B, passenger 1's seat, and 26J, yours.",
+   "at": 49.328,
+   "pieces": [
+    {
+     "start": 49.328,
+     "end": 50.123,
+     "text": "Watch two:",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 50.445,
+     "end": 52.11,
+     "text": "4B, passenger 1's seat,",
+     "extra_pause": 0.322
+    },
+    {
+     "start": 52.11,
+     "end": 53.696,
+     "text": "and 26J, yours.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "4B",
+     "kind": "cue",
+     "picture": 50.2,
+     "word": 50.497,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "26J",
+     "kind": "cue",
+     "picture": 51.933,
+     "word": 52.235,
+     "after_picture": 0.302
+    }
+   ]
+  },
+  {
+   "scene": "Flight",
+   "text": "Passenger 1 sits at random, in 8A: passenger 64's seat.",
+   "at": 54.357,
+   "pieces": [
+    {
+     "start": 54.357,
+     "end": 56.054,
+     "text": "Passenger 1 sits at random,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 56.054,
+     "end": 56.932,
+     "text": "in 8A:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 57.042,
+     "end": 58.852,
+     "text": "passenger 64's seat.",
+     "extra_pause": 0.11
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "8A",
+     "kind": "span",
+     "picture": 55.892,
+     "word": 56.191,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Flight",
+   "text": "Passengers 2 to 63 find their seats free.",
+   "at": 59.523,
+   "pieces": [
+    {
+     "start": 59.523,
+     "end": 62.643,
+     "text": "Passengers 2 to 63 find their seats free.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Flight",
+   "text": "64 finds 8A taken, and picks at random: 25A.",
+   "at": 63.323,
+   "pieces": [
+    {
+     "start": 63.323,
+     "end": 65.188,
+     "text": "64 finds 8A taken,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 65.188,
+     "end": 66.301,
+     "text": "and picks at random:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 66.416,
+     "end": 67.655,
+     "text": "25A.",
+     "extra_pause": 0.115
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "25A.",
+     "kind": "span",
+     "picture": 66.26,
+     "word": 66.56,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Flight",
+   "text": "That is 153's seat. So 153 is bumped, and picks 13H.",
+   "at": 68.43,
+   "pieces": [
+    {
+     "start": 68.43,
+     "end": 70.507,
+     "text": "That is 153's seat.",
+     "extra_pause": 0.09
+    },
+    {
+     "start": 70.842,
+     "end": 73.015,
+     "text": "So 153 is bumped,",
+     "extra_pause": 0.335
+    },
+    {
+     "start": 73.015,
+     "end": 74.563,
+     "text": "and picks 13H.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "So 153",
+     "kind": "span",
+     "picture": 70.8,
+     "word": 71.037,
+     "after_picture": 0.237
+    },
+    {
+     "phrase": "13H.",
+     "kind": "span",
+     "picture": 73.2,
+     "word": 73.55,
+     "after_picture": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "Flight",
+   "text": "13H is 251's. And 251 picks 26J: your seat.",
+   "at": 75.084,
+   "pieces": [
+    {
+     "start": 75.084,
+     "end": 77.627,
+     "text": "13H is 251's.",
+     "extra_pause": 0.111
+    },
+    {
+     "start": 78.024,
+     "end": 80.876,
+     "text": "And 251 picks 26J:",
+     "extra_pause": 0.397
+    },
+    {
+     "start": 81.076,
+     "end": 81.917,
+     "text": "your seat.",
+     "extra_pause": 0.2
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "And 251",
+     "kind": "span",
+     "picture": 77.558,
+     "word": 78.191,
+     "after_picture": 0.633
+    },
+    {
+     "phrase": "26J",
+     "kind": "span",
+     "picture": 79.967,
+     "word": 79.716,
+     "after_picture": -0.25
+    }
+   ]
+  },
+  {
+   "scene": "Flight",
+   "text": "Everyone else sits. When you board, one seat is left: 4B.",
+   "at": 82.368,
+   "pieces": [
+    {
+     "start": 82.368,
+     "end": 83.656,
+     "text": "Everyone else sits.",
+     "extra_pause": 0.112
+    },
+    {
+     "start": 84.144,
+     "end": 85.956,
+     "text": "When you board, one seat is left:",
+     "extra_pause": 0.488
+    },
+    {
+     "start": 86.346,
+     "end": 87.067,
+     "text": "4B.",
+     "extra_pause": 0.39
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "When you board",
+     "kind": "span",
+     "picture": 84.117,
+     "word": 84.266,
+     "after_picture": 0.15
+    },
+    {
+     "phrase": "one seat",
+     "kind": "span",
+     "picture": 84.917,
+     "word": 84.916,
+     "after_picture": -0.0
+    }
+   ]
+  },
+  {
+   "scene": "Flight",
+   "text": "26J is taken, so you sit in 4B. You lose.",
+   "at": 87.513,
+   "pieces": [
+    {
+     "start": 87.513,
+     "end": 89.206,
+     "text": "26J is taken,",
+     "extra_pause": 0.107
+    },
+    {
+     "start": 89.259,
+     "end": 91.046,
+     "text": "so you sit in 4B. You lose.",
+     "extra_pause": 0.053
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "You lose",
+     "kind": "span",
+     "picture": 90.067,
+     "word": 90.351,
+     "after_picture": 0.285
+    }
+   ]
+  },
+  {
+   "scene": "Flight",
+   "text": "One lost pass, three strangers bumped, then you.",
+   "at": 91.557,
+   "pieces": [
+    {
+     "start": 91.557,
+     "end": 92.724,
+     "text": "One lost pass,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 92.724,
+     "end": 94.417,
+     "text": "three strangers bumped, then you.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Twelve",
+   "text": "Twelve more flights, all at once. Which seat is free when you board?",
+   "at": 96.973,
+   "pieces": [
+    {
+     "start": 96.973,
+     "end": 98.888,
+     "text": "Twelve more flights, all at once.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 99.128,
+     "end": 100.824,
+     "text": "Which seat is free when you board?",
+     "extra_pause": 0.24
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Twelve",
+   "text": "Always 4B or 26J. Never any other seat.",
+   "at": 103.017,
+   "pieces": [
+    {
+     "start": 103.017,
+     "end": 106.264,
+     "text": "Always 4B or 26J. Never any other seat.",
+     "extra_pause": 0.744
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Never",
+     "kind": "span",
+     "picture": 104.933,
+     "word": 105.127,
+     "after_picture": 0.194
+    }
+   ]
+  },
+  {
+   "scene": "Twelve",
+   "text": "Any other seat's owner boarded before you: they sat in it, or found it taken.",
+   "at": 108.323,
+   "pieces": [
+    {
+     "start": 108.323,
+     "end": 110.743,
+     "text": "Any other seat's owner boarded before you:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 110.823,
+     "end": 111.751,
+     "text": "they sat in it,",
+     "extra_pause": 0.08
+    },
+    {
+     "start": 111.751,
+     "end": 112.922,
+     "text": "or found it taken.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Twelve",
+   "text": "You got your seat 4 times in 12: too few to judge.",
+   "at": 113.607,
+   "pieces": [
+    {
+     "start": 113.607,
+     "end": 115.662,
+     "text": "You got your seat 4 times in 12:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 115.832,
+     "end": 117.125,
+     "text": "too few to judge.",
+     "extra_pause": 0.17
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "CoinScene",
+   "text": "Back to 153, bumped, with 148 free seats.",
+   "at": 119.507,
+   "pieces": [
+    {
+     "start": 119.507,
+     "end": 121.177,
+     "text": "Back to 153,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 121.177,
+     "end": 121.839,
+     "text": "bumped,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 121.839,
+     "end": 124.061,
+     "text": "with 148 free seats.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "148 free",
+     "kind": "cue",
+     "picture": 121.817,
+     "word": 122.117,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "CoinScene",
+   "text": "If they pick 4B, the chain stops: everyone after, you included, finds their seat. If they pick 26J, you lose.",
+   "at": 124.741,
+   "pieces": [
+    {
+     "start": 124.741,
+     "end": 127.166,
+     "text": "If they pick 4B, the chain stops:",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 127.278,
+     "end": 130.046,
+     "text": "everyone after, you included, finds their seat.",
+     "extra_pause": 0.112
+    },
+    {
+     "start": 130.174,
+     "end": 132.617,
+     "text": "If they pick 26J, you lose.",
+     "extra_pause": 0.128
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "If they pick 26J",
+     "kind": "cue",
+     "picture": 130.067,
+     "word": 130.367,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "CoinScene",
+   "text": "Any other seat bumps its owner next: here, 13H, passenger 251's.",
+   "at": 133.292,
+   "pieces": [
+    {
+     "start": 133.292,
+     "end": 135.619,
+     "text": "Any other seat bumps its owner next:",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 135.696,
+     "end": 136.319,
+     "text": "here,",
+     "extra_pause": 0.077
+    },
+    {
+     "start": 136.319,
+     "end": 137.279,
+     "text": "13H,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 137.279,
+     "end": 139.123,
+     "text": "passenger 251's.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "here, 13H",
+     "kind": "cue",
+     "picture": 135.567,
+     "word": 135.867,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "CoinScene",
+   "text": "These are the free seats at every pick of our flight.",
+   "at": 139.79,
+   "pieces": [
+    {
+     "start": 139.79,
+     "end": 142.625,
+     "text": "These are the free seats at every pick of our flight.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "CoinScene",
+   "text": "The strips shrink, but 4B and 26J stay free: taking either ends the chain.",
+   "at": 143.39,
+   "pieces": [
+    {
+     "start": 143.39,
+     "end": 144.407,
+     "text": "The strips shrink,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 144.407,
+     "end": 146.947,
+     "text": "but 4B and 26J stay free:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 147.027,
+     "end": 148.867,
+     "text": "taking either ends the chain.",
+     "extra_pause": 0.08
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "CoinScene",
+   "text": "And at every pick, the two are equally likely: 1 in 300 each, then 1 in 237.",
+   "at": 149.742,
+   "pieces": [
+    {
+     "start": 149.742,
+     "end": 150.904,
+     "text": "And at every pick,",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 150.906,
+     "end": 152.703,
+     "text": "the two are equally likely:",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 152.706,
+     "end": 154.561,
+     "text": "1 in 300 each,",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 154.57,
+     "end": 156.652,
+     "text": "then 1 in 237.",
+     "extra_pause": 0.009
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "1 in 300",
+     "kind": "cue",
+     "picture": 152.617,
+     "word": 152.919,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "1 in 237",
+     "kind": "cue",
+     "picture": 154.517,
+     "word": 154.815,
+     "after_picture": 0.298
+    }
+   ]
+  },
+  {
+   "scene": "CoinScene",
+   "text": "So the chain is as likely to end on 4B as on 26J. You get your seat, or 4B: a coin toss.",
+   "at": 157.333,
+   "pieces": [
+    {
+     "start": 157.333,
+     "end": 162.008,
+     "text": "So the chain is as likely to end on 4B as on 26J. You get your seat,",
+     "extra_pause": 0.009
+    },
+    {
+     "start": 162.008,
+     "end": 162.98,
+     "text": "or 4B:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 162.985,
+     "end": 164.24,
+     "text": "a coin toss.",
+     "extra_pause": 0.005
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "You get",
+     "kind": "cue",
+     "picture": 160.85,
+     "word": 161.143,
+     "after_picture": 0.293
+    },
+    {
+     "phrase": "a coin toss",
+     "kind": "span",
+     "picture": 162.876,
+     "word": 163.186,
+     "after_picture": 0.309
+    }
+   ]
+  },
+  {
+   "scene": "Million",
+   "text": "Is it really one half? A million simulated flights.",
+   "at": 167.307,
+   "pieces": [
+    {
+     "start": 167.307,
+     "end": 168.614,
+     "text": "Is it really one half?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 168.939,
+     "end": 170.829,
+     "text": "A million simulated flights.",
+     "extra_pause": 0.325
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Million",
+   "text": "Your seat was free in 50.02 percent of them.",
+   "at": 173.907,
+   "pieces": [
+    {
+     "start": 173.907,
+     "end": 177.415,
+     "text": "Your seat was free in 50.02 percent of them.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Million",
+   "text": "Exactly one half, for a plane of any size. The 300 never mattered.",
+   "at": 178.09,
+   "pieces": [
+    {
+     "start": 178.09,
+     "end": 180.772,
+     "text": "Exactly one half, for a plane of any size.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 180.977,
+     "end": 182.842,
+     "text": "The 300 never mattered.",
+     "extra_pause": 0.205
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Chaos",
+   "text": "Who pays for the mistake? Each passenger's chance of finding their seat taken.",
+   "at": 185.223,
+   "pieces": [
+    {
+     "start": 185.223,
+     "end": 186.673,
+     "text": "Who pays for the mistake?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 186.833,
+     "end": 189.744,
+     "text": "Each passenger's chance of finding their seat taken.",
+     "extra_pause": 0.16
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Chaos",
+   "text": "The dots, from a million flights, land on the exact chances.",
+   "at": 190.724,
+   "pieces": [
+    {
+     "start": 190.724,
+     "end": 192.436,
+     "text": "The dots, from a million flights,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 192.436,
+     "end": 194.279,
+     "text": "land on the exact chances.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "land on",
+     "kind": "span",
+     "picture": 192.271,
+     "word": 192.571,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Chaos",
+   "text": "Early boarders are almost safe: 1 in 300 for passenger 2.",
+   "at": 194.957,
+   "pieces": [
+    {
+     "start": 194.957,
+     "end": 196.944,
+     "text": "Early boarders are almost safe:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 197.04,
+     "end": 199.238,
+     "text": "1 in 300 for passenger 2.",
+     "extra_pause": 0.095
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "1 in 300",
+     "kind": "cue",
+     "picture": 196.9,
+     "word": 197.2,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Chaos",
+   "text": "Then it climbs: 1 in 3 for passenger 299, and 1 in 2 for you. Half of all bumps hit the last 20 to board.",
+   "at": 199.926,
+   "pieces": [
+    {
+     "start": 199.926,
+     "end": 200.946,
+     "text": "Then it climbs:",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 201.079,
+     "end": 204.069,
+     "text": "1 in 3 for passenger 299,",
+     "extra_pause": 0.133
+    },
+    {
+     "start": 204.069,
+     "end": 205.606,
+     "text": "and 1 in 2 for you.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 205.666,
+     "end": 208.342,
+     "text": "Half of all bumps hit the last 20 to board.",
+     "extra_pause": 0.06
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "1 in 3",
+     "kind": "cue",
+     "picture": 200.933,
+     "word": 201.231,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "1 in 2",
+     "kind": "cue",
+     "picture": 203.917,
+     "word": 204.218,
+     "after_picture": 0.302
+    }
+   ]
+  },
+  {
+   "scene": "Chaos",
+   "text": "One lost pass bumps 5.3 passengers, on average.",
+   "at": 209.007,
+   "pieces": [
+    {
+     "start": 209.007,
+     "end": 211.757,
+     "text": "One lost pass bumps 5.3 passengers,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 211.757,
+     "end": 212.666,
+     "text": "on average.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Chaos",
+   "text": "One mistake, a chain of random picks, and a fair coin.",
+   "at": 213.34,
+   "pieces": [
+    {
+     "start": 213.34,
+     "end": 214.235,
+     "text": "One mistake,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 214.235,
+     "end": 216.481,
+     "text": "a chain of random picks, and a fair coin.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  }
+ ],
+ "video": {
+  "file": "media/AirplaneSeat_1080p60-narrated.mp4",
+  "seconds": 230.4,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.01,
+  "true_peak_db": -1.97
+ }
+}

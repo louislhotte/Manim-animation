@@ -1,0 +1,633 @@
+{
+ "model": "mlx-community/Kokoro-82M-bf16",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lead_in": 0.25,
+ "min_pause": {
+  ".": 0.6,
+  "!": 0.6,
+  "?": 0.6,
+  ":": 0.5
+ },
+ "words_a_second": 2.74,
+ "lines": {
+  "300 passengers, one lost boarding pass. Will your seat be free?": {
+   "length": 4.24,
+   "words": [
+    0.0,
+    0.525,
+    1.3,
+    1.5,
+    1.8,
+    2.15,
+    3.2,
+    3.337,
+    3.487,
+    3.712,
+    3.862
+   ]
+  },
+  "This is passenger 1, first in line.": {
+   "length": 2.167,
+   "words": [
+    0.0,
+    0.175,
+    0.325,
+    0.8,
+    1.287,
+    1.637,
+    1.75
+   ]
+  },
+  "Their boarding pass, for seat 4B, is gone.": {
+   "length": 2.488,
+   "words": [
+    0.0,
+    0.125,
+    0.475,
+    0.975,
+    1.1,
+    1.3,
+    1.9,
+    2.05
+   ]
+  },
+  "So they sit in any seat, at random. Maybe even 4B.": {
+   "length": 3.472,
+   "words": [
+    0.0,
+    0.088,
+    0.237,
+    0.438,
+    0.525,
+    0.787,
+    1.1,
+    1.2,
+    2.263,
+    2.575,
+    2.888
+   ]
+  },
+  "Behind them, 299 passengers who know their seats.": {
+   "length": 3.709,
+   "words": [
+    0.0,
+    0.425,
+    0.937,
+    2.175,
+    2.738,
+    2.85,
+    3.062,
+    3.238
+   ]
+  },
+  "And at the very back: you.": {
+   "length": 1.852,
+   "words": [
+    0.0,
+    0.138,
+    0.212,
+    0.3,
+    0.575,
+    1.495
+   ]
+  },
+  "Each takes their own seat, or a free one at random if theirs is taken.": {
+   "length": 3.783,
+   "words": [
+    0.0,
+    0.25,
+    0.538,
+    0.7,
+    0.912,
+    1.525,
+    1.637,
+    1.738,
+    1.963,
+    2.088,
+    2.175,
+    2.688,
+    2.85,
+    3.15,
+    3.3
+   ]
+  },
+  "When you board, what is the chance your seat is free?": {
+   "length": 2.574,
+   "words": [
+    0.0,
+    0.125,
+    0.287,
+    0.975,
+    1.112,
+    1.237,
+    1.337,
+    1.663,
+    1.8,
+    2.025,
+    2.188
+   ]
+  },
+  "One simulated flight: 300 seats.": {
+   "length": 2.759,
+   "words": [
+    0.0,
+    0.237,
+    0.85,
+    1.698,
+    2.31
+   ]
+  },
+  "Watch two: 4B, passenger 1's seat, and 26J, yours.": {
+   "length": 4.18,
+   "words": [
+    0.0,
+    0.313,
+    1.103,
+    1.665,
+    2.09,
+    2.34,
+    2.715,
+    2.84,
+    3.69
+   ]
+  },
+  "Passenger 1 sits at random, in 8A: passenger 64's seat.": {
+   "length": 4.315,
+   "words": [
+    0.0,
+    0.475,
+    0.763,
+    0.963,
+    1.05,
+    1.65,
+    1.775,
+    2.773,
+    3.298,
+    3.948
+   ]
+  },
+  "Passengers 2 to 63 find their seats free.": {
+   "length": 2.94,
+   "words": [
+    0.0,
+    0.562,
+    0.775,
+    0.9,
+    1.837,
+    2.138,
+    2.275,
+    2.575
+   ]
+  },
+  "64 finds 8A taken, and picks at random: 25A.": {
+   "length": 4.151,
+   "words": [
+    0.0,
+    0.625,
+    0.913,
+    1.25,
+    1.8,
+    1.925,
+    2.137,
+    2.225,
+    3.177
+   ]
+  },
+  "That is 153's seat. So 153 is bumped, and picks 13H.": {
+   "length": 5.773,
+   "words": [
+    0.0,
+    0.2,
+    0.35,
+    1.45,
+    2.368,
+    2.555,
+    3.63,
+    3.793,
+    4.43,
+    4.555,
+    4.88
+   ]
+  },
+  "13H is 251's. And 251 picks 26J: your seat.": {
+   "length": 6.43,
+   "words": [
+    0.0,
+    0.812,
+    0.988,
+    2.825,
+    2.987,
+    4.05,
+    4.35,
+    5.812,
+    6.05
+   ]
+  },
+  "Everyone else sits. When you board, one seat is left: 4B.": {
+   "length": 4.295,
+   "words": [
+    0.0,
+    0.388,
+    0.6,
+    1.615,
+    1.752,
+    1.865,
+    2.265,
+    2.49,
+    2.678,
+    2.815,
+    3.718
+   ]
+  },
+  "26J is taken, so you sit in 4B. You lose.": {
+   "length": 3.299,
+   "words": [
+    0.0,
+    0.875,
+    1.025,
+    1.725,
+    1.85,
+    2.013,
+    2.163,
+    2.312,
+    2.725,
+    2.85
+   ]
+  },
+  "One lost pass, three strangers bumped, then you.": {
+   "length": 2.681,
+   "words": [
+    0.0,
+    0.2,
+    0.5,
+    1.162,
+    1.4,
+    1.85,
+    2.188,
+    2.388
+   ]
+  },
+  "Twelve more flights, all at once. Which seat is free when you board?": {
+   "length": 3.67,
+   "words": [
+    0.0,
+    0.325,
+    0.562,
+    1.0,
+    1.163,
+    1.25,
+    2.228,
+    2.465,
+    2.652,
+    2.802,
+    3.027,
+    3.152,
+    3.265
+   ]
+  },
+  "Always 4B or 26J. Never any other seat.": {
+   "length": 3.067,
+   "words": [
+    0.0,
+    0.362,
+    0.938,
+    1.075,
+    2.05,
+    2.312,
+    2.488,
+    2.713
+   ]
+  },
+  "Any other seat's owner boarded before you: they sat in it, or found it taken.": {
+   "length": 4.419,
+   "words": [
+    0.0,
+    0.2,
+    0.487,
+    0.85,
+    1.15,
+    1.525,
+    1.9,
+    2.605,
+    2.768,
+    3.018,
+    3.13,
+    3.43,
+    3.58,
+    3.843,
+    3.93
+   ]
+  },
+  "You got your seat 4 times in 12: too few to judge.": {
+   "length": 3.338,
+   "words": [
+    0.0,
+    0.1,
+    0.288,
+    0.425,
+    0.688,
+    0.925,
+    1.238,
+    1.325,
+    2.283,
+    2.533,
+    2.77,
+    2.895
+   ]
+  },
+  "Back to 153, bumped, with 148 free seats.": {
+   "length": 4.375,
+   "words": [
+    0.0,
+    0.25,
+    0.337,
+    1.662,
+    2.4,
+    2.55,
+    3.65,
+    3.888
+   ]
+  },
+  "If they pick 4B, the chain stops: everyone after, you included, finds their seat. If they pick 26J, you lose.": {
+   "length": 7.691,
+   "words": [
+    0.0,
+    0.15,
+    0.3,
+    0.55,
+    1.175,
+    1.312,
+    1.65,
+    2.623,
+    3.11,
+    3.485,
+    3.572,
+    4.16,
+    4.473,
+    4.647,
+    5.56,
+    5.735,
+    5.885,
+    6.135,
+    7.06,
+    7.21
+   ]
+  },
+  "Any other seat bumps its owner next: here, 13H, passenger 251's.": {
+   "length": 5.649,
+   "words": [
+    0.0,
+    0.2,
+    0.512,
+    0.837,
+    1.137,
+    1.275,
+    1.55,
+    2.513,
+    2.975,
+    3.975,
+    4.438
+   ]
+  },
+  "These are the free seats at every pick of our flight.": {
+   "length": 2.655,
+   "words": [
+    0.0,
+    0.3,
+    0.388,
+    0.512,
+    0.812,
+    1.288,
+    1.463,
+    1.775,
+    1.988,
+    2.062,
+    2.212
+   ]
+  },
+  "The strips shrink, but 4B and 26J stay free: taking either ends the chain.": {
+   "length": 5.298,
+   "words": [
+    0.0,
+    0.1,
+    0.463,
+    1.0,
+    1.188,
+    1.7,
+    1.825,
+    2.6,
+    2.913,
+    3.743,
+    4.13,
+    4.442,
+    4.742,
+    4.842
+   ]
+  },
+  "And at every pick, the two are equally likely: 1 in 300 each, then 1 in 237.": {
+   "length": 6.718,
+   "words": [
+    0.0,
+    0.15,
+    0.287,
+    0.637,
+    1.125,
+    1.263,
+    1.525,
+    1.688,
+    2.125,
+    3.113,
+    3.35,
+    3.513,
+    4.112,
+    4.8,
+    5.0,
+    5.225,
+    5.387
+   ]
+  },
+  "So the chain is as likely to end on 4B as on 26J. You get your seat, or 4B: a coin toss.": {
+   "length": 6.727,
+   "words": [
+    0.0,
+    0.088,
+    0.212,
+    0.625,
+    0.75,
+    0.912,
+    1.3,
+    1.425,
+    1.637,
+    1.838,
+    2.625,
+    2.763,
+    2.9,
+    3.75,
+    3.875,
+    4.038,
+    4.188,
+    4.65,
+    4.812,
+    5.793,
+    5.918,
+    6.23
+   ]
+  },
+  "Is it really one half? A million simulated flights.": {
+   "length": 3.343,
+   "words": [
+    0.0,
+    0.137,
+    0.25,
+    0.525,
+    0.675,
+    1.663,
+    1.8,
+    2.263,
+    2.875
+   ]
+  },
+  "Your seat was free in 50.02 percent of them.": {
+   "length": 3.329,
+   "words": [
+    0.0,
+    0.163,
+    0.413,
+    0.613,
+    1.225,
+    1.412,
+    2.675,
+    3.013,
+    3.088
+   ]
+  },
+  "Exactly one half, for a plane of any size. The 300 never mattered.": {
+   "length": 4.572,
+   "words": [
+    0.0,
+    0.5,
+    0.7,
+    1.125,
+    1.238,
+    1.3,
+    1.613,
+    1.7,
+    1.925,
+    2.98,
+    3.13,
+    3.805,
+    4.105
+   ]
+  },
+  "Who pays for the mistake? Each passenger's chance of finding their seat taken.": {
+   "length": 4.341,
+   "words": [
+    0.0,
+    0.125,
+    0.45,
+    0.562,
+    0.637,
+    1.723,
+    2.048,
+    2.648,
+    2.973,
+    3.06,
+    3.423,
+    3.598,
+    3.835
+   ]
+  },
+  "The dots, from a million flights, land on the exact chances.": {
+   "length": 3.376,
+   "words": [
+    0.0,
+    0.1,
+    0.463,
+    0.588,
+    0.65,
+    1.025,
+    1.788,
+    2.138,
+    2.238,
+    2.325,
+    2.75
+   ]
+  },
+  "Early boarders are almost safe: 1 in 300 for passenger 2.": {
+   "length": 4.101,
+   "words": [
+    0.0,
+    0.3,
+    0.75,
+    0.875,
+    1.262,
+    2.183,
+    2.42,
+    2.57,
+    3.17,
+    3.295,
+    3.757
+   ]
+  },
+  "Then it climbs: 1 in 3 for passenger 299, and 1 in 2 for you. Half of all bumps hit the last 20 to board.": {
+   "length": 8.233,
+   "words": [
+    0.0,
+    0.112,
+    0.2,
+    1.242,
+    1.48,
+    1.643,
+    2.005,
+    2.13,
+    2.593,
+    4.105,
+    4.23,
+    4.455,
+    4.617,
+    4.892,
+    5.067,
+    5.902,
+    6.152,
+    6.24,
+    6.44,
+    6.765,
+    6.94,
+    7.04,
+    7.365,
+    7.665,
+    7.765
+   ]
+  },
+  "One lost pass bumps 5.3 passengers, on average.": {
+   "length": 3.479,
+   "words": [
+    0.0,
+    0.2,
+    0.55,
+    0.825,
+    1.137,
+    1.925,
+    2.75,
+    2.913
+   ]
+  },
+  "One mistake, a chain of random picks, and a fair coin.": {
+   "length": 2.961,
+   "words": [
+    0.0,
+    0.188,
+    0.875,
+    0.988,
+    1.238,
+    1.325,
+    1.725,
+    2.138,
+    2.238,
+    2.3,
+    2.55
+   ]
+  }
+ }
+}
