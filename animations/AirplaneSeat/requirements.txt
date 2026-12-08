@@ -1,0 +1,4 @@
+# Rendered with the shared venv (tools/requirements-render.txt: manim, numpy,
+# pillow, scipy). Nothing else is needed: pycairo comes with manim.
+manim==0.21.0
+numpy
