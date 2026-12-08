@@ -1,0 +1,723 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "film_seconds": 124.917,
+ "speech_seconds": 78.9,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {
+   "Intro": 1.8
+  },
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "Your branch has fallen behind main. Here is what git rebase really does to your commits.",
+   "at": 1.74,
+   "pieces": [
+    {
+     "start": 1.74,
+     "end": 3.878,
+     "text": "Your branch has fallen behind main.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 3.992,
+     "end": 7.06,
+     "text": "Here is what git rebase really does to your commits.",
+     "extra_pause": 0.115
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Fork",
+   "text": "This is a real repository. Ana branches off main, and makes three commits of her own.",
+   "at": 14.676,
+   "pieces": [
+    {
+     "start": 14.676,
+     "end": 16.601,
+     "text": "This is a real repository.",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 16.715,
+     "end": 18.455,
+     "text": "Ana branches off main,",
+     "extra_pause": 0.115
+    },
+    {
+     "start": 18.458,
+     "end": 20.179,
+     "text": "and makes three commits of her own.",
+     "extra_pause": 0.003
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "branches",
+     "kind": "cue",
+     "picture": 16.9,
+     "word": 17.2,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "three",
+     "kind": "cue",
+     "picture": 18.617,
+     "word": 18.916,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Fork",
+   "text": "Meanwhile, Ben pushes two commits to main, and Ana fetches them. The two lines have forked.",
+   "at": 21.962,
+   "pieces": [
+    {
+     "start": 21.962,
+     "end": 24.437,
+     "text": "Meanwhile, Ben pushes two commits to main,",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 24.443,
+     "end": 25.85,
+     "text": "and Ana fetches them.",
+     "extra_pause": 0.006
+    },
+    {
+     "start": 25.96,
+     "end": 27.665,
+     "text": "The two lines have forked.",
+     "extra_pause": 0.109
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "two commits",
+     "kind": "cue",
+     "picture": 22.983,
+     "word": 23.284,
+     "after_picture": 0.301
+    },
+    {
+     "phrase": "fetches",
+     "kind": "cue",
+     "picture": 24.617,
+     "word": 24.915,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "forked",
+     "kind": "cue",
+     "picture": 26.75,
+     "word": 27.049,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Fork",
+   "text": "To catch up, Ana could merge: a new commit that ties the two lines together.",
+   "at": 28.724,
+   "pieces": [
+    {
+     "start": 28.724,
+     "end": 29.498,
+     "text": "To catch up,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 29.499,
+     "end": 30.639,
+     "text": "Ana could merge:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 30.734,
+     "end": 33.36,
+     "text": "a new commit that ties the two lines together.",
+     "extra_pause": 0.095
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "merge",
+     "kind": "cue",
+     "picture": 29.683,
+     "word": 29.983,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "ties",
+     "kind": "cue",
+     "picture": 31.467,
+     "word": 31.766,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Fork",
+   "text": "Or she can rebase.",
+   "at": 34.154,
+   "pieces": [
+    {
+     "start": 34.154,
+     "end": 35.484,
+     "text": "Or she can rebase.",
+     "extra_pause": 0.114
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "rebase",
+     "kind": "cue",
+     "picture": 34.45,
+     "word": 34.738,
+     "after_picture": 0.289
+    }
+   ]
+  },
+  {
+   "scene": "Replay",
+   "text": "Ana runs git rebase origin main. First, git finds where her branch left main.",
+   "at": 38.451,
+   "pieces": [
+    {
+     "start": 38.451,
+     "end": 40.989,
+     "text": "Ana runs git rebase origin main.",
+     "extra_pause": 0.011
+    },
+    {
+     "start": 41.074,
+     "end": 41.914,
+     "text": "First,",
+     "extra_pause": 0.085
+    },
+    {
+     "start": 41.914,
+     "end": 43.934,
+     "text": "git finds where her branch left main.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "runs",
+     "kind": "cue",
+     "picture": 38.467,
+     "word": 38.761,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "finds",
+     "kind": "cue",
+     "picture": 41.917,
+     "word": 42.221,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Replay",
+   "text": "It takes the change each commit made, and sets them aside.",
+   "at": 44.615,
+   "pieces": [
+    {
+     "start": 44.615,
+     "end": 46.645,
+     "text": "It takes the change each commit made,",
+     "extra_pause": 0.008
+    },
+    {
+     "start": 46.645,
+     "end": 47.925,
+     "text": "and sets them aside.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "change",
+     "kind": "cue",
+     "picture": 44.917,
+     "word": 45.212,
+     "after_picture": 0.295
+    },
+    {
+     "phrase": "aside",
+     "kind": "cue",
+     "picture": 46.983,
+     "word": 47.287,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Replay",
+   "text": "Then it moves to the tip of main, and replays them, one by one.",
+   "at": 48.594,
+   "pieces": [
+    {
+     "start": 48.594,
+     "end": 50.177,
+     "text": "Then it moves to the tip of main,",
+     "extra_pause": 0.004
+    },
+    {
+     "start": 50.177,
+     "end": 51.259,
+     "text": "and replays them,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 51.259,
+     "end": 52.278,
+     "text": "one by one.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "tip",
+     "kind": "cue",
+     "picture": 49.083,
+     "word": 49.379,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "replays",
+     "kind": "cue",
+     "picture": 50.0,
+     "word": 50.304,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Replay",
+   "text": "Each replay is a brand new commit, with a new name.",
+   "at": 53.048,
+   "pieces": [
+    {
+     "start": 53.048,
+     "end": 55.05,
+     "text": "Each replay is a brand new commit,",
+     "extra_pause": 0.008
+    },
+    {
+     "start": 55.051,
+     "end": 56.042,
+     "text": "with a new name.",
+     "extra_pause": 0.001
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "brand new",
+     "kind": "cue",
+     "picture": 53.683,
+     "word": 53.983,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "new name",
+     "kind": "cue",
+     "picture": 55.033,
+     "word": 55.333,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Replay",
+   "text": "Last, the branch label moves to the new tip. One straight line.",
+   "at": 56.707,
+   "pieces": [
+    {
+     "start": 56.707,
+     "end": 59.165,
+     "text": "Last, the branch label moves to the new tip.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 59.397,
+     "end": 60.675,
+     "text": "One straight line.",
+     "extra_pause": 0.233
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "branch label",
+     "kind": "cue",
+     "picture": 56.917,
+     "word": 57.217,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "straight line",
+     "kind": "cue",
+     "picture": 59.5,
+     "word": 59.8,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Name",
+   "text": "Why a new name? A commit is named by a hash of its own contents: the snapshot, the parent, the author, the committer, the message.",
+   "at": 63.59,
+   "pieces": [
+    {
+     "start": 63.59,
+     "end": 64.678,
+     "text": "Why a new name?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 64.863,
+     "end": 68.068,
+     "text": "A commit is named by a hash of its own contents:",
+     "extra_pause": 0.185
+    },
+    {
+     "start": 68.068,
+     "end": 69.188,
+     "text": "the snapshot,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 69.188,
+     "end": 71.791,
+     "text": "the parent, the author, the committer, the message.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "hash",
+     "kind": "cue",
+     "picture": 65.983,
+     "word": 66.285,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "snapshot",
+     "kind": "cue",
+     "picture": 68.133,
+     "word": 68.447,
+     "after_picture": 0.314
+    },
+    {
+     "phrase": "parent",
+     "kind": "cue",
+     "picture": 69.033,
+     "word": 69.335,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "author",
+     "kind": "cue",
+     "picture": 69.633,
+     "word": 69.947,
+     "after_picture": 0.314
+    },
+    {
+     "phrase": "committer",
+     "kind": "cue",
+     "picture": 70.233,
+     "word": 70.535,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "message",
+     "kind": "cue",
+     "picture": 70.833,
+     "word": 71.135,
+     "after_picture": 0.302
+    }
+   ]
+  },
+  {
+   "scene": "Name",
+   "text": "Rebase gives the change a new parent, a new snapshot, and a new commit time.",
+   "at": 72.857,
+   "pieces": [
+    {
+     "start": 72.857,
+     "end": 74.887,
+     "text": "Rebase gives the change a new parent,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 74.887,
+     "end": 75.982,
+     "text": "a new snapshot,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 75.982,
+     "end": 77.292,
+     "text": "and a new commit time.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "new parent",
+     "kind": "cue",
+     "picture": 73.783,
+     "word": 74.092,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "new snapshot",
+     "kind": "cue",
+     "picture": 74.783,
+     "word": 75.092,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "commit time",
+     "kind": "cue",
+     "picture": 76.1,
+     "word": 76.417,
+     "after_picture": 0.317
+    }
+   ]
+  },
+  {
+   "scene": "Name",
+   "text": "Same author, same message, but new bytes. So, a different hash.",
+   "at": 77.977,
+   "pieces": [
+    {
+     "start": 77.977,
+     "end": 80.427,
+     "text": "Same author, same message, but new bytes.",
+     "extra_pause": 0.021
+    },
+    {
+     "start": 80.667,
+     "end": 82.123,
+     "text": "So, a different hash.",
+     "extra_pause": 0.24
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Same author",
+     "kind": "cue",
+     "picture": 77.767,
+     "word": 78.037,
+     "after_picture": 0.271
+    },
+    {
+     "phrase": "different hash",
+     "kind": "cue",
+     "picture": 80.9,
+     "word": 81.227,
+     "after_picture": 0.327
+    }
+   ]
+  },
+  {
+   "scene": "Rule",
+   "text": "But Ana had already pushed her old commits, and Sam built on them.",
+   "at": 86.196,
+   "pieces": [
+    {
+     "start": 86.196,
+     "end": 88.526,
+     "text": "But Ana had already pushed her old commits,",
+     "extra_pause": 0.006
+    },
+    {
+     "start": 88.526,
+     "end": 89.88,
+     "text": "and Sam built on them.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "pushed",
+     "kind": "cue",
+     "picture": 86.883,
+     "word": 87.181,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "Sam",
+     "kind": "cue",
+     "picture": 88.467,
+     "word": 88.768,
+     "after_picture": 0.302
+    }
+   ]
+  },
+  {
+   "scene": "Rule",
+   "text": "The server still has the old ones, so git refuses her rewrite. She forces it through.",
+   "at": 90.562,
+   "pieces": [
+    {
+     "start": 90.562,
+     "end": 92.447,
+     "text": "The server still has the old ones,",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 92.45,
+     "end": 94.367,
+     "text": "so git refuses her rewrite.",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 94.53,
+     "end": 95.988,
+     "text": "She forces it through.",
+     "extra_pause": 0.162
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "refuses",
+     "kind": "cue",
+     "picture": 92.65,
+     "word": 92.95,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "forces",
+     "kind": "cue",
+     "picture": 94.6,
+     "word": 94.9,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Rule",
+   "text": "Sam fetches the rewritten branch, and merges it into his own.",
+   "at": 97.252,
+   "pieces": [
+    {
+     "start": 97.252,
+     "end": 99.105,
+     "text": "Sam fetches the rewritten branch,",
+     "extra_pause": 0.012
+    },
+    {
+     "start": 99.15,
+     "end": 100.683,
+     "text": "and merges it into his own.",
+     "extra_pause": 0.046
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "fetches",
+     "kind": "cue",
+     "picture": 97.317,
+     "word": 97.625,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "merges",
+     "kind": "cue",
+     "picture": 99.067,
+     "word": 99.358,
+     "after_picture": 0.291
+    }
+   ]
+  },
+  {
+   "scene": "Rule",
+   "text": "Now his history holds every one of Ana's changes twice, under two names.",
+   "at": 101.315,
+   "pieces": [
+    {
+     "start": 101.315,
+     "end": 104.7,
+     "text": "Now his history holds every one of Ana's changes twice,",
+     "extra_pause": 0.008
+    },
+    {
+     "start": 104.7,
+     "end": 105.874,
+     "text": "under two names.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "history",
+     "kind": "cue",
+     "picture": 101.55,
+     "word": 101.85,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "twice",
+     "kind": "cue",
+     "picture": 103.7,
+     "word": 104.0,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Rule",
+   "text": "So the rule: rebase only what nobody else has. Once it is shared, merge.",
+   "at": 106.54,
+   "pieces": [
+    {
+     "start": 106.54,
+     "end": 107.348,
+     "text": "So the rule:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 107.698,
+     "end": 109.852,
+     "text": "rebase only what nobody else has.",
+     "extra_pause": 0.35
+    },
+    {
+     "start": 110.038,
+     "end": 111.562,
+     "text": "Once it is shared, merge.",
+     "extra_pause": 0.185
+    }
+   ],
+   "cues": []
+  }
+ ],
+ "video": {
+  "file": "media/GitRebase_1080p60-narrated.mp4",
+  "seconds": 125.0,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.01,
+  "true_peak_db": -1.99
+ }
+}
