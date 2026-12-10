@@ -1,0 +1,1763 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "film_seconds": 357.25,
+ "speech_seconds": 308.8,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {
+   "Intro": 1.8
+  },
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "On December fifth, Anthropic and OpenAI said their researchers, testing unreleased AI models, found weaknesses in some of the internet's cryptography. Did they break RSA?",
+   "at": 1.74,
+   "pieces": [
+    {
+     "start": 1.74,
+     "end": 2.978,
+     "text": "On December fifth,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 2.978,
+     "end": 5.998,
+     "text": "Anthropic and OpenAI said their researchers,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 5.998,
+     "end": 8.415,
+     "text": "testing unreleased AI models,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 8.415,
+     "end": 11.62,
+     "text": "found weaknesses in some of the internet's cryptography.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 11.62,
+     "end": 13.4,
+     "text": "Did they break RSA?",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Lock",
+   "text": "RSA is a lock made of two prime numbers. Multiply 61 by 53, and you get 3233. That product is public.",
+   "at": 14.673,
+   "pieces": [
+    {
+     "start": 14.673,
+     "end": 17.648,
+     "text": "RSA is a lock made of two prime numbers.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 17.738,
+     "end": 20.246,
+     "text": "Multiply 61 by 53,",
+     "extra_pause": 0.09
+    },
+    {
+     "start": 20.258,
+     "end": 22.313,
+     "text": "and you get 3233.",
+     "extra_pause": 0.012
+    },
+    {
+     "start": 22.461,
+     "end": 24.194,
+     "text": "That product is public.",
+     "extra_pause": 0.148
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "two prime",
+     "kind": "cue",
+     "picture": 16.017,
+     "word": 16.32,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "Multiply",
+     "kind": "cue",
+     "picture": 17.633,
+     "word": 17.948,
+     "after_picture": 0.315
+    },
+    {
+     "phrase": "you get",
+     "kind": "cue",
+     "picture": 20.1,
+     "word": 20.397,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "public",
+     "kind": "cue",
+     "picture": 23.233,
+     "word": 23.533,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Lock",
+   "text": "Anyone can lock a message: raise 65 to the power 17, on a clock with that many hours. It lands on 2790.",
+   "at": 24.861,
+   "pieces": [
+    {
+     "start": 24.861,
+     "end": 26.659,
+     "text": "Anyone can lock a message:",
+     "extra_pause": 0.021
+    },
+    {
+     "start": 26.724,
+     "end": 29.569,
+     "text": "raise 65 to the power 17,",
+     "extra_pause": 0.065
+    },
+    {
+     "start": 29.569,
+     "end": 31.704,
+     "text": "on a clock with that many hours.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 31.799,
+     "end": 33.957,
+     "text": "It lands on 2790.",
+     "extra_pause": 0.095
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Anyone",
+     "kind": "cue",
+     "picture": 24.65,
+     "word": 24.921,
+     "after_picture": 0.271
+    },
+    {
+     "phrase": "raise 65",
+     "kind": "cue",
+     "picture": 26.6,
+     "word": 26.911,
+     "after_picture": 0.311
+    },
+    {
+     "phrase": "lands",
+     "kind": "span",
+     "picture": 31.86,
+     "word": 32.181,
+     "after_picture": 0.321
+    }
+   ]
+  },
+  {
+   "scene": "Lock",
+   "text": "Only the owner can unlock it, with a number worked out from 61 and 53. Raise 2790 to that power, and 65 comes back.",
+   "at": 34.631,
+   "pieces": [
+    {
+     "start": 34.631,
+     "end": 36.461,
+     "text": "Only the owner can unlock it,",
+     "extra_pause": 0.024
+    },
+    {
+     "start": 36.461,
+     "end": 39.838,
+     "text": "with a number worked out from 61 and 53.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 39.838,
+     "end": 42.526,
+     "text": "Raise 2790 to that power,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 42.526,
+     "end": 44.277,
+     "text": "and 65 comes back.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Only the owner",
+     "kind": "cue",
+     "picture": 34.417,
+     "word": 34.69,
+     "after_picture": 0.274
+    },
+    {
+     "phrase": "worked out",
+     "kind": "cue",
+     "picture": 36.883,
+     "word": 37.19,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "Raise 2790",
+     "kind": "cue",
+     "picture": 39.817,
+     "word": 40.115,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "comes back",
+     "kind": "span",
+     "picture": 43.117,
+     "word": 43.44,
+     "after_picture": 0.324
+    }
+   ]
+  },
+  {
+   "scene": "Lock",
+   "text": "Real keys use far bigger primes. Here are two with 135 digits each: this Mac multiplies them in under a millionth of a second.",
+   "at": 44.94,
+   "pieces": [
+    {
+     "start": 44.94,
+     "end": 47.44,
+     "text": "Real keys use far bigger primes.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 47.609,
+     "end": 50.774,
+     "text": "Here are two with 135 digits each:",
+     "extra_pause": 0.169
+    },
+    {
+     "start": 50.78,
+     "end": 54.11,
+     "text": "this Mac multiplies them in under a millionth of a second.",
+     "extra_pause": 0.006
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "far bigger",
+     "kind": "cue",
+     "picture": 45.783,
+     "word": 46.087,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "multiplies",
+     "kind": "cue",
+     "picture": 51.35,
+     "word": 51.649,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Lock",
+   "text": "Going back took 30 GPU-years: a record, set in September by an Anthropic engineer, with Claude's help.",
+   "at": 54.899,
+   "pieces": [
+    {
+     "start": 54.899,
+     "end": 57.304,
+     "text": "Going back took 30 GPU-years:",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 57.374,
+     "end": 58.299,
+     "text": "a record,",
+     "extra_pause": 0.07
+    },
+    {
+     "start": 58.299,
+     "end": 60.856,
+     "text": "set in September by an Anthropic engineer,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 60.856,
+     "end": 61.979,
+     "text": "with Claude's help.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Going back",
+     "kind": "cue",
+     "picture": 54.883,
+     "word": 54.958,
+     "after_picture": 0.075
+    },
+    {
+     "phrase": "a record",
+     "kind": "span",
+     "picture": 57.116,
+     "word": 57.541,
+     "after_picture": 0.425
+    },
+    {
+     "phrase": "a record",
+     "kind": "cue",
+     "picture": 57.117,
+     "word": 57.541,
+     "after_picture": 0.425
+    }
+   ]
+  },
+  {
+   "scene": "Lock",
+   "text": "Today's RSA keys usually have 617 digits, like this one. No one has ever split it.",
+   "at": 62.54,
+   "pieces": [
+    {
+     "start": 62.54,
+     "end": 67.64,
+     "text": "Today's RSA keys usually have 617 digits, like this one.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 67.66,
+     "end": 69.308,
+     "text": "No one has ever split it.",
+     "extra_pause": 0.02
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "617 digits",
+     "kind": "cue",
+     "picture": 64.65,
+     "word": 64.962,
+     "after_picture": 0.313
+    }
+   ]
+  },
+  {
+   "scene": "Everywhere",
+   "text": "That lock, or a cousin of it, is in almost every connection you make. On December 7th, we connected to fourteen banks, payment networks and big sites.",
+   "at": 71.69,
+   "pieces": [
+    {
+     "start": 71.69,
+     "end": 73.365,
+     "text": "That lock, or a cousin of it,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 73.365,
+     "end": 75.828,
+     "text": "is in almost every connection you make.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 75.828,
+     "end": 77.395,
+     "text": "On December 7th,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 77.395,
+     "end": 79.368,
+     "text": "we connected to fourteen banks,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 79.368,
+     "end": 81.327,
+     "text": "payment networks and big sites.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "every connection",
+     "kind": "cue",
+     "picture": 73.933,
+     "word": 74.238,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Everywhere",
+   "text": "Each uses this maths twice. First, to agree on a secret key in public: an elliptic curve, X25519, now mostly paired with ML-KEM, built to resist quantum computers.",
+   "at": 82.308,
+   "pieces": [
+    {
+     "start": 82.308,
+     "end": 84.4,
+     "text": "Each uses this maths twice.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 84.428,
+     "end": 85.248,
+     "text": "First,",
+     "extra_pause": 0.028
+    },
+    {
+     "start": 85.249,
+     "end": 87.619,
+     "text": "to agree on a secret key in public:",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 87.694,
+     "end": 88.979,
+     "text": "an elliptic curve,",
+     "extra_pause": 0.075
+    },
+    {
+     "start": 88.982,
+     "end": 90.8,
+     "text": "X25519,",
+     "extra_pause": 0.004
+    },
+    {
+     "start": 90.804,
+     "end": 92.906,
+     "text": "now mostly paired with ML-KEM,",
+     "extra_pause": 0.004
+    },
+    {
+     "start": 92.906,
+     "end": 95.078,
+     "text": "built to resist quantum computers.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "agree on",
+     "kind": "cue",
+     "picture": 85.15,
+     "word": 85.446,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "an elliptic curve",
+     "kind": "cue",
+     "picture": 87.567,
+     "word": 87.871,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "paired with",
+     "kind": "cue",
+     "picture": 91.167,
+     "word": 91.466,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Everywhere",
+   "text": "Second, to prove who is answering: a certificate, vouched for by an authority. Six sites sign with RSA, eight with an elliptic curve, P-256.",
+   "at": 95.74,
+   "pieces": [
+    {
+     "start": 95.74,
+     "end": 97.812,
+     "text": "Second, to prove who is answering:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 97.82,
+     "end": 98.89,
+     "text": "a certificate,",
+     "extra_pause": 0.008
+    },
+    {
+     "start": 98.891,
+     "end": 100.754,
+     "text": "vouched for by an authority.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 100.778,
+     "end": 103.156,
+     "text": "Six sites sign with RSA,",
+     "extra_pause": 0.024
+    },
+    {
+     "start": 103.156,
+     "end": 104.593,
+     "text": "eight with an elliptic curve,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 104.593,
+     "end": 105.883,
+     "text": "P-256.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "prove who",
+     "kind": "cue",
+     "picture": 95.983,
+     "word": 96.3,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "Six sites",
+     "kind": "cue",
+     "picture": 100.75,
+     "word": 101.046,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "eight",
+     "kind": "cue",
+     "picture": 102.867,
+     "word": 103.171,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Everywhere",
+   "text": "Payments, transfers, software updates, messages: all of it assumes these problems stay hard.",
+   "at": 106.557,
+   "pieces": [
+    {
+     "start": 106.557,
+     "end": 107.964,
+     "text": "Payments, transfers,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 107.964,
+     "end": 109.859,
+     "text": "software updates, messages:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 109.924,
+     "end": 112.372,
+     "text": "all of it assumes these problems stay hard.",
+     "extra_pause": 0.065
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Ways",
+   "text": "There are two ways to pick this lock. One is a faster way to split numbers. Records have climbed since 1991.",
+   "at": 114.757,
+   "pieces": [
+    {
+     "start": 114.757,
+     "end": 116.814,
+     "text": "There are two ways to pick this lock.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 117.039,
+     "end": 119.604,
+     "text": "One is a faster way to split numbers.",
+     "extra_pause": 0.225
+    },
+    {
+     "start": 119.739,
+     "end": 122.403,
+     "text": "Records have climbed since 1991.",
+     "extra_pause": 0.135
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Records have",
+     "kind": "cue",
+     "picture": 119.6,
+     "word": 119.927,
+     "after_picture": 0.327
+    }
+   ]
+  },
+  {
+   "scene": "Ways",
+   "text": "This year, AI agents ran the old method on fleets of GPUs to reach 896 bits. But 2048 bits is still tens of billions of times more work, unless someone finds a new idea.",
+   "at": 123.382,
+   "pieces": [
+    {
+     "start": 123.382,
+     "end": 124.077,
+     "text": "This year,",
+     "extra_pause": 0.009
+    },
+    {
+     "start": 124.077,
+     "end": 130.124,
+     "text": "AI agents ran the old method on fleets of GPUs to reach 896 bits.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 130.278,
+     "end": 134.668,
+     "text": "But 2048 bits is still tens of billions of times more work,",
+     "extra_pause": 0.153
+    },
+    {
+     "start": 134.668,
+     "end": 136.847,
+     "text": "unless someone finds a new idea.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "This year",
+     "kind": "cue",
+     "picture": 123.183,
+     "word": 123.442,
+     "after_picture": 0.259
+    },
+    {
+     "phrase": "896",
+     "kind": "cue",
+     "picture": 127.833,
+     "word": 128.18,
+     "after_picture": 0.346
+    },
+    {
+     "phrase": "2048 bits",
+     "kind": "cue",
+     "picture": 130.25,
+     "word": 130.683,
+     "after_picture": 0.433
+    },
+    {
+     "phrase": "tens of billions",
+     "kind": "cue",
+     "picture": 132.367,
+     "word": 132.433,
+     "after_picture": 0.066
+    },
+    {
+     "phrase": "new idea",
+     "kind": "cue",
+     "picture": 135.65,
+     "word": 136.046,
+     "after_picture": 0.395
+    }
+   ]
+  },
+  {
+   "scene": "Ways",
+   "text": "The other way is a quantum computer. Powers of 11, on the same clock, repeat every 52 steps.",
+   "at": 137.39,
+   "pieces": [
+    {
+     "start": 137.39,
+     "end": 139.61,
+     "text": "The other way is a quantum computer.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 139.71,
+     "end": 142.155,
+     "text": "Powers of 11, on the same clock,",
+     "extra_pause": 0.1
+    },
+    {
+     "start": 142.159,
+     "end": 144.058,
+     "text": "repeat every 52 steps.",
+     "extra_pause": 0.004
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Powers of 11",
+     "kind": "cue",
+     "picture": 139.6,
+     "word": 139.913,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "repeat",
+     "kind": "span",
+     "picture": 141.875,
+     "word": 142.18,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "repeat",
+     "kind": "cue",
+     "picture": 141.883,
+     "word": 142.18,
+     "after_picture": 0.296
+    }
+   ]
+  },
+  {
+   "scene": "Ways",
+   "text": "That rhythm gives away 61 and 53. For real keys, only a big quantum computer could find it, with Shor's algorithm, which breaks elliptic curves too.",
+   "at": 144.973,
+   "pieces": [
+    {
+     "start": 144.973,
+     "end": 148.076,
+     "text": "That rhythm gives away 61 and 53.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 148.091,
+     "end": 149.438,
+     "text": "For real keys,",
+     "extra_pause": 0.015
+    },
+    {
+     "start": 149.438,
+     "end": 151.963,
+     "text": "only a big quantum computer could find it,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 151.963,
+     "end": 153.538,
+     "text": "with Shor's algorithm,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 153.538,
+     "end": 155.586,
+     "text": "which breaks elliptic curves too.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "rhythm gives",
+     "kind": "cue",
+     "picture": 144.95,
+     "word": 145.259,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "61 and 53",
+     "kind": "cue",
+     "picture": 145.917,
+     "word": 146.221,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "only a big",
+     "kind": "cue",
+     "picture": 149.217,
+     "word": 149.499,
+     "after_picture": 0.282
+    },
+    {
+     "phrase": "elliptic curves too",
+     "kind": "cue",
+     "picture": 153.867,
+     "word": 154.224,
+     "after_picture": 0.357
+    }
+   ]
+  },
+  {
+   "scene": "Ways",
+   "text": "One estimate: under a million noisy qubits, and none exists yet. But traffic protected only by RSA or curves can be recorded now and read later, by a quantum computer or a better attack. The NSA says it is being collected.",
+   "at": 156.488,
+   "pieces": [
+    {
+     "start": 156.488,
+     "end": 157.468,
+     "text": "One estimate:",
+     "extra_pause": 0.248
+    },
+    {
+     "start": 157.558,
+     "end": 159.503,
+     "text": "under a million noisy qubits,",
+     "extra_pause": 0.09
+    },
+    {
+     "start": 159.503,
+     "end": 161.076,
+     "text": "and none exists yet.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 161.111,
+     "end": 166.938,
+     "text": "But traffic protected only by RSA or curves can be recorded now and read later,",
+     "extra_pause": 0.035
+    },
+    {
+     "start": 166.938,
+     "end": 169.688,
+     "text": "by a quantum computer or a better attack.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 169.698,
+     "end": 172.284,
+     "text": "The NSA says it is being collected.",
+     "extra_pause": 0.01
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "One estimate",
+     "kind": "cue",
+     "picture": 156.55,
+     "word": 156.549,
+     "after_picture": -0.002
+    },
+    {
+     "phrase": "none exists",
+     "kind": "cue",
+     "picture": 159.133,
+     "word": 159.664,
+     "after_picture": 0.53
+    },
+    {
+     "phrase": "recorded now",
+     "kind": "cue",
+     "picture": 164.367,
+     "word": 164.899,
+     "after_picture": 0.532
+    },
+    {
+     "phrase": "read later",
+     "kind": "cue",
+     "picture": 166.167,
+     "word": 166.036,
+     "after_picture": -0.131
+    },
+    {
+     "phrase": "The NSA says",
+     "kind": "cue",
+     "picture": 169.4,
+     "word": 169.946,
+     "after_picture": 0.546
+    }
+   ]
+  },
+  {
+   "scene": "Happened",
+   "text": "So what did Anthropic do? In September, the record you saw: no new method, though its author warns that 1024-bit keys are now within reach.",
+   "at": 174.407,
+   "pieces": [
+    {
+     "start": 174.407,
+     "end": 176.084,
+     "text": "So what did Anthropic do?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 176.199,
+     "end": 177.282,
+     "text": "In September,",
+     "extra_pause": 0.115
+    },
+    {
+     "start": 177.287,
+     "end": 178.514,
+     "text": "the record you saw:",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 178.627,
+     "end": 179.745,
+     "text": "no new method,",
+     "extra_pause": 0.113
+    },
+    {
+     "start": 179.748,
+     "end": 183.817,
+     "text": "though its author warns that 1024-bit keys are now within reach.",
+     "extra_pause": 0.004
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "In September",
+     "kind": "cue",
+     "picture": 176.083,
+     "word": 176.394,
+     "after_picture": 0.311
+    },
+    {
+     "phrase": "no new method",
+     "kind": "cue",
+     "picture": 178.5,
+     "word": 178.8,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "1024-bit",
+     "kind": "cue",
+     "picture": 180.917,
+     "word": 181.216,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Happened",
+   "text": "On November 30th, Anthropic's lattice papers: a quantum attack on the maths of the new standards, so costly that reviewers called it galactic. Unrelated, the labs say.",
+   "at": 184.607,
+   "pieces": [
+    {
+     "start": 184.607,
+     "end": 185.947,
+     "text": "On November 30th,",
+     "extra_pause": 0.117
+    },
+    {
+     "start": 185.947,
+     "end": 187.91,
+     "text": "Anthropic's lattice papers:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 187.925,
+     "end": 190.782,
+     "text": "a quantum attack on the maths of the new standards,",
+     "extra_pause": 0.015
+    },
+    {
+     "start": 190.782,
+     "end": 193.692,
+     "text": "so costly that reviewers called it galactic.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 194.184,
+     "end": 195.261,
+     "text": "Unrelated,",
+     "extra_pause": 0.492
+    },
+    {
+     "start": 195.261,
+     "end": 196.284,
+     "text": "the labs say.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "November",
+     "kind": "cue",
+     "picture": 184.7,
+     "word": 184.817,
+     "after_picture": 0.117
+    },
+    {
+     "phrase": "a quantum attack",
+     "kind": "cue",
+     "picture": 187.717,
+     "word": 188.12,
+     "after_picture": 0.403
+    },
+    {
+     "phrase": "galactic",
+     "kind": "cue",
+     "picture": 192.317,
+     "word": 192.707,
+     "after_picture": 0.39
+    },
+    {
+     "phrase": "Unrelated",
+     "kind": "cue",
+     "picture": 194.133,
+     "word": 194.412,
+     "after_picture": 0.278
+    }
+   ]
+  },
+  {
+   "scene": "Happened",
+   "text": "Then the real news. Testing unreleased models, both labs found weaknesses in widely used cryptography, and reported them to the US government.",
+   "at": 196.877,
+   "pieces": [
+    {
+     "start": 196.877,
+     "end": 198.264,
+     "text": "Then the real news.",
+     "extra_pause": 0.07
+    },
+    {
+     "start": 198.349,
+     "end": 200.439,
+     "text": "Testing unreleased models,",
+     "extra_pause": 0.085
+    },
+    {
+     "start": 200.439,
+     "end": 204.212,
+     "text": "both labs found weaknesses in widely used cryptography,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 204.212,
+     "end": 206.561,
+     "text": "and reported them to the US government.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "real news",
+     "kind": "cue",
+     "picture": 197.017,
+     "word": 197.212,
+     "after_picture": 0.195
+    },
+    {
+     "phrase": "both labs",
+     "kind": "cue",
+     "picture": 200.2,
+     "word": 200.56,
+     "after_picture": 0.359
+    },
+    {
+     "phrase": "reported them",
+     "kind": "cue",
+     "picture": 204.133,
+     "word": 204.472,
+     "after_picture": 0.338
+    }
+   ]
+  },
+  {
+   "scene": "Happened",
+   "text": "On December 2nd, the NSA urged those running national security systems to speed up their move to post-quantum cryptography, while the government saw no immediate, widespread threat.",
+   "at": 207.178,
+   "pieces": [
+    {
+     "start": 207.178,
+     "end": 208.558,
+     "text": "On December 2nd,",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 208.586,
+     "end": 215.301,
+     "text": "the NSA urged those running national security systems to speed up their move to post-quantum cryptography,",
+     "extra_pause": 0.028
+    },
+    {
+     "start": 215.301,
+     "end": 217.656,
+     "text": "while the government saw no immediate,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 217.656,
+     "end": 219.016,
+     "text": "widespread threat.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "December 2nd",
+     "kind": "cue",
+     "picture": 207.083,
+     "word": 207.389,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "speed up",
+     "kind": "cue",
+     "picture": 212.117,
+     "word": 212.404,
+     "after_picture": 0.287
+    },
+    {
+     "phrase": "no immediate",
+     "kind": "cue",
+     "picture": 216.283,
+     "word": 216.591,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Happened",
+   "text": "The joint statement names no algorithm. The weaknesses are in the mathematics, always existed, spare the post-quantum standards, and are no immediate threat to the public.",
+   "at": 219.845,
+   "pieces": [
+    {
+     "start": 219.845,
+     "end": 222.462,
+     "text": "The joint statement names no algorithm.",
+     "extra_pause": 0.172
+    },
+    {
+     "start": 222.462,
+     "end": 224.91,
+     "text": "The weaknesses are in the mathematics,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 224.91,
+     "end": 226.122,
+     "text": "always existed,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 226.2,
+     "end": 228.36,
+     "text": "spare the post-quantum standards,",
+     "extra_pause": 0.077
+    },
+    {
+     "start": 228.36,
+     "end": 230.643,
+     "text": "and are no immediate threat to the public.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "names no",
+     "kind": "cue",
+     "picture": 220.9,
+     "word": 220.868,
+     "after_picture": -0.033
+    },
+    {
+     "phrase": "in the mathematics",
+     "kind": "cue",
+     "picture": 223.3,
+     "word": 223.755,
+     "after_picture": 0.455
+    },
+    {
+     "phrase": "always existed",
+     "kind": "cue",
+     "picture": 224.467,
+     "word": 224.943,
+     "after_picture": 0.476
+    },
+    {
+     "phrase": "spare",
+     "kind": "cue",
+     "picture": 226.283,
+     "word": 226.345,
+     "after_picture": 0.061
+    },
+    {
+     "phrase": "no immediate",
+     "kind": "cue",
+     "picture": 228.133,
+     "word": 228.657,
+     "after_picture": 0.524
+    }
+   ]
+  },
+  {
+   "scene": "Happened",
+   "text": "Not confirmed: which maths, whether it needs a quantum computer, though experts think not, and what it costs. The labs aren't publishing their methods.",
+   "at": 231.115,
+   "pieces": [
+    {
+     "start": 231.115,
+     "end": 232.265,
+     "text": "Not confirmed:",
+     "extra_pause": 0.025
+    },
+    {
+     "start": 232.325,
+     "end": 233.357,
+     "text": "which maths,",
+     "extra_pause": 0.06
+    },
+    {
+     "start": 233.357,
+     "end": 235.112,
+     "text": "whether it needs a quantum computer,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 235.112,
+     "end": 236.457,
+     "text": "though experts think not,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 236.457,
+     "end": 237.7,
+     "text": "and what it costs.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 237.81,
+     "end": 240.134,
+     "text": "The labs aren't publishing their methods.",
+     "extra_pause": 0.11
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Not confirmed",
+     "kind": "cue",
+     "picture": 230.9,
+     "word": 231.175,
+     "after_picture": 0.275
+    },
+    {
+     "phrase": "whether it needs",
+     "kind": "cue",
+     "picture": 233.05,
+     "word": 233.36,
+     "after_picture": 0.31
+    },
+    {
+     "phrase": "what it costs",
+     "kind": "cue",
+     "picture": 236.333,
+     "word": 236.635,
+     "after_picture": 0.301
+    },
+    {
+     "phrase": "aren't publishing",
+     "kind": "cue",
+     "picture": 238.283,
+     "word": 238.595,
+     "after_picture": 0.311
+    }
+   ]
+  },
+  {
+   "scene": "Which",
+   "text": "Was it RSA? Probably not: the Financial Times' sources say RSA-2048 is intact, and experts read the NSA's checklist as pointing at 256-bit elliptic curves.",
+   "at": 242.492,
+   "pieces": [
+    {
+     "start": 242.492,
+     "end": 243.59,
+     "text": "Was it RSA?",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 243.895,
+     "end": 245.122,
+     "text": "Probably not:",
+     "extra_pause": 0.305
+    },
+    {
+     "start": 245.122,
+     "end": 249.385,
+     "text": "the Financial Times' sources say RSA-2048 is intact,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 249.385,
+     "end": 254.959,
+     "text": "and experts read the NSA's checklist as pointing at 256-bit elliptic curves.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Was it RSA",
+     "kind": "cue",
+     "picture": 242.3,
+     "word": 242.552,
+     "after_picture": 0.252
+    },
+    {
+     "phrase": "Financial",
+     "kind": "cue",
+     "picture": 245.167,
+     "word": 245.457,
+     "after_picture": 0.291
+    },
+    {
+     "phrase": "NSA's checklist",
+     "kind": "cue",
+     "picture": 250.2,
+     "word": 250.557,
+     "after_picture": 0.357
+    },
+    {
+     "phrase": "256-bit elliptic",
+     "kind": "cue",
+     "picture": 252.483,
+     "word": 252.782,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Which",
+   "text": "Elliptic curves are RSA's cousin. Hopping between a curve's points is easy; counting the hops, from where you landed, is the hard problem.",
+   "at": 255.64,
+   "pieces": [
+    {
+     "start": 255.64,
+     "end": 258.09,
+     "text": "Elliptic curves are RSA's cousin.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 258.16,
+     "end": 260.823,
+     "text": "Hopping between a curve's points is easy;",
+     "extra_pause": 0.07
+    },
+    {
+     "start": 261.044,
+     "end": 263.269,
+     "text": "counting the hops, from where you landed,",
+     "extra_pause": 0.221
+    },
+    {
+     "start": 263.269,
+     "end": 264.517,
+     "text": "is the hard problem.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "RSA's cousin",
+     "kind": "cue",
+     "picture": 256.4,
+     "word": 256.712,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "Hopping between",
+     "kind": "cue",
+     "picture": 258.067,
+     "word": 258.383,
+     "after_picture": 0.316
+    },
+    {
+     "phrase": "counting the hops",
+     "kind": "span",
+     "picture": 260.672,
+     "word": 261.204,
+     "after_picture": 0.532
+    },
+    {
+     "phrase": "counting the hops",
+     "kind": "cue",
+     "picture": 261.083,
+     "word": 261.204,
+     "after_picture": 0.121
+    }
+   ]
+  },
+  {
+   "scene": "Which",
+   "text": "Security is counted in bits, and each bit doubles the work. RSA-2048 is rated 112 bits, the usual 256-bit curves 128. An unconfirmed rumour says about 85 now.",
+   "at": 265.078,
+   "pieces": [
+    {
+     "start": 265.078,
+     "end": 267.045,
+     "text": "Security is counted in bits,",
+     "extra_pause": 0.154
+    },
+    {
+     "start": 267.045,
+     "end": 269.065,
+     "text": "and each bit doubles the work.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 269.1,
+     "end": 272.838,
+     "text": "RSA-2048 is rated 112 bits,",
+     "extra_pause": 0.035
+    },
+    {
+     "start": 272.838,
+     "end": 276.358,
+     "text": "the usual 256-bit curves 128.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 276.408,
+     "end": 279.738,
+     "text": "An unconfirmed rumour says about 85 now.",
+     "extra_pause": 0.05
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Security is",
+     "kind": "cue",
+     "picture": 265.233,
+     "word": 265.138,
+     "after_picture": -0.096
+    },
+    {
+     "phrase": "RSA-2048 is rated",
+     "kind": "cue",
+     "picture": 268.9,
+     "word": 269.335,
+     "after_picture": 0.435
+    },
+    {
+     "phrase": "256-bit curves",
+     "kind": "cue",
+     "picture": 273.033,
+     "word": 273.46,
+     "after_picture": 0.427
+    },
+    {
+     "phrase": "rumour",
+     "kind": "cue",
+     "picture": 277.217,
+     "word": 277.635,
+     "after_picture": 0.418
+    }
+   ]
+  },
+  {
+   "scene": "Which",
+   "text": "That would be weaker, not broken: still a huge computation per key, but below the 112-bit minimum. P-384, the NSA's choice, would still clear it.",
+   "at": 280.273,
+   "pieces": [
+    {
+     "start": 280.273,
+     "end": 281.291,
+     "text": "That would be weaker,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 281.294,
+     "end": 282.281,
+     "text": "not broken:",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 282.429,
+     "end": 284.904,
+     "text": "still a huge computation per key,",
+     "extra_pause": 0.148
+    },
+    {
+     "start": 284.907,
+     "end": 287.397,
+     "text": "but below the 112-bit minimum.",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 287.397,
+     "end": 288.785,
+     "text": "P-384,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 288.785,
+     "end": 291.088,
+     "text": "the NSA's choice, would still clear it.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "weaker, not broken",
+     "kind": "cue",
+     "picture": 280.417,
+     "word": 280.721,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "112-bit minimum",
+     "kind": "cue",
+     "picture": 285.317,
+     "word": 285.6,
+     "after_picture": 0.283
+    },
+    {
+     "phrase": "P-384",
+     "kind": "cue",
+     "picture": 287.333,
+     "word": 287.65,
+     "after_picture": 0.316
+    }
+   ]
+  },
+  {
+   "scene": "Now",
+   "text": "Back to our fourteen connections. Twelve already mix ML-KEM into their key exchange: if the curve half weakens, the lattice half still guards the secret.",
+   "at": 293.476,
+   "pieces": [
+    {
+     "start": 293.476,
+     "end": 295.514,
+     "text": "Back to our fourteen connections.",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 295.605,
+     "end": 299.25,
+     "text": "Twelve already mix ML-KEM into their key exchange:",
+     "extra_pause": 0.091
+    },
+    {
+     "start": 299.275,
+     "end": 301.043,
+     "text": "if the curve half weakens,",
+     "extra_pause": 0.025
+    },
+    {
+     "start": 301.043,
+     "end": 303.287,
+     "text": "the lattice half still guards the secret.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Twelve",
+     "kind": "cue",
+     "picture": 295.517,
+     "word": 295.815,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "if the curve",
+     "kind": "cue",
+     "picture": 299.167,
+     "word": 299.465,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "lattice half",
+     "kind": "cue",
+     "picture": 300.9,
+     "word": 301.202,
+     "after_picture": 0.303
+    }
+   ]
+  },
+  {
+   "scene": "Now",
+   "text": "Two rely on the curve alone, and four certificates hang on P-256 authorities, which Chrome plans to drop in March. Both labs are moving their own systems in the first half of 2027.",
+   "at": 303.976,
+   "pieces": [
+    {
+     "start": 303.976,
+     "end": 305.971,
+     "text": "Two rely on the curve alone,",
+     "extra_pause": 0.019
+    },
+    {
+     "start": 305.971,
+     "end": 309.813,
+     "text": "and four certificates hang on P-256 authorities,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 309.813,
+     "end": 312.436,
+     "text": "which Chrome plans to drop in March.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 312.436,
+     "end": 317.12,
+     "text": "Both labs are moving their own systems in the first half of 2027.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Two rely",
+     "kind": "cue",
+     "picture": 303.767,
+     "word": 304.036,
+     "after_picture": 0.269
+    },
+    {
+     "phrase": "four certificates",
+     "kind": "cue",
+     "picture": 305.95,
+     "word": 306.261,
+     "after_picture": 0.311
+    },
+    {
+     "phrase": "Chrome plans",
+     "kind": "cue",
+     "picture": 309.867,
+     "word": 310.173,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "Both labs",
+     "kind": "cue",
+     "picture": 312.4,
+     "word": 312.711,
+     "after_picture": 0.311
+    }
+   ]
+  },
+  {
+   "scene": "Now",
+   "text": "So, did Anthropic break RSA? By every account so far, no. What is new is where a weakness turned up: in maths trusted for decades, while testing AI models, reported to the government first.",
+   "at": 317.858,
+   "pieces": [
+    {
+     "start": 317.858,
+     "end": 320.272,
+     "text": "So, did Anthropic break RSA?",
+     "extra_pause": 0.084
+    },
+    {
+     "start": 320.482,
+     "end": 322.71,
+     "text": "By every account so far, no.",
+     "extra_pause": 0.21
+    },
+    {
+     "start": 322.805,
+     "end": 325.36,
+     "text": "What is new is where a weakness turned up:",
+     "extra_pause": 0.095
+    },
+    {
+     "start": 325.47,
+     "end": 327.538,
+     "text": "in maths trusted for decades,",
+     "extra_pause": 0.11
+    },
+    {
+     "start": 327.538,
+     "end": 329.272,
+     "text": "while testing AI models,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 329.272,
+     "end": 331.083,
+     "text": "reported to the government first.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "did Anthropic",
+     "kind": "cue",
+     "picture": 318.083,
+     "word": 318.18,
+     "after_picture": 0.097
+    },
+    {
+     "phrase": "so far, no",
+     "kind": "cue",
+     "picture": 321.15,
+     "word": 321.515,
+     "after_picture": 0.365
+    },
+    {
+     "phrase": "where a weakness",
+     "kind": "cue",
+     "picture": 323.45,
+     "word": 323.822,
+     "after_picture": 0.372
+    },
+    {
+     "phrase": "while testing",
+     "kind": "cue",
+     "picture": 327.2,
+     "word": 327.557,
+     "after_picture": 0.357
+    }
+   ]
+  },
+  {
+   "scene": "Now",
+   "text": "Cryptography earns trust by surviving attacks. The 256-bit curves seem to have bent. Half of the replacement is already in your browser; the half for certificates is on its way.",
+   "at": 331.706,
+   "pieces": [
+    {
+     "start": 331.706,
+     "end": 335.158,
+     "text": "Cryptography earns trust by surviving attacks.",
+     "extra_pause": 0.016
+    },
+    {
+     "start": 335.305,
+     "end": 338.665,
+     "text": "The 256-bit curves seem to have bent.",
+     "extra_pause": 0.147
+    },
+    {
+     "start": 339.012,
+     "end": 341.864,
+     "text": "Half of the replacement is already in your browser;",
+     "extra_pause": 0.347
+    },
+    {
+     "start": 341.864,
+     "end": 344.23,
+     "text": "the half for certificates is on its way.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "seem to have bent",
+     "kind": "cue",
+     "picture": 337.05,
+     "word": 337.362,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "Half of the",
+     "kind": "cue",
+     "picture": 339.267,
+     "word": 339.234,
+     "after_picture": -0.032
+    },
+    {
+     "phrase": "for certificates",
+     "kind": "cue",
+     "picture": 341.767,
+     "word": 342.384,
+     "after_picture": 0.618
+    }
+   ]
+  }
+ ],
+ "video": {
+  "file": "media/BreakRSA_1080p60-narrated.mp4",
+  "seconds": 357.3,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.01,
+  "true_peak_db": -1.98
+ }
+}

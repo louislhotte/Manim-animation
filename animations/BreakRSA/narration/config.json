@@ -1,0 +1,20 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "card_start": {
+  "Intro": 1.8
+ },
+ "spoken": {
+  "RSA-2048": "RSA-twenty-forty-eight",
+  "2048 bits": "twenty-forty-eight bits",
+  "X25519": "X-twenty-five-five-nineteen",
+  "ML-KEM": "em-el-kem",
+  "P-256": "P-two-fifty-six",
+  "P-384": "P-three-eighty-four",
+  "256-bit": "two-fifty-six-bit",
+  "mid-2027": "mid-twenty-twenty-seven",
+  "1991.": "nineteen-ninety-one."
+ },
+ "numbers": {},
+ "title": "Did Anthropic Break RSA? (narrated)"
+}

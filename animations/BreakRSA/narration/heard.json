@@ -1,0 +1,635 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "BreakRSA_1080p60-narrated.mp4",
+ "script_words": 770,
+ "heard_words": 765,
+ "differences": [
+  {
+   "script": "fifth",
+   "heard": "5th",
+   "at": 2.42
+  },
+  {
+   "script": "fourteen",
+   "heard": "14",
+   "at": 78.26
+  },
+  {
+   "script": "maths",
+   "heard": "math",
+   "at": 83.24
+  },
+  {
+   "script": "ml kem",
+   "heard": "mlchem",
+   "at": 92.02
+  },
+  {
+   "script": "p 256",
+   "heard": "p256",
+   "at": 104.58
+  },
+  {
+   "script": "1024",
+   "heard": "10 24",
+   "at": 181.2
+  },
+  {
+   "script": "us",
+   "heard": "u s",
+   "at": 205.46
+  },
+  {
+   "script": "2nd",
+   "heard": "2",
+   "at": 207.86
+  },
+  {
+   "script": "times'",
+   "heard": "times",
+   "at": 245.91
+  },
+  {
+   "script": "rumour",
+   "heard": "rumor",
+   "at": 277.58
+  },
+  {
+   "script": "p 384",
+   "heard": "p384",
+   "at": 287.6
+  },
+  {
+   "script": "fourteen",
+   "heard": "14",
+   "at": 293.96
+  },
+  {
+   "script": "twelve",
+   "heard": "12",
+   "at": 295.76
+  },
+  {
+   "script": "ml kem",
+   "heard": "mlchem",
+   "at": 296.93
+  },
+  {
+   "script": "p 256",
+   "heard": "p256",
+   "at": 307.72
+  },
+  {
+   "script": "cryptography earns",
+   "heard": "",
+   "at": 331.72
+  }
+ ],
+ "written_over_silence": [],
+ "word_median_offset": -0.025,
+ "word_95pct_spread": 0.169,
+ "word_max_spread": 0.97,
+ "cues": [
+  {
+   "phrase": "two prime",
+   "picture": 16.017,
+   "placed": 16.32,
+   "heard": 16.32
+  },
+  {
+   "phrase": "Multiply",
+   "picture": 17.633,
+   "placed": 17.948,
+   "heard": 17.917
+  },
+  {
+   "phrase": "you get",
+   "picture": 20.1,
+   "placed": 20.397,
+   "heard": 20.4
+  },
+  {
+   "phrase": "public",
+   "picture": 23.233,
+   "placed": 23.533,
+   "heard": 23.52
+  },
+  {
+   "phrase": "Anyone",
+   "picture": 24.65,
+   "placed": 24.921,
+   "heard": 24.74
+  },
+  {
+   "phrase": "raise 65",
+   "picture": 26.6,
+   "placed": 26.911,
+   "heard": 26.867
+  },
+  {
+   "phrase": "lands",
+   "picture": 31.86,
+   "placed": 32.181,
+   "heard": 32.2
+  },
+  {
+   "phrase": "Only the owner",
+   "picture": 34.417,
+   "placed": 34.69,
+   "heard": 34.68
+  },
+  {
+   "phrase": "worked out",
+   "picture": 36.883,
+   "placed": 37.19,
+   "heard": 37.14
+  },
+  {
+   "phrase": "Raise 2790",
+   "picture": 39.817,
+   "placed": 40.115,
+   "heard": 40.093
+  },
+  {
+   "phrase": "comes back",
+   "picture": 43.117,
+   "placed": 43.44,
+   "heard": 43.2
+  },
+  {
+   "phrase": "far bigger",
+   "picture": 45.783,
+   "placed": 46.087,
+   "heard": 46.02
+  },
+  {
+   "phrase": "multiplies",
+   "picture": 51.333,
+   "placed": 51.635,
+   "heard": 51.52
+  },
+  {
+   "phrase": "Going back",
+   "picture": 54.883,
+   "placed": 54.958,
+   "heard": 54.895
+  },
+  {
+   "phrase": "a record",
+   "picture": 57.116,
+   "placed": 57.541,
+   "heard": 57.567
+  },
+  {
+   "phrase": "a record",
+   "picture": 57.117,
+   "placed": 57.541,
+   "heard": 57.567
+  },
+  {
+   "phrase": "617 digits",
+   "picture": 64.65,
+   "placed": 64.962,
+   "heard": 64.94
+  },
+  {
+   "phrase": "every connection",
+   "picture": 73.933,
+   "placed": 74.238,
+   "heard": 74.1
+  },
+  {
+   "phrase": "agree on",
+   "picture": 85.15,
+   "placed": 85.446,
+   "heard": 85.44
+  },
+  {
+   "phrase": "an elliptic curve",
+   "picture": 87.567,
+   "placed": 87.871,
+   "heard": 87.9
+  },
+  {
+   "phrase": "paired with",
+   "picture": 91.167,
+   "placed": 91.466,
+   "heard": 91.4
+  },
+  {
+   "phrase": "prove who",
+   "picture": 95.983,
+   "placed": 96.3,
+   "heard": 96.32
+  },
+  {
+   "phrase": "Six sites",
+   "picture": 100.75,
+   "placed": 101.046,
+   "heard": 100.988
+  },
+  {
+   "phrase": "eight",
+   "picture": 102.867,
+   "placed": 103.171,
+   "heard": 103.118
+  },
+  {
+   "phrase": "Records have",
+   "picture": 119.6,
+   "placed": 119.927,
+   "heard": 119.863
+  },
+  {
+   "phrase": "This year",
+   "picture": 123.183,
+   "placed": 123.442,
+   "heard": 123.44
+  },
+  {
+   "phrase": "896",
+   "picture": 127.833,
+   "placed": 128.18,
+   "heard": 128.14
+  },
+  {
+   "phrase": "2048 bits",
+   "picture": 130.25,
+   "placed": 130.683,
+   "heard": 130.7
+  },
+  {
+   "phrase": "tens of billions",
+   "picture": 132.367,
+   "placed": 132.433,
+   "heard": 132.36
+  },
+  {
+   "phrase": "new idea",
+   "picture": 135.65,
+   "placed": 136.046,
+   "heard": 136.08
+  },
+  {
+   "phrase": "Powers of 11",
+   "picture": 139.6,
+   "placed": 139.913,
+   "heard": 139.894
+  },
+  {
+   "phrase": "repeat",
+   "picture": 141.875,
+   "placed": 142.18,
+   "heard": 142.107
+  },
+  {
+   "phrase": "repeat",
+   "picture": 141.883,
+   "placed": 142.18,
+   "heard": 142.107
+  },
+  {
+   "phrase": "rhythm gives",
+   "picture": 144.95,
+   "placed": 145.259,
+   "heard": 145.26
+  },
+  {
+   "phrase": "61 and 53",
+   "picture": 145.917,
+   "placed": 146.221,
+   "heard": 146.14
+  },
+  {
+   "phrase": "only a big",
+   "picture": 149.217,
+   "placed": 149.499,
+   "heard": 149.46
+  },
+  {
+   "phrase": "elliptic curves too",
+   "picture": 153.867,
+   "placed": 154.224,
+   "heard": 154.18
+  },
+  {
+   "phrase": "One estimate",
+   "picture": 156.55,
+   "placed": 156.549,
+   "heard": 156.535
+  },
+  {
+   "phrase": "none exists",
+   "picture": 159.133,
+   "placed": 159.664,
+   "heard": 159.66
+  },
+  {
+   "phrase": "recorded now",
+   "picture": 164.367,
+   "placed": 164.899,
+   "heard": 164.9
+  },
+  {
+   "phrase": "read later",
+   "picture": 166.167,
+   "placed": 166.036,
+   "heard": 166.02
+  },
+  {
+   "phrase": "The NSA says",
+   "picture": 169.4,
+   "placed": 169.946,
+   "heard": 169.945
+  },
+  {
+   "phrase": "In September",
+   "picture": 176.083,
+   "placed": 176.394,
+   "heard": 176.397
+  },
+  {
+   "phrase": "no new method",
+   "picture": 178.483,
+   "placed": 178.784,
+   "heard": 178.78
+  },
+  {
+   "phrase": "1024-bit",
+   "picture": 180.9,
+   "placed": 181.2,
+   "heard": 181.86
+  },
+  {
+   "phrase": "November",
+   "picture": 184.683,
+   "placed": 184.795,
+   "heard": 184.82
+  },
+  {
+   "phrase": "a quantum attack",
+   "picture": 187.7,
+   "placed": 188.097,
+   "heard": 188.147
+  },
+  {
+   "phrase": "galactic",
+   "picture": 192.283,
+   "placed": 192.685,
+   "heard": 192.7
+  },
+  {
+   "phrase": "Unrelated",
+   "picture": 194.083,
+   "placed": 194.363,
+   "heard": 194.173
+  },
+  {
+   "phrase": "real news",
+   "picture": 197.0,
+   "placed": 197.19,
+   "heard": 197.22
+  },
+  {
+   "phrase": "both labs",
+   "picture": 200.183,
+   "placed": 200.538,
+   "heard": 200.502
+  },
+  {
+   "phrase": "reported them",
+   "picture": 204.1,
+   "placed": 204.45,
+   "heard": 204.46
+  },
+  {
+   "phrase": "December 2nd",
+   "picture": 207.067,
+   "placed": 207.368,
+   "heard": 207.4
+  },
+  {
+   "phrase": "speed up",
+   "picture": 212.067,
+   "placed": 212.364,
+   "heard": 212.36
+  },
+  {
+   "phrase": "no immediate",
+   "picture": 216.25,
+   "placed": 216.552,
+   "heard": 216.46
+  },
+  {
+   "phrase": "names no",
+   "picture": 220.85,
+   "placed": 220.828,
+   "heard": 220.64
+  },
+  {
+   "phrase": "in the mathematics",
+   "picture": 223.267,
+   "placed": 223.716,
+   "heard": 223.7
+  },
+  {
+   "phrase": "always existed",
+   "picture": 224.433,
+   "placed": 224.903,
+   "heard": 224.852
+  },
+  {
+   "phrase": "spare",
+   "picture": 226.233,
+   "placed": 226.296,
+   "heard": 226.26
+  },
+  {
+   "phrase": "no immediate",
+   "picture": 228.083,
+   "placed": 228.608,
+   "heard": 228.62
+  },
+  {
+   "phrase": "Not confirmed",
+   "picture": 230.85,
+   "placed": 231.121,
+   "heard": 231.115
+  },
+  {
+   "phrase": "whether it needs",
+   "picture": 233.0,
+   "placed": 233.306,
+   "heard": 233.238
+  },
+  {
+   "phrase": "what it costs",
+   "picture": 236.267,
+   "placed": 236.581,
+   "heard": 236.58
+  },
+  {
+   "phrase": "aren't publishing",
+   "picture": 238.233,
+   "placed": 238.541,
+   "heard": 238.5
+  },
+  {
+   "phrase": "Was it RSA",
+   "picture": 242.25,
+   "placed": 242.502,
+   "heard": 242.537
+  },
+  {
+   "phrase": "Financial",
+   "picture": 245.117,
+   "placed": 245.407,
+   "heard": 245.44
+  },
+  {
+   "phrase": "NSA's checklist",
+   "picture": 250.15,
+   "placed": 250.507,
+   "heard": 250.5
+  },
+  {
+   "phrase": "256-bit elliptic",
+   "picture": 252.433,
+   "placed": 252.732,
+   "heard": 252.7
+  },
+  {
+   "phrase": "RSA's cousin",
+   "picture": 256.35,
+   "placed": 256.662,
+   "heard": 256.64
+  },
+  {
+   "phrase": "Hopping between",
+   "picture": 258.017,
+   "placed": 258.333,
+   "heard": 258.323
+  },
+  {
+   "phrase": "counting the hops",
+   "picture": 260.622,
+   "placed": 261.154,
+   "heard": 261.175
+  },
+  {
+   "phrase": "counting the hops",
+   "picture": 261.033,
+   "placed": 261.154,
+   "heard": 261.175
+  },
+  {
+   "phrase": "Security is",
+   "picture": 265.183,
+   "placed": 265.088,
+   "heard": 264.913
+  },
+  {
+   "phrase": "RSA-2048 is rated",
+   "picture": 268.85,
+   "placed": 269.285,
+   "heard": 268.29
+  },
+  {
+   "phrase": "256-bit curves",
+   "picture": 272.983,
+   "placed": 273.41,
+   "heard": 273.36
+  },
+  {
+   "phrase": "weaker, not broken",
+   "picture": 280.367,
+   "placed": 280.671,
+   "heard": 280.66
+  },
+  {
+   "phrase": "112-bit minimum",
+   "picture": 285.267,
+   "placed": 285.55,
+   "heard": 285.54
+  },
+  {
+   "phrase": "if the curve",
+   "picture": 299.117,
+   "placed": 299.415,
+   "heard": 299.435
+  },
+  {
+   "phrase": "lattice half",
+   "picture": 300.85,
+   "placed": 301.152,
+   "heard": 301.18
+  },
+  {
+   "phrase": "Two rely",
+   "picture": 303.717,
+   "placed": 303.986,
+   "heard": 303.868
+  },
+  {
+   "phrase": "four certificates",
+   "picture": 305.9,
+   "placed": 306.211,
+   "heard": 306.2
+  },
+  {
+   "phrase": "Chrome plans",
+   "picture": 309.817,
+   "placed": 310.123,
+   "heard": 310.1
+  },
+  {
+   "phrase": "Both labs",
+   "picture": 312.35,
+   "placed": 312.661,
+   "heard": 312.598
+  },
+  {
+   "phrase": "did Anthropic",
+   "picture": 318.033,
+   "placed": 318.13,
+   "heard": 318.13
+  },
+  {
+   "phrase": "so far, no",
+   "picture": 321.1,
+   "placed": 321.465,
+   "heard": 321.38
+  },
+  {
+   "phrase": "where a weakness",
+   "picture": 323.4,
+   "placed": 323.772,
+   "heard": 323.76
+  },
+  {
+   "phrase": "while testing",
+   "picture": 327.15,
+   "placed": 327.507,
+   "heard": 327.462
+  },
+  {
+   "phrase": "seem to have bent",
+   "picture": 337.0,
+   "placed": 337.312,
+   "heard": 337.2
+  },
+  {
+   "phrase": "Half of the",
+   "picture": 339.217,
+   "placed": 339.184,
+   "heard": 339.198
+  },
+  {
+   "phrase": "for certificates",
+   "picture": 341.717,
+   "placed": 342.334,
+   "heard": 342.3
+  }
+ ],
+ "text": "On December 5th, Anthropic and OpenAI said their researchers, testing unreleased AI models, found weaknesses in some of the Internet's cryptography. Did they break RSA? RSA is a lock made of two prime numbers. Multiply 61 by 53 and you get 3233. That product is public. Anyone can lock a message. Raise 65 to the power 17 on a clock with that many hours. It lands on 2790. Only the owner can unlock it, with a number worked out from 61 and 53. Raise 2790 to that power, and 65 comes back. Real keys use far bigger primes. Here are two with 135 digits each. This Mac multiplies them in under a millionth of a second. Going back took 30 GPU years. A record set in September by an anthropic engineer with Claude's help. Today's RSA keys usually have 617 digits like this one. No one has ever split it. That lock or a cousin of it is in almost every connection you make. On December 7th, we connected to 14 banks, payment networks, and big sites. Each uses this math twice. First, to agree on a secret key in public. An elliptic curve, X25519, now mostly paired with MLChem, built to resist quantum computers. Second, to prove who is answering. A certificate, vouched for by an authority. Six sites sign with RSA, eight with an elliptic curve, P256. Payments, transfers, software updates, messages. all of it assumes these problems stay hard. There are two ways to pick this lock. One is a faster way to split numbers. Records have climbed since 1991. This year, AI agents ran the old method on fleets of GPUs to reach 896 bits. But 2048 bits is still tens of billions of times more work, unless someone finds a new idea. The other way is a quantum computer. Powers of 11 on the same clock repeat every 52 steps. That rhythm gives away 61 and 53. For real keys, only a big quantum computer could find it, with Shor's algorithm, which breaks elliptic curves too. One estimate, under a million noisy qubits, and none exists yet. But traffic protected only by RSA or curves can be recorded now and read later by a quantum computer or a better attack. The NSA says it is being collected. So what did Anthropic do? In September, the record you saw. No new method, though its author warns that 10 24-bit keys are now within reach. On November 30th, Anthropic's lattice papers. A quantum attack on the maths of the new standards, so costly that reviewers called it galactic. Unrelated, the labs say. Then the real news. Testing unreleased models, both labs found weaknesses in widely used cryptography and reported them to the U.S. government. On December 2, the NSA urged those running national security systems to speed up their move to post-quantum cryptography, while the government saw no immediate, widespread threat. The joint statement names no algorithm. The weaknesses are in the mathematics, always existed, spare the post-quantum standards, and are no immediate threat to the public. Not confirmed? Which maths whether it needs a quantum computer, though experts think not, and what it costs? The labs aren't publishing their methods. Was it RSA? Probably not. The Financial Times sources say RSA 2048 is intact, and experts read the NSA's checklist as pointing at 256-bit elliptic curves. Elliptic curves are RSA's cousin. Hopping between a curve's points is easy. Counting the hops from where you landed is the hard problem. Security is counted in bits, and each bit doubles the work. RSA 2048 is rated 112 bits, the usual 256-bit curves 128. An unconfirmed rumor says about 85 now. That would be weaker, not broken. Still a huge computation per key, but below the 112-bit minimum. P384, the NSA's choice, would still clear it. Back to our 14 connections. 12 already mix MLChem into their key exchange. If the curve half weakens, the lattice half still guards the secret. Two rely on the curve alone, and four certificates hang on P256 authorities, which Chrome plans to drop in March. Both labs are moving their own systems in the first half of 2027. So did Anthropic break RSA? By every account so far, no. What is new is where a weakness turned up, in maths trusted for decades while testing AI models reported to the government first. trust by surviving attacks. The 256-bit curves seem to have bent. Half of the replacement is already in your browser. The half for certificates is on its way."
+}

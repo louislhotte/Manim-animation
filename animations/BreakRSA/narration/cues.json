@@ -1,0 +1,883 @@
+{
+ "fps": 60,
+ "wps": 2.46,
+ "voiced": true,
+ "scenes": [
+  {
+   "scene": "Intro",
+   "length": 13.9833,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "On December fifth, Anthropic and OpenAI said their researchers, testing unreleased AI models, found weaknesses in some of the internet's cryptography. Did they break RSA?",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Lock",
+   "length": 57.0167,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "RSA is a lock made of two prime numbers. Multiply 61 by 53, and you get 3233. That product is public.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "two prime",
+       "word": 6,
+       "t": 2.0333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Multiply",
+       "word": 9,
+       "t": 3.65,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "you get",
+       "word": 14,
+       "t": 6.1167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "public",
+       "word": 20,
+       "t": 9.25,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 10.6667,
+     "text": "Anyone can lock a message: raise 65 to the power 17, on a clock with that many hours. It lands on 2790.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Anyone",
+       "word": 0,
+       "t": 10.6667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "raise 65",
+       "word": 5,
+       "t": 12.6167,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "lands",
+       "word": 19,
+       "t": 17.8767,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 20.4333,
+     "text": "Only the owner can unlock it, with a number worked out from 61 and 53. Raise 2790 to that power, and 65 comes back.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Only the owner",
+       "word": 0,
+       "t": 20.4333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "worked out",
+       "word": 9,
+       "t": 22.9,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Raise 2790",
+       "word": 15,
+       "t": 25.8333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "comes back",
+       "word": 22,
+       "t": 29.1333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 30.7667,
+     "text": "Real keys use far bigger primes. Here are two with 135 digits each: this Mac multiplies them in under a millionth of a second.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "far bigger",
+       "word": 3,
+       "t": 31.8,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "multiplies",
+       "word": 15,
+       "t": 37.3667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 40.6,
+     "text": "Going back took 30 GPU-years: a record, set in September by an Anthropic engineer, with Claude's help.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Going back",
+       "word": 0,
+       "t": 40.9,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "a record",
+       "word": 5,
+       "t": 43.133,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a record",
+       "word": 5,
+       "t": 43.1333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 48.3667,
+     "text": "Today's RSA keys usually have 617 digits, like this one. No one has ever split it.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "617 digits",
+       "word": 5,
+       "t": 50.6667,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Everywhere",
+   "length": 43.0667,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "That lock, or a cousin of it, is in almost every connection you make. On December 7th, we connected to fourteen banks, payment networks and big sites.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "every connection",
+       "word": 10,
+       "t": 2.9333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 11.1167,
+     "text": "Each uses this maths twice. First, to agree on a secret key in public: an elliptic curve, X25519, now mostly paired with ML-KEM, built to resist quantum computers.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "agree on",
+       "word": 7,
+       "t": 14.15,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "an elliptic curve",
+       "word": 14,
+       "t": 16.5667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "paired with",
+       "word": 20,
+       "t": 20.1667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 24.55,
+     "text": "Second, to prove who is answering: a certificate, vouched for by an authority. Six sites sign with RSA, eight with an elliptic curve, P-256.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "prove who",
+       "word": 2,
+       "t": 24.9833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Six sites",
+       "word": 13,
+       "t": 29.75,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "eight",
+       "word": 18,
+       "t": 31.8667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 35.3667,
+     "text": "Payments, transfers, software updates, messages: all of it assumes these problems stay hard.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Ways",
+   "length": 59.65,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "There are two ways to pick this lock. One is a faster way to split numbers. Records have climbed since 1991.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Records have",
+       "word": 16,
+       "t": 5.5333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 9.1167,
+     "text": "This year, AI agents ran the old method on fleets of GPUs to reach 896 bits. But 2048 bits is still tens of billions of times more work, unless someone finds a new idea.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "This year",
+       "word": 0,
+       "t": 9.1167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "896",
+       "word": 14,
+       "t": 13.7667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "2048 bits",
+       "word": 17,
+       "t": 16.1833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "tens of billions",
+       "word": 21,
+       "t": 18.3,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "new idea",
+       "word": 32,
+       "t": 21.5833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 23.1333,
+     "text": "The other way is a quantum computer. Powers of 11, on the same clock, repeat every 52 steps.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Powers of 11",
+       "word": 7,
+       "t": 25.5333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "repeat",
+       "word": 14,
+       "t": 27.8083,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "repeat",
+       "word": 14,
+       "t": 27.8167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 30.7167,
+     "text": "That rhythm gives away 61 and 53. For real keys, only a big quantum computer could find it, with Shor's algorithm, which breaks elliptic curves too.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "rhythm gives",
+       "word": 1,
+       "t": 30.8833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "61 and 53",
+       "word": 4,
+       "t": 31.85,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "only a big",
+       "word": 10,
+       "t": 35.15,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "elliptic curves too",
+       "word": 23,
+       "t": 39.8,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 41.9833,
+     "text": "One estimate: under a million noisy qubits, and none exists yet. But traffic protected only by RSA or curves can be recorded now and read later, by a quantum computer or a better attack. The NSA says it is being collected.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "One estimate",
+       "word": 0,
+       "t": 42.4833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "none exists",
+       "word": 8,
+       "t": 45.0667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "recorded now",
+       "word": 21,
+       "t": 50.3,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "read later",
+       "word": 24,
+       "t": 52.1,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "The NSA says",
+       "word": 34,
+       "t": 55.3333,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Happened",
+   "length": 68.0833,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "So what did Anthropic do? In September, the record you saw: no new method, though its author warns that 1024-bit keys are now within reach.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "In September",
+       "word": 5,
+       "t": 2.3667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "no new method",
+       "word": 11,
+       "t": 4.7833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "1024-bit",
+       "word": 19,
+       "t": 7.2,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 10.5833,
+     "text": "On November 30th, Anthropic's lattice papers: a quantum attack on the maths of the new standards, so costly that reviewers called it galactic. Unrelated, the labs say.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "November",
+       "word": 1,
+       "t": 10.9833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a quantum attack",
+       "word": 6,
+       "t": 14.0,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "galactic",
+       "word": 22,
+       "t": 18.6,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Unrelated",
+       "word": 23,
+       "t": 20.4167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 22.9,
+     "text": "Then the real news. Testing unreleased models, both labs found weaknesses in widely used cryptography, and reported them to the US government.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "real news",
+       "word": 2,
+       "t": 23.3,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "both labs",
+       "word": 7,
+       "t": 26.4833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "reported them",
+       "word": 16,
+       "t": 30.4167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 33.2667,
+     "text": "On December 2nd, the NSA urged those running national security systems to speed up their move to post-quantum cryptography, while the government saw no immediate, widespread threat.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "December 2nd",
+       "word": 1,
+       "t": 33.3667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "speed up",
+       "word": 12,
+       "t": 38.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "no immediate",
+       "word": 23,
+       "t": 42.5667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 45.7667,
+     "text": "The joint statement names no algorithm. The weaknesses are in the mathematics, always existed, spare the post-quantum standards, and are no immediate threat to the public.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "names no",
+       "word": 3,
+       "t": 47.1833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "in the mathematics",
+       "word": 9,
+       "t": 49.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "always existed",
+       "word": 12,
+       "t": 50.75,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "spare",
+       "word": 14,
+       "t": 52.5667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "no immediate",
+       "word": 20,
+       "t": 54.4167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 57.1833,
+     "text": "Not confirmed: which maths, whether it needs a quantum computer, though experts think not, and what it costs. The labs aren't publishing their methods.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Not confirmed",
+       "word": 0,
+       "t": 57.1833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "whether it needs",
+       "word": 4,
+       "t": 59.3333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "what it costs",
+       "word": 15,
+       "t": 62.6167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "aren't publishing",
+       "word": 20,
+       "t": 64.5667,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Which",
+   "length": 50.9833,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Was it RSA? Probably not: the Financial Times' sources say RSA-2048 is intact, and experts read the NSA's checklist as pointing at 256-bit elliptic curves.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Was it RSA",
+       "word": 0,
+       "t": 0.5,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Financial",
+       "word": 6,
+       "t": 3.3667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "NSA's checklist",
+       "word": 17,
+       "t": 8.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "256-bit elliptic",
+       "word": 22,
+       "t": 10.6833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 13.65,
+     "text": "Elliptic curves are RSA's cousin. Hopping between a curve's points is easy; counting the hops, from where you landed, is the hard problem.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "RSA's cousin",
+       "word": 3,
+       "t": 14.6,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Hopping between",
+       "word": 5,
+       "t": 16.2667,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "counting the hops",
+       "word": 12,
+       "t": 18.872,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "counting the hops",
+       "word": 12,
+       "t": 19.2833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 22.9333,
+     "text": "Security is counted in bits, and each bit doubles the work. RSA-2048 is rated 112 bits, the usual 256-bit curves 128. An unconfirmed rumour says about 85 now.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Security is",
+       "word": 0,
+       "t": 23.4333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "RSA-2048 is rated",
+       "word": 11,
+       "t": 27.1,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "256-bit curves",
+       "word": 18,
+       "t": 31.2333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "rumour",
+       "word": 23,
+       "t": 35.4167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 38.2833,
+     "text": "That would be weaker, not broken: still a huge computation per key, but below the 112-bit minimum. P-384, the NSA's choice, would still clear it.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "weaker, not broken",
+       "word": 3,
+       "t": 38.6167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "112-bit minimum",
+       "word": 15,
+       "t": 43.5167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "P-384",
+       "word": 17,
+       "t": 45.5333,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Now",
+   "length": 52.8,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Back to our fourteen connections. Twelve already mix ML-KEM into their key exchange: if the curve half weakens, the lattice half still guards the secret.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Twelve",
+       "word": 5,
+       "t": 2.7333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "if the curve",
+       "word": 13,
+       "t": 6.3833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "lattice half",
+       "word": 19,
+       "t": 8.1167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 10.9833,
+     "text": "Two rely on the curve alone, and four certificates hang on P-256 authorities, which Chrome plans to drop in March. Both labs are moving their own systems in the first half of 2027.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Two rely",
+       "word": 0,
+       "t": 10.9833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "four certificates",
+       "word": 7,
+       "t": 13.1667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Chrome plans",
+       "word": 14,
+       "t": 17.0833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Both labs",
+       "word": 20,
+       "t": 19.6167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 24.8,
+     "text": "So, did Anthropic break RSA? By every account so far, no. What is new is where a weakness turned up: in maths trusted for decades, while testing AI models, reported to the government first.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "did Anthropic",
+       "word": 1,
+       "t": 25.3,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "so far, no",
+       "word": 8,
+       "t": 28.3667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "where a weakness",
+       "word": 15,
+       "t": 30.6667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "while testing",
+       "word": 25,
+       "t": 34.4167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 38.7167,
+     "text": "Cryptography earns trust by surviving attacks. The 256-bit curves seem to have bent. Half of the replacement is already in your browser; the half for certificates is on its way.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "seem to have bent",
+       "word": 9,
+       "t": 44.2667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Half of the",
+       "word": 13,
+       "t": 46.4833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "for certificates",
+       "word": 24,
+       "t": 48.9833,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "length": 11.6667,
+   "lines": []
+  }
+ ]
+}
