@@ -1,0 +1,19 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "card_start": {
+  "Intro": 1.8
+ },
+ "spoken": {
+  "C++": "C-plus-plus"
+ },
+ "numbers": {
+  "16": "sixteen",
+  "6": "six",
+  "5": "five",
+  "4": "four",
+  "3": "three",
+  "2": "two"
+ },
+ "title": "Polymorphism (narrated)"
+}

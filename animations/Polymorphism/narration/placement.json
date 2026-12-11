@@ -1,0 +1,1112 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "film_seconds": 172.133,
+ "speech_seconds": 123.9,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {
+   "Intro": 1.8
+  },
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "Polymorphism means many forms. In code, it means that one call can run different code, depending on the object it is given.",
+   "at": 1.74,
+   "pieces": [
+    {
+     "start": 1.74,
+     "end": 4.3,
+     "text": "Polymorphism means many forms.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 4.38,
+     "end": 5.445,
+     "text": "In code,",
+     "extra_pause": 0.08
+    },
+    {
+     "start": 5.445,
+     "end": 8.325,
+     "text": "it means that one call can run different code,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 8.325,
+     "end": 10.382,
+     "text": "depending on the object it is given.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Plus",
+   "text": "In Python, two plus three is five.",
+   "at": 14.716,
+   "pieces": [
+    {
+     "start": 14.716,
+     "end": 15.599,
+     "text": "In Python,",
+     "extra_pause": 0.043
+    },
+    {
+     "start": 15.62,
+     "end": 17.042,
+     "text": "two plus three is five.",
+     "extra_pause": 0.021
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "two plus three",
+     "kind": "cue",
+     "picture": 15.283,
+     "word": 15.647,
+     "after_picture": 0.364
+    },
+    {
+     "phrase": "five",
+     "kind": "cue",
+     "picture": 16.217,
+     "word": 16.448,
+     "after_picture": 0.231
+    }
+   ]
+  },
+  {
+   "scene": "Plus",
+   "text": "Put the same digits in quotes, and plus glues two strings together.",
+   "at": 17.867,
+   "pieces": [
+    {
+     "start": 17.867,
+     "end": 19.674,
+     "text": "Put the same digits in quotes,",
+     "extra_pause": 0.027
+    },
+    {
+     "start": 19.674,
+     "end": 21.731,
+     "text": "and plus glues two strings together.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Put the same",
+     "kind": "cue",
+     "picture": 17.65,
+     "word": 17.927,
+     "after_picture": 0.277
+    },
+    {
+     "phrase": "in quotes",
+     "kind": "cue",
+     "picture": 18.583,
+     "word": 18.877,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "glues",
+     "kind": "cue",
+     "picture": 19.85,
+     "word": 20.177,
+     "after_picture": 0.327
+    }
+   ]
+  },
+  {
+   "scene": "Plus",
+   "text": "Between two lists, it joins the lists.",
+   "at": 22.41,
+   "pieces": [
+    {
+     "start": 22.41,
+     "end": 23.502,
+     "text": "Between two lists,",
+     "extra_pause": 0.02
+    },
+    {
+     "start": 23.502,
+     "end": 24.668,
+     "text": "it joins the lists.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Between two lists",
+     "kind": "cue",
+     "picture": 22.2,
+     "word": 22.47,
+     "after_picture": 0.27
+    },
+    {
+     "phrase": "joins",
+     "kind": "cue",
+     "picture": 23.317,
+     "word": 23.645,
+     "after_picture": 0.328
+    }
+   ]
+  },
+  {
+   "scene": "Plus",
+   "text": "So the plus sign doesn't decide what happens. Python first asks the type of the value on its left, and runs that type's own add method.",
+   "at": 25.307,
+   "pieces": [
+    {
+     "start": 25.307,
+     "end": 27.952,
+     "text": "So the plus sign doesn't decide what happens.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 28.002,
+     "end": 31.422,
+     "text": "Python first asks the type of the value on its left,",
+     "extra_pause": 0.05
+    },
+    {
+     "start": 31.422,
+     "end": 33.742,
+     "text": "and runs that type's own add method.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "plus sign",
+     "kind": "cue",
+     "picture": 25.233,
+     "word": 25.541,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "type of the value",
+     "kind": "cue",
+     "picture": 29.383,
+     "word": 29.691,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "own add method",
+     "kind": "cue",
+     "picture": 32.4,
+     "word": 32.716,
+     "after_picture": 0.317
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "text": "Your own classes can work the same way. Here are three shapes, and each class has its own area method.",
+   "at": 38.335,
+   "pieces": [
+    {
+     "start": 38.335,
+     "end": 40.615,
+     "text": "Your own classes can work the same way.",
+     "extra_pause": 0.011
+    },
+    {
+     "start": 40.735,
+     "end": 42.075,
+     "text": "Here are three shapes,",
+     "extra_pause": 0.12
+    },
+    {
+     "start": 42.075,
+     "end": 44.365,
+     "text": "and each class has its own area method.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Your own classes",
+     "kind": "cue",
+     "picture": 38.133,
+     "word": 38.394,
+     "after_picture": 0.261
+    },
+    {
+     "phrase": "three shapes",
+     "kind": "cue",
+     "picture": 40.933,
+     "word": 41.252,
+     "after_picture": 0.319
+    },
+    {
+     "phrase": "own area method",
+     "kind": "cue",
+     "picture": 42.933,
+     "word": 43.252,
+     "after_picture": 0.319
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "text": "This loop doesn't know which shape it holds. It just calls s dot area.",
+   "at": 45.048,
+   "pieces": [
+    {
+     "start": 45.048,
+     "end": 47.253,
+     "text": "This loop doesn't know which shape it holds.",
+     "extra_pause": 0.008
+    },
+    {
+     "start": 47.503,
+     "end": 49.372,
+     "text": "It just calls s dot area.",
+     "extra_pause": 0.25
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "This loop",
+     "kind": "cue",
+     "picture": 44.85,
+     "word": 45.108,
+     "after_picture": 0.258
+    },
+    {
+     "phrase": "which shape",
+     "kind": "cue",
+     "picture": 45.767,
+     "word": 46.083,
+     "after_picture": 0.316
+    },
+    {
+     "phrase": "calls s dot area",
+     "kind": "cue",
+     "picture": 47.633,
+     "word": 47.958,
+     "after_picture": 0.325
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "text": "For the circle, that runs the circle's code: pi. For the square: four. For the triangle: six.",
+   "at": 50.049,
+   "pieces": [
+    {
+     "start": 50.049,
+     "end": 52.32,
+     "text": "For the circle, that runs the circle's code:",
+     "extra_pause": 0.009
+    },
+    {
+     "start": 52.42,
+     "end": 53.187,
+     "text": "pi.",
+     "extra_pause": 0.1
+    },
+    {
+     "start": 53.602,
+     "end": 55.015,
+     "text": "For the square: four.",
+     "extra_pause": 0.415
+    },
+    {
+     "start": 55.305,
+     "end": 56.878,
+     "text": "For the triangle: six.",
+     "extra_pause": 0.29
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "For the circle",
+     "kind": "cue",
+     "picture": 49.85,
+     "word": 50.109,
+     "after_picture": 0.259
+    },
+    {
+     "phrase": "circle's code",
+     "kind": "cue",
+     "picture": 51.017,
+     "word": 51.334,
+     "after_picture": 0.318
+    },
+    {
+     "phrase": "pi.",
+     "kind": "cue",
+     "picture": 52.25,
+     "word": 52.572,
+     "after_picture": 0.322
+    },
+    {
+     "phrase": "For the square",
+     "kind": "cue",
+     "picture": 53.333,
+     "word": 53.649,
+     "after_picture": 0.316
+    },
+    {
+     "phrase": "four.",
+     "kind": "cue",
+     "picture": 54.183,
+     "word": 54.424,
+     "after_picture": 0.241
+    },
+    {
+     "phrase": "For the triangle",
+     "kind": "cue",
+     "picture": 55.1,
+     "word": 55.414,
+     "after_picture": 0.315
+    },
+    {
+     "phrase": "six.",
+     "kind": "cue",
+     "picture": 55.95,
+     "word": 56.277,
+     "after_picture": 0.327
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "text": "One call, three different methods. That is polymorphism.",
+   "at": 57.558,
+   "pieces": [
+    {
+     "start": 57.558,
+     "end": 58.275,
+     "text": "One call,",
+     "extra_pause": 0.018
+    },
+    {
+     "start": 58.275,
+     "end": 59.498,
+     "text": "three different methods.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 59.758,
+     "end": 61.331,
+     "text": "That is polymorphism.",
+     "extra_pause": 0.26
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "One call",
+     "kind": "cue",
+     "picture": 57.35,
+     "word": 57.618,
+     "after_picture": 0.268
+    },
+    {
+     "phrase": "three different methods",
+     "kind": "cue",
+     "picture": 57.95,
+     "word": 58.28,
+     "after_picture": 0.33
+    }
+   ]
+  },
+  {
+   "scene": "Grow",
+   "text": "Now add a hexagon: one new class, with its own area.",
+   "at": 65.64,
+   "pieces": [
+    {
+     "start": 65.64,
+     "end": 66.932,
+     "text": "Now add a hexagon:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 67.088,
+     "end": 69.112,
+     "text": "one new class, with its own area.",
+     "extra_pause": 0.155
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "a hexagon",
+     "kind": "cue",
+     "picture": 65.75,
+     "word": 66.062,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "one new class",
+     "kind": "cue",
+     "picture": 66.917,
+     "word": 67.218,
+     "after_picture": 0.301
+    },
+    {
+     "phrase": "its own area",
+     "kind": "cue",
+     "picture": 67.917,
+     "word": 68.218,
+     "after_picture": 0.301
+    }
+   ]
+  },
+  {
+   "scene": "Grow",
+   "text": "The loop doesn't change by a single line, and it handles the hexagon too.",
+   "at": 69.819,
+   "pieces": [
+    {
+     "start": 69.819,
+     "end": 72.269,
+     "text": "The loop doesn't change by a single line,",
+     "extra_pause": 0.046
+    },
+    {
+     "start": 72.269,
+     "end": 74.155,
+     "text": "and it handles the hexagon too.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "The loop",
+     "kind": "cue",
+     "picture": 69.583,
+     "word": 69.879,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "doesn't change",
+     "kind": "cue",
+     "picture": 69.983,
+     "word": 70.229,
+     "after_picture": 0.246
+    },
+    {
+     "phrase": "handles the hexagon",
+     "kind": "cue",
+     "picture": 72.25,
+     "word": 72.604,
+     "after_picture": 0.354
+    }
+   ]
+  },
+  {
+   "scene": "Grow",
+   "text": "Without polymorphism, the loop would ask every shape what kind it is, and each new kind would mean one more branch.",
+   "at": 75.151,
+   "pieces": [
+    {
+     "start": 75.151,
+     "end": 76.688,
+     "text": "Without polymorphism,",
+     "extra_pause": 0.011
+    },
+    {
+     "start": 76.688,
+     "end": 79.393,
+     "text": "the loop would ask every shape what kind it is,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 79.393,
+     "end": 82.046,
+     "text": "and each new kind would mean one more branch.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Without polymorphism",
+     "kind": "cue",
+     "picture": 74.95,
+     "word": 75.211,
+     "after_picture": 0.261
+    },
+    {
+     "phrase": "what kind it is",
+     "kind": "cue",
+     "picture": 78.0,
+     "word": 78.323,
+     "after_picture": 0.323
+    },
+    {
+     "phrase": "one more branch",
+     "kind": "cue",
+     "picture": 80.633,
+     "word": 80.948,
+     "after_picture": 0.315
+    }
+   ]
+  },
+  {
+   "scene": "Lookup",
+   "text": "So how does a call like c dot area find the right code? The circle is an object with its own attributes. It refers to its class, Circle, and Circle to its parent, Shape.",
+   "at": 86.423,
+   "pieces": [
+    {
+     "start": 86.423,
+     "end": 89.711,
+     "text": "So how does a call like c dot area find the right code?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 89.776,
+     "end": 92.843,
+     "text": "The circle is an object with its own attributes.",
+     "extra_pause": 0.065
+    },
+    {
+     "start": 92.993,
+     "end": 94.866,
+     "text": "It refers to its class,",
+     "extra_pause": 0.15
+    },
+    {
+     "start": 94.866,
+     "end": 95.623,
+     "text": "Circle,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 95.623,
+     "end": 97.041,
+     "text": "and Circle to its parent,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 97.041,
+     "end": 97.651,
+     "text": "Shape.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "how does a call",
+     "kind": "cue",
+     "picture": 86.35,
+     "word": 86.658,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "The circle is",
+     "kind": "cue",
+     "picture": 89.7,
+     "word": 89.998,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "own attributes",
+     "kind": "cue",
+     "picture": 91.3,
+     "word": 91.61,
+     "after_picture": 0.311
+    },
+    {
+     "phrase": "refers to its class",
+     "kind": "cue",
+     "picture": 93.0,
+     "word": 93.31,
+     "after_picture": 0.311
+    },
+    {
+     "phrase": "its parent",
+     "kind": "cue",
+     "picture": 96.067,
+     "word": 96.373,
+     "after_picture": 0.307
+    }
+   ]
+  },
+  {
+   "scene": "Lookup",
+   "text": "Python looks for area in the object first, then in its class. Circle has one, so the search stops there.",
+   "at": 98.307,
+   "pieces": [
+    {
+     "start": 98.307,
+     "end": 100.794,
+     "text": "Python looks for area in the object first,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 100.794,
+     "end": 102.154,
+     "text": "then in its class.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 102.219,
+     "end": 103.552,
+     "text": "Circle has one,",
+     "extra_pause": 0.065
+    },
+    {
+     "start": 103.552,
+     "end": 104.938,
+     "text": "so the search stops there.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "looks for area",
+     "kind": "cue",
+     "picture": 98.533,
+     "word": 98.841,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "in the object first",
+     "kind": "cue",
+     "picture": 99.25,
+     "word": 99.566,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "then in its class",
+     "kind": "cue",
+     "picture": 100.55,
+     "word": 100.866,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "Circle has one",
+     "kind": "cue",
+     "picture": 102.15,
+     "word": 102.456,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "stops there",
+     "kind": "cue",
+     "picture": 103.85,
+     "word": 104.156,
+     "after_picture": 0.307
+    }
+   ]
+  },
+  {
+   "scene": "Lookup",
+   "text": "Now describe. It isn't in the object, or in Circle, so Python moves on to the parent, Shape, and finds it there.",
+   "at": 105.623,
+   "pieces": [
+    {
+     "start": 105.623,
+     "end": 106.698,
+     "text": "Now describe.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 106.888,
+     "end": 109.201,
+     "text": "It isn't in the object, or in Circle,",
+     "extra_pause": 0.19
+    },
+    {
+     "start": 109.201,
+     "end": 110.993,
+     "text": "so Python moves on to the parent,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 110.993,
+     "end": 111.526,
+     "text": "Shape,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 111.526,
+     "end": 112.477,
+     "text": "and finds it there.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Now describe",
+     "kind": "cue",
+     "picture": 105.433,
+     "word": 105.683,
+     "after_picture": 0.25
+    },
+    {
+     "phrase": "isn't in the object",
+     "kind": "cue",
+     "picture": 106.883,
+     "word": 107.198,
+     "after_picture": 0.315
+    },
+    {
+     "phrase": "or in Circle",
+     "kind": "cue",
+     "picture": 107.883,
+     "word": 108.198,
+     "after_picture": 0.315
+    },
+    {
+     "phrase": "moves on to the parent",
+     "kind": "cue",
+     "picture": 109.633,
+     "word": 109.948,
+     "after_picture": 0.315
+    },
+    {
+     "phrase": "finds it there",
+     "kind": "cue",
+     "picture": 111.35,
+     "word": 111.661,
+     "after_picture": 0.311
+    }
+   ]
+  },
+  {
+   "scene": "Lookup",
+   "text": "Inside describe, self dot area starts the search from the circle again. Code written once, in Shape, runs the circle's own area.",
+   "at": 113.164,
+   "pieces": [
+    {
+     "start": 113.164,
+     "end": 114.429,
+     "text": "Inside describe,",
+     "extra_pause": 0.007
+    },
+    {
+     "start": 114.429,
+     "end": 117.469,
+     "text": "self dot area starts the search from the circle again.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 117.469,
+     "end": 119.516,
+     "text": "Code written once, in Shape,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 119.516,
+     "end": 121.175,
+     "text": "runs the circle's own area.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Inside describe",
+     "kind": "cue",
+     "picture": 112.967,
+     "word": 113.224,
+     "after_picture": 0.257
+    },
+    {
+     "phrase": "self dot area",
+     "kind": "cue",
+     "picture": 114.25,
+     "word": 114.561,
+     "after_picture": 0.311
+    },
+    {
+     "phrase": "starts the search",
+     "kind": "cue",
+     "picture": 115.167,
+     "word": 115.474,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "Code written once",
+     "kind": "cue",
+     "picture": 117.417,
+     "word": 117.724,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "circle's own area",
+     "kind": "cue",
+     "picture": 119.733,
+     "word": 120.049,
+     "after_picture": 0.316
+    }
+   ]
+  },
+  {
+   "scene": "Vtable",
+   "text": "In C++, the compiler does the name search ahead of time. For each class, it writes a table: the address of each of its virtual methods.",
+   "at": 124.14,
+   "pieces": [
+    {
+     "start": 124.14,
+     "end": 125.31,
+     "text": "In C++,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 125.31,
+     "end": 128.118,
+     "text": "the compiler does the name search ahead of time.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 128.162,
+     "end": 129.365,
+     "text": "For each class,",
+     "extra_pause": 0.045
+    },
+    {
+     "start": 129.365,
+     "end": 130.422,
+     "text": "it writes a table:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 130.588,
+     "end": 133.062,
+     "text": "the address of each of its virtual methods.",
+     "extra_pause": 0.165
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "name search",
+     "kind": "cue",
+     "picture": 126.033,
+     "word": 126.325,
+     "after_picture": 0.292
+    },
+    {
+     "phrase": "For each class",
+     "kind": "cue",
+     "picture": 128.083,
+     "word": 128.395,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "the address of each",
+     "kind": "cue",
+     "picture": 130.4,
+     "word": 130.71,
+     "after_picture": 0.31
+    }
+   ]
+  },
+  {
+   "scene": "Vtable",
+   "text": "Each object of such a class starts with a pointer into its class's table. This circle takes sixteen bytes: that pointer, then its radius.",
+   "at": 133.743,
+   "pieces": [
+    {
+     "start": 133.743,
+     "end": 138.048,
+     "text": "Each object of such a class starts with a pointer into its class's table.",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 138.078,
+     "end": 140.403,
+     "text": "This circle takes sixteen bytes:",
+     "extra_pause": 0.03
+    },
+    {
+     "start": 140.553,
+     "end": 141.568,
+     "text": "that pointer,",
+     "extra_pause": 0.15
+    },
+    {
+     "start": 141.568,
+     "end": 142.752,
+     "text": "then its radius.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Each object",
+     "kind": "cue",
+     "picture": 133.55,
+     "word": 133.803,
+     "after_picture": 0.253
+    },
+    {
+     "phrase": "This circle",
+     "kind": "cue",
+     "picture": 138.017,
+     "word": 138.321,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "sixteen bytes",
+     "kind": "cue",
+     "picture": 138.933,
+     "word": 139.246,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "that pointer",
+     "kind": "cue",
+     "picture": 140.383,
+     "word": 140.696,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "its radius",
+     "kind": "cue",
+     "picture": 141.467,
+     "word": 141.783,
+     "after_picture": 0.317
+    }
+   ]
+  },
+  {
+   "scene": "Vtable",
+   "text": "A call to area compiles to three instructions: load the table's address from the object, load the entry for area, and jump there.",
+   "at": 143.425,
+   "pieces": [
+    {
+     "start": 143.425,
+     "end": 146.437,
+     "text": "A call to area compiles to three instructions:",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 146.437,
+     "end": 148.79,
+     "text": "load the table's address from the object,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 148.79,
+     "end": 150.362,
+     "text": "load the entry for area,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 150.362,
+     "end": 151.335,
+     "text": "and jump there.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "A call to area",
+     "kind": "cue",
+     "picture": 143.233,
+     "word": 143.485,
+     "after_picture": 0.252
+    },
+    {
+     "phrase": "three instructions",
+     "kind": "cue",
+     "picture": 144.733,
+     "word": 145.047,
+     "after_picture": 0.314
+    },
+    {
+     "phrase": "load the table's address",
+     "kind": "cue",
+     "picture": 146.333,
+     "word": 146.647,
+     "after_picture": 0.314
+    },
+    {
+     "phrase": "load the entry",
+     "kind": "cue",
+     "picture": 148.617,
+     "word": 148.922,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "jump there",
+     "kind": "cue",
+     "picture": 150.283,
+     "word": 150.597,
+     "after_picture": 0.314
+    }
+   ]
+  },
+  {
+   "scene": "Vtable",
+   "text": "Which table is decided at run time: hand it the square, and the same three instructions land in the square's code.",
+   "at": 151.996,
+   "pieces": [
+    {
+     "start": 151.996,
+     "end": 154.304,
+     "text": "Which table is decided at run time:",
+     "extra_pause": 0.006
+    },
+    {
+     "start": 154.329,
+     "end": 155.629,
+     "text": "hand it the square,",
+     "extra_pause": 0.025
+    },
+    {
+     "start": 155.629,
+     "end": 158.791,
+     "text": "and the same three instructions land in the square's code.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Which table",
+     "kind": "cue",
+     "picture": 151.8,
+     "word": 152.056,
+     "after_picture": 0.256
+    },
+    {
+     "phrase": "hand it the square",
+     "kind": "cue",
+     "picture": 154.2,
+     "word": 154.519,
+     "after_picture": 0.319
+    },
+    {
+     "phrase": "same three instructions",
+     "kind": "cue",
+     "picture": 155.65,
+     "word": 155.969,
+     "after_picture": 0.319
+    },
+    {
+     "phrase": "square's code",
+     "kind": "cue",
+     "picture": 157.55,
+     "word": 157.856,
+     "after_picture": 0.306
+    }
+   ]
+  }
+ ],
+ "video": {
+  "file": "media/Polymorphism_1080p60-narrated.mp4",
+  "seconds": 172.2,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.01,
+  "true_peak_db": -1.99
+ }
+}
