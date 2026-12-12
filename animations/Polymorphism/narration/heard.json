@@ -1,0 +1,470 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "Polymorphism_1080p60-narrated.mp4",
+ "script_words": 371,
+ "heard_words": 370,
+ "differences": [
+  {
+   "script": "type's",
+   "heard": "types",
+   "at": 32.3
+  },
+  {
+   "script": "circle's",
+   "heard": "circles",
+   "at": 51.33
+  },
+  {
+   "script": "dot",
+   "heard": "",
+   "at": 87.81
+  },
+  {
+   "script": "dot",
+   "heard": "",
+   "at": 114.87
+  },
+  {
+   "script": "run time",
+   "heard": "runtime",
+   "at": 153.41
+  },
+  {
+   "script": "it",
+   "heard": "at",
+   "at": 154.79
+  }
+ ],
+ "written_over_silence": [
+  {
+   "heard": "thank you",
+   "at": 166.74
+  }
+ ],
+ "word_median_offset": -0.014,
+ "word_95pct_spread": 0.113,
+ "word_max_spread": 0.346,
+ "cues": [
+  {
+   "phrase": "two plus three",
+   "picture": 15.283,
+   "placed": 15.647,
+   "heard": 15.62
+  },
+  {
+   "phrase": "five",
+   "picture": 16.217,
+   "placed": 16.448,
+   "heard": 16.46
+  },
+  {
+   "phrase": "Put the same",
+   "picture": 17.65,
+   "placed": 17.927,
+   "heard": 17.948
+  },
+  {
+   "phrase": "in quotes",
+   "picture": 18.583,
+   "placed": 18.877,
+   "heard": 18.82
+  },
+  {
+   "phrase": "glues",
+   "picture": 19.85,
+   "placed": 20.177,
+   "heard": 20.16
+  },
+  {
+   "phrase": "Between two lists",
+   "picture": 22.2,
+   "placed": 22.47,
+   "heard": 22.45
+  },
+  {
+   "phrase": "joins",
+   "picture": 23.317,
+   "placed": 23.645,
+   "heard": 23.64
+  },
+  {
+   "phrase": "plus sign",
+   "picture": 25.233,
+   "placed": 25.541,
+   "heard": 25.58
+  },
+  {
+   "phrase": "type of the value",
+   "picture": 29.383,
+   "placed": 29.691,
+   "heard": 29.72
+  },
+  {
+   "phrase": "own add method",
+   "picture": 32.4,
+   "placed": 32.716,
+   "heard": 32.64
+  },
+  {
+   "phrase": "Your own classes",
+   "picture": 38.133,
+   "placed": 38.394,
+   "heard": 38.39
+  },
+  {
+   "phrase": "three shapes",
+   "picture": 40.933,
+   "placed": 41.252,
+   "heard": 41.26
+  },
+  {
+   "phrase": "own area method",
+   "picture": 42.933,
+   "placed": 43.252,
+   "heard": 43.2
+  },
+  {
+   "phrase": "This loop",
+   "picture": 44.85,
+   "placed": 45.108,
+   "heard": 45.095
+  },
+  {
+   "phrase": "which shape",
+   "picture": 45.767,
+   "placed": 46.083,
+   "heard": 46.04
+  },
+  {
+   "phrase": "calls s dot area",
+   "picture": 47.633,
+   "placed": 47.958,
+   "heard": 47.96
+  },
+  {
+   "phrase": "For the circle",
+   "picture": 49.85,
+   "placed": 50.109,
+   "heard": 50.107
+  },
+  {
+   "phrase": "pi.",
+   "picture": 52.25,
+   "placed": 52.572,
+   "heard": 52.303
+  },
+  {
+   "phrase": "For the square",
+   "picture": 53.333,
+   "placed": 53.649,
+   "heard": 53.663
+  },
+  {
+   "phrase": "four.",
+   "picture": 54.183,
+   "placed": 54.424,
+   "heard": 54.145
+  },
+  {
+   "phrase": "For the triangle",
+   "picture": 55.1,
+   "placed": 55.414,
+   "heard": 55.423
+  },
+  {
+   "phrase": "six.",
+   "picture": 55.95,
+   "placed": 56.277,
+   "heard": 55.917
+  },
+  {
+   "phrase": "One call",
+   "picture": 57.35,
+   "placed": 57.618,
+   "heard": 57.595
+  },
+  {
+   "phrase": "three different methods",
+   "picture": 57.95,
+   "placed": 58.28,
+   "heard": 58.237
+  },
+  {
+   "phrase": "a hexagon",
+   "picture": 65.75,
+   "placed": 66.062,
+   "heard": 66.08
+  },
+  {
+   "phrase": "one new class",
+   "picture": 66.917,
+   "placed": 67.218,
+   "heard": 67.198
+  },
+  {
+   "phrase": "its own area",
+   "picture": 67.917,
+   "placed": 68.218,
+   "heard": 68.22
+  },
+  {
+   "phrase": "The loop",
+   "picture": 69.583,
+   "placed": 69.879,
+   "heard": 69.9
+  },
+  {
+   "phrase": "doesn't change",
+   "picture": 69.983,
+   "placed": 70.229,
+   "heard": 70.22
+  },
+  {
+   "phrase": "handles the hexagon",
+   "picture": 72.25,
+   "placed": 72.604,
+   "heard": 72.64
+  },
+  {
+   "phrase": "Without polymorphism",
+   "picture": 74.95,
+   "placed": 75.211,
+   "heard": 75.195
+  },
+  {
+   "phrase": "what kind it is",
+   "picture": 78.0,
+   "placed": 78.323,
+   "heard": 78.28
+  },
+  {
+   "phrase": "one more branch",
+   "picture": 80.633,
+   "placed": 80.948,
+   "heard": 80.88
+  },
+  {
+   "phrase": "how does a call",
+   "picture": 86.35,
+   "placed": 86.658,
+   "heard": 86.62
+  },
+  {
+   "phrase": "The circle is",
+   "picture": 89.7,
+   "placed": 89.998,
+   "heard": 90.022
+  },
+  {
+   "phrase": "own attributes",
+   "picture": 91.3,
+   "placed": 91.61,
+   "heard": 91.6
+  },
+  {
+   "phrase": "refers to its class",
+   "picture": 93.0,
+   "placed": 93.31,
+   "heard": 93.34
+  },
+  {
+   "phrase": "its parent",
+   "picture": 96.067,
+   "placed": 96.373,
+   "heard": 96.36
+  },
+  {
+   "phrase": "looks for area",
+   "picture": 98.533,
+   "placed": 98.841,
+   "heard": 98.7
+  },
+  {
+   "phrase": "in the object first",
+   "picture": 99.25,
+   "placed": 99.566,
+   "heard": 99.52
+  },
+  {
+   "phrase": "then in its class",
+   "picture": 100.55,
+   "placed": 100.866,
+   "heard": 100.84
+  },
+  {
+   "phrase": "Circle has one",
+   "picture": 102.15,
+   "placed": 102.456,
+   "heard": 102.395
+  },
+  {
+   "phrase": "stops there",
+   "picture": 103.85,
+   "placed": 104.156,
+   "heard": 104.08
+  },
+  {
+   "phrase": "Now describe",
+   "picture": 105.433,
+   "placed": 105.683,
+   "heard": 105.66
+  },
+  {
+   "phrase": "isn't in the object",
+   "picture": 106.883,
+   "placed": 107.198,
+   "heard": 107.2
+  },
+  {
+   "phrase": "or in Circle",
+   "picture": 107.883,
+   "placed": 108.198,
+   "heard": 108.195
+  },
+  {
+   "phrase": "moves on to the parent",
+   "picture": 109.633,
+   "placed": 109.948,
+   "heard": 109.74
+  },
+  {
+   "phrase": "finds it there",
+   "picture": 111.35,
+   "placed": 111.661,
+   "heard": 111.66
+  },
+  {
+   "phrase": "Inside describe",
+   "picture": 112.967,
+   "placed": 113.224,
+   "heard": 113.215
+  },
+  {
+   "phrase": "self dot area",
+   "picture": 114.25,
+   "placed": 114.561,
+   "heard": 114.527
+  },
+  {
+   "phrase": "starts the search",
+   "picture": 115.167,
+   "placed": 115.474,
+   "heard": 115.34
+  },
+  {
+   "phrase": "Code written once",
+   "picture": 117.417,
+   "placed": 117.724,
+   "heard": 117.71
+  },
+  {
+   "phrase": "circle's own area",
+   "picture": 119.733,
+   "placed": 120.049,
+   "heard": 120.06
+  },
+  {
+   "phrase": "name search",
+   "picture": 126.033,
+   "placed": 126.325,
+   "heard": 126.34
+  },
+  {
+   "phrase": "For each class",
+   "picture": 128.083,
+   "placed": 128.395,
+   "heard": 128.41
+  },
+  {
+   "phrase": "the address of each",
+   "picture": 130.4,
+   "placed": 130.71,
+   "heard": 130.71
+  },
+  {
+   "phrase": "Each object",
+   "picture": 133.55,
+   "placed": 133.803,
+   "heard": 133.732
+  },
+  {
+   "phrase": "This circle",
+   "picture": 138.017,
+   "placed": 138.321,
+   "heard": 138.335
+  },
+  {
+   "phrase": "sixteen bytes",
+   "picture": 138.933,
+   "placed": 139.246,
+   "heard": 139.2
+  },
+  {
+   "phrase": "that pointer",
+   "picture": 140.383,
+   "placed": 140.696,
+   "heard": 140.678
+  },
+  {
+   "phrase": "its radius",
+   "picture": 141.467,
+   "placed": 141.783,
+   "heard": 141.78
+  },
+  {
+   "phrase": "A call to area",
+   "picture": 143.233,
+   "placed": 143.485,
+   "heard": 143.493
+  },
+  {
+   "phrase": "three instructions",
+   "picture": 144.733,
+   "placed": 145.047,
+   "heard": 145.04
+  },
+  {
+   "phrase": "load the table's address",
+   "picture": 146.333,
+   "placed": 146.647,
+   "heard": 146.63
+  },
+  {
+   "phrase": "load the entry",
+   "picture": 148.617,
+   "placed": 148.922,
+   "heard": 148.91
+  },
+  {
+   "phrase": "jump there",
+   "picture": 150.283,
+   "placed": 150.597,
+   "heard": 150.58
+  },
+  {
+   "phrase": "Which table",
+   "picture": 151.8,
+   "placed": 152.056,
+   "heard": 152.052
+  },
+  {
+   "phrase": "hand it the square",
+   "picture": 154.2,
+   "placed": 154.519,
+   "heard": 154.525
+  },
+  {
+   "phrase": "same three instructions",
+   "picture": 155.65,
+   "placed": 155.969,
+   "heard": 156.04
+  },
+  {
+   "phrase": "square's code",
+   "picture": 157.55,
+   "placed": 157.856,
+   "heard": 157.88
+  }
+ ],
+ "text": "Polymorphism means many forms. In code, it means that one call can run different code, depending on the object it is given. In Python, 2 plus 3 is 5. Put the same digits in quotes, and plus glues two strings together. Between two lists, it joins the lists. So the plus sign doesn't decide what happens. Python first asks the type of the value on its left and runs that types own add method your own classes can work the same way here are three shapes and each class has its own area method this loop doesn't know which shape it holds it just calls s dot area for the circle that runs the circles code pi for the square 4 for the triangle 6. One call three different methods. That is polymorphism. Now add a hexagon, one new class with its own area. The loop doesn't change by a single line and it handles the hexagon too. Without polymorphism, the loop would ask every shape what kind it is, and each new kind would mean one more branch. So how does a call like c.area find the right code? The circle is an object with its own attributes. It refers to its class, circle, and circle to its parent, shape. Python looks for area in the object first, then in its class. Circle has one, so the search stops there. Now describe. It isn't in the object or in circle, so Python moves on to the parent, shape, and finds it there. Inside describe, self.area starts the search from the circle again. Code written once, in shape, runs the circle's own area. In C++, the compiler does the name search ahead of time. For each class, it writes a table, the address of each of its virtual methods. Each object of such a class starts with a pointer into its class's table. This circle takes 16 bytes, that pointer, then its radius. A call to area compiles to three instructions. Load the table's address from the object, load the entry for area, and jump there. Which table is decided at runtime? Hand at the square, and the same three instructions land in the square's code. Thank you."
+}
