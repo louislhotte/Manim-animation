@@ -21,6 +21,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO="$(cd "$ROOT/../../.." && pwd)"
 VENV="$ROOT/.venv"
 PY="$VENV/bin/python"
 
@@ -33,7 +34,7 @@ if [ ! -x "$PY" ]; then
   echo ">> bootstrapping virtualenv (.venv) ..."
   python3 -m venv "$VENV"
   "$PY" -m pip install -q --upgrade pip
-  "$PY" -m pip install -q -r "$ROOT/requirements.txt"
+  "$PY" -m pip install -q --group "$REPO/pyproject.toml:simulations"
 fi
 
 if [ "${1:-}" = "--help-run" ]; then

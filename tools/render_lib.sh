@@ -141,15 +141,8 @@ else
     mkdir -p "$(dirname "$VENV")"
     "$PYBOOT" -m venv "$VENV"
     "$PY" -m pip install -q --upgrade pip
-    "$PY" -m pip install -r "$MX_REPO/tools/requirements-render.txt"
+    "$PY" -m pip install -e "$MX_REPO"
     [ -n "$(mx_manim_version "$PY")" ] || { echo "manim is still not importable from $PY" >&2; exit 1; }
-  fi
-  if [ -f "$ROOT/requirements.txt" ]; then  # per-film extras, once per file content
-    STAMP="$VENV/.mx-req-$(shasum "$ROOT/requirements.txt" | cut -c1-12)"
-    if [ ! -f "$STAMP" ]; then
-      echo ">> Installing $(basename "$ROOT")/requirements.txt into the shared venv"
-      "$PY" -m pip install -q -r "$ROOT/requirements.txt" && touch "$STAMP"
-    fi
   fi
 fi
 export PYTHONPATH="$MX_REPO${PYTHONPATH:+:$PYTHONPATH}"  # -> `import manimx`

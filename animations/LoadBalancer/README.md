@@ -51,8 +51,9 @@ Bookended by the channel intro card and the "Thanks for watching!" outro.
 ./render.sh --stitch -q m       # render each scene and ffmpeg-concat to one file
 ```
 
-`render.sh` reuses an existing Manim venv (`HarnessEngineering`, `Gravity`,
-`Fourier` or `CNN`) if present, otherwise bootstraps a local `.venv`.
+`render.sh` reuses the shared Manim venv (`~/.cache/manimx/venv`) or another
+existing Manim venv if present, otherwise bootstraps a local `.venv` from
+`pyproject.toml`.
 
 ### Pacing knobs
 

@@ -1,5 +1,71 @@
-# Tooling configuration for the Manim-animation repository.
+# Project metadata, dependencies, and tooling configuration for Manim-animation.
 # Ruff handles linting + formatting; isort handles import ordering.
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "manimx"
+version = "0.1.0"
+description = "Manim explainer animations and the shared manimx library."
+readme = "README.md"
+requires-python = ">=3.11"
+# Core shared render environment for the explainer series (`animations/<Name>/`).
+# Installed into ~/.cache/manimx/venv by tools/render_lib.sh.
+dependencies = [
+    "manim==0.21.0",
+    "numpy>=1.26",
+    "pillow>=10.0,<13",  # Pillow 13 rejects the mode= that manim 0.21 passes for ImageMobject
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+# Legacy scenes (animations/2024/, animations/CNN/, animations/conv.py)
+legacy = [
+    "manim-voiceover",
+    "elevenlabs",
+    "scikit-learn",
+    "matplotlib>=3.8",
+    "torch",
+    "torchvision",
+]
+# Non-Manim side projects (projects/RL/, projects/scrapper/)
+projects = [
+    "pygame",
+    "opencv-python",
+    "torch",
+    "torchvision",
+    "matplotlib>=3.8",
+    "networkx",
+    "requests",
+    "scikit-learn",
+]
+# Asset-baking extras for individual films (e.g. animations/MIP/generate_assets.py)
+bake-mip = [
+    "gurobipy>=12",
+]
+# Development tooling (pre-commit, linters, notebooks)
+dev = [
+    "pre-commit",
+    "ruff",
+    "isort",
+    "jupyterlab",
+]
+all = [
+    "manimx[legacy,projects,dev]",
+]
+
+[dependency-groups]
+# Standalone matplotlib simulations (projects/Simulations/) — no Manim dependency.
+# Installed via: pip install --group pyproject.toml:simulations
+simulations = [
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["manimx"]
 
 [tool.ruff]
 line-length = 88

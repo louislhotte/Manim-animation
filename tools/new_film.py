@@ -4,8 +4,8 @@
         "Why a model should study the documents it will be quizzed on" --prefix RAFT
 
 Creates <name>.py (storyboard docstring, base scene, three scene stubs that
-already follow the house bar, Intro/Outro, the full-film class), render.sh,
-requirements.txt and README.md. Fill the STORYBOARD first, then the scenes.
+already follow the house bar, Intro/Outro, the full-film class), render.sh
+and README.md. Fill the STORYBOARD first, then the scenes.
 """
 
 from __future__ import annotations
@@ -160,12 +160,6 @@ SCENES=(Intro Problem Mechanism Payoff Outro)
 source "$(cd "$(dirname "${{BASH_SOURCE[0]}}")" && pwd)/../../tools/render_lib.sh"
 """
 
-REQS = """# Rendered with the shared venv (tools/requirements-render.txt: manim, numpy,
-# pillow, scipy). List only what this film needs beyond that.
-manim==0.21.0
-numpy
-"""
-
 README = """# {title}
 
 {subtitle}. A no-voiceover, house-style Manim film built on `manimx`.
@@ -246,7 +240,6 @@ def main() -> int:
     (root / f"{fields['snake']}.py").write_text(FILM_PY.format(**fields))
     (root / "render.sh").write_text(RENDER_SH.format(**fields))
     (root / "render.sh").chmod(0o755)
-    (root / "requirements.txt").write_text(REQS)
     (root / "README.md").write_text(README.format(**fields))
     print(
         f"Created {root.relative_to(REPO)}/ ({fields['snake']}.py, render.sh, README.md)"

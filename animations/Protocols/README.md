@@ -43,7 +43,7 @@ numbers, error messages.
 
 If `./render.sh` is not executable in your checkout (this repository does not track
 file modes), call it as `bash render.sh ...`. Rendering needs only the shared Manim
-environment (`tools/requirements-render.txt`); `manim.cfg` switches off Manim's
+environment (`pyproject.toml`); `manim.cfg` switches off Manim's
 version check, so a render touches no network.
 
 ### Voice-over

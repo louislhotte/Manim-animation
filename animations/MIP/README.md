@@ -187,7 +187,7 @@ near the edges (`MX_EDGE_THRESH=150`, set in `render.sh`).
 
 ```bash
 python osm.py                                 # fetch OpenStreetMap once (cached, ~125 MB of JSON)
-pip install -r requirements-bake.txt          # gurobipy (the bundled size-limited licence is enough)
+pip install -e "../..[bake-mip]"              # gurobipy (the bundled size-limited licence is enough)
 python generate_assets.py                     # about 75 s: paris.npz, story.json, gurobi_*.txt
 python generate_assets.py scan 0 80           # how other seeds for Léa's hour would look
 python generate_assets.py patch-cut           # redo only the cutting-plane demo (no Gurobi run)

@@ -20,7 +20,7 @@ Manim-animation/
 │                            #   pacing, captions, cards, glyphs, code panels, data visuals)
 ├── tools/                   # render_lib.sh (the one render driver), new_film.py,
 │                            #   lint_film.py, edgecheck.py, contact_sheet.sh,
-│                            #   scene_fingerprint.py, requirements-render.txt
+│                            #   scene_fingerprint.py
 ├── Simulations/             # matplotlib simulations (same intro/outro house style)
 ├── .claude/skills/          # manim-explainer: the house standards + workflow for Claude
 ├── projects/                # Non-Manim side projects
@@ -31,9 +31,7 @@ Manim-animation/
 ├── docs/                    # You are here
 ├── main.py                  # Standalone networkx tree plot (scratch)
 ├── main.ipynb               # Web-scraping notebook (scratch)
-├── requirements.txt         # Runtime dependencies
-├── requirements-dev.txt     # Dev tooling (pre-commit, ruff, isort, jupyterlab)
-├── pyproject.toml           # Ruff + isort configuration
+├── pyproject.toml           # Project metadata, dependencies, and Ruff + isort config
 └── .pre-commit-config.yaml  # Git pre-commit hooks
 ```
 
@@ -51,8 +49,8 @@ cd animations/KVCache
 ```
 
 - **Python**: on first use the driver creates one shared venv **outside OneDrive** at
-  `~/.cache/manimx/venv` (`tools/requirements-render.txt`, then each film's
-  `requirements.txt`). Venvs inside the OneDrive folder break: their symlinks become
+  `~/.cache/manimx/venv` (`pip install -e .` from `pyproject.toml`). Venvs inside the
+  OneDrive folder break: their symlinks become
   text files that "run" and render nothing. Override with `MX_PYTHON` / `MX_VENV`.
 - **Knobs**: `MX_QUICK=1` (or `--quick`), `MX_DELAY`, `MX_READ`, `MX_MEDIA_DIR`, `MX_FONT`;
   each film also honours its own `<PREFIX>_QUICK/_DELAY/_READ`.
@@ -83,7 +81,7 @@ See the [Manim installation guide](https://docs.manim.community/en/stable/instal
 ```bash
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r requirements.txt    # add -r requirements-dev.txt for the tooling
+pip install -e ".[legacy,projects]"  # or -e ".[all]" to include dev tooling
 ```
 
 ## Rendering a legacy scene
@@ -122,7 +120,7 @@ CNN scenes reference images with paths relative to their own `Part …/` folder,
 `animations/Quant/*.ipynb` and `animations/2024/GMM.ipynb`:
 
 ```bash
-pip install -r requirements-dev.txt   # includes jupyterlab
+pip install -e ".[dev]"               # includes jupyterlab
 jupyter lab
 ```
 
@@ -149,7 +147,7 @@ any working directory.
 ## Development tooling
 
 ```bash
-pip install -r requirements-dev.txt
+pip install -e ".[dev]"
 pre-commit install            # run the hooks automatically on `git commit`
 pre-commit run --all-files    # run them once across the whole repo
 ```

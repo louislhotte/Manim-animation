@@ -1,6 +1,6 @@
 # Pre-commit hooks for this repository.
 #
-#   pip install pre-commit      # or: pip install -r requirements-dev.txt
+#   pip install pre-commit      # or: pip install -e ".[dev]"
 #   pre-commit install          # enable hooks on every `git commit`
 #   pre-commit run --all-files  # run once over the whole repo
 #   pre-commit autoupdate       # bump the hook versions below to the latest
