@@ -451,7 +451,7 @@ believed) on a percentile line, then on a chart. What cost a round:
   (`> log 2>&1; echo "exit $?" >> log`) rather than through `grep | tail`, which
   shows nothing until the end, and run long renders in the background.
 - **Pillow 13 rejects the `mode=` manim 0.21 passes** for `ImageMobject`: pinned `<13`
-  in `tools/requirements-render.txt`.
+  in `pyproject.toml`.
 - **`.gitignore` blocks `*.png`**: bake photos as `.jpg`, or `git add -f` on purpose.
 - Unseeded randomness makes every render different: seed (`np.random.default_rng(7)`).
   `hash("a string")` is random too (it changes with every Python process): never
