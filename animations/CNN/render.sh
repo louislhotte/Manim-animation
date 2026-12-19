@@ -32,6 +32,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO="$(cd "$ROOT/../.." && pwd)"
 VENV="$ROOT/.venv"
 PY="$VENV/bin/python"
 MEDIA_DIR="$ROOT/media"
@@ -102,9 +103,9 @@ if [ ! -x "$PY" ]; then
 fi
 
 if ! "$PY" -c "import manim" >/dev/null 2>&1; then
-  echo ">> Installing dependencies from requirements.txt"
+  echo ">> Installing dependencies from pyproject.toml"
   "$PY" -m pip install --upgrade pip >/dev/null
-  "$PY" -m pip install -r "$ROOT/requirements.txt"
+  "$PY" -m pip install -e "$REPO"
 fi
 
 # ---- (re)generate image assets -------------------------------------------- #

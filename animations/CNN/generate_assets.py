@@ -9,7 +9,7 @@ Run it from anywhere:
 
     python generate_assets.py
 
-Dependencies: numpy, scipy, pillow (see requirements.txt).
+Dependencies: numpy, scipy, pillow (see pyproject.toml).
 """
 
 from __future__ import annotations

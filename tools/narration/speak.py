@@ -117,6 +117,11 @@ def main():
                 from mlx_audio.tts.utils import load_model
 
                 assert mx.metal.is_available(), "Kokoro on mlx needs the GPU (Metal)"
+                # mlx keeps every buffer it frees, with no limit by default, and every line is
+                # a new shape: five lines of a film made it hold over ten gigabytes and pushed
+                # a 36 GB Mac to "critical" memory pressure. With the cache capped, a film is
+                # said with a peak of about 3 GB.
+                mx.set_cache_limit(256 * 1024**2)
                 pipeline = KokoroPipeline(lang_code="a", model=load_model(MODEL), repo_id=MODEL)
             pieces, tokens, offset = [], [], 0.0
             for result in pipeline(say, voice=args.voice, speed=args.speed):

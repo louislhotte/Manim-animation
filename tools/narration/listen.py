@@ -57,7 +57,10 @@ def plain(text):
 
 
 def main():
+    import mlx.core as mx
     from mlx_audio.stt.utils import load_model
+
+    mx.set_cache_limit(256 * 1024**2)  # mlx's cache of freed buffers has no limit by default (see speak.py)
 
     with tempfile.TemporaryDirectory() as tmp:
         wav = Path(tmp) / "film.wav"
