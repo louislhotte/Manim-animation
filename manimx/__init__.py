@@ -14,6 +14,8 @@ plus the house layer:
 * motion (``Tween Breathe Throb Travel stream ripple Do Pop``): attribute tweens,
   ambient pulses for reading holds, packets, bursts; ``Clock`` for pictures drawn
   from timed events;
+* diagram pieces shared by the memory and systems films (``Ref Term Dimmer flash
+  mono_line hx``): see ``manimx/diagram.py``;
 * 3D with a HUD (``ExplainerStageScene HudCamera``) and mobjects that draw themselves
   (``Painter``, ``Layer``; ``PainterCamera`` for flat scenes): see ``manimx/three_d.py``.
 
@@ -38,6 +40,7 @@ from .components import (
     wire,
 )
 from .data import heatmap, live_number, prob_bars, vcells
+from .diagram import REF_C, Dimmer, Ref, Term, curve_length, flash, hx, mono_line
 from .layout import (
     CAPTION_W,
     CAPTION_Y,
@@ -203,6 +206,15 @@ __all__ = [
     "keep_inside",
     "fit_in_frame",
     "put",
+    # diagram pieces (references, a terminal, dimming)
+    "REF_C",
+    "Ref",
+    "Term",
+    "Dimmer",
+    "flash",
+    "curve_length",
+    "hx",
+    "mono_line",
     # motion
     "mix",
     "Clock",
