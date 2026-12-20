@@ -28,6 +28,8 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO="$(cd "$ROOT/../.." && pwd)"
+SHARED_VENV="${MX_VENV:-$HOME/.cache/manimx/venv}"
 VENV="$ROOT/.venv"
 HARNESS_VENV="$ROOT/../HarnessEngineering/.venv"
 GRAVITY_VENV="$ROOT/../Gravity/.venv"
@@ -89,7 +91,7 @@ PY=""
 if [ -x "$VENV/bin/python" ]; then
   PY="$VENV/bin/python"
 else
-  for CAND in "$HARNESS_VENV" "$GRAVITY_VENV" "$FOURIER_VENV" "$CNN_VENV"; do
+  for CAND in "$SHARED_VENV" "$HARNESS_VENV" "$GRAVITY_VENV" "$FOURIER_VENV" "$CNN_VENV"; do
     if [ -x "$CAND/bin/python" ] && "$CAND/bin/python" -c "import manim" >/dev/null 2>&1; then
       echo ">> Reusing existing Manim venv: $CAND"
       PY="$CAND/bin/python"
@@ -106,9 +108,9 @@ if [ -z "$PY" ]; then
 fi
 
 if ! "$PY" -c "import manim" >/dev/null 2>&1; then
-  echo ">> Installing dependencies from requirements.txt"
+  echo ">> Installing dependencies from pyproject.toml"
   "$PY" -m pip install --upgrade pip >/dev/null
-  "$PY" -m pip install -r "$ROOT/requirements.txt"
+  "$PY" -m pip install -e "$REPO"
 fi
 
 export LB_QUICK
