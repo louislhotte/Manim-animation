@@ -1,0 +1,1779 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "film_seconds": 322.783,
+ "speech_seconds": 257.7,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {
+   "Intro": 1.8
+  },
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "In 1968, Bob Bemer of General Electric proposed a software factory. What is new, fifty-eight years later, is who works in it.",
+   "at": 1.74,
+   "pieces": [
+    {
+     "start": 1.74,
+     "end": 3.2,
+     "text": "In 1968,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 3.2,
+     "end": 7.168,
+     "text": "Bob Bemer of General Electric proposed a software factory.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 7.168,
+     "end": 8.285,
+     "text": "What is new,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 8.285,
+     "end": 9.63,
+     "text": "fifty-eight years later,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 9.63,
+     "end": 10.701,
+     "text": "is who works in it.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Tickets",
+   "text": "This is Sprout, a small online plant shop. We built it for this film, planted twenty bugs in it, and built a small factory to fix them.",
+   "at": 14.673,
+   "pieces": [
+    {
+     "start": 14.673,
+     "end": 15.638,
+     "text": "This is Sprout,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 15.638,
+     "end": 17.798,
+     "text": "a small online plant shop.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 17.838,
+     "end": 19.396,
+     "text": "We built it for this film,",
+     "extra_pause": 0.04
+    },
+    {
+     "start": 19.396,
+     "end": 23.232,
+     "text": "planted twenty bugs in it, and built a small factory to fix them.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Tickets",
+   "text": "Here is one. Click Add to cart, and nothing happens. The cart still says zero.",
+   "at": 23.707,
+   "pieces": [
+    {
+     "start": 23.707,
+     "end": 24.544,
+     "text": "Here is one.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 24.979,
+     "end": 27.079,
+     "text": "Click Add to cart, and nothing happens.",
+     "extra_pause": 0.435
+    },
+    {
+     "start": 27.294,
+     "end": 28.927,
+     "text": "The cart still says zero.",
+     "extra_pause": 0.215
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Click",
+     "kind": "cue",
+     "picture": 24.7,
+     "word": 25.014,
+     "after_picture": 0.314
+    },
+    {
+     "phrase": "and nothing",
+     "kind": "cue",
+     "picture": 25.6,
+     "word": 25.914,
+     "after_picture": 0.314
+    },
+    {
+     "phrase": "The cart still",
+     "kind": "cue",
+     "picture": 27.133,
+     "word": 27.441,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Tickets",
+   "text": "Each bug has a ticket: what a customer would report. Twenty bugs, twenty tickets.",
+   "at": 29.748,
+   "pieces": [
+    {
+     "start": 29.748,
+     "end": 31.22,
+     "text": "Each bug has a ticket:",
+     "extra_pause": 0.141
+    },
+    {
+     "start": 31.405,
+     "end": 33.082,
+     "text": "what a customer would report.",
+     "extra_pause": 0.185
+    },
+    {
+     "start": 33.342,
+     "end": 35.205,
+     "text": "Twenty bugs, twenty tickets.",
+     "extra_pause": 0.26
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "a ticket",
+     "kind": "cue",
+     "picture": 30.567,
+     "word": 30.57,
+     "after_picture": 0.003
+    },
+    {
+     "phrase": "what a customer",
+     "kind": "cue",
+     "picture": 31.067,
+     "word": 31.517,
+     "after_picture": 0.451
+    },
+    {
+     "phrase": "Twenty bugs",
+     "kind": "cue",
+     "picture": 33.033,
+     "word": 33.465,
+     "after_picture": 0.432
+    }
+   ]
+  },
+  {
+   "scene": "Tickets",
+   "text": "And each ticket has a check: a short script that opens the shop in a real browser, does what the customer did, and says what should happen.",
+   "at": 35.723,
+   "pieces": [
+    {
+     "start": 35.723,
+     "end": 37.573,
+     "text": "And each ticket has a check:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 37.583,
+     "end": 41.033,
+     "text": "a short script that opens the shop in a real browser,",
+     "extra_pause": 0.01
+    },
+    {
+     "start": 41.033,
+     "end": 42.536,
+     "text": "does what the customer did,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 42.536,
+     "end": 43.902,
+     "text": "and says what should happen.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "a check",
+     "kind": "cue",
+     "picture": 36.517,
+     "word": 36.821,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "opens the shop",
+     "kind": "cue",
+     "picture": 38.5,
+     "word": 38.806,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "does what",
+     "kind": "cue",
+     "picture": 40.783,
+     "word": 41.093,
+     "after_picture": 0.31
+    },
+    {
+     "phrase": "says what",
+     "kind": "cue",
+     "picture": 42.467,
+     "word": 42.768,
+     "after_picture": 0.302
+    }
+   ]
+  },
+  {
+   "scene": "Tickets",
+   "text": "Forty checks in all. Twenty pass. Twenty fail, one per ticket.",
+   "at": 44.573,
+   "pieces": [
+    {
+     "start": 44.573,
+     "end": 45.711,
+     "text": "Forty checks in all.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 46.096,
+     "end": 47.096,
+     "text": "Twenty pass.",
+     "extra_pause": 0.385
+    },
+    {
+     "start": 47.431,
+     "end": 49.253,
+     "text": "Twenty fail, one per ticket.",
+     "extra_pause": 0.335
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Twenty pass",
+     "kind": "cue",
+     "picture": 45.85,
+     "word": 46.155,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "Twenty fail",
+     "kind": "cue",
+     "picture": 47.2,
+     "word": 47.515,
+     "after_picture": 0.316
+    }
+   ]
+  },
+  {
+   "scene": "Station",
+   "text": "A station is an AI coding agent with one ticket and its own copy of the code. This is a recording of ticket one.",
+   "at": 51.64,
+   "pieces": [
+    {
+     "start": 51.64,
+     "end": 57.008,
+     "text": "A station is an AI coding agent with one ticket and its own copy of the code.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 57.037,
+     "end": 59.264,
+     "text": "This is a recording of ticket one.",
+     "extra_pause": 0.029
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "one ticket",
+     "kind": "cue",
+     "picture": 53.883,
+     "word": 54.2,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "its own copy",
+     "kind": "cue",
+     "picture": 54.95,
+     "word": 55.262,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "a recording",
+     "kind": "cue",
+     "picture": 57.367,
+     "word": 57.666,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Station",
+   "text": "First, it runs the check. Red: the cart count should read one, and it reads zero.",
+   "at": 59.94,
+   "pieces": [
+    {
+     "start": 59.94,
+     "end": 61.598,
+     "text": "First, it runs the check.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 61.873,
+     "end": 62.653,
+     "text": "Red:",
+     "extra_pause": 0.276
+    },
+    {
+     "start": 62.868,
+     "end": 65.536,
+     "text": "the cart count should read one, and it reads zero.",
+     "extra_pause": 0.215
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "runs the check",
+     "kind": "cue",
+     "picture": 60.183,
+     "word": 60.5,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "Red",
+     "kind": "cue",
+     "picture": 61.783,
+     "word": 62.076,
+     "after_picture": 0.292
+    }
+   ]
+  },
+  {
+   "scene": "Station",
+   "text": "It reads three files, and finds the cause: the code looks for the button under the wrong name.",
+   "at": 66.212,
+   "pieces": [
+    {
+     "start": 66.212,
+     "end": 67.694,
+     "text": "It reads three files,",
+     "extra_pause": 0.155
+    },
+    {
+     "start": 67.694,
+     "end": 68.969,
+     "text": "and finds the cause:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 69.014,
+     "end": 71.642,
+     "text": "the code looks for the button under the wrong name.",
+     "extra_pause": 0.045
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "reads three",
+     "kind": "cue",
+     "picture": 66.167,
+     "word": 66.396,
+     "after_picture": 0.23
+    },
+    {
+     "phrase": "finds the cause",
+     "kind": "cue",
+     "picture": 67.467,
+     "word": 67.821,
+     "after_picture": 0.355
+    }
+   ]
+  },
+  {
+   "scene": "Station",
+   "text": "It changes one line, and runs the check again. Green.",
+   "at": 72.157,
+   "pieces": [
+    {
+     "start": 72.157,
+     "end": 74.687,
+     "text": "It changes one line, and runs the check again.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 74.837,
+     "end": 75.698,
+     "text": "Green.",
+     "extra_pause": 0.15
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "changes one line",
+     "kind": "cue",
+     "picture": 72.05,
+     "word": 72.354,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "runs the check again",
+     "kind": "cue",
+     "picture": 73.183,
+     "word": 73.492,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "Green",
+     "kind": "cue",
+     "picture": 74.717,
+     "word": 75.017,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Station",
+   "text": "Then the factory's gate runs every check that passed before, in case the fix broke something else, and puts the fix on the main branch, the one version that ships.",
+   "at": 76.373,
+   "pieces": [
+    {
+     "start": 76.373,
+     "end": 79.756,
+     "text": "Then the factory's gate runs every check that passed before,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 79.756,
+     "end": 81.878,
+     "text": "in case the fix broke something else,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 81.878,
+     "end": 83.986,
+     "text": "and puts the fix on the main branch,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 83.986,
+     "end": 85.735,
+     "text": "the one version that ships.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "gate",
+     "kind": "cue",
+     "picture": 76.933,
+     "word": 77.233,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "something else",
+     "kind": "span",
+     "picture": 80.733,
+     "word": 81.033,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "puts the fix",
+     "kind": "cue",
+     "picture": 81.833,
+     "word": 82.133,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Station",
+   "text": "Ticket to main: nine point four seconds. A quarter of a cent.",
+   "at": 86.407,
+   "pieces": [
+    {
+     "start": 86.407,
+     "end": 87.349,
+     "text": "Ticket to main:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 87.734,
+     "end": 89.269,
+     "text": "nine point four seconds.",
+     "extra_pause": 0.385
+    },
+    {
+     "start": 89.534,
+     "end": 90.855,
+     "text": "A quarter of a cent.",
+     "extra_pause": 0.265
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "nine point four",
+     "kind": "cue",
+     "picture": 87.483,
+     "word": 87.789,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "A quarter",
+     "kind": "cue",
+     "picture": 89.35,
+     "word": 89.654,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Station",
+   "text": "One at a time, the twenty tickets take two minutes and forty-nine seconds.",
+   "at": 92.89,
+   "pieces": [
+    {
+     "start": 92.89,
+     "end": 93.915,
+     "text": "One at a time,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 93.915,
+     "end": 97.024,
+     "text": "the twenty tickets take two minutes and forty-nine seconds.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "forty-nine",
+     "kind": "span",
+     "picture": 95.488,
+     "word": 95.788,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Wall",
+   "text": "Now give every ticket its own station: twenty agents, twenty copies of the code, all at once.",
+   "at": 99.407,
+   "pieces": [
+    {
+     "start": 99.407,
+     "end": 101.744,
+     "text": "Now give every ticket its own station:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 101.779,
+     "end": 102.919,
+     "text": "twenty agents,",
+     "extra_pause": 0.035
+    },
+    {
+     "start": 102.919,
+     "end": 104.462,
+     "text": "twenty copies of the code,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 104.462,
+     "end": 105.294,
+     "text": "all at once.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "twenty copies",
+     "kind": "cue",
+     "picture": 102.683,
+     "word": 102.989,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "all at once",
+     "kind": "cue",
+     "picture": 104.167,
+     "word": 104.477,
+     "after_picture": 0.31
+    }
+   ]
+  },
+  {
+   "scene": "Wall",
+   "text": "Each screen is the real shop, where its bug shows. Watch them flip, as each station's check turns green.",
+   "at": 106.078,
+   "pieces": [
+    {
+     "start": 106.078,
+     "end": 107.673,
+     "text": "Each screen is the real shop,",
+     "extra_pause": 0.022
+    },
+    {
+     "start": 107.684,
+     "end": 108.939,
+     "text": "where its bug shows.",
+     "extra_pause": 0.011
+    },
+    {
+     "start": 109.561,
+     "end": 110.761,
+     "text": "Watch them flip,",
+     "extra_pause": 0.622
+    },
+    {
+     "start": 110.761,
+     "end": 112.971,
+     "text": "as each station's check turns green.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "where its bug",
+     "kind": "span",
+     "picture": 107.379,
+     "word": 107.712,
+     "after_picture": 0.333
+    },
+    {
+     "phrase": "Watch them",
+     "kind": "cue",
+     "picture": 109.483,
+     "word": 109.759,
+     "after_picture": 0.275
+    }
+   ]
+  },
+  {
+   "scene": "Wall",
+   "text": "The first check turns green at eleven seconds.",
+   "at": 113.407,
+   "pieces": [
+    {
+     "start": 113.407,
+     "end": 115.936,
+     "text": "The first check turns green at eleven seconds.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Wall",
+   "text": "Each change then waits at the gate, in gold, and turns green once it is on the main branch.",
+   "at": 116.807,
+   "pieces": [
+    {
+     "start": 116.807,
+     "end": 118.617,
+     "text": "Each change then waits at the gate,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 118.617,
+     "end": 119.547,
+     "text": "in gold,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 119.547,
+     "end": 122.23,
+     "text": "and turns green once it is on the main branch.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Wall",
+   "text": "The last check turns green at thirty-two seconds. By forty-seven, all twenty changes are on main. Cost: under four cents.",
+   "at": 123.107,
+   "pieces": [
+    {
+     "start": 123.107,
+     "end": 125.977,
+     "text": "The last check turns green at thirty-two seconds.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 126.147,
+     "end": 127.394,
+     "text": "By forty-seven,",
+     "extra_pause": 0.17
+    },
+    {
+     "start": 127.394,
+     "end": 129.357,
+     "text": "all twenty changes are on main.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 129.457,
+     "end": 130.319,
+     "text": "Cost:",
+     "extra_pause": 0.1
+    },
+    {
+     "start": 130.644,
+     "end": 131.814,
+     "text": "under four cents.",
+     "extra_pause": 0.325
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "By forty-seven",
+     "kind": "span",
+     "picture": 126.012,
+     "word": 126.312,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "Cost",
+     "kind": "span",
+     "picture": 129.362,
+     "word": 129.662,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Wall",
+   "text": "That is three point six times faster than one at a time. Not twenty times. Why not?",
+   "at": 132.781,
+   "pieces": [
+    {
+     "start": 132.781,
+     "end": 135.836,
+     "text": "That is three point six times faster than one at a time.",
+     "extra_pause": 0.291
+    },
+    {
+     "start": 135.966,
+     "end": 137.361,
+     "text": "Not twenty times.",
+     "extra_pause": 0.13
+    },
+    {
+     "start": 137.721,
+     "end": 138.494,
+     "text": "Why not?",
+     "extra_pause": 0.36
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "three point six",
+     "kind": "cue",
+     "picture": 133.2,
+     "word": 133.179,
+     "after_picture": -0.021
+    },
+    {
+     "phrase": "Not twenty",
+     "kind": "cue",
+     "picture": 135.567,
+     "word": 136.159,
+     "after_picture": 0.592
+    }
+   ]
+  },
+  {
+   "scene": "Wall",
+   "text": "Two reasons. On one laptop, twenty agents slow each other down. And their work still has to come together.",
+   "at": 138.873,
+   "pieces": [
+    {
+     "start": 138.873,
+     "end": 139.941,
+     "text": "Two reasons.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 140.166,
+     "end": 141.348,
+     "text": "On one laptop,",
+     "extra_pause": 0.225
+    },
+    {
+     "start": 141.349,
+     "end": 143.436,
+     "text": "twenty agents slow each other down.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 143.652,
+     "end": 145.854,
+     "text": "And their work still has to come together.",
+     "extra_pause": 0.216
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "On one laptop",
+     "kind": "cue",
+     "picture": 140.0,
+     "word": 140.309,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "come together",
+     "kind": "cue",
+     "picture": 144.7,
+     "word": 145.0,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Gate",
+   "text": "Nobody reviewed these twenty changes before they reached main. So why trust them?",
+   "at": 148.594,
+   "pieces": [
+    {
+     "start": 148.594,
+     "end": 151.856,
+     "text": "Nobody reviewed these twenty changes before they reached main.",
+     "extra_pause": 0.004
+    },
+    {
+     "start": 152.069,
+     "end": 153.326,
+     "text": "So why trust them?",
+     "extra_pause": 0.213
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "why trust",
+     "kind": "cue",
+     "picture": 152.167,
+     "word": 152.466,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Gate",
+   "text": "Only as far as the checks go. This is the one for ticket one: open the shop, click the button, expect the cart to read one.",
+   "at": 153.973,
+   "pieces": [
+    {
+     "start": 153.973,
+     "end": 155.826,
+     "text": "Only as far as the checks go.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 155.961,
+     "end": 157.928,
+     "text": "This is the one for ticket one:",
+     "extra_pause": 0.135
+    },
+    {
+     "start": 158.028,
+     "end": 159.106,
+     "text": "open the shop,",
+     "extra_pause": 0.1
+    },
+    {
+     "start": 159.106,
+     "end": 161.8,
+     "text": "click the button, expect the cart to read one.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "This is the one",
+     "kind": "cue",
+     "picture": 155.867,
+     "word": 156.156,
+     "after_picture": 0.289
+    },
+    {
+     "phrase": "open the shop",
+     "kind": "cue",
+     "picture": 157.867,
+     "word": 158.181,
+     "after_picture": 0.314
+    },
+    {
+     "phrase": "click the button",
+     "kind": "cue",
+     "picture": 158.817,
+     "word": 159.118,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "expect the cart",
+     "kind": "cue",
+     "picture": 159.75,
+     "word": 160.056,
+     "after_picture": 0.306
+    }
+   ]
+  },
+  {
+   "scene": "Gate",
+   "text": "A station runs its own check. The gate then asks the other question: did anything else break?",
+   "at": 162.473,
+   "pieces": [
+    {
+     "start": 162.473,
+     "end": 164.558,
+     "text": "A station runs its own check.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 164.712,
+     "end": 167.009,
+     "text": "The gate then asks the other question:",
+     "extra_pause": 0.154
+    },
+    {
+     "start": 167.256,
+     "end": 168.572,
+     "text": "did anything else break?",
+     "extra_pause": 0.246
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "its own check",
+     "kind": "cue",
+     "picture": 163.167,
+     "word": 163.471,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "The gate then",
+     "kind": "cue",
+     "picture": 164.6,
+     "word": 164.899,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "did anything else",
+     "kind": "cue",
+     "picture": 167.033,
+     "word": 167.333,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Gate",
+   "text": "It runs every check that passed before, in the factory's browser, from the factory's own copy of the scripts. A station cannot edit them.",
+   "at": 169.241,
+   "pieces": [
+    {
+     "start": 169.241,
+     "end": 171.731,
+     "text": "It runs every check that passed before,",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 171.731,
+     "end": 173.276,
+     "text": "in the factory's browser,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 173.279,
+     "end": 175.759,
+     "text": "from the factory's own copy of the scripts.",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 175.849,
+     "end": 177.769,
+     "text": "A station cannot edit them.",
+     "extra_pause": 0.09
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "the factory's browser",
+     "kind": "span",
+     "picture": 171.538,
+     "word": 171.839,
+     "after_picture": 0.301
+    },
+    {
+     "phrase": "own copy",
+     "kind": "cue",
+     "picture": 173.867,
+     "word": 174.166,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Gate",
+   "text": "All twenty changes passed at the first try.",
+   "at": 178.44,
+   "pieces": [
+    {
+     "start": 178.44,
+     "end": 180.996,
+     "text": "All twenty changes passed at the first try.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Trains",
+   "text": "Twenty changes, made at the same time, from the same starting point. They have to become one history.",
+   "at": 184.34,
+   "pieces": [
+    {
+     "start": 184.34,
+     "end": 185.435,
+     "text": "Twenty changes,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 185.435,
+     "end": 188.332,
+     "text": "made at the same time, from the same starting point.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 188.458,
+     "end": 190.36,
+     "text": "They have to become one history.",
+     "extra_pause": 0.125
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "They have to",
+     "kind": "span",
+     "picture": 188.35,
+     "word": 188.65,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Trains",
+   "text": "This factory uses merge trains: whatever is waiting gets stacked on top of main, in order, and the gate checks the whole stack at once.",
+   "at": 191.04,
+   "pieces": [
+    {
+     "start": 191.04,
+     "end": 193.322,
+     "text": "This factory uses merge trains:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 193.378,
+     "end": 196.06,
+     "text": "whatever is waiting gets stacked on top of main,",
+     "extra_pause": 0.055
+    },
+    {
+     "start": 196.06,
+     "end": 196.785,
+     "text": "in order,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 196.785,
+     "end": 199.157,
+     "text": "and the gate checks the whole stack at once.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "stacked",
+     "kind": "span",
+     "picture": 194.43,
+     "word": 194.73,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Trains",
+   "text": "The fourth train carried twelve changes. Thirty-five checks, one point three seconds, and main moved forward by all twelve.",
+   "at": 200.046,
+   "pieces": [
+    {
+     "start": 200.046,
+     "end": 202.426,
+     "text": "The fourth train carried twelve changes.",
+     "extra_pause": 0.006
+    },
+    {
+     "start": 202.591,
+     "end": 204.001,
+     "text": "Thirty-five checks,",
+     "extra_pause": 0.165
+    },
+    {
+     "start": 204.001,
+     "end": 205.571,
+     "text": "one point three seconds,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 205.571,
+     "end": 207.858,
+     "text": "and main moved forward by all twelve.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "twelve changes",
+     "kind": "span",
+     "picture": 200.9,
+     "word": 201.206,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "Thirty-five checks",
+     "kind": "cue",
+     "picture": 202.717,
+     "word": 202.808,
+     "after_picture": 0.091
+    },
+    {
+     "phrase": "one point three",
+     "kind": "cue",
+     "picture": 203.667,
+     "word": 204.083,
+     "after_picture": 0.416
+    },
+    {
+     "phrase": "main moved",
+     "kind": "cue",
+     "picture": 205.333,
+     "word": 205.721,
+     "after_picture": 0.387
+    }
+   ]
+  },
+  {
+   "scene": "Trains",
+   "text": "On the fifth train, ticket two did not fit: it had removed a line right next to one that ticket sixteen changed, and sixteen was already on main.",
+   "at": 208.441,
+   "pieces": [
+    {
+     "start": 208.441,
+     "end": 209.598,
+     "text": "On the fifth train,",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 209.598,
+     "end": 211.348,
+     "text": "ticket two did not fit:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 211.354,
+     "end": 215.466,
+     "text": "it had removed a line right next to one that ticket sixteen changed,",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 215.466,
+     "end": 217.688,
+     "text": "and sixteen was already on main.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "ticket two",
+     "kind": "span",
+     "picture": 209.363,
+     "word": 209.663,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "removed a line",
+     "kind": "cue",
+     "picture": 211.483,
+     "word": 211.781,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "ticket sixteen",
+     "kind": "cue",
+     "picture": 213.517,
+     "word": 213.819,
+     "after_picture": 0.302
+    }
+   ]
+  },
+  {
+   "scene": "Trains",
+   "text": "So it went back to its station, which combined the two edits in under five seconds, and caught the next train.",
+   "at": 218.358,
+   "pieces": [
+    {
+     "start": 218.358,
+     "end": 220.185,
+     "text": "So it went back to its station,",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 220.186,
+     "end": 223.066,
+     "text": "which combined the two edits in under five seconds,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 223.071,
+     "end": 224.483,
+     "text": "and caught the next train.",
+     "extra_pause": 0.006
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "combined",
+     "kind": "span",
+     "picture": 220.242,
+     "word": 220.543,
+     "after_picture": 0.301
+    },
+    {
+     "phrase": "caught the next",
+     "kind": "cue",
+     "picture": 223.0,
+     "word": 223.299,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Trains",
+   "text": "Forty checks out of forty.",
+   "at": 225.49,
+   "pieces": [
+    {
+     "start": 225.49,
+     "end": 227.054,
+     "text": "Forty checks out of forty.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Limits",
+   "text": "Look at ticket eighteen. Checkout accepted an email address with no at sign. The fix asks for an at sign and a dot, and its check turns green. But an at sign and a dot, with nothing else, still counts as an address. No check says it should not.",
+   "at": 229.45,
+   "pieces": [
+    {
+     "start": 229.45,
+     "end": 230.952,
+     "text": "Look at ticket eighteen.",
+     "extra_pause": 0.01
+    },
+    {
+     "start": 231.067,
+     "end": 234.335,
+     "text": "Checkout accepted an email address with no at sign.",
+     "extra_pause": 0.115
+    },
+    {
+     "start": 234.465,
+     "end": 237.057,
+     "text": "The fix asks for an at sign and a dot,",
+     "extra_pause": 0.13
+    },
+    {
+     "start": 237.057,
+     "end": 238.805,
+     "text": "and its check turns green.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 239.015,
+     "end": 240.575,
+     "text": "But an at sign and a dot,",
+     "extra_pause": 0.21
+    },
+    {
+     "start": 240.575,
+     "end": 241.517,
+     "text": "with nothing else,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 241.517,
+     "end": 243.377,
+     "text": "still counts as an address.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 243.392,
+     "end": 245.193,
+     "text": "No check says it should not.",
+     "extra_pause": 0.015
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Checkout accepted",
+     "kind": "cue",
+     "picture": 231.05,
+     "word": 231.275,
+     "after_picture": 0.225
+    },
+    {
+     "phrase": "The fix asks",
+     "kind": "cue",
+     "picture": 234.333,
+     "word": 234.655,
+     "after_picture": 0.321
+    },
+    {
+     "phrase": "its check turns",
+     "kind": "cue",
+     "picture": 236.9,
+     "word": 237.217,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "But an at sign",
+     "kind": "cue",
+     "picture": 238.85,
+     "word": 239.165,
+     "after_picture": 0.315
+    },
+    {
+     "phrase": "No check says",
+     "kind": "cue",
+     "picture": 243.333,
+     "word": 243.655,
+     "after_picture": 0.321
+    }
+   ]
+  },
+  {
+   "scene": "Limits",
+   "text": "So what is left for people? Two more tickets show it.",
+   "at": 245.84,
+   "pieces": [
+    {
+     "start": 245.84,
+     "end": 247.32,
+     "text": "So what is left for people?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 247.64,
+     "end": 249.108,
+     "text": "Two more tickets show it.",
+     "extra_pause": 0.32
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Two more",
+     "kind": "cue",
+     "picture": 247.417,
+     "word": 247.732,
+     "after_picture": 0.316
+    }
+   ]
+  },
+  {
+   "scene": "Limits",
+   "text": "Ticket twenty-one: make the pay button pop. No check says what pop means. The station made the button darker, bolder, with an orange glow.",
+   "at": 249.793,
+   "pieces": [
+    {
+     "start": 249.793,
+     "end": 250.923,
+     "text": "Ticket twenty-one:",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 251.178,
+     "end": 252.807,
+     "text": "make the pay button pop.",
+     "extra_pause": 0.254
+    },
+    {
+     "start": 253.094,
+     "end": 255.191,
+     "text": "No check says what pop means.",
+     "extra_pause": 0.286
+    },
+    {
+     "start": 255.396,
+     "end": 258.968,
+     "text": "The station made the button darker, bolder, with an orange glow.",
+     "extra_pause": 0.205
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "make the pay",
+     "kind": "cue",
+     "picture": 250.95,
+     "word": 251.257,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "No check says",
+     "kind": "cue",
+     "picture": 253.15,
+     "word": 253.294,
+     "after_picture": 0.144
+    },
+    {
+     "phrase": "The station made",
+     "kind": "cue",
+     "picture": 255.1,
+     "word": 255.549,
+     "after_picture": 0.449
+    }
+   ]
+  },
+  {
+   "scene": "Limits",
+   "text": "All forty checks pass, so it merged. Its own report says: the visual result is unverified.",
+   "at": 259.506,
+   "pieces": [
+    {
+     "start": 259.506,
+     "end": 261.878,
+     "text": "All forty checks pass, so it merged.",
+     "extra_pause": 0.016
+    },
+    {
+     "start": 262.063,
+     "end": 263.733,
+     "text": "Its own report says:",
+     "extra_pause": 0.185
+    },
+    {
+     "start": 263.908,
+     "end": 266.14,
+     "text": "the visual result is unverified.",
+     "extra_pause": 0.175
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "All forty",
+     "kind": "cue",
+     "picture": 259.3,
+     "word": 259.566,
+     "after_picture": 0.266
+    },
+    {
+     "phrase": "so it merged",
+     "kind": "cue",
+     "picture": 260.617,
+     "word": 260.941,
+     "after_picture": 0.324
+    },
+    {
+     "phrase": "Its own report",
+     "kind": "cue",
+     "picture": 261.917,
+     "word": 262.226,
+     "after_picture": 0.309
+    }
+   ]
+  },
+  {
+   "scene": "Limits",
+   "text": "Ticket twenty-two: show prices with a comma. The station tried it, and five checks failed, because they expect a point.",
+   "at": 266.807,
+   "pieces": [
+    {
+     "start": 266.807,
+     "end": 267.912,
+     "text": "Ticket twenty-two:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 268.202,
+     "end": 269.942,
+     "text": "show prices with a comma.",
+     "extra_pause": 0.29
+    },
+    {
+     "start": 270.078,
+     "end": 271.433,
+     "text": "The station tried it,",
+     "extra_pause": 0.136
+    },
+    {
+     "start": 271.433,
+     "end": 272.868,
+     "text": "and five checks failed,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 272.868,
+     "end": 274.343,
+     "text": "because they expect a point.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "show prices",
+     "kind": "cue",
+     "picture": 268.0,
+     "word": 268.307,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "The station tried",
+     "kind": "cue",
+     "picture": 270.2,
+     "word": 270.306,
+     "after_picture": 0.106
+    },
+    {
+     "phrase": "five checks failed",
+     "kind": "cue",
+     "picture": 271.217,
+     "word": 271.606,
+     "after_picture": 0.389
+    },
+    {
+     "phrase": "because they expect",
+     "kind": "cue",
+     "picture": 272.467,
+     "word": 272.868,
+     "after_picture": 0.401
+    }
+   ]
+  },
+  {
+   "scene": "Limits",
+   "text": "It took its change back, and wrote: someone needs to decide.",
+   "at": 274.94,
+   "pieces": [
+    {
+     "start": 274.94,
+     "end": 276.87,
+     "text": "It took its change back, and wrote:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 277.05,
+     "end": 278.512,
+     "text": "someone needs to decide.",
+     "extra_pause": 0.18
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "took its change",
+     "kind": "cue",
+     "picture": 274.817,
+     "word": 275.125,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "and wrote",
+     "kind": "cue",
+     "picture": 275.9,
+     "word": 276.2,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Limits",
+   "text": "That is the work a factory leaves to people: deciding what the software should do, and writing it down as checks. The human step is already the slow one: in a Harvard working paper on six hundred fifty-five companies, AI agents added far more code than finished software, and code review became the bottleneck.",
+   "at": 279.19,
+   "pieces": [
+    {
+     "start": 279.19,
+     "end": 281.572,
+     "text": "That is the work a factory leaves to people:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 281.668,
+     "end": 283.802,
+     "text": "deciding what the software should do,",
+     "extra_pause": 0.095
+    },
+    {
+     "start": 283.802,
+     "end": 285.847,
+     "text": "and writing it down as checks.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 285.847,
+     "end": 288.532,
+     "text": "The human step is already the slow one:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 288.588,
+     "end": 292.468,
+     "text": "in a Harvard working paper on six hundred fifty-five companies,",
+     "extra_pause": 0.055
+    },
+    {
+     "start": 292.469,
+     "end": 296.287,
+     "text": "AI agents added far more code than finished software,",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 296.296,
+     "end": 298.597,
+     "text": "and code review became the bottleneck.",
+     "extra_pause": 0.009
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "deciding what",
+     "kind": "span",
+     "picture": 281.52,
+     "word": 281.82,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "writing it down",
+     "kind": "cue",
+     "picture": 283.733,
+     "word": 284.032,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "in a Harvard",
+     "kind": "span",
+     "picture": 288.462,
+     "word": 288.763,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "six hundred",
+     "kind": "cue",
+     "picture": 290.133,
+     "word": 290.438,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "AI agents added",
+     "kind": "span",
+     "picture": 292.262,
+     "word": 292.564,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "code review became",
+     "kind": "cue",
+     "picture": 296.3,
+     "word": 296.598,
+     "after_picture": 0.298
+    }
+   ]
+  },
+  {
+   "scene": "Limits",
+   "text": "In 1968, discussing that proposal, Doug McIlroy said it would be immoral for programmers to automate everybody but themselves. They have started.",
+   "at": 299.258,
+   "pieces": [
+    {
+     "start": 299.258,
+     "end": 300.673,
+     "text": "In 1968,",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 300.674,
+     "end": 302.457,
+     "text": "discussing that proposal,",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 302.457,
+     "end": 307.86,
+     "text": "Doug McIlroy said it would be immoral for programmers to automate everybody but themselves.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 307.87,
+     "end": 309.056,
+     "text": "They have started.",
+     "extra_pause": 0.01
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Doug McIlroy",
+     "kind": "cue",
+     "picture": 302.317,
+     "word": 302.607,
+     "after_picture": 0.291
+    },
+    {
+     "phrase": "it would be",
+     "kind": "cue",
+     "picture": 303.4,
+     "word": 303.707,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "They have started",
+     "kind": "span",
+     "picture": 307.815,
+     "word": 308.117,
+     "after_picture": 0.303
+    }
+   ]
+  }
+ ],
+ "video": {
+  "file": "media/SoftwareFactory_1080p60-narrated.mp4",
+  "seconds": 322.8,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.01,
+  "true_peak_db": -1.99
+ }
+}

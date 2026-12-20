@@ -1,0 +1,367 @@
+1
+00:00:01,800 --> 00:00:07,398
+In 1968, Bob Bemer of General Electric proposed a software factory.
+
+2
+00:00:07,438 --> 00:00:11,125
+What is new, fifty-eight years later, is who works in it.
+
+3
+00:00:14,733 --> 00:00:18,033
+This is Sprout, a small online plant shop.
+
+4
+00:00:18,073 --> 00:00:21,008
+We built it for this film, planted twenty bugs in it,
+
+5
+00:00:21,048 --> 00:00:23,673
+and built a small factory to fix them.
+
+6
+00:00:23,767 --> 00:00:24,767
+Here is one.
+
+7
+00:00:25,014 --> 00:00:27,402
+Click Add to cart, and nothing happens.
+
+8
+00:00:27,442 --> 00:00:29,342
+The cart still says zero.
+
+9
+00:00:29,807 --> 00:00:33,367
+Each bug has a ticket: what a customer would report.
+
+10
+00:00:33,465 --> 00:00:35,577
+Twenty bugs, twenty tickets.
+
+11
+00:00:35,783 --> 00:00:41,053
+And each ticket has a check: a short script that opens the shop in a real browser,
+
+12
+00:00:41,093 --> 00:00:44,343
+does what the customer did, and says what should happen.
+
+13
+00:00:44,633 --> 00:00:45,958
+Forty checks in all.
+
+14
+00:00:46,156 --> 00:00:47,343
+Twenty pass.
+
+15
+00:00:47,516 --> 00:00:49,653
+Twenty fail, one per ticket.
+
+16
+00:00:51,700 --> 00:00:57,239
+A station is an AI coding agent with one ticket and its own copy of the code.
+
+17
+00:00:57,279 --> 00:00:59,679
+This is a recording of ticket one.
+
+18
+00:01:00,000 --> 00:01:01,925
+First, it runs the check.
+
+19
+00:01:02,076 --> 00:01:05,941
+Red: the cart count should read one, and it reads zero.
+
+20
+00:01:06,271 --> 00:01:09,151
+It reads three files, and finds the cause:
+
+21
+00:01:09,191 --> 00:01:12,066
+the code looks for the button under the wrong name.
+
+22
+00:01:12,217 --> 00:01:14,977
+It changes one line, and runs the check again.
+
+23
+00:01:15,017 --> 00:01:16,092
+Green.
+
+24
+00:01:16,433 --> 00:01:19,893
+Then the factory's gate runs every check that passed before,
+
+25
+00:01:19,933 --> 00:01:24,068
+in case the fix broke something else, and puts the fix on the main branch,
+
+26
+00:01:24,108 --> 00:01:26,133
+the one version that ships.
+
+27
+00:01:26,467 --> 00:01:29,552
+Ticket to main: nine point four seconds.
+
+28
+00:01:29,654 --> 00:01:31,242
+A quarter of a cent.
+
+29
+00:01:32,950 --> 00:01:37,425
+One at a time, the twenty tickets take two minutes and forty-nine seconds.
+
+30
+00:01:39,467 --> 00:01:44,437
+Now give every ticket its own station: twenty agents, twenty copies of the code,
+
+31
+00:01:44,477 --> 00:01:45,677
+all at once.
+
+32
+00:01:46,138 --> 00:01:49,299
+Each screen is the real shop, where its bug shows.
+
+33
+00:01:49,758 --> 00:01:53,396
+Watch them flip, as each station's check turns green.
+
+34
+00:01:53,467 --> 00:01:56,342
+The first check turns green at eleven seconds.
+
+35
+00:01:56,867 --> 00:01:59,652
+Each change then waits at the gate, in gold,
+
+36
+00:01:59,692 --> 00:02:02,592
+and turns green once it is on the main branch.
+
+37
+00:02:03,167 --> 00:02:06,272
+The last check turns green at thirty-two seconds.
+
+38
+00:02:06,312 --> 00:02:09,622
+By forty-seven, all twenty changes are on main.
+
+39
+00:02:09,662 --> 00:02:12,187
+Cost: under four cents.
+
+40
+00:02:12,841 --> 00:02:16,119
+That is three point six times faster than one at a time.
+
+41
+00:02:16,159 --> 00:02:17,621
+Not twenty times.
+
+42
+00:02:17,794 --> 00:02:18,881
+Why not?
+
+43
+00:02:18,933 --> 00:02:20,268
+Two reasons.
+
+44
+00:02:20,308 --> 00:02:23,760
+On one laptop, twenty agents slow each other down.
+
+45
+00:02:23,800 --> 00:02:26,275
+And their work still has to come together.
+
+46
+00:02:28,654 --> 00:02:32,179
+Nobody reviewed these twenty changes before they reached main.
+
+47
+00:02:32,241 --> 00:02:33,766
+So why trust them?
+
+48
+00:02:34,033 --> 00:02:36,116
+Only as far as the checks go.
+
+49
+00:02:36,156 --> 00:02:40,016
+This is the one for ticket one: open the shop, click the button,
+
+50
+00:02:40,056 --> 00:02:42,218
+expect the cart to read one.
+
+51
+00:02:42,533 --> 00:02:44,859
+A station runs its own check.
+
+52
+00:02:44,899 --> 00:02:48,958
+The gate then asks the other question: did anything else break?
+
+53
+00:02:49,301 --> 00:02:53,289
+It runs every check that passed before, in the factory's browser,
+
+54
+00:02:53,329 --> 00:02:56,016
+from the factory's own copy of the scripts.
+
+55
+00:02:56,056 --> 00:02:58,219
+A station cannot edit them.
+
+56
+00:02:58,500 --> 00:03:01,400
+All twenty changes passed at the first try.
+
+57
+00:03:04,400 --> 00:03:08,610
+Twenty changes, made at the same time, from the same starting point.
+
+58
+00:03:08,650 --> 00:03:10,800
+They have to become one history.
+
+59
+00:03:11,100 --> 00:03:16,015
+This factory uses merge trains: whatever is waiting gets stacked on top of main,
+
+60
+00:03:16,055 --> 00:03:19,555
+in order, and the gate checks the whole stack at once.
+
+61
+00:03:20,106 --> 00:03:22,768
+The fourth train carried twelve changes.
+
+62
+00:03:22,808 --> 00:03:28,271
+Thirty-five checks, one point three seconds, and main moved forward by all twelve.
+
+63
+00:03:28,501 --> 00:03:31,529
+On the fifth train, ticket two did not fit:
+
+64
+00:03:31,569 --> 00:03:35,491
+it had removed a line right next to one that ticket sixteen changed,
+
+65
+00:03:35,531 --> 00:03:38,131
+and sixteen was already on main.
+
+66
+00:03:38,418 --> 00:03:43,134
+So it went back to its station, which combined the two edits in under five seconds,
+
+67
+00:03:43,174 --> 00:03:44,924
+and caught the next train.
+
+68
+00:03:45,550 --> 00:03:47,450
+Forty checks out of forty.
+
+69
+00:03:49,510 --> 00:03:51,235
+Look at ticket eighteen.
+
+70
+00:03:51,275 --> 00:03:54,615
+Checkout accepted an email address with no at sign.
+
+71
+00:03:54,655 --> 00:03:59,125
+The fix asks for an at sign and a dot, and its check turns green.
+
+72
+00:03:59,165 --> 00:04:03,615
+But an at sign and a dot, with nothing else, still counts as an address.
+
+73
+00:04:03,655 --> 00:04:05,605
+No check says it should not.
+
+74
+00:04:05,900 --> 00:04:07,575
+So what is left for people?
+
+75
+00:04:07,732 --> 00:04:09,495
+Two more tickets show it.
+
+76
+00:04:09,853 --> 00:04:13,157
+Ticket twenty-one: make the pay button pop.
+
+77
+00:04:13,294 --> 00:04:15,509
+No check says what pop means.
+
+78
+00:04:15,549 --> 00:04:19,424
+The station made the button darker, bolder, with an orange glow.
+
+79
+00:04:19,566 --> 00:04:22,186
+All forty checks pass, so it merged.
+
+80
+00:04:22,226 --> 00:04:26,526
+Its own report says: the visual result is unverified.
+
+81
+00:04:26,867 --> 00:04:30,266
+Ticket twenty-two: show prices with a comma.
+
+82
+00:04:30,306 --> 00:04:34,743
+The station tried it, and five checks failed, because they expect a point.
+
+83
+00:04:35,000 --> 00:04:38,905
+It took its change back, and wrote: someone needs to decide.
+
+84
+00:04:39,250 --> 00:04:43,842
+That is the work a factory leaves to people: deciding what the software should do,
+
+85
+00:04:43,882 --> 00:04:46,068
+and writing it down as checks.
+
+86
+00:04:46,108 --> 00:04:48,722
+The human step is already the slow one:
+
+87
+00:04:48,762 --> 00:04:52,524
+in a Harvard working paper on six hundred fifty-five companies,
+
+88
+00:04:52,564 --> 00:04:56,396
+AI agents added far more code than finished software,
+
+89
+00:04:56,436 --> 00:04:59,011
+and code review became the bottleneck.
+
+90
+00:04:59,318 --> 00:05:02,567
+In 1968, discussing that proposal,
+
+91
+00:05:02,607 --> 00:05:08,077
+Doug McIlroy said it would be immoral for programmers to automate everybody but themselves.
+
+92
+00:05:08,117 --> 00:05:09,455
+They have started.

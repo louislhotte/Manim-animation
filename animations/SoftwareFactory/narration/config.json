@@ -1,0 +1,40 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "card_start": {
+  "Intro": 1.8
+ },
+ "spoken": {
+  "1968,": "nineteen-sixty-eight,",
+  "Bemer": "Beemer",
+  "McIlroy": "Mackilroy"
+ },
+ "numbers": {
+  "58": "fifty eight",
+  "20": "twenty",
+  "40": "forty",
+  "1": "one",
+  "0": "zero",
+  "3": "three",
+  "9": "nine",
+  ".4": "point four",
+  "2": "two",
+  "49": "forty nine",
+  "11": "eleven",
+  "32": "thirty two",
+  "47": "forty seven",
+  "4": "four",
+  "12": "twelve",
+  "35": "thirty five",
+  ".3": "point three",
+  "16": "sixteen",
+  "21": "twenty one",
+  "22": "twenty two",
+  "655": "six hundred fifty five",
+  "1968": "nineteen sixty eight",
+  "5": "five",
+  "18": "eighteen",
+  ".6": "point six"
+ },
+ "title": "Software Factories (narrated)"
+}
