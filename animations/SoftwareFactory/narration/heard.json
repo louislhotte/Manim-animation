@@ -1,0 +1,556 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "SoftwareFactory_1080p60-narrated.mp4",
+ "script_words": 781,
+ "heard_words": 782,
+ "differences": [
+  {
+   "script": "bemer",
+   "heard": "beamer",
+   "at": 3.58
+  },
+  {
+   "script": "main",
+   "heard": "maine",
+   "at": 151.28
+  },
+  {
+   "script": "ticket one",
+   "heard": "ticketone",
+   "at": 157.04
+  },
+  {
+   "script": "mcilroy",
+   "heard": "mcelroy",
+   "at": 302.87
+  }
+ ],
+ "written_over_silence": [
+  {
+   "heard": "thank you",
+   "at": 316.76
+  }
+ ],
+ "word_median_offset": -0.018,
+ "word_95pct_spread": 0.104,
+ "word_max_spread": 0.632,
+ "cues": [
+  {
+   "phrase": "Click",
+   "picture": 24.7,
+   "placed": 25.014,
+   "heard": 25.017
+  },
+  {
+   "phrase": "and nothing",
+   "picture": 25.6,
+   "placed": 25.914,
+   "heard": 25.907
+  },
+  {
+   "phrase": "The cart still",
+   "picture": 27.133,
+   "placed": 27.441,
+   "heard": 27.48
+  },
+  {
+   "phrase": "a ticket",
+   "picture": 30.567,
+   "placed": 30.57,
+   "heard": 30.58
+  },
+  {
+   "phrase": "what a customer",
+   "picture": 31.067,
+   "placed": 31.517,
+   "heard": 31.522
+  },
+  {
+   "phrase": "Twenty bugs",
+   "picture": 33.033,
+   "placed": 33.465,
+   "heard": 33.408
+  },
+  {
+   "phrase": "a check",
+   "picture": 36.517,
+   "placed": 36.821,
+   "heard": 36.82
+  },
+  {
+   "phrase": "opens the shop",
+   "picture": 38.5,
+   "placed": 38.806,
+   "heard": 38.78
+  },
+  {
+   "phrase": "does what",
+   "picture": 40.783,
+   "placed": 41.093,
+   "heard": 41.092
+  },
+  {
+   "phrase": "says what",
+   "picture": 42.467,
+   "placed": 42.768,
+   "heard": 42.76
+  },
+  {
+   "phrase": "Twenty pass",
+   "picture": 45.85,
+   "placed": 46.155,
+   "heard": 46.108
+  },
+  {
+   "phrase": "Twenty fail",
+   "picture": 47.2,
+   "placed": 47.515,
+   "heard": 47.455
+  },
+  {
+   "phrase": "one ticket",
+   "picture": 53.883,
+   "placed": 54.2,
+   "heard": 54.18
+  },
+  {
+   "phrase": "its own copy",
+   "picture": 54.95,
+   "placed": 55.262,
+   "heard": 55.26
+  },
+  {
+   "phrase": "a recording",
+   "picture": 57.367,
+   "placed": 57.666,
+   "heard": 57.66
+  },
+  {
+   "phrase": "runs the check",
+   "picture": 60.183,
+   "placed": 60.5,
+   "heard": 60.5
+  },
+  {
+   "phrase": "Red",
+   "picture": 61.783,
+   "placed": 62.076,
+   "heard": 61.81
+  },
+  {
+   "phrase": "reads three",
+   "picture": 66.167,
+   "placed": 66.396,
+   "heard": 66.42
+  },
+  {
+   "phrase": "finds the cause",
+   "picture": 67.467,
+   "placed": 67.821,
+   "heard": 67.82
+  },
+  {
+   "phrase": "changes one line",
+   "picture": 72.05,
+   "placed": 72.354,
+   "heard": 72.36
+  },
+  {
+   "phrase": "runs the check again",
+   "picture": 73.183,
+   "placed": 73.492,
+   "heard": 73.48
+  },
+  {
+   "phrase": "Green",
+   "picture": 74.717,
+   "placed": 75.017,
+   "heard": 74.585
+  },
+  {
+   "phrase": "gate",
+   "picture": 76.933,
+   "placed": 77.233,
+   "heard": 77.24
+  },
+  {
+   "phrase": "something else",
+   "picture": 80.733,
+   "placed": 81.033,
+   "heard": 81.0
+  },
+  {
+   "phrase": "puts the fix",
+   "picture": 81.833,
+   "placed": 82.133,
+   "heard": 82.14
+  },
+  {
+   "phrase": "nine point four",
+   "picture": 87.483,
+   "placed": 87.789,
+   "heard": 87.727
+  },
+  {
+   "phrase": "A quarter",
+   "picture": 89.35,
+   "placed": 89.654,
+   "heard": 89.667
+  },
+  {
+   "phrase": "forty-nine",
+   "picture": 95.488,
+   "placed": 95.788,
+   "heard": 95.78
+  },
+  {
+   "phrase": "twenty copies",
+   "picture": 102.683,
+   "placed": 102.989,
+   "heard": 102.927
+  },
+  {
+   "phrase": "all at once",
+   "picture": 104.167,
+   "placed": 104.477,
+   "heard": 104.458
+  },
+  {
+   "phrase": "where its bug",
+   "picture": 107.379,
+   "placed": 107.712,
+   "heard": 107.715
+  },
+  {
+   "phrase": "Watch them",
+   "picture": 109.483,
+   "placed": 109.759,
+   "heard": 109.74
+  },
+  {
+   "phrase": "By forty-seven",
+   "picture": 126.012,
+   "placed": 126.312,
+   "heard": 126.313
+  },
+  {
+   "phrase": "Cost",
+   "picture": 129.362,
+   "placed": 129.662,
+   "heard": 129.54
+  },
+  {
+   "phrase": "three point six",
+   "picture": 133.2,
+   "placed": 133.179,
+   "heard": 133.14
+  },
+  {
+   "phrase": "Not twenty",
+   "picture": 135.567,
+   "placed": 136.159,
+   "heard": 136.163
+  },
+  {
+   "phrase": "On one laptop",
+   "picture": 140.0,
+   "placed": 140.309,
+   "heard": 140.28
+  },
+  {
+   "phrase": "come together",
+   "picture": 144.7,
+   "placed": 145.0,
+   "heard": 145.0
+  },
+  {
+   "phrase": "why trust",
+   "picture": 152.167,
+   "placed": 152.466,
+   "heard": 152.44
+  },
+  {
+   "phrase": "This is the one",
+   "picture": 155.867,
+   "placed": 156.156,
+   "heard": 156.138
+  },
+  {
+   "phrase": "open the shop",
+   "picture": 157.867,
+   "placed": 158.181,
+   "heard": 158.18
+  },
+  {
+   "phrase": "click the button",
+   "picture": 158.817,
+   "placed": 159.118,
+   "heard": 159.09
+  },
+  {
+   "phrase": "expect the cart",
+   "picture": 159.75,
+   "placed": 160.056,
+   "heard": 159.945
+  },
+  {
+   "phrase": "its own check",
+   "picture": 163.167,
+   "placed": 163.471,
+   "heard": 163.44
+  },
+  {
+   "phrase": "The gate then",
+   "picture": 164.6,
+   "placed": 164.899,
+   "heard": 164.922
+  },
+  {
+   "phrase": "did anything else",
+   "picture": 167.033,
+   "placed": 167.333,
+   "heard": 167.342
+  },
+  {
+   "phrase": "the factory's browser",
+   "picture": 171.538,
+   "placed": 171.839,
+   "heard": 171.86
+  },
+  {
+   "phrase": "own copy",
+   "picture": 173.867,
+   "placed": 174.166,
+   "heard": 174.16
+  },
+  {
+   "phrase": "They have to",
+   "picture": 188.35,
+   "placed": 188.65,
+   "heard": 188.645
+  },
+  {
+   "phrase": "stacked",
+   "picture": 194.43,
+   "placed": 194.73,
+   "heard": 194.72
+  },
+  {
+   "phrase": "twelve changes",
+   "picture": 200.9,
+   "placed": 201.206,
+   "heard": 201.18
+  },
+  {
+   "phrase": "Thirty-five checks",
+   "picture": 202.717,
+   "placed": 202.808,
+   "heard": 202.58
+  },
+  {
+   "phrase": "one point three",
+   "picture": 203.667,
+   "placed": 204.083,
+   "heard": 204.062
+  },
+  {
+   "phrase": "main moved",
+   "picture": 205.333,
+   "placed": 205.721,
+   "heard": 205.74
+  },
+  {
+   "phrase": "ticket two",
+   "picture": 209.363,
+   "placed": 209.663,
+   "heard": 209.57
+  },
+  {
+   "phrase": "removed a line",
+   "picture": 211.483,
+   "placed": 211.781,
+   "heard": 211.8
+  },
+  {
+   "phrase": "ticket sixteen",
+   "picture": 213.517,
+   "placed": 213.819,
+   "heard": 213.8
+  },
+  {
+   "phrase": "combined",
+   "picture": 220.242,
+   "placed": 220.543,
+   "heard": 220.54
+  },
+  {
+   "phrase": "caught the next",
+   "picture": 223.0,
+   "placed": 223.299,
+   "heard": 223.3
+  },
+  {
+   "phrase": "Checkout accepted",
+   "picture": 231.05,
+   "placed": 231.275,
+   "heard": 231.28
+  },
+  {
+   "phrase": "The fix asks",
+   "picture": 234.333,
+   "placed": 234.655,
+   "heard": 234.663
+  },
+  {
+   "phrase": "its check turns",
+   "picture": 236.9,
+   "placed": 237.217,
+   "heard": 237.24
+  },
+  {
+   "phrase": "But an at sign",
+   "picture": 238.85,
+   "placed": 239.165,
+   "heard": 239.183
+  },
+  {
+   "phrase": "No check says",
+   "picture": 243.333,
+   "placed": 243.655,
+   "heard": 243.613
+  },
+  {
+   "phrase": "Two more",
+   "picture": 247.417,
+   "placed": 247.732,
+   "heard": 247.732
+  },
+  {
+   "phrase": "make the pay",
+   "picture": 250.95,
+   "placed": 251.257,
+   "heard": 251.235
+  },
+  {
+   "phrase": "No check says",
+   "picture": 253.15,
+   "placed": 253.294,
+   "heard": 253.213
+  },
+  {
+   "phrase": "The station made",
+   "picture": 255.1,
+   "placed": 255.549,
+   "heard": 255.58
+  },
+  {
+   "phrase": "All forty",
+   "picture": 259.3,
+   "placed": 259.566,
+   "heard": 259.543
+  },
+  {
+   "phrase": "so it merged",
+   "picture": 260.617,
+   "placed": 260.941,
+   "heard": 260.943
+  },
+  {
+   "phrase": "Its own report",
+   "picture": 261.917,
+   "placed": 262.226,
+   "heard": 262.218
+  },
+  {
+   "phrase": "show prices",
+   "picture": 268.0,
+   "placed": 268.307,
+   "heard": 268.27
+  },
+  {
+   "phrase": "The station tried",
+   "picture": 270.2,
+   "placed": 270.306,
+   "heard": 270.343
+  },
+  {
+   "phrase": "five checks failed",
+   "picture": 271.217,
+   "placed": 271.606,
+   "heard": 271.6
+  },
+  {
+   "phrase": "because they expect",
+   "picture": 272.467,
+   "placed": 272.868,
+   "heard": 272.767
+  },
+  {
+   "phrase": "took its change",
+   "picture": 274.817,
+   "placed": 275.125,
+   "heard": 275.14
+  },
+  {
+   "phrase": "and wrote",
+   "picture": 275.9,
+   "placed": 276.2,
+   "heard": 276.195
+  },
+  {
+   "phrase": "deciding what",
+   "picture": 281.52,
+   "placed": 281.82,
+   "heard": 281.748
+  },
+  {
+   "phrase": "writing it down",
+   "picture": 283.733,
+   "placed": 284.032,
+   "heard": 284.02
+  },
+  {
+   "phrase": "in a Harvard",
+   "picture": 288.462,
+   "placed": 288.763,
+   "heard": 288.782
+  },
+  {
+   "phrase": "six hundred",
+   "picture": 290.133,
+   "placed": 290.438,
+   "heard": 290.4
+  },
+  {
+   "phrase": "AI agents added",
+   "picture": 292.262,
+   "placed": 292.564,
+   "heard": 292.35
+  },
+  {
+   "phrase": "code review became",
+   "picture": 296.3,
+   "placed": 296.598,
+   "heard": 296.6
+  },
+  {
+   "phrase": "Doug McIlroy",
+   "picture": 302.317,
+   "placed": 302.607,
+   "heard": 302.537
+  },
+  {
+   "phrase": "it would be",
+   "picture": 303.4,
+   "placed": 303.707,
+   "heard": 303.68
+  },
+  {
+   "phrase": "They have started",
+   "picture": 307.815,
+   "placed": 308.117,
+   "heard": 308.105
+  }
+ ],
+ "text": "In 1968, Bob Beamer of General Electric proposed a software factory. What is new, 58 years later, is who works in it. This is Sprout, a small online plant shop. We built it for this film, planted 20 bugs in it, and built a small factory to fix them. Here is one. Click Add to Cart and nothing happens. The cart still says zero. Each bug has a ticket, what a customer would report. 20 bugs, 20 tickets. And each ticket has a check. A short script that opens the shop in a real browser, does what the customer did, and says what should happen. 40 checks in all, 20 pass, 20 fail, one per ticket. A station is an AI coding agent with one ticket and its own copy of the code. This is a recording of ticket 1. First, it runs the check. Red, the cart count should read 1 and it reads 0. It reads 3 files and finds the cause. The code looks for the button under the wrong name. It changes one line and runs the check again. Green. Then the factory's gate runs every check that passed before, in case the fix broke something else, and puts the fix on the main branch, the one version that ships. Ticket to Main, 9.4 seconds, a quarter of a cent. One at a time, the 20 tickets take 2 minutes and 49 seconds. Now give every ticket its own station. 20 agents, 20 copies of the code, all at once. Each screen is the real shop where its bug shows. Watch them flip as each station's check turns green. The first check turns green at 11 seconds. Each change then waits at the gate, in gold, and turns green once it is on the main branch. The last check turns green at 32 seconds. By 47, all 20 changes are on main. Cost, under 4 cents. That is 3.6 times faster than one at a time. Not 20 times. Why not? Two reasons. On one laptop, 20 agents slow each other down, and their work still has to come together. Nobody reviewed these 20 changes before they reached Maine. So why trust them? Only as far as the checks go. This is the one for TicketOne. Open the shop, click the button, expect the cart to read one. A station runs its own check. The gate then asks the other question, did anything else break? It runs every check that passed before in the factory's browser from the factory's own copy of the scripts. A station cannot edit them. All 20 changes passed at the first try. 20 changes, made at the same time, from the same starting point. They have to become one history. This factory uses merge trains. Whatever is waiting gets stacked on top of main, in order, and the gate checks the whole stack at once. The fourth train carried 12 changes. 35 checks, 1.3 seconds, and main moved forward by all 12. On the fifth train, ticket 2 did not fit. It had removed a line right next to one that ticket 16 changed, and 16 was already on main. So it went back to its station, which combined the two edits in under 5 seconds and caught the next train. 40 checks out of 40. Look at ticket 18. Checkout accepted an email address with no at sign. The fix asks for an at sign and a dot, and its check turns green, but an at sign and a dot with nothing else still counts as an address. No check says it should not. So what is left for people? Two more tickets show it. Ticket 21. Make the pay button pop. No check says what pop means. The station made the button darker, bolder, with an orange glow. All 40 checks pass, so it merged. Its own report says, the visual result is unverified. Ticket 22, show prices with a comma. The station tried it and five checks failed because they expect a point. It took its change back and wrote, someone needs to decide. That is the work a factory leaves to people. deciding what the software should do and writing it down as checks. The human step is already the slow one. In a Harvard working paper on 655 companies, AI agents added far more code than finished software, and code review became the bottleneck. In 1968, discussing that proposal, Doug McElroy said it would be immoral for programmers to automate everybody but themselves. They have started. Thank you."
+}
