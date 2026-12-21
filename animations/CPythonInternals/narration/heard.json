@@ -1,0 +1,1475 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "CPythonInternals_1080p60-narrated.mp4",
+ "script_words": 1592,
+ "heard_words": 1579,
+ "differences": [
+  {
+   "script": "ten",
+   "heard": "10",
+   "at": 4.9
+  },
+  {
+   "script": "apppy",
+   "heard": "app py",
+   "at": 16.51
+  },
+  {
+   "script": "stack's sixteen",
+   "heard": "stack 16",
+   "at": 49.52
+  },
+  {
+   "script": "three hundred eighty seven",
+   "heard": "387",
+   "at": 56.01
+  },
+  {
+   "script": "fifteen",
+   "heard": "15",
+   "at": 59.58
+  },
+  {
+   "script": "zero one",
+   "heard": "0 1",
+   "at": 65.68
+  },
+  {
+   "script": "two",
+   "heard": "2",
+   "at": 66.61
+  },
+  {
+   "script": "forty four",
+   "heard": "44",
+   "at": 112.5
+  },
+  {
+   "script": "pycache",
+   "heard": "pi cache",
+   "at": 120.97
+  },
+  {
+   "script": "three",
+   "heard": "3",
+   "at": 145.97
+  },
+  {
+   "script": "seven",
+   "heard": "7",
+   "at": 159.55
+  },
+  {
+   "script": "twelve",
+   "heard": "12",
+   "at": 160.47
+  },
+  {
+   "script": "specialised",
+   "heard": "specialized",
+   "at": 174.59
+  },
+  {
+   "script": "twenty eight",
+   "heard": "28",
+   "at": 198.39
+  },
+  {
+   "script": "eight",
+   "heard": "8",
+   "at": 200.29
+  },
+  {
+   "script": "five",
+   "heard": "5",
+   "at": 229.84
+  },
+  {
+   "script": "two hundred fifty six",
+   "heard": "256",
+   "at": 230.33
+  },
+  {
+   "script": "two fifty six",
+   "heard": "256",
+   "at": 234.02
+  },
+  {
+   "script": "two fifty seven",
+   "heard": "257",
+   "at": 235.8
+  },
+  {
+   "script": "run",
+   "heard": "runtime",
+   "at": 237.13
+  },
+  {
+   "script": "an",
+   "heard": "and",
+   "at": 286.72
+  },
+  {
+   "script": "eighty six",
+   "heard": "86",
+   "at": 319.15
+  },
+  {
+   "script": "five point six",
+   "heard": "5 .6",
+   "at": 334.24
+  },
+  {
+   "script": "seven",
+   "heard": "7",
+   "at": 338.83
+  },
+  {
+   "script": "five",
+   "heard": "5",
+   "at": 440.38
+  },
+  {
+   "script": "four",
+   "heard": "4",
+   "at": 451.46
+  },
+  {
+   "script": "four",
+   "heard": "4",
+   "at": 452.38
+  },
+  {
+   "script": "two point six",
+   "heard": "2 .6",
+   "at": 453.34
+  },
+  {
+   "script": "four",
+   "heard": "4",
+   "at": 455.86
+  },
+  {
+   "script": "four",
+   "heard": "4",
+   "at": 458.05
+  },
+  {
+   "script": "zero point seven",
+   "heard": "0 .7",
+   "at": 462.22
+  },
+  {
+   "script": "three thirteen",
+   "heard": "3 .13",
+   "at": 474.8
+  },
+  {
+   "script": "zero point eight",
+   "heard": "0 .8",
+   "at": 480.56
+  },
+  {
+   "script": "one",
+   "heard": "1",
+   "at": 503.91
+  },
+  {
+   "script": "fifty",
+   "heard": "50",
+   "at": 548.14
+  },
+  {
+   "script": "waits",
+   "heard": "weights",
+   "at": 556.9
+  },
+  {
+   "script": "fifty",
+   "heard": "50",
+   "at": 561.74
+  },
+  {
+   "script": "apppy",
+   "heard": "app py",
+   "at": 599.88
+  },
+  {
+   "script": "dicts",
+   "heard": "dix",
+   "at": 616.39
+  },
+  {
+   "script": "asyncio",
+   "heard": "a synchio",
+   "at": 627.6
+  }
+ ],
+ "written_over_silence": [],
+ "word_median_offset": -0.017,
+ "word_95pct_spread": 0.106,
+ "word_max_spread": 0.431,
+ "cues": [
+  {
+   "phrase": "You type",
+   "picture": 15.183,
+   "placed": 15.451,
+   "heard": 15.442
+  },
+  {
+   "phrase": "forks",
+   "picture": 18.1,
+   "placed": 18.408,
+   "heard": 18.36
+  },
+  {
+   "phrase": "its own number",
+   "picture": 21.783,
+   "placed": 22.088,
+   "heard": 22.08
+  },
+  {
+   "phrase": "replaces",
+   "picture": 24.0,
+   "placed": 24.316,
+   "heard": 24.28
+  },
+  {
+   "phrase": "container",
+   "picture": 28.867,
+   "placed": 29.175,
+   "heard": 29.18
+  },
+  {
+   "phrase": "address space",
+   "picture": 31.683,
+   "placed": 31.99,
+   "heard": 32.02
+  },
+  {
+   "phrase": "machine code",
+   "picture": 32.983,
+   "placed": 33.3,
+   "heard": 33.232
+  },
+  {
+   "phrase": "data,",
+   "picture": 34.133,
+   "placed": 34.437,
+   "heard": 34.218
+  },
+  {
+   "phrase": "a heap",
+   "picture": 34.833,
+   "placed": 35.137,
+   "heard": 35.176
+  },
+  {
+   "phrase": "a stack",
+   "picture": 37.433,
+   "placed": 37.737,
+   "heard": 37.74
+  },
+  {
+   "phrase": "virtual",
+   "picture": 41.617,
+   "placed": 41.933,
+   "heard": 41.92
+  },
+  {
+   "phrase": "one page at a time",
+   "picture": 44.683,
+   "placed": 44.995,
+   "heard": 44.88
+  },
+  {
+   "phrase": "four pages",
+   "picture": 50.95,
+   "placed": 51.248,
+   "heard": 51.205
+  },
+  {
+   "phrase": "In all",
+   "picture": 52.967,
+   "placed": 53.268,
+   "heard": 53.282
+  },
+  {
+   "phrase": "table of open files",
+   "picture": 62.667,
+   "placed": 62.979,
+   "heard": 63.0
+  },
+  {
+   "phrase": "one thread",
+   "picture": 70.417,
+   "placed": 70.704,
+   "heard": 70.68
+  },
+  {
+   "phrase": "schedules",
+   "picture": 72.517,
+   "placed": 72.829,
+   "heard": 72.72
+  },
+  {
+   "phrase": "compiled",
+   "picture": 78.25,
+   "placed": 78.567,
+   "heard": 78.56
+  },
+  {
+   "phrase": "tokens",
+   "picture": 82.627,
+   "placed": 82.929,
+   "heard": 82.88
+  },
+  {
+   "phrase": "three names",
+   "picture": 84.333,
+   "placed": 84.658,
+   "heard": 84.618
+  },
+  {
+   "phrase": "two operators",
+   "picture": 85.233,
+   "placed": 85.508,
+   "heard": 85.5
+  },
+  {
+   "phrase": "a tree",
+   "picture": 88.867,
+   "placed": 89.175,
+   "heard": 89.12
+  },
+  {
+   "phrase": "an assignment",
+   "picture": 92.05,
+   "placed": 92.342,
+   "heard": 92.36
+  },
+  {
+   "phrase": "target is s",
+   "picture": 93.4,
+   "placed": 93.714,
+   "heard": 93.7
+  },
+  {
+   "phrase": "an addition",
+   "picture": 95.483,
+   "placed": 95.807,
+   "heard": 95.82
+  },
+  {
+   "phrase": "of s and p",
+   "picture": 96.583,
+   "placed": 96.854,
+   "heard": 96.813
+  },
+  {
+   "phrase": "walks the tree",
+   "picture": 99.133,
+   "placed": 99.442,
+   "heard": 99.32
+  },
+  {
+   "phrase": "bytecode",
+   "picture": 100.367,
+   "placed": 100.667,
+   "heard": 100.64
+  },
+  {
+   "phrase": "Push s and p",
+   "picture": 104.083,
+   "placed": 104.377,
+   "heard": 104.31
+  },
+  {
+   "phrase": "Add them",
+   "picture": 105.967,
+   "placed": 106.267,
+   "heard": 106.243
+  },
+  {
+   "phrase": "Store the result",
+   "picture": 107.083,
+   "placed": 107.39,
+   "heard": 107.36
+  },
+  {
+   "phrase": "code object",
+   "picture": 110.733,
+   "placed": 111.046,
+   "heard": 111.04
+  },
+  {
+   "phrase": "its constants",
+   "picture": 114.183,
+   "placed": 114.433,
+   "heard": 114.46
+  },
+  {
+   "phrase": "variable names",
+   "picture": 115.333,
+   "placed": 115.658,
+   "heard": 115.66
+  },
+  {
+   "phrase": "cached on disk",
+   "picture": 119.233,
+   "placed": 119.533,
+   "heard": 119.52
+  },
+  {
+   "phrase": "skips",
+   "picture": 122.833,
+   "placed": 123.158,
+   "heard": 123.06
+  },
+  {
+   "phrase": "a loop",
+   "picture": 128.833,
+   "placed": 129.133,
+   "heard": 129.1
+  },
+  {
+   "phrase": "reads one instruction",
+   "picture": 130.55,
+   "placed": 130.858,
+   "heard": 130.88
+  },
+  {
+   "phrase": "does what it says",
+   "picture": 132.083,
+   "placed": 132.383,
+   "heard": 132.377
+  },
+  {
+   "phrase": "moves on",
+   "picture": 133.183,
+   "placed": 133.495,
+   "heard": 133.48
+  },
+  {
+   "phrase": "a frame",
+   "picture": 135.833,
+   "placed": 136.146,
+   "heard": 136.14
+  },
+  {
+   "phrase": "local variables",
+   "picture": 137.033,
+   "placed": 137.343,
+   "heard": 137.34
+  },
+  {
+   "phrase": "small stack",
+   "picture": 138.267,
+   "placed": 138.58,
+   "heard": 138.62
+  },
+  {
+   "phrase": "Follow",
+   "picture": 141.283,
+   "placed": 141.534,
+   "heard": 141.503
+  },
+  {
+   "phrase": "pushes the next item",
+   "picture": 144.3,
+   "placed": 144.604,
+   "heard": 144.46
+  },
+  {
+   "phrase": "a store pops",
+   "picture": 146.383,
+   "placed": 146.691,
+   "heard": 146.7
+  },
+  {
+   "phrase": "s and p are pushed",
+   "picture": 148.75,
+   "placed": 149.059,
+   "heard": 148.98
+  },
+  {
+   "phrase": "The add pops",
+   "picture": 150.583,
+   "placed": 150.899,
+   "heard": 150.918
+  },
+  {
+   "phrase": "a store puts",
+   "picture": 153.683,
+   "placed": 153.996,
+   "heard": 154.0
+  },
+  {
+   "phrase": "A jump",
+   "picture": 156.067,
+   "placed": 156.351,
+   "heard": 156.353
+  },
+  {
+   "phrase": "runs out",
+   "picture": 161.767,
+   "placed": 162.179,
+   "heard": 162.1
+  },
+  {
+   "phrase": "returns the value",
+   "picture": 163.117,
+   "placed": 163.529,
+   "heard": 163.42
+  },
+  {
+   "phrase": "thrown away",
+   "picture": 166.167,
+   "placed": 166.579,
+   "heard": 166.58
+  },
+  {
+   "phrase": "adapts",
+   "picture": 169.0,
+   "placed": 169.308,
+   "heard": 169.2
+  },
+  {
+   "phrase": "keeps seeing",
+   "picture": 171.167,
+   "placed": 171.46,
+   "heard": 171.44
+  },
+  {
+   "phrase": "rewritten in place",
+   "picture": 172.867,
+   "placed": 173.173,
+   "heard": 173.16
+  },
+  {
+   "phrase": "integers only",
+   "picture": 179.217,
+   "placed": 179.516,
+   "heard": 179.52
+  },
+  {
+   "phrase": "is an object",
+   "picture": 187.35,
+   "placed": 187.655,
+   "heard": 187.56
+  },
+  {
+   "phrase": "reference count",
+   "picture": 193.317,
+   "placed": 193.607,
+   "heard": 193.62
+  },
+  {
+   "phrase": "pointer to its type",
+   "picture": 194.583,
+   "placed": 194.894,
+   "heard": 194.94
+  },
+  {
+   "phrase": "this integer",
+   "picture": 197.183,
+   "placed": 197.492,
+   "heard": 197.46
+  },
+  {
+   "phrase": "C would use",
+   "picture": 199.45,
+   "placed": 199.754,
+   "heard": 199.72
+  },
+  {
+   "phrase": "the header comes first",
+   "picture": 200.75,
+   "placed": 201.067,
+   "heard": 201.1
+  },
+  {
+   "phrase": "the number itself",
+   "picture": 202.1,
+   "placed": 202.386,
+   "heard": 202.415
+  },
+  {
+   "phrase": "a name, bound",
+   "picture": 207.567,
+   "placed": 207.875,
+   "heard": 207.88
+  },
+  {
+   "phrase": "Bind a second name",
+   "picture": 210.067,
+   "placed": 210.352,
+   "heard": 210.252
+  },
+  {
+   "phrase": "append through it",
+   "picture": 212.05,
+   "placed": 212.352,
+   "heard": 212.272
+  },
+  {
+   "phrase": "the first name sees",
+   "picture": 213.25,
+   "placed": 213.564,
+   "heard": 213.58
+  },
+  {
+   "phrase": "only one list",
+   "picture": 215.867,
+   "placed": 216.167,
+   "heard": 216.16
+  },
+  {
+   "phrase": "Equals compares",
+   "picture": 217.733,
+   "placed": 217.999,
+   "heard": 217.98
+  },
+  {
+   "phrase": "Is compares identity",
+   "picture": 219.733,
+   "placed": 220.004,
+   "heard": 219.98
+  },
+  {
+   "phrase": "still two objects",
+   "picture": 223.783,
+   "placed": 224.084,
+   "heard": 224.1
+  },
+  {
+   "phrase": "one shared copy",
+   "picture": 226.6,
+   "placed": 226.907,
+   "heard": 226.84
+  },
+  {
+   "phrase": "from minus five",
+   "picture": 229.0,
+   "placed": 229.319,
+   "heard": 229.325
+  },
+  {
+   "phrase": "so comparing",
+   "picture": 231.906,
+   "placed": 232.222,
+   "heard": 232.212
+  },
+  {
+   "phrase": "true for two fifty-six",
+   "picture": 233.267,
+   "placed": 233.572,
+   "heard": 233.5
+  },
+  {
+   "phrase": "false for a two fifty-seven",
+   "picture": 234.95,
+   "placed": 235.272,
+   "heard": 235.26
+  },
+  {
+   "phrase": "Keep is for None",
+   "picture": 238.083,
+   "placed": 238.384,
+   "heard": 238.355
+  },
+  {
+   "phrase": "all these objects",
+   "picture": 244.067,
+   "placed": 244.367,
+   "heard": 244.36
+  },
+  {
+   "phrase": "the count itself",
+   "picture": 246.183,
+   "placed": 246.482,
+   "heard": 246.482
+  },
+  {
+   "phrase": "adds one",
+   "picture": 248.667,
+   "placed": 248.96,
+   "heard": 248.88
+  },
+  {
+   "phrase": "takes one off",
+   "picture": 251.033,
+   "placed": 251.322,
+   "heard": 251.22
+  },
+  {
+   "phrase": "reaches zero",
+   "picture": 252.967,
+   "placed": 253.272,
+   "heard": 253.3
+  },
+  {
+   "phrase": "is freed",
+   "picture": 254.533,
+   "placed": 254.847,
+   "heard": 254.8
+  },
+  {
+   "phrase": "a cycle",
+   "picture": 257.567,
+   "placed": 257.688,
+   "heard": 257.66
+  },
+  {
+   "phrase": "refer to each other",
+   "picture": 259.383,
+   "placed": 259.768,
+   "heard": 259.76
+  },
+  {
+   "phrase": "no name can reach",
+   "picture": 262.333,
+   "placed": 262.718,
+   "heard": 262.72
+  },
+  {
+   "phrase": "garbage collector",
+   "picture": 266.167,
+   "placed": 266.467,
+   "heard": 266.48
+  },
+  {
+   "phrase": "tracks the objects",
+   "picture": 267.833,
+   "placed": 268.142,
+   "heard": 268.16
+  },
+  {
+   "phrase": "only refer to one another",
+   "picture": 271.467,
+   "placed": 271.767,
+   "heard": 271.76
+  },
+  {
+   "phrase": "Young objects",
+   "picture": 273.617,
+   "placed": 273.929,
+   "heard": 273.912
+  },
+  {
+   "phrase": "more rarely",
+   "picture": 277.017,
+   "placed": 277.33,
+   "heard": 277.282
+  },
+  {
+   "phrase": "own allocator",
+   "picture": 280.15,
+   "placed": 280.459,
+   "heard": 280.46
+  },
+  {
+   "phrase": "a megabyte",
+   "picture": 285.117,
+   "placed": 285.406,
+   "heard": 285.4
+  },
+  {
+   "phrase": "cuts it into pools",
+   "picture": 287.3,
+   "placed": 287.606,
+   "heard": 287.565
+  },
+  {
+   "phrase": "each pool into blocks",
+   "picture": 288.8,
+   "placed": 289.106,
+   "heard": 289.08
+  },
+  {
+   "phrase": "A freed block",
+   "picture": 291.5,
+   "placed": 291.806,
+   "heard": 291.863
+  },
+  {
+   "phrase": "next object",
+   "picture": 292.933,
+   "placed": 293.244,
+   "heard": 293.26
+  },
+  {
+   "phrase": "array of references",
+   "picture": 298.117,
+   "placed": 298.417,
+   "heard": 298.46
+  },
+  {
+   "phrase": "spare room",
+   "picture": 299.667,
+   "placed": 299.979,
+   "heard": 299.94
+  },
+  {
+   "phrase": "Reading item",
+   "picture": 301.383,
+   "placed": 301.692,
+   "heard": 301.665
+  },
+  {
+   "phrase": "single step",
+   "picture": 302.7,
+   "placed": 303.005,
+   "heard": 303.02
+  },
+  {
+   "phrase": "computed",
+   "picture": 304.667,
+   "placed": 304.977,
+   "heard": 304.98
+  },
+  {
+   "phrase": "Append fills",
+   "picture": 307.65,
+   "placed": 307.563,
+   "heard": 307.49
+  },
+  {
+   "phrase": "room runs out",
+   "picture": 309.85,
+   "placed": 310.226,
+   "heard": 310.26
+  },
+  {
+   "phrase": "a bigger block",
+   "picture": 311.8,
+   "placed": 312.176,
+   "heard": 312.2
+  },
+  {
+   "phrase": "free again",
+   "picture": 315.183,
+   "placed": 315.551,
+   "heard": 315.52
+  },
+  {
+   "phrase": "A million appends",
+   "picture": 316.417,
+   "placed": 316.788,
+   "heard": 316.803
+  },
+  {
+   "phrase": "only",
+   "picture": 318.437,
+   "placed": 318.801,
+   "heard": 318.74
+  },
+  {
+   "phrase": "constant time",
+   "picture": 320.417,
+   "placed": 320.766,
+   "heard": 320.69
+  },
+  {
+   "phrase": "inserting at the front",
+   "picture": 323.1,
+   "placed": 323.409,
+   "heard": 323.44
+  },
+  {
+   "phrase": "in checks them",
+   "picture": 325.8,
+   "placed": 326.109,
+   "heard": 326.14
+  },
+  {
+   "phrase": "On a million items",
+   "picture": 328.083,
+   "placed": 328.396,
+   "heard": 328.413
+  },
+  {
+   "phrase": "a quarter of a millisecond",
+   "picture": 330.367,
+   "placed": 330.671,
+   "heard": 330.66
+  },
+  {
+   "phrase": "A set",
+   "picture": 336.3,
+   "placed": 336.605,
+   "heard": 336.63
+  },
+  {
+   "phrase": "the structure",
+   "picture": 343.317,
+   "placed": 343.625,
+   "heard": 343.62
+  },
+  {
+   "phrase": "a module's globals",
+   "picture": 345.967,
+   "placed": 346.268,
+   "heard": 346.315
+  },
+  {
+   "phrase": "an object's dunder dict",
+   "picture": 348.583,
+   "placed": 348.879,
+   "heard": 348.9
+  },
+  {
+   "phrase": "keyword arguments",
+   "picture": 350.85,
+   "placed": 351.154,
+   "heard": 351.16
+  },
+  {
+   "phrase": "store a key",
+   "picture": 354.667,
+   "placed": 354.983,
+   "heard": 355.0
+  },
+  {
+   "phrase": "hashes it",
+   "picture": 355.95,
+   "placed": 356.258,
+   "heard": 356.22
+  },
+  {
+   "phrase": "low bits",
+   "picture": 359.783,
+   "placed": 360.088,
+   "heard": 360.1
+  },
+  {
+   "phrase": "choose a slot",
+   "picture": 360.817,
+   "placed": 361.126,
+   "heard": 361.06
+  },
+  {
+   "phrase": "points to an entry",
+   "picture": 364.05,
+   "placed": 364.351,
+   "heard": 364.3
+  },
+  {
+   "phrase": "the key and its value",
+   "picture": 365.533,
+   "placed": 365.838,
+   "heard": 365.83
+  },
+  {
+   "phrase": "insertion order",
+   "picture": 367.6,
+   "placed": 367.913,
+   "heard": 367.92
+  },
+  {
+   "phrase": "two keys",
+   "picture": 370.9,
+   "placed": 371.204,
+   "heard": 371.18
+  },
+  {
+   "phrase": "the same slot",
+   "picture": 371.7,
+   "placed": 372.004,
+   "heard": 372.0
+  },
+  {
+   "phrase": "tries another slot",
+   "picture": 375.1,
+   "placed": 375.394,
+   "heard": 375.38
+  },
+  {
+   "phrase": "a free one",
+   "picture": 379.2,
+   "placed": 379.506,
+   "heard": 379.5
+  },
+  {
+   "phrase": "A lookup",
+   "picture": 382.233,
+   "placed": 382.511,
+   "heard": 382.525
+  },
+  {
+   "phrase": "slot,",
+   "picture": 384.633,
+   "placed": 384.968,
+   "heard": 384.862
+  },
+  {
+   "phrase": "compare the key",
+   "picture": 385.433,
+   "placed": 385.559,
+   "heard": 385.525
+  },
+  {
+   "phrase": "read the value",
+   "picture": 386.5,
+   "placed": 386.522,
+   "heard": 386.52
+  },
+  {
+   "phrase": "Five keys",
+   "picture": 387.45,
+   "placed": 387.862,
+   "heard": 387.82
+  },
+  {
+   "phrase": "five million",
+   "picture": 388.467,
+   "placed": 388.887,
+   "heard": 388.86
+  },
+  {
+   "phrase": "constant time",
+   "picture": 391.317,
+   "placed": 391.712,
+   "heard": 391.695
+  },
+  {
+   "phrase": "still slower",
+   "picture": 394.333,
+   "placed": 394.744,
+   "heard": 394.76
+  },
+  {
+   "phrase": "two thirds full",
+   "picture": 402.067,
+   "placed": 402.373,
+   "heard": 402.34
+  },
+  {
+   "phrase": "rebuilt",
+   "picture": 404.383,
+   "placed": 404.693,
+   "heard": 404.7
+  },
+  {
+   "phrase": "must never change",
+   "picture": 407.983,
+   "placed": 408.268,
+   "heard": 408.12
+  },
+  {
+   "phrase": "hashable",
+   "picture": 410.45,
+   "placed": 410.756,
+   "heard": 410.74
+  },
+  {
+   "phrase": "unlike lists",
+   "picture": 413.733,
+   "placed": 414.043,
+   "heard": 414.04
+  },
+  {
+   "phrase": "Threads share",
+   "picture": 418.933,
+   "placed": 419.186,
+   "heard": 419.193
+  },
+  {
+   "phrase": "the same reference counts",
+   "picture": 422.083,
+   "placed": 422.389,
+   "heard": 422.4
+  },
+  {
+   "phrase": "two threads changed",
+   "picture": 424.233,
+   "placed": 424.539,
+   "heard": 424.5
+  },
+  {
+   "phrase": "at the same instant",
+   "picture": 425.9,
+   "placed": 426.214,
+   "heard": 426.16
+  },
+  {
+   "phrase": "an update could be lost",
+   "picture": 427.133,
+   "placed": 427.451,
+   "heard": 427.438
+  },
+  {
+   "phrase": "memory corrupted",
+   "picture": 428.8,
+   "placed": 429.101,
+   "heard": 429.12
+  },
+  {
+   "phrase": "one lock",
+   "picture": 432.033,
+   "placed": 432.337,
+   "heard": 432.32
+  },
+  {
+   "phrase": "must hold it",
+   "picture": 436.583,
+   "placed": 436.879,
+   "heard": 436.8
+  },
+  {
+   "phrase": "waited five milliseconds",
+   "picture": 439.666,
+   "placed": 439.966,
+   "heard": 439.96
+  },
+  {
+   "phrase": "Here are four threads",
+   "picture": 443.466,
+   "placed": 443.771,
+   "heard": 443.8
+  },
+  {
+   "phrase": "threads buy nothing",
+   "picture": 449.617,
+   "placed": 449.929,
+   "heard": 449.913
+  },
+  {
+   "phrase": "no faster than",
+   "picture": 454.633,
+   "placed": 454.924,
+   "heard": 454.89
+  },
+  {
+   "phrase": "On four processes",
+   "picture": 457.533,
+   "placed": 457.824,
+   "heard": 457.814
+  },
+  {
+   "phrase": "its own lock",
+   "picture": 460.633,
+   "placed": 460.949,
+   "heard": 460.96
+  },
+  {
+   "phrase": "A thread that waits",
+   "picture": 465.8,
+   "placed": 466.114,
+   "heard": 466.135
+  },
+  {
+   "phrase": "input and output",
+   "picture": 471.839,
+   "placed": 472.14,
+   "heard": 472.12
+  },
+  {
+   "phrase": "since version",
+   "picture": 473.867,
+   "placed": 474.16,
+   "heard": 474.16
+  },
+  {
+   "phrase": "the four threads take",
+   "picture": 479.231,
+   "placed": 479.54,
+   "heard": 479.567
+  },
+  {
+   "phrase": "not your program",
+   "picture": 485.267,
+   "placed": 485.575,
+   "heard": 485.568
+  },
+  {
+   "phrase": "locks of its own",
+   "picture": 488.883,
+   "placed": 489.187,
+   "heard": 489.14
+  },
+  {
+   "phrase": "cannot touch",
+   "picture": 493.983,
+   "placed": 494.283,
+   "heard": 494.22
+  },
+  {
+   "phrase": "belong to the kernel",
+   "picture": 497.45,
+   "placed": 497.733,
+   "heard": 497.72
+  },
+  {
+   "phrase": "has to ask",
+   "picture": 500.133,
+   "placed": 500.438,
+   "heard": 500.3
+  },
+  {
+   "phrase": "a system call",
+   "picture": 501.033,
+   "placed": 501.351,
+   "heard": 501.34
+  },
+  {
+   "phrase": "descriptor one",
+   "picture": 503.05,
+   "placed": 503.363,
+   "heard": 503.36
+  },
+  {
+   "phrase": "switches to kernel mode",
+   "picture": 505.517,
+   "placed": 505.82,
+   "heard": 505.7
+  },
+  {
+   "phrase": "does the work",
+   "picture": 507.616,
+   "placed": 507.933,
+   "heard": 507.84
+  },
+  {
+   "phrase": "switches back",
+   "picture": 508.583,
+   "placed": 508.895,
+   "heard": 508.88
+  },
+  {
+   "phrase": "round trip",
+   "picture": 510.267,
+   "placed": 510.583,
+   "heard": 510.58
+  },
+  {
+   "phrase": "Python's own memory",
+   "picture": 513.15,
+   "placed": 513.433,
+   "heard": 513.42
+  },
+  {
+   "phrase": "output is buffered",
+   "picture": 515.233,
+   "placed": 515.54,
+   "heard": 515.46
+  },
+  {
+   "phrase": "become",
+   "picture": 518.463,
+   "placed": 518.763,
+   "heard": 518.66
+  },
+  {
+   "phrase": "a single system call",
+   "picture": 518.8,
+   "placed": 519.113,
+   "heard": 519.02
+  },
+  {
+   "phrase": "a read on an empty socket",
+   "picture": 523.9,
+   "placed": 524.212,
+   "heard": 524.262
+  },
+  {
+   "phrase": "puts the thread to sleep",
+   "picture": 526.3,
+   "placed": 526.6,
+   "heard": 526.5
+  },
+  {
+   "phrase": "no processor",
+   "picture": 528.583,
+   "placed": 528.89,
+   "heard": 528.82
+  },
+  {
+   "phrase": "another thread",
+   "picture": 530.533,
+   "placed": 530.84,
+   "heard": 530.82
+  },
+  {
+   "phrase": "When the data arrives",
+   "picture": 532.433,
+   "placed": 532.73,
+   "heard": 532.743
+  },
+  {
+   "phrase": "wakes it up",
+   "picture": 534.167,
+   "placed": 534.48,
+   "heard": 534.38
+  },
+  {
+   "phrase": "context switch",
+   "picture": 537.6,
+   "placed": 537.9,
+   "heard": 537.76
+  },
+  {
+   "phrase": "requests",
+   "picture": 548.15,
+   "placed": 548.444,
+   "heard": 548.42
+  },
+  {
+   "phrase": "seconds",
+   "picture": 552.917,
+   "placed": 553.225,
+   "heard": 553.14
+  },
+  {
+   "phrase": "its own thread",
+   "picture": 555.3,
+   "placed": 555.609,
+   "heard": 555.56
+  },
+  {
+   "phrase": "the waits overlap",
+   "picture": 556.483,
+   "placed": 556.795,
+   "heard": 556.8
+  },
+  {
+   "phrase": "a tenth of a second",
+   "picture": 559.167,
+   "placed": 559.473,
+   "heard": 559.44
+  },
+  {
+   "phrase": "The price",
+   "picture": 560.766,
+   "placed": 561.073,
+   "heard": 561.1
+  },
+  {
+   "phrase": "Asyncio",
+   "picture": 566.067,
+   "placed": 566.322,
+   "heard": 566.18
+  },
+  {
+   "phrase": "a single thread",
+   "picture": 568.167,
+   "placed": 568.485,
+   "heard": 568.48
+  },
+  {
+   "phrase": "A coroutine runs",
+   "picture": 569.766,
+   "placed": 570.072,
+   "heard": 570.083
+  },
+  {
+   "phrase": "it is paused",
+   "picture": 573.917,
+   "placed": 574.221,
+   "heard": 574.22
+  },
+  {
+   "phrase": "asks the kernel",
+   "picture": 575.95,
+   "placed": 576.26,
+   "heard": 576.14
+  },
+  {
+   "phrase": "resumes",
+   "picture": 578.667,
+   "placed": 578.971,
+   "heard": 578.96
+  },
+  {
+   "phrase": "If the program waits",
+   "picture": 583.55,
+   "placed": 583.859,
+   "heard": 583.882
+  },
+  {
+   "phrase": "threads, or asyncio",
+   "picture": 586.567,
+   "placed": 586.869,
+   "heard": 586.795
+  },
+  {
+   "phrase": "If it computes",
+   "picture": 589.7,
+   "placed": 589.984,
+   "heard": 589.977
+  },
+  {
+   "phrase": "processes",
+   "picture": 592.116,
+   "placed": 592.428,
+   "heard": 591.98
+  },
+  {
+   "phrase": "measure",
+   "picture": 593.8,
+   "placed": 594.106,
+   "heard": 594.1
+  },
+  {
+   "phrase": "makes a process",
+   "picture": 601.4,
+   "placed": 601.71,
+   "heard": 601.6
+  },
+  {
+   "phrase": "compiles the file",
+   "picture": 603.65,
+   "placed": 603.948,
+   "heard": 603.86
+  },
+  {
+   "phrase": "a loop written in C",
+   "picture": 605.683,
+   "placed": 605.985,
+   "heard": 606.0
+  },
+  {
+   "phrase": "is an object",
+   "picture": 610.033,
+   "placed": 610.342,
+   "heard": 610.3
+  },
+  {
+   "phrase": "freed when",
+   "picture": 612.25,
+   "placed": 612.545,
+   "heard": 612.507
+  },
+  {
+   "phrase": "Lists are arrays",
+   "picture": 614.383,
+   "placed": 614.68,
+   "heard": 614.66
+  },
+  {
+   "phrase": "One lock",
+   "picture": 618.4,
+   "placed": 618.664,
+   "heard": 618.635
+  },
+  {
+   "phrase": "goes through the kernel",
+   "picture": 623.433,
+   "placed": 623.744,
+   "heard": 623.58
+  },
+  {
+   "phrase": "a program that waits",
+   "picture": 625.167,
+   "placed": 625.491,
+   "heard": 625.5
+  },
+  {
+   "phrase": "Ten pictures",
+   "picture": 631.083,
+   "placed": 631.383,
+   "heard": 631.357
+  }
+ ],
+ "text": "What really happens when you run a Python program? 10 pictures, from your source file down to the kernel, to have in your head for an interview. You type Python app.py. The shell forks. The kernel makes a copy of it, a new process with its own number. Then that copy replaces its program with the Python interpreter. A process is the kernel's container for a running program. It owns an address space, machine code, data, a heap that grows as objects are made, and a stack for the interpreter's own C calls. These addresses are virtual. The kernel backs them with real memory one page at a time, and only when a page is first touched. Of this stack 16 megabytes, four pages are in memory. In all, on this Mac, the process has reserved 387 gigabytes of addresses, and it occupies 15 megabytes of RAM. It also owns a table of open files. Descriptors 0, 1 and 2 are its input, its output, and its errors. And it has one thread, the unit the kernel schedules onto a processor core. Python is compiled before it runs. CPython first cuts the source text into tokens. Here, three names and two operators. A parser arranges the tokens into a tree that follows the grammar. This line is an assignment. Its target is S, and its value is an addition of S and P. Then the compiler walks the tree and writes bytecode, instructions for a simple stack machine. push s and p add them store the result in s the whole function becomes a code object 44 bytes of bytecode with its constants and its variable names for a module you import the result is cached on disk in the PI cache folder so the next run skips the compiling bytecode is run by a loop written in C it reads one instruction does what it says and moves on to the next. Each call gets a frame, its local variables, and a small stack for values in transit. Follow one turn of the for loop. The first instruction pushes the next item, 3, and a store pops it into P. Then S and P are pushed. The add pops both and pushes their sum, and a store puts it back in S. A jump goes back up and the loop goes round again. 7, then 12. When the list runs out, the function returns the value on top of its stack and the frame is thrown away. The interpreter also adapts. An instruction that keeps seeing the same types is rewritten in place into a specialized one. At its second addition, the generic add became an add for integers only. Everything those instructions push and pop is an object. And in the standard build, every object starts with the same two fields, a reference count and a pointer to its type. That is why this integer takes 28 bytes, where C would use 8. The header comes first, the number itself last. A variable is not a box that holds a value. It is a name bound to an object. bind a second name to the same list, append through it, and the first name sees four items. There is only one list. Equals compares values. Is compares identity, the address. Two equal lists are still two objects. And CPython keeps one shared copy of each small integer, from minus 5 to 256. So comparing with is gives true for 256 and false for a 257 built at runtime. time. Keep is for none, never for numbers. Who frees all these objects? First, the count itself. A new reference adds one, a reference that goes away takes one off. The moment it reaches zero, the object is freed. But counting cannot see a cycle. Two objects that refer to each other keep each other at one, even when no name can reach them. So CPython also runs a garbage collector. It tracks the objects that can hold references and looks for groups that only refer to one another. Young objects are checked often, the ones that survive more rarely. Underneath sits CPython's own allocator for small objects. Asking the system is slow, so it takes a megabyte at a time, and arena, cuts it into pools and each pool into blocks of one size. A freed block goes to the next object of that size. A list is an array of references with spare room at the end. Reading item I is a single step. Its address is computed, not searched for. Append fills the next free slot. When the room runs out, the list asks for a bigger block with extra space, so the next appends are free again. A million appends ask for more room only 86 times, constant time on average. But inserting at the front shifts every item and in checks them one by one. On a million items, the insert takes a quarter of a millisecond and the search for a missing value 5.6 milliseconds. A set answers the same question in 7 nanoseconds. The dict is the structure Python itself runs on. A module's globals are a dict, so is an object's dunder dict. So are the keyword arguments a function collects. To store a key, Python hashes it, a number computed from its contents. The low bits of the hash choose a slot in a small index table, and the slot points to an entry, the key and its value, kept in insertion order. When two keys want the same slot, that is a collision. Python just tries another slot in a sequence derived from the hash until it finds a free one. A lookup repeats the walk. Hash, slot, compare the key, read the value. Five keys, or five million, it tries one or two slots, constant time on average. The big dict is still slower because its table no longer fits in the processor's cache. Two rules follow. The table is kept at most two-thirds full. Past that, it is rebuilt, here with twice the slots. And a key's hash must never change. So keys must be hashable, like strings, numbers, and tuples of those, and unlike lists. Threads share one process. The same objects and the same reference counts. If two threads changed one count at the same instant, an update could be lost, and memory corrupted. CPython's answer is one lock, the global interpreter lock, or gil. A thread must hold it to run Python bytecode, and one that has waited 5 milliseconds asks the holder to pass it on. Here are four threads traced. One runs at a time. So for pure Python computing, threads buy nothing. 4 jobs on 4 threads take 2.6 seconds, no faster than 4 jobs in a row. On 4 processes, each with its own interpreter and its own lock. 0.7. Two things soften this. A thread that waits, on the network or the disk, releases the lock while it waits, so threads still help with input and output. And since version 3.13, there is an optional build with no global lock. There, the four threads take 0.8 seconds. Either way, the lock protects the interpreter, not your program. Data shared between threads still needs locks of its own. A process cannot touch the screen, the disk, or the network. They belong to the kernel. To print, Python has to ask, with a system call, write on descriptor 1. The processor switches to kernel mode, the kernel does the work, and switches back. That round trip costs several times more than a write into Python's own memory. So output is buffered. A thousand prints to a file become a single system call. And when the answer is not there yet, a read on an empty socket, the kernel puts the thread to sleep. It uses no processor, and the core runs another thread instead. When the data arrives, the kernel wakes it up. Giving up the core like this is a voluntary context switch. A hundred reads, a hundred of them. Most servers wait far more than they compute. Take 50 requests that each take a tenth of a second. One after the other, five seconds. Give each request its own thread and the weights overlap. The whole batch takes a tenth of a second. The price is 50 threads, each with its own stack, for the kernel to schedule. AsyncIO gets the same result with a single thread. A coroutine runs until it awaits something that is not ready. Then it is paused, and an event loop asks the kernel which sockets have data and resumes the coroutines that can go on. So the rule is short. If the program waits on input and output, threads or AsyncIO and its single thread. If it computes in pure Python, processes, and measure before you choose. So Python app.py, the kernel makes a process. CPython compiles the file to bytecode, and a loop written in C runs it, frame by frame. Every value is an object, with a count and a type, freed when the count reaches zero. Lists are arrays. Dix are hash tables. One lock lets one thread run Python at a time. Everything outside the process goes through the kernel. And a program that waits wants threads or a synchIO, one that computes wants processes. Ten pictures. Now they are yours."
+}

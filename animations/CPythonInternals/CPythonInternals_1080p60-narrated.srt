@@ -1,0 +1,663 @@
+1
+00:00:01,800 --> 00:00:04,862
+What really happens when you run a Python program?
+
+2
+00:00:04,902 --> 00:00:08,100
+Ten pictures, from your source file down to the kernel,
+
+3
+00:00:08,140 --> 00:00:10,240
+to have in your head for an interview.
+
+4
+00:00:15,451 --> 00:00:17,919
+You type python app.py.
+
+5
+00:00:17,959 --> 00:00:23,439
+The shell forks: the kernel makes a copy of it, a new process with its own number.
+
+6
+00:00:23,479 --> 00:00:27,566
+Then that copy replaces its program with the Python interpreter.
+
+7
+00:00:27,850 --> 00:00:31,425
+A process is the kernel's container for a running program.
+
+8
+00:00:31,465 --> 00:00:37,585
+It owns an address space: machine code, data, a heap that grows as objects are made,
+
+9
+00:00:37,625 --> 00:00:40,650
+and a stack for the interpreter's own C calls.
+
+10
+00:00:40,983 --> 00:00:42,993
+These addresses are virtual.
+
+11
+00:00:43,033 --> 00:00:46,444
+The kernel backs them with real memory one page at a time,
+
+12
+00:00:46,484 --> 00:00:49,070
+and only when a page is first touched.
+
+13
+00:00:49,110 --> 00:00:53,228
+Of this stack's sixteen megabytes, four pages are in memory.
+
+14
+00:00:53,268 --> 00:00:54,642
+In all, on this Mac,
+
+15
+00:00:54,682 --> 00:00:58,718
+the process has reserved three hundred eighty-seven gigabytes of addresses,
+
+16
+00:00:58,758 --> 00:01:01,733
+and it occupies fifteen megabytes of RAM.
+
+17
+00:01:02,017 --> 00:01:07,974
+It also owns a table of open files: descriptors zero, one and two are its input,
+
+18
+00:01:08,014 --> 00:01:10,202
+its output and its errors.
+
+19
+00:01:10,242 --> 00:01:15,317
+And it has one thread: the unit the kernel schedules onto a processor core.
+
+20
+00:01:17,917 --> 00:01:20,576
+Python is compiled before it runs.
+
+21
+00:01:20,616 --> 00:01:26,995
+CPython first cuts the source text into tokens: here, three names and two operators.
+
+22
+00:01:27,300 --> 00:01:31,464
+A parser arranges the tokens into a tree that follows the grammar.
+
+23
+00:01:31,504 --> 00:01:36,814
+This line is an assignment: its target is s, and its value is an addition,
+
+24
+00:01:36,854 --> 00:01:38,616
+of s and p.
+
+25
+00:01:38,717 --> 00:01:41,700
+Then the compiler walks the tree and writes bytecode:
+
+26
+00:01:41,740 --> 00:01:44,328
+instructions for a simple stack machine.
+
+27
+00:01:44,377 --> 00:01:46,164
+Push s and p.
+
+28
+00:01:46,267 --> 00:01:47,254
+Add them.
+
+29
+00:01:47,389 --> 00:01:49,264
+Store the result in s.
+
+30
+00:01:49,633 --> 00:01:54,255
+The whole function becomes a code object: forty-four bytes of bytecode,
+
+31
+00:01:54,295 --> 00:01:57,293
+with its constants and its variable names.
+
+32
+00:01:57,333 --> 00:02:02,255
+For a module you import, the result is cached on disk, in the pycache folder,
+
+33
+00:02:02,295 --> 00:02:04,845
+so the next run skips the compiling.
+
+34
+00:02:07,983 --> 00:02:10,668
+Bytecode is run by a loop, written in C.
+
+35
+00:02:10,708 --> 00:02:15,281
+It reads one instruction, does what it says, and moves on to the next.
+
+36
+00:02:15,321 --> 00:02:18,353
+Each call gets a frame: its local variables,
+
+37
+00:02:18,393 --> 00:02:21,243
+and a small stack for values in transit.
+
+38
+00:02:21,534 --> 00:02:23,539
+Follow one turn of the for loop.
+
+39
+00:02:23,579 --> 00:02:28,706
+The first instruction pushes the next item, three, and a store pops it into p.
+
+40
+00:02:28,746 --> 00:02:30,859
+Then s and p are pushed.
+
+41
+00:02:30,899 --> 00:02:33,794
+The add pops both, and pushes their sum.
+
+42
+00:02:33,834 --> 00:02:35,984
+And a store puts it back in s.
+
+43
+00:02:36,352 --> 00:02:41,552
+A jump goes back up, and the loop goes round again: seven, then twelve.
+
+44
+00:02:41,592 --> 00:02:45,739
+When the list runs out, the function returns the value on top of its stack,
+
+45
+00:02:45,779 --> 00:02:47,879
+and the frame is thrown away.
+
+46
+00:02:48,083 --> 00:02:50,458
+The interpreter also adapts.
+
+47
+00:02:50,498 --> 00:02:56,125
+An instruction that keeps seeing the same types is rewritten in place into a specialised one:
+
+48
+00:02:56,165 --> 00:03:01,066
+at its second addition, the generic add became an add for integers only.
+
+49
+00:03:05,167 --> 00:03:08,989
+Everything those instructions push and pop is an object.
+
+50
+00:03:09,029 --> 00:03:13,454
+And in the standard build, every object starts with the same two fields:
+
+51
+00:03:13,494 --> 00:03:16,606
+a reference count, and a pointer to its type.
+
+52
+00:03:16,917 --> 00:03:21,027
+That is why this integer takes twenty-eight bytes, where C would use eight:
+
+53
+00:03:21,067 --> 00:03:24,211
+the header comes first, the number itself last.
+
+54
+00:03:24,500 --> 00:03:27,535
+A variable is not a box that holds a value.
+
+55
+00:03:27,575 --> 00:03:30,311
+It is a name, bound to an object.
+
+56
+00:03:30,351 --> 00:03:33,411
+Bind a second name to the same list, append through it,
+
+57
+00:03:33,451 --> 00:03:37,642
+and the first name sees four items: there is only one list.
+
+58
+00:03:37,999 --> 00:03:39,964
+Equals compares values.
+
+59
+00:03:40,004 --> 00:03:43,019
+Is compares identity: the address.
+
+60
+00:03:43,059 --> 00:03:45,754
+Two equal lists are still two objects.
+
+61
+00:03:45,794 --> 00:03:49,279
+And CPython keeps one shared copy of each small integer,
+
+62
+00:03:49,319 --> 00:03:52,181
+from minus five to two hundred fifty-six:
+
+63
+00:03:52,221 --> 00:03:55,094
+so comparing with is gives true for two fifty-six,
+
+64
+00:03:55,134 --> 00:03:58,344
+and false for a two fifty-seven built at run time.
+
+65
+00:03:58,384 --> 00:04:01,134
+Keep is for None, never for numbers.
+
+66
+00:04:03,817 --> 00:04:05,842
+Who frees all these objects?
+
+67
+00:04:05,931 --> 00:04:08,070
+First, the count itself.
+
+68
+00:04:08,110 --> 00:04:12,707
+A new reference adds one; a reference that goes away takes one off.
+
+69
+00:04:12,747 --> 00:04:16,022
+The moment it reaches zero, the object is freed.
+
+70
+00:04:16,413 --> 00:04:18,803
+But counting cannot see a cycle.
+
+71
+00:04:18,843 --> 00:04:22,215
+Two objects that refer to each other keep each other at one,
+
+72
+00:04:22,255 --> 00:04:24,468
+even when no name can reach them.
+
+73
+00:04:24,667 --> 00:04:27,952
+So CPython also runs a garbage collector.
+
+74
+00:04:27,992 --> 00:04:30,664
+It tracks the objects that can hold references,
+
+75
+00:04:30,704 --> 00:04:33,889
+and looks for groups that only refer to one another.
+
+76
+00:04:33,929 --> 00:04:38,617
+Young objects are checked often; the ones that survive, more rarely.
+
+77
+00:04:38,883 --> 00:04:43,053
+Underneath sits CPython's own allocator, for small objects.
+
+78
+00:04:43,093 --> 00:04:47,566
+Asking the system is slow, so it takes a megabyte at a time, an arena,
+
+79
+00:04:47,606 --> 00:04:51,766
+cuts it into pools, and each pool into blocks of one size.
+
+80
+00:04:51,806 --> 00:04:55,293
+A freed block goes to the next object of that size.
+
+81
+00:04:57,817 --> 00:05:01,652
+A list is an array of references, with spare room at the end.
+
+82
+00:05:01,692 --> 00:05:07,177
+Reading item i is a single step: its address is computed, not searched for.
+
+83
+00:05:07,563 --> 00:05:09,948
+Append fills the next free slot.
+
+84
+00:05:09,988 --> 00:05:14,398
+When the room runs out, the list asks for a bigger block, with extra space,
+
+85
+00:05:14,438 --> 00:05:16,748
+so the next appends are free again.
+
+86
+00:05:16,788 --> 00:05:21,738
+A million appends ask for more room only eighty-six times: constant time,
+
+87
+00:05:21,778 --> 00:05:23,003
+on average.
+
+88
+00:05:23,283 --> 00:05:28,356
+But inserting at the front shifts every item, and in checks them one by one.
+
+89
+00:05:28,396 --> 00:05:32,336
+On a million items, the insert takes a quarter of a millisecond,
+
+90
+00:05:32,376 --> 00:05:36,564
+and the search for a missing value, five point six milliseconds.
+
+91
+00:05:36,604 --> 00:05:40,604
+A set answers the same question in seven nanoseconds.
+
+92
+00:05:43,000 --> 00:05:48,464
+The dict is the structure Python itself runs on: a module's globals are a dict;
+
+93
+00:05:48,504 --> 00:05:53,691
+so is an object's dunder dict; so are the keyword arguments a function collects.
+
+94
+00:05:54,883 --> 00:05:59,911
+To store a key, Python hashes it: a number computed from its contents.
+
+95
+00:05:59,951 --> 00:06:03,748
+The low bits of the hash choose a slot in a small index table,
+
+96
+00:06:03,788 --> 00:06:09,513
+and the slot points to an entry: the key and its value, kept in insertion order.
+
+97
+00:06:11,017 --> 00:06:14,579
+When two keys want the same slot, that is a collision.
+
+98
+00:06:14,619 --> 00:06:18,804
+Python just tries another slot, in a sequence derived from the hash,
+
+99
+00:06:18,844 --> 00:06:20,669
+until it finds a free one.
+
+100
+00:06:22,511 --> 00:06:27,821
+A lookup repeats the walk: hash, slot, compare the key, read the value.
+
+101
+00:06:27,861 --> 00:06:33,891
+Five keys or five million, it tries one or two slots: constant time, on average.
+
+102
+00:06:33,931 --> 00:06:35,729
+The big dict is still slower,
+
+103
+00:06:35,769 --> 00:06:39,294
+because its table no longer fits in the processor's cache.
+
+104
+00:06:39,533 --> 00:06:41,058
+Two rules follow.
+
+105
+00:06:41,098 --> 00:06:45,353
+The table is kept at most two thirds full: past that, it is rebuilt,
+
+106
+00:06:45,393 --> 00:06:47,303
+here with twice the slots.
+
+107
+00:06:47,343 --> 00:06:52,341
+And a key's hash must never change: so keys must be hashable, like strings,
+
+108
+00:06:52,381 --> 00:06:55,418
+numbers and tuples of those, and unlike lists.
+
+109
+00:06:59,187 --> 00:07:04,287
+Threads share one process: the same objects, and the same reference counts.
+
+110
+00:07:04,327 --> 00:07:08,937
+If two threads changed one count at the same instant, an update could be lost,
+
+111
+00:07:08,977 --> 00:07:10,627
+and memory corrupted.
+
+112
+00:07:10,950 --> 00:07:16,301
+CPython's answer is one lock: the global interpreter lock, or GIL.
+
+113
+00:07:16,341 --> 00:07:19,264
+A thread must hold it to run Python bytecode,
+
+114
+00:07:19,304 --> 00:07:23,731
+and one that has waited five milliseconds asks the holder to pass it on.
+
+115
+00:07:23,771 --> 00:07:27,479
+Here are four threads, traced: one runs at a time.
+
+116
+00:07:28,066 --> 00:07:31,416
+So for pure Python computing, threads buy nothing:
+
+117
+00:07:31,456 --> 00:07:34,884
+four jobs on four threads take two point six seconds,
+
+118
+00:07:34,924 --> 00:07:37,784
+no faster than four jobs in a row.
+
+119
+00:07:37,824 --> 00:07:43,922
+On four processes, each with its own interpreter and its own lock: zero point seven.
+
+120
+00:07:44,216 --> 00:07:46,074
+Two things soften this.
+
+121
+00:07:46,114 --> 00:07:50,775
+A thread that waits, on the network or the disk, releases the lock while it waits,
+
+122
+00:07:50,815 --> 00:07:53,945
+so threads still help with input and output.
+
+123
+00:07:53,985 --> 00:07:58,963
+And since version three thirteen, there is an optional build with no global lock:
+
+124
+00:07:59,003 --> 00:08:02,640
+there, the four threads take zero point eight seconds.
+
+125
+00:08:02,950 --> 00:08:06,935
+Either way, the lock protects the interpreter, not your program:
+
+126
+00:08:06,975 --> 00:08:10,700
+data shared between threads still needs locks of its own.
+
+127
+00:08:13,733 --> 00:08:17,518
+A process cannot touch the screen, the disk or the network.
+
+128
+00:08:17,558 --> 00:08:19,311
+They belong to the kernel.
+
+129
+00:08:19,351 --> 00:08:24,838
+To print, Python has to ask, with a system call: write, on descriptor one.
+
+130
+00:08:25,133 --> 00:08:30,268
+The processor switches to kernel mode, the kernel does the work, and switches back.
+
+131
+00:08:30,308 --> 00:08:35,213
+That round trip costs several times more than a write into Python's own memory.
+
+132
+00:08:35,253 --> 00:08:40,963
+So output is buffered: a thousand prints to a file become a single system call.
+
+133
+00:08:42,250 --> 00:08:46,010
+And when the answer is not there yet, a read on an empty socket,
+
+134
+00:08:46,050 --> 00:08:48,325
+the kernel puts the thread to sleep.
+
+135
+00:08:48,365 --> 00:08:52,690
+It uses no processor, and the core runs another thread instead.
+
+136
+00:08:52,730 --> 00:08:55,585
+When the data arrives, the kernel wakes it up.
+
+137
+00:08:55,625 --> 00:09:00,697
+Giving up the core like this is a voluntary context switch: a hundred reads,
+
+138
+00:09:00,737 --> 00:09:02,225
+a hundred of them.
+
+139
+00:09:04,919 --> 00:09:07,842
+Most servers wait far more than they compute.
+
+140
+00:09:07,882 --> 00:09:11,244
+Take fifty requests that each take a tenth of a second.
+
+141
+00:09:11,284 --> 00:09:14,299
+One after the other: five seconds.
+
+142
+00:09:14,633 --> 00:09:18,358
+Give each request its own thread, and the waits overlap:
+
+143
+00:09:18,398 --> 00:09:21,033
+the whole batch takes a tenth of a second.
+
+144
+00:09:21,073 --> 00:09:26,123
+The price is fifty threads, each with its own stack, for the kernel to schedule.
+
+145
+00:09:26,322 --> 00:09:30,032
+Asyncio gets the same result with a single thread.
+
+146
+00:09:30,072 --> 00:09:35,332
+A coroutine runs until it awaits something that is not ready; then it is paused,
+
+147
+00:09:35,372 --> 00:09:38,794
+and an event loop asks the kernel which sockets have data,
+
+148
+00:09:38,834 --> 00:09:41,747
+and resumes the coroutines that can go on.
+
+149
+00:09:42,033 --> 00:09:43,818
+So the rule is short.
+
+150
+00:09:43,858 --> 00:09:47,428
+If the program waits, on input and output: threads,
+
+151
+00:09:47,468 --> 00:09:49,943
+or asyncio and its single thread.
+
+152
+00:09:49,983 --> 00:09:53,728
+If it computes, in pure Python: processes.
+
+153
+00:09:53,918 --> 00:09:56,043
+And measure before you choose.
+
+154
+00:09:59,150 --> 00:10:01,150
+So: python app.py.
+
+155
+00:10:01,210 --> 00:10:03,233
+The kernel makes a process.
+
+156
+00:10:03,273 --> 00:10:07,720
+CPython compiles the file to bytecode, and a loop written in C runs it,
+
+157
+00:10:07,760 --> 00:10:09,348
+frame by frame.
+
+158
+00:10:09,666 --> 00:10:12,505
+Every value is an object, with a count and a type,
+
+159
+00:10:12,545 --> 00:10:14,640
+freed when the count reaches zero.
+
+160
+00:10:14,680 --> 00:10:16,330
+Lists are arrays.
+
+161
+00:10:16,390 --> 00:10:18,315
+Dicts are hash tables.
+
+162
+00:10:18,664 --> 00:10:22,091
+One lock lets one thread run Python at a time.
+
+163
+00:10:22,131 --> 00:10:25,314
+Everything outside the process goes through the kernel.
+
+164
+00:10:25,354 --> 00:10:28,777
+And a program that waits wants threads or asyncio;
+
+165
+00:10:28,817 --> 00:10:31,343
+one that computes wants processes.
+
+166
+00:10:31,383 --> 00:10:34,381
+Ten pictures: now they are yours.

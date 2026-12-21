@@ -1,0 +1,24 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "card_start": {
+  "Intro": 1.8
+ },
+ "spoken": {
+  "app.py": "app-dot-pie",
+  "CPython": "C-Python",
+  "GIL.": "gill.",
+  "Asyncio": "Async-I-O",
+  "asyncio": "async-I-O",
+  "pycache": "pie-cache",
+  "target is s,": "target is ess,",
+  "of s and p.": "of ess and pee.",
+  "Push s and p.": "Push ess and pee.",
+  "result in s.": "result in ess.",
+  "into p.": "into pee.",
+  "Then s and p are": "Then ess and pee are",
+  "back in s.": "back in ess."
+ },
+ "numbers": {},
+ "title": "Python, Under the Hood (narrated)"
+}

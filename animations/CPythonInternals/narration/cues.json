@@ -1,0 +1,1880 @@
+{
+ "fps": 60,
+ "wps": 2.84,
+ "voiced": true,
+ "scenes": [
+  {
+   "scene": "Intro",
+   "length": 13.9833,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "What really happens when you run a Python program? Ten pictures, from your source file down to the kernel, to have in your head for an interview.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Process",
+   "length": 62.5833,
+   "lines": [
+    {
+     "t0": 1.2,
+     "text": "You type python app.py. The shell forks: the kernel makes a copy of it, a new process with its own number. Then that copy replaces its program with the Python interpreter.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "You type",
+       "word": 0,
+       "t": 1.2,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "forks",
+       "word": 6,
+       "t": 4.1167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "its own number",
+       "word": 18,
+       "t": 7.8,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "replaces",
+       "word": 24,
+       "t": 10.0167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 13.6167,
+     "text": "A process is the kernel's container for a running program. It owns an address space: machine code, data, a heap that grows as objects are made, and a stack for the interpreter's own C calls.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "container",
+       "word": 5,
+       "t": 14.8833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "address space",
+       "word": 13,
+       "t": 17.7,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "machine code",
+       "word": 15,
+       "t": 19.0,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "data,",
+       "word": 17,
+       "t": 20.15,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a heap",
+       "word": 18,
+       "t": 20.85,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a stack",
+       "word": 27,
+       "t": 23.45,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 26.75,
+     "text": "These addresses are virtual. The kernel backs them with real memory one page at a time, and only when a page is first touched. Of this stack's sixteen megabytes, four pages are in memory. In all, on this Mac, the process has reserved three hundred eighty-seven gigabytes of addresses, and it occupies fifteen megabytes of RAM.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "virtual",
+       "word": 3,
+       "t": 27.6333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "one page at a time",
+       "word": 11,
+       "t": 30.7,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "four pages",
+       "word": 29,
+       "t": 36.9667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "In all",
+       "word": 34,
+       "t": 38.9833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "fifteen megabytes",
+       "word": 52,
+       "t": 45.3,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 47.7833,
+     "text": "It also owns a table of open files: descriptors zero, one and two are its input, its output and its errors. And it has one thread: the unit the kernel schedules onto a processor core.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "table of open files",
+       "word": 4,
+       "t": 48.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "zero, one and two",
+       "word": 9,
+       "t": 51.3833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "one thread",
+       "word": 24,
+       "t": 56.4333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "schedules",
+       "word": 30,
+       "t": 58.5333,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Compile",
+   "length": 49.8667,
+   "lines": [
+    {
+     "t0": 1.1,
+     "text": "Python is compiled before it runs. CPython first cuts the source text into tokens: here, three names and two operators.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "compiled",
+       "word": 2,
+       "t": 1.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "tokens",
+       "word": 13,
+       "t": 6.06,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "three names",
+       "word": 15,
+       "t": 7.7667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "two operators",
+       "word": 18,
+       "t": 8.6667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 10.4833,
+     "text": "A parser arranges the tokens into a tree that follows the grammar. This line is an assignment: its target is s, and its value is an addition, of s and p.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "a tree",
+       "word": 6,
+       "t": 12.3,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "an assignment",
+       "word": 15,
+       "t": 15.4833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "target is s",
+       "word": 18,
+       "t": 16.8333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "an addition",
+       "word": 25,
+       "t": 18.9167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "of s and p",
+       "word": 27,
+       "t": 20.0167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 21.9,
+     "text": "Then the compiler walks the tree and writes bytecode: instructions for a simple stack machine. Push s and p. Add them. Store the result in s.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "walks the tree",
+       "word": 3,
+       "t": 22.5667,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "bytecode",
+       "word": 8,
+       "t": 23.8,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Push s and p",
+       "word": 15,
+       "t": 27.5167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Add them",
+       "word": 19,
+       "t": 29.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Store the result",
+       "word": 21,
+       "t": 30.5167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 32.8167,
+     "text": "The whole function becomes a code object: forty-four bytes of bytecode, with its constants and its variable names. For a module you import, the result is cached on disk, in the pycache folder, so the next run skips the compiling.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "code object",
+       "word": 5,
+       "t": 34.1667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "forty-four bytes",
+       "word": 7,
+       "t": 35.6167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "its constants",
+       "word": 12,
+       "t": 37.6167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "variable names",
+       "word": 16,
+       "t": 38.7667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "cached on disk",
+       "word": 26,
+       "t": 42.6667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "skips",
+       "word": 37,
+       "t": 46.2667,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "length": 57.2833,
+   "lines": [
+    {
+     "t0": 1.3,
+     "text": "Bytecode is run by a loop, written in C. It reads one instruction, does what it says, and moves on to the next. Each call gets a frame: its local variables, and a small stack for values in transit.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "a loop",
+       "word": 4,
+       "t": 2.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "reads one instruction",
+       "word": 10,
+       "t": 4.1167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "does what it says",
+       "word": 13,
+       "t": 5.65,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "moves on",
+       "word": 18,
+       "t": 6.75,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a frame",
+       "word": 26,
+       "t": 9.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "local variables",
+       "word": 29,
+       "t": 10.6,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "small stack",
+       "word": 33,
+       "t": 11.8333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 14.85,
+     "text": "Follow one turn of the for loop. The first instruction pushes the next item, three, and a store pops it into p. Then s and p are pushed. The add pops both, and pushes their sum. And a store puts it back in s.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Follow",
+       "word": 0,
+       "t": 14.85,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "pushes the next item",
+       "word": 10,
+       "t": 17.8667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a store pops",
+       "word": 16,
+       "t": 19.95,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "s and p are pushed",
+       "word": 23,
+       "t": 22.3167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "The add pops",
+       "word": 28,
+       "t": 24.15,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a store puts",
+       "word": 37,
+       "t": 27.25,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 29.6333,
+     "text": "A jump goes back up, and the loop goes round again: seven, then twelve. When the list runs out, the function returns the value on top of its stack, and the frame is thrown away.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "A jump",
+       "word": 0,
+       "t": 29.6333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "seven",
+       "word": 11,
+       "t": 32.7863,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "twelve",
+       "word": 13,
+       "t": 34.2333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "runs out",
+       "word": 17,
+       "t": 35.3333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "returns the value",
+       "word": 21,
+       "t": 36.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "thrown away",
+       "word": 33,
+       "t": 39.7333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 41.4,
+     "text": "The interpreter also adapts. An instruction that keeps seeing the same types is rewritten in place into a specialised one: at its second addition, the generic add became an add for integers only.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "adapts",
+       "word": 3,
+       "t": 42.5667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "keeps seeing",
+       "word": 7,
+       "t": 44.7333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "rewritten in place",
+       "word": 13,
+       "t": 46.4333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "integers only",
+       "word": 31,
+       "t": 52.7833,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Objects",
+   "length": 58.65,
+   "lines": [
+    {
+     "t0": 1.2,
+     "text": "Everything those instructions push and pop is an object. And in the standard build, every object starts with the same two fields: a reference count, and a pointer to its type.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "is an object",
+       "word": 6,
+       "t": 3.6333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "reference count",
+       "word": 23,
+       "t": 9.6,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "pointer to its type",
+       "word": 27,
+       "t": 10.8667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 12.95,
+     "text": "That is why this integer takes twenty-eight bytes, where C would use eight: the header comes first, the number itself last.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "this integer",
+       "word": 3,
+       "t": 13.4667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "twenty-eight bytes",
+       "word": 6,
+       "t": 14.3667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "C would use",
+       "word": 9,
+       "t": 15.7333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the header comes first",
+       "word": 13,
+       "t": 17.0333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the number itself",
+       "word": 17,
+       "t": 18.3833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 20.5333,
+     "text": "A variable is not a box that holds a value. It is a name, bound to an object. Bind a second name to the same list, append through it, and the first name sees four items: there is only one list.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "a name, bound",
+       "word": 12,
+       "t": 23.85,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Bind a second name",
+       "word": 18,
+       "t": 26.35,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "append through it",
+       "word": 26,
+       "t": 28.3333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the first name sees",
+       "word": 30,
+       "t": 29.5333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "only one list",
+       "word": 38,
+       "t": 32.15,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 34.0167,
+     "text": "Equals compares values. Is compares identity: the address. Two equal lists are still two objects. And CPython keeps one shared copy of each small integer, from minus five to two hundred fifty-six: so comparing with is gives true for two fifty-six, and false for a two fifty-seven built at run time. Keep is for None, never for numbers.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Equals compares",
+       "word": 0,
+       "t": 34.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Is compares identity",
+       "word": 3,
+       "t": 36.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "still two objects",
+       "word": 12,
+       "t": 40.0667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "one shared copy",
+       "word": 18,
+       "t": 42.8833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "from minus five",
+       "word": 25,
+       "t": 45.2833,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "so comparing",
+       "word": 32,
+       "t": 48.1897,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "true for two fifty-six",
+       "word": 37,
+       "t": 49.55,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "false for a two fifty-seven",
+       "word": 42,
+       "t": 51.2333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Keep is for None",
+       "word": 51,
+       "t": 54.3667,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Memory",
+   "length": 54.2,
+   "lines": [
+    {
+     "t0": 1.2,
+     "text": "Who frees all these objects? First, the count itself. A new reference adds one; a reference that goes away takes one off. The moment it reaches zero, the object is freed.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "all these objects",
+       "word": 2,
+       "t": 1.7,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the count itself",
+       "word": 6,
+       "t": 3.8167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "adds one",
+       "word": 12,
+       "t": 6.3,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "takes one off",
+       "word": 19,
+       "t": 8.6667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "reaches zero",
+       "word": 25,
+       "t": 10.6,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "is freed",
+       "word": 29,
+       "t": 12.1667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 13.7,
+     "text": "But counting cannot see a cycle. Two objects that refer to each other keep each other at one, even when no name can reach them.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "a cycle",
+       "word": 4,
+       "t": 15.2,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "refer to each other",
+       "word": 9,
+       "t": 17.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "no name can reach",
+       "word": 20,
+       "t": 19.9667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 22.05,
+     "text": "So CPython also runs a garbage collector. It tracks the objects that can hold references, and looks for groups that only refer to one another. Young objects are checked often; the ones that survive, more rarely.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "garbage collector",
+       "word": 5,
+       "t": 23.8,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "tracks the objects",
+       "word": 8,
+       "t": 25.4667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "only refer to one another",
+       "word": 20,
+       "t": 29.1,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Young objects",
+       "word": 25,
+       "t": 31.25,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "more rarely",
+       "word": 34,
+       "t": 34.65,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 36.2667,
+     "text": "Underneath sits CPython's own allocator, for small objects. Asking the system is slow, so it takes a megabyte at a time, an arena, cuts it into pools, and each pool into blocks of one size. A freed block goes to the next object of that size.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "own allocator",
+       "word": 3,
+       "t": 37.7833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a megabyte",
+       "word": 16,
+       "t": 42.75,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "cuts it into pools",
+       "word": 23,
+       "t": 44.9333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "each pool into blocks",
+       "word": 28,
+       "t": 46.4333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "A freed block",
+       "word": 35,
+       "t": 49.1333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "next object",
+       "word": 41,
+       "t": 50.5667,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "List",
+   "length": 45.2833,
+   "lines": [
+    {
+     "t0": 1.0,
+     "text": "A list is an array of references, with spare room at the end. Reading item i is a single step: its address is computed, not searched for.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "array of references",
+       "word": 4,
+       "t": 1.55,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "spare room",
+       "word": 8,
+       "t": 3.1,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Reading item",
+       "word": 13,
+       "t": 4.8167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "single step",
+       "word": 18,
+       "t": 6.1333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "computed",
+       "word": 23,
+       "t": 8.1,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 10.6833,
+     "text": "Append fills the next free slot. When the room runs out, the list asks for a bigger block, with extra space, so the next appends are free again. A million appends ask for more room only eighty-six times: constant time, on average.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Append fills",
+       "word": 0,
+       "t": 11.0833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "room runs out",
+       "word": 8,
+       "t": 13.2833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a bigger block",
+       "word": 15,
+       "t": 15.2333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "free again",
+       "word": 26,
+       "t": 18.6167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "A million appends",
+       "word": 28,
+       "t": 19.85,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "only",
+       "word": 35,
+       "t": 21.8703,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "constant time",
+       "word": 38,
+       "t": 23.85,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 26.4667,
+     "text": "But inserting at the front shifts every item, and in checks them one by one. On a million items, the insert takes a quarter of a millisecond, and the search for a missing value, five point six milliseconds. A set answers the same question in seven nanoseconds.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "inserting at the front",
+       "word": 1,
+       "t": 26.5333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "in checks them",
+       "word": 9,
+       "t": 29.2333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "On a million items",
+       "word": 15,
+       "t": 31.5167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a quarter of a millisecond",
+       "word": 22,
+       "t": 33.8,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "five point six milliseconds",
+       "word": 34,
+       "t": 37.3833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "A set",
+       "word": 38,
+       "t": 39.7333,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Dict",
+   "length": 75.8833,
+   "lines": [
+    {
+     "t0": 0.9,
+     "text": "The dict is the structure Python itself runs on: a module's globals are a dict; so is an object's dunder dict; so are the keyword arguments a function collects.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "the structure",
+       "word": 3,
+       "t": 1.4667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a module's globals",
+       "word": 9,
+       "t": 4.1167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "an object's dunder dict",
+       "word": 17,
+       "t": 6.7333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "keyword arguments",
+       "word": 24,
+       "t": 9.0,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 12.7833,
+     "text": "To store a key, Python hashes it: a number computed from its contents. The low bits of the hash choose a slot in a small index table, and the slot points to an entry: the key and its value, kept in insertion order.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "store a key",
+       "word": 1,
+       "t": 12.8167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "hashes it",
+       "word": 5,
+       "t": 14.1,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "low bits",
+       "word": 14,
+       "t": 17.9333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "choose a slot",
+       "word": 19,
+       "t": 18.9667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "points to an entry",
+       "word": 30,
+       "t": 22.2,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the key and its value",
+       "word": 34,
+       "t": 23.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "insertion order",
+       "word": 41,
+       "t": 25.75,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 28.9167,
+     "text": "When two keys want the same slot, that is a collision. Python just tries another slot, in a sequence derived from the hash, until it finds a free one.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "two keys",
+       "word": 1,
+       "t": 29.05,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the same slot",
+       "word": 4,
+       "t": 29.85,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "tries another slot",
+       "word": 13,
+       "t": 33.25,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a free one",
+       "word": 26,
+       "t": 37.35,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 40.3833,
+     "text": "A lookup repeats the walk: hash, slot, compare the key, read the value. Five keys or five million, it tries one or two slots: constant time, on average. The big dict is still slower, because its table no longer fits in the processor's cache.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "A lookup",
+       "word": 0,
+       "t": 40.3833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "slot,",
+       "word": 6,
+       "t": 42.7833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "compare the key",
+       "word": 7,
+       "t": 43.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "read the value",
+       "word": 10,
+       "t": 44.65,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Five keys",
+       "word": 13,
+       "t": 45.6,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "five million",
+       "word": 16,
+       "t": 46.6167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "constant time",
+       "word": 24,
+       "t": 49.4667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "still slower",
+       "word": 32,
+       "t": 52.4833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 57.4333,
+     "text": "Two rules follow. The table is kept at most two thirds full: past that, it is rebuilt, here with twice the slots. And a key's hash must never change: so keys must be hashable, like strings, numbers and tuples of those, and unlike lists.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "two thirds full",
+       "word": 9,
+       "t": 60.2167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "rebuilt",
+       "word": 16,
+       "t": 62.5333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "must never change",
+       "word": 26,
+       "t": 66.1333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "hashable",
+       "word": 33,
+       "t": 68.6,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "unlike lists",
+       "word": 42,
+       "t": 71.8833,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Gil",
+   "length": 74.45,
+   "lines": [
+    {
+     "t0": 1.2,
+     "text": "Threads share one process: the same objects, and the same reference counts. If two threads changed one count at the same instant, an update could be lost, and memory corrupted.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Threads share",
+       "word": 0,
+       "t": 1.2,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the same reference counts",
+       "word": 8,
+       "t": 4.35,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "two threads changed",
+       "word": 13,
+       "t": 6.5,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "at the same instant",
+       "word": 18,
+       "t": 8.1667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "an update could be lost",
+       "word": 22,
+       "t": 9.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "memory corrupted",
+       "word": 28,
+       "t": 11.0667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 12.9667,
+     "text": "CPython's answer is one lock: the global interpreter lock, or GIL. A thread must hold it to run Python bytecode, and one that has waited five milliseconds asks the holder to pass it on. Here are four threads, traced: one runs at a time.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "one lock",
+       "word": 3,
+       "t": 14.3,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "must hold it",
+       "word": 13,
+       "t": 18.85,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "waited five milliseconds",
+       "word": 24,
+       "t": 21.9333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Here are four threads",
+       "word": 34,
+       "t": 25.7333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 30.0833,
+     "text": "So for pure Python computing, threads buy nothing: four jobs on four threads take two point six seconds, no faster than four jobs in a row. On four processes, each with its own interpreter and its own lock: zero point seven.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "threads buy nothing",
+       "word": 5,
+       "t": 31.8833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "four jobs on four threads",
+       "word": 8,
+       "t": 33.4167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "no faster than",
+       "word": 18,
+       "t": 36.9,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "On four processes",
+       "word": 26,
+       "t": 39.8,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "its own lock",
+       "word": 35,
+       "t": 42.9,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 46.2333,
+     "text": "Two things soften this. A thread that waits, on the network or the disk, releases the lock while it waits, so threads still help with input and output. And since version three thirteen, there is an optional build with no global lock: there, the four threads take zero point eight seconds.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "A thread that waits",
+       "word": 4,
+       "t": 48.0667,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "input and output",
+       "word": 25,
+       "t": 54.1063,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "since version",
+       "word": 29,
+       "t": 56.1333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "the four threads take",
+       "word": 43,
+       "t": 61.4983,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 64.9667,
+     "text": "Either way, the lock protects the interpreter, not your program: data shared between threads still needs locks of its own.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "not your program",
+       "word": 7,
+       "t": 67.5333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "locks of its own",
+       "word": 16,
+       "t": 71.15,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Syscall",
+   "length": 51.2833,
+   "lines": [
+    {
+     "t0": 1.3,
+     "text": "A process cannot touch the screen, the disk or the network. They belong to the kernel. To print, Python has to ask, with a system call: write, on descriptor one.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "cannot touch",
+       "word": 2,
+       "t": 1.8,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "belong to the kernel",
+       "word": 12,
+       "t": 5.2667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "has to ask",
+       "word": 19,
+       "t": 7.95,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a system call",
+       "word": 23,
+       "t": 8.85,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "descriptor one",
+       "word": 28,
+       "t": 10.8667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 12.7,
+     "text": "The processor switches to kernel mode, the kernel does the work, and switches back. That round trip costs several times more than a write into Python's own memory. So output is buffered: a thousand prints to a file become a single system call.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "switches to kernel mode",
+       "word": 2,
+       "t": 13.3333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "does the work",
+       "word": 8,
+       "t": 15.4333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "switches back",
+       "word": 12,
+       "t": 16.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "round trip",
+       "word": 15,
+       "t": 18.0833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Python's own memory",
+       "word": 25,
+       "t": 20.9667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "output is buffered",
+       "word": 29,
+       "t": 23.05,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "become",
+       "word": 38,
+       "t": 26.28,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a single system call",
+       "word": 39,
+       "t": 26.6167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 29.8167,
+     "text": "And when the answer is not there yet, a read on an empty socket, the kernel puts the thread to sleep. It uses no processor, and the core runs another thread instead. When the data arrives, the kernel wakes it up. Giving up the core like this is a voluntary context switch: a hundred reads, a hundred of them.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "a read on an empty socket",
+       "word": 8,
+       "t": 31.7167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "puts the thread to sleep",
+       "word": 16,
+       "t": 34.1167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "no processor",
+       "word": 23,
+       "t": 36.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "another thread",
+       "word": 29,
+       "t": 38.35,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "When the data arrives",
+       "word": 32,
+       "t": 40.25,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "wakes it up",
+       "word": 38,
+       "t": 41.9833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "context switch",
+       "word": 50,
+       "t": 45.4167,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Waiting",
+   "length": 53.9333,
+   "lines": [
+    {
+     "t0": 1.2,
+     "text": "Most servers wait far more than they compute. Take fifty requests that each take a tenth of a second. One after the other: five seconds.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "requests",
+       "word": 10,
+       "t": 4.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "seconds",
+       "word": 24,
+       "t": 9.45,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 10.9167,
+     "text": "Give each request its own thread, and the waits overlap: the whole batch takes a tenth of a second. The price is fifty threads, each with its own stack, for the kernel to schedule.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "its own thread",
+       "word": 3,
+       "t": 11.8333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the waits overlap",
+       "word": 7,
+       "t": 13.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a tenth of a second",
+       "word": 14,
+       "t": 15.7,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "The price",
+       "word": 19,
+       "t": 17.3,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 22.6,
+     "text": "Asyncio gets the same result with a single thread. A coroutine runs until it awaits something that is not ready; then it is paused, and an event loop asks the kernel which sockets have data, and resumes the coroutines that can go on.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Asyncio",
+       "word": 0,
+       "t": 22.6,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a single thread",
+       "word": 6,
+       "t": 24.7,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "A coroutine runs",
+       "word": 9,
+       "t": 26.3,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "it is paused",
+       "word": 21,
+       "t": 30.45,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "asks the kernel",
+       "word": 28,
+       "t": 32.4833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "resumes",
+       "word": 36,
+       "t": 35.2,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 38.3167,
+     "text": "So the rule is short. If the program waits, on input and output: threads, or asyncio and its single thread. If it computes, in pure Python: processes. And measure before you choose.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "If the program waits",
+       "word": 5,
+       "t": 40.0833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "threads, or asyncio",
+       "word": 13,
+       "t": 43.1,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "If it computes",
+       "word": 20,
+       "t": 46.2333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "processes",
+       "word": 26,
+       "t": 48.65,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "measure",
+       "word": 28,
+       "t": 50.3333,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Recap",
+   "length": 38.2667,
+   "lines": [
+    {
+     "t0": 1.5,
+     "text": "So: python app.py. The kernel makes a process. CPython compiles the file to bytecode, and a loop written in C runs it, frame by frame.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "makes a process",
+       "word": 5,
+       "t": 4.0,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "compiles the file",
+       "word": 9,
+       "t": 6.25,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a loop written in C",
+       "word": 15,
+       "t": 8.2833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 12.0167,
+     "text": "Every value is an object, with a count and a type, freed when the count reaches zero. Lists are arrays. Dicts are hash tables.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "is an object",
+       "word": 2,
+       "t": 12.6333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "freed when",
+       "word": 11,
+       "t": 14.85,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Lists are arrays",
+       "word": 17,
+       "t": 16.9833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Dicts are hash tables",
+       "word": 20,
+       "t": 18.6833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 21.0,
+     "text": "One lock lets one thread run Python at a time. Everything outside the process goes through the kernel. And a program that waits wants threads or asyncio; one that computes wants processes. Ten pictures: now they are yours.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "One lock",
+       "word": 0,
+       "t": 21.0,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "goes through the kernel",
+       "word": 14,
+       "t": 26.0333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a program that waits",
+       "word": 19,
+       "t": 27.7667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Ten pictures",
+       "word": 32,
+       "t": 33.6833,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "length": 11.6667,
+   "lines": []
+  }
+ ]
+}

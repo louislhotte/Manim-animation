@@ -1,0 +1,3540 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "film_seconds": 647.333,
+ "speech_seconds": 555.2,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {
+   "Intro": 1.8
+  },
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "What really happens when you run a Python program? Ten pictures, from your source file down to the kernel, to have in your head for an interview.",
+   "at": 1.74,
+   "pieces": [
+    {
+     "start": 1.74,
+     "end": 4.63,
+     "text": "What really happens when you run a Python program?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 4.67,
+     "end": 5.922,
+     "text": "Ten pictures,",
+     "extra_pause": 0.04
+    },
+    {
+     "start": 5.922,
+     "end": 8.08,
+     "text": "from your source file down to the kernel,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 8.08,
+     "end": 9.816,
+     "text": "to have in your head for an interview.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Process",
+   "text": "You type python app.py. The shell forks: the kernel makes a copy of it, a new process with its own number. Then that copy replaces its program with the Python interpreter.",
+   "at": 15.391,
+   "pieces": [
+    {
+     "start": 15.391,
+     "end": 17.646,
+     "text": "You type python app.py.",
+     "extra_pause": 0.018
+    },
+    {
+     "start": 17.766,
+     "end": 19.144,
+     "text": "The shell forks:",
+     "extra_pause": 0.12
+    },
+    {
+     "start": 19.249,
+     "end": 21.056,
+     "text": "the kernel makes a copy of it,",
+     "extra_pause": 0.105
+    },
+    {
+     "start": 21.056,
+     "end": 23.164,
+     "text": "a new process with its own number.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 23.279,
+     "end": 27.133,
+     "text": "Then that copy replaces its program with the Python interpreter.",
+     "extra_pause": 0.115
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "You type",
+     "kind": "cue",
+     "picture": 15.183,
+     "word": 15.451,
+     "after_picture": 0.268
+    },
+    {
+     "phrase": "forks",
+     "kind": "cue",
+     "picture": 18.1,
+     "word": 18.408,
+     "after_picture": 0.309
+    },
+    {
+     "phrase": "its own number",
+     "kind": "cue",
+     "picture": 21.783,
+     "word": 22.088,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "replaces",
+     "kind": "cue",
+     "picture": 24.0,
+     "word": 24.316,
+     "after_picture": 0.316
+    }
+   ]
+  },
+  {
+   "scene": "Process",
+   "text": "A process is the kernel's container for a running program. It owns an address space: machine code, data, a heap that grows as objects are made, and a stack for the interpreter's own C calls.",
+   "at": 27.79,
+   "pieces": [
+    {
+     "start": 27.79,
+     "end": 31.19,
+     "text": "A process is the kernel's container for a running program.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 31.23,
+     "end": 33.052,
+     "text": "It owns an address space:",
+     "extra_pause": 0.04
+    },
+    {
+     "start": 33.138,
+     "end": 34.372,
+     "text": "machine code,",
+     "extra_pause": 0.085
+    },
+    {
+     "start": 34.372,
+     "end": 35.048,
+     "text": "data,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 35.048,
+     "end": 37.535,
+     "text": "a heap that grows as objects are made,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 37.535,
+     "end": 40.244,
+     "text": "and a stack for the interpreter's own C calls.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "container",
+     "kind": "cue",
+     "picture": 28.867,
+     "word": 29.175,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "address space",
+     "kind": "cue",
+     "picture": 31.683,
+     "word": 31.99,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "machine code",
+     "kind": "cue",
+     "picture": 32.983,
+     "word": 33.3,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "data,",
+     "kind": "cue",
+     "picture": 34.133,
+     "word": 34.437,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "a heap",
+     "kind": "cue",
+     "picture": 34.833,
+     "word": 35.137,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "a stack",
+     "kind": "cue",
+     "picture": 37.433,
+     "word": 37.737,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Process",
+   "text": "These addresses are virtual. The kernel backs them with real memory one page at a time, and only when a page is first touched. Of this stack's sixteen megabytes, four pages are in memory. In all, on this Mac, the process has reserved three hundred eighty-seven gigabytes of addresses, and it occupies fifteen megabytes of RAM.",
+   "at": 40.923,
+   "pieces": [
+    {
+     "start": 40.923,
+     "end": 42.753,
+     "text": "These addresses are virtual.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 42.803,
+     "end": 46.403,
+     "text": "The kernel backs them with real memory one page at a time,",
+     "extra_pause": 0.05
+    },
+    {
+     "start": 46.404,
+     "end": 48.854,
+     "text": "and only when a page is first touched.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 48.855,
+     "end": 51.155,
+     "text": "Of this stack's sixteen megabytes,",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 51.156,
+     "end": 53.006,
+     "text": "four pages are in memory.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 53.026,
+     "end": 54.596,
+     "text": "In all, on this Mac,",
+     "extra_pause": 0.02
+    },
+    {
+     "start": 54.597,
+     "end": 58.692,
+     "text": "the process has reserved three hundred eighty-seven gigabytes of addresses,",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 58.693,
+     "end": 61.284,
+     "text": "and it occupies fifteen megabytes of RAM.",
+     "extra_pause": 0.001
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "virtual",
+     "kind": "cue",
+     "picture": 41.617,
+     "word": 41.933,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "one page at a time",
+     "kind": "cue",
+     "picture": 44.683,
+     "word": 44.995,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "four pages",
+     "kind": "cue",
+     "picture": 50.95,
+     "word": 51.248,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "In all",
+     "kind": "cue",
+     "picture": 52.967,
+     "word": 53.268,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "fifteen megabytes",
+     "kind": "cue",
+     "picture": 59.283,
+     "word": 59.583,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Process",
+   "text": "It also owns a table of open files: descriptors zero, one and two are its input, its output and its errors. And it has one thread: the unit the kernel schedules onto a processor core.",
+   "at": 61.957,
+   "pieces": [
+    {
+     "start": 61.957,
+     "end": 64.797,
+     "text": "It also owns a table of open files:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 65.007,
+     "end": 66.242,
+     "text": "descriptors zero,",
+     "extra_pause": 0.21
+    },
+    {
+     "start": 66.242,
+     "end": 67.894,
+     "text": "one and two are its input,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 67.894,
+     "end": 69.954,
+     "text": "its output and its errors.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 70.019,
+     "end": 71.587,
+     "text": "And it has one thread:",
+     "extra_pause": 0.065
+    },
+    {
+     "start": 71.687,
+     "end": 74.886,
+     "text": "the unit the kernel schedules onto a processor core.",
+     "extra_pause": 0.1
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "table of open files",
+     "kind": "cue",
+     "picture": 62.667,
+     "word": 62.979,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "zero, one and two",
+     "kind": "cue",
+     "picture": 65.367,
+     "word": 65.676,
+     "after_picture": 0.31
+    },
+    {
+     "phrase": "one thread",
+     "kind": "cue",
+     "picture": 70.417,
+     "word": 70.704,
+     "after_picture": 0.287
+    },
+    {
+     "phrase": "schedules",
+     "kind": "cue",
+     "picture": 72.517,
+     "word": 72.829,
+     "after_picture": 0.312
+    }
+   ]
+  },
+  {
+   "scene": "Compile",
+   "text": "Python is compiled before it runs. CPython first cuts the source text into tokens: here, three names and two operators.",
+   "at": 77.857,
+   "pieces": [
+    {
+     "start": 77.857,
+     "end": 80.324,
+     "text": "Python is compiled before it runs.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 80.361,
+     "end": 83.756,
+     "text": "CPython first cuts the source text into tokens:",
+     "extra_pause": 0.037
+    },
+    {
+     "start": 83.867,
+     "end": 84.559,
+     "text": "here,",
+     "extra_pause": 0.111
+    },
+    {
+     "start": 84.565,
+     "end": 86.582,
+     "text": "three names and two operators.",
+     "extra_pause": 0.006
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "compiled",
+     "kind": "cue",
+     "picture": 78.25,
+     "word": 78.567,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "tokens",
+     "kind": "span",
+     "picture": 82.627,
+     "word": 82.929,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "three names",
+     "kind": "cue",
+     "picture": 84.333,
+     "word": 84.658,
+     "after_picture": 0.324
+    },
+    {
+     "phrase": "two operators",
+     "kind": "cue",
+     "picture": 85.233,
+     "word": 85.508,
+     "after_picture": 0.274
+    }
+   ]
+  },
+  {
+   "scene": "Compile",
+   "text": "A parser arranges the tokens into a tree that follows the grammar. This line is an assignment: its target is s, and its value is an addition, of s and p.",
+   "at": 87.24,
+   "pieces": [
+    {
+     "start": 87.24,
+     "end": 91.23,
+     "text": "A parser arranges the tokens into a tree that follows the grammar.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 91.234,
+     "end": 93.282,
+     "text": "This line is an assignment:",
+     "extra_pause": 0.004
+    },
+    {
+     "start": 93.317,
+     "end": 94.857,
+     "text": "its target is s,",
+     "extra_pause": 0.035
+    },
+    {
+     "start": 94.887,
+     "end": 96.622,
+     "text": "and its value is an addition,",
+     "extra_pause": 0.03
+    },
+    {
+     "start": 96.769,
+     "end": 98.165,
+     "text": "of s and p.",
+     "extra_pause": 0.147
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "a tree",
+     "kind": "cue",
+     "picture": 88.867,
+     "word": 89.175,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "an assignment",
+     "kind": "cue",
+     "picture": 92.05,
+     "word": 92.342,
+     "after_picture": 0.292
+    },
+    {
+     "phrase": "target is s",
+     "kind": "cue",
+     "picture": 93.4,
+     "word": 93.714,
+     "after_picture": 0.314
+    },
+    {
+     "phrase": "an addition",
+     "kind": "cue",
+     "picture": 95.483,
+     "word": 95.807,
+     "after_picture": 0.323
+    },
+    {
+     "phrase": "of s and p",
+     "kind": "cue",
+     "picture": 96.583,
+     "word": 96.854,
+     "after_picture": 0.271
+    }
+   ]
+  },
+  {
+   "scene": "Compile",
+   "text": "Then the compiler walks the tree and writes bytecode: instructions for a simple stack machine. Push s and p. Add them. Store the result in s.",
+   "at": 98.657,
+   "pieces": [
+    {
+     "start": 98.657,
+     "end": 101.532,
+     "text": "Then the compiler walks the tree and writes bytecode:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 101.543,
+     "end": 104.018,
+     "text": "instructions for a simple stack machine.",
+     "extra_pause": 0.011
+    },
+    {
+     "start": 104.229,
+     "end": 105.904,
+     "text": "Push s and p.",
+     "extra_pause": 0.212
+    },
+    {
+     "start": 106.119,
+     "end": 106.954,
+     "text": "Add them.",
+     "extra_pause": 0.215
+    },
+    {
+     "start": 107.264,
+     "end": 108.9,
+     "text": "Store the result in s.",
+     "extra_pause": 0.31
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "walks the tree",
+     "kind": "cue",
+     "picture": 99.133,
+     "word": 99.442,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "bytecode",
+     "kind": "span",
+     "picture": 100.367,
+     "word": 100.667,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "Push s and p",
+     "kind": "cue",
+     "picture": 104.083,
+     "word": 104.377,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "Add them",
+     "kind": "cue",
+     "picture": 105.967,
+     "word": 106.267,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "Store the result",
+     "kind": "cue",
+     "picture": 107.083,
+     "word": 107.39,
+     "after_picture": 0.306
+    }
+   ]
+  },
+  {
+   "scene": "Compile",
+   "text": "The whole function becomes a code object: forty-four bytes of bytecode, with its constants and its variable names. For a module you import, the result is cached on disk, in the pycache folder, so the next run skips the compiling.",
+   "at": 109.573,
+   "pieces": [
+    {
+     "start": 109.573,
+     "end": 112.241,
+     "text": "The whole function becomes a code object:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 112.316,
+     "end": 114.233,
+     "text": "forty-four bytes of bytecode,",
+     "extra_pause": 0.075
+    },
+    {
+     "start": 114.245,
+     "end": 117.063,
+     "text": "with its constants and its variable names.",
+     "extra_pause": 0.012
+    },
+    {
+     "start": 117.063,
+     "end": 118.74,
+     "text": "For a module you import,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 118.74,
+     "end": 120.708,
+     "text": "the result is cached on disk,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 120.708,
+     "end": 122.165,
+     "text": "in the pycache folder,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 122.165,
+     "end": 124.396,
+     "text": "so the next run skips the compiling.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "code object",
+     "kind": "cue",
+     "picture": 110.733,
+     "word": 111.046,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "forty-four bytes",
+     "kind": "cue",
+     "picture": 112.183,
+     "word": 112.496,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "its constants",
+     "kind": "cue",
+     "picture": 114.183,
+     "word": 114.433,
+     "after_picture": 0.249
+    },
+    {
+     "phrase": "variable names",
+     "kind": "cue",
+     "picture": 115.333,
+     "word": 115.658,
+     "after_picture": 0.324
+    },
+    {
+     "phrase": "cached on disk",
+     "kind": "cue",
+     "picture": 119.233,
+     "word": 119.533,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "skips",
+     "kind": "cue",
+     "picture": 122.833,
+     "word": 123.158,
+     "after_picture": 0.324
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "text": "Bytecode is run by a loop, written in C. It reads one instruction, does what it says, and moves on to the next. Each call gets a frame: its local variables, and a small stack for values in transit.",
+   "at": 127.923,
+   "pieces": [
+    {
+     "start": 127.923,
+     "end": 129.768,
+     "text": "Bytecode is run by a loop,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 129.768,
+     "end": 132.351,
+     "text": "written in C. It reads one instruction,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 132.351,
+     "end": 133.353,
+     "text": "does what it says,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 133.353,
+     "end": 135.053,
+     "text": "and moves on to the next.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 135.053,
+     "end": 136.873,
+     "text": "Each call gets a frame:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 136.983,
+     "end": 138.386,
+     "text": "its local variables,",
+     "extra_pause": 0.11
+    },
+    {
+     "start": 138.386,
+     "end": 140.8,
+     "text": "and a small stack for values in transit.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "a loop",
+     "kind": "cue",
+     "picture": 128.833,
+     "word": 129.133,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "reads one instruction",
+     "kind": "cue",
+     "picture": 130.55,
+     "word": 130.858,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "does what it says",
+     "kind": "cue",
+     "picture": 132.083,
+     "word": 132.383,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "moves on",
+     "kind": "cue",
+     "picture": 133.183,
+     "word": 133.495,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "a frame",
+     "kind": "cue",
+     "picture": 135.833,
+     "word": 136.146,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "local variables",
+     "kind": "cue",
+     "picture": 137.033,
+     "word": 137.343,
+     "after_picture": 0.31
+    },
+    {
+     "phrase": "small stack",
+     "kind": "cue",
+     "picture": 138.267,
+     "word": 138.58,
+     "after_picture": 0.314
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "text": "Follow one turn of the for loop. The first instruction pushes the next item, three, and a store pops it into p. Then s and p are pushed. The add pops both, and pushes their sum. And a store puts it back in s.",
+   "at": 141.474,
+   "pieces": [
+    {
+     "start": 141.474,
+     "end": 143.264,
+     "text": "Follow one turn of the for loop.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 143.384,
+     "end": 145.944,
+     "text": "The first instruction pushes the next item,",
+     "extra_pause": 0.12
+    },
+    {
+     "start": 145.944,
+     "end": 148.406,
+     "text": "three, and a store pops it into p.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 148.561,
+     "end": 150.549,
+     "text": "Then s and p are pushed.",
+     "extra_pause": 0.155
+    },
+    {
+     "start": 150.739,
+     "end": 153.486,
+     "text": "The add pops both, and pushes their sum.",
+     "extra_pause": 0.19
+    },
+    {
+     "start": 153.671,
+     "end": 155.597,
+     "text": "And a store puts it back in s.",
+     "extra_pause": 0.185
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Follow",
+     "kind": "cue",
+     "picture": 141.283,
+     "word": 141.534,
+     "after_picture": 0.251
+    },
+    {
+     "phrase": "pushes the next item",
+     "kind": "cue",
+     "picture": 144.3,
+     "word": 144.604,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "a store pops",
+     "kind": "cue",
+     "picture": 146.383,
+     "word": 146.691,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "s and p are pushed",
+     "kind": "cue",
+     "picture": 148.75,
+     "word": 149.059,
+     "after_picture": 0.309
+    },
+    {
+     "phrase": "The add pops",
+     "kind": "cue",
+     "picture": 150.583,
+     "word": 150.899,
+     "after_picture": 0.316
+    },
+    {
+     "phrase": "a store puts",
+     "kind": "cue",
+     "picture": 153.683,
+     "word": 153.996,
+     "after_picture": 0.313
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "text": "A jump goes back up, and the loop goes round again: seven, then twelve. When the list runs out, the function returns the value on top of its stack, and the frame is thrown away.",
+   "at": 156.292,
+   "pieces": [
+    {
+     "start": 156.292,
+     "end": 157.594,
+     "text": "A jump goes back up,",
+     "extra_pause": 0.035
+    },
+    {
+     "start": 157.594,
+     "end": 159.266,
+     "text": "and the loop goes round again:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 159.306,
+     "end": 160.162,
+     "text": "seven,",
+     "extra_pause": 0.04
+    },
+    {
+     "start": 160.224,
+     "end": 161.314,
+     "text": "then twelve.",
+     "extra_pause": 0.063
+    },
+    {
+     "start": 161.364,
+     "end": 162.867,
+     "text": "When the list runs out,",
+     "extra_pause": 0.05
+    },
+    {
+     "start": 162.867,
+     "end": 167.439,
+     "text": "the function returns the value on top of its stack, and the frame is thrown away.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "A jump",
+     "kind": "cue",
+     "picture": 156.067,
+     "word": 156.351,
+     "after_picture": 0.285
+    },
+    {
+     "phrase": "seven",
+     "kind": "span",
+     "picture": 159.22,
+     "word": 159.554,
+     "after_picture": 0.334
+    },
+    {
+     "phrase": "twelve",
+     "kind": "span",
+     "picture": 160.667,
+     "word": 160.466,
+     "after_picture": -0.2
+    },
+    {
+     "phrase": "runs out",
+     "kind": "cue",
+     "picture": 161.767,
+     "word": 162.179,
+     "after_picture": 0.412
+    },
+    {
+     "phrase": "returns the value",
+     "kind": "cue",
+     "picture": 163.117,
+     "word": 163.529,
+     "after_picture": 0.412
+    },
+    {
+     "phrase": "thrown away",
+     "kind": "cue",
+     "picture": 166.167,
+     "word": 166.579,
+     "after_picture": 0.412
+    }
+   ]
+  },
+  {
+   "scene": "Loop",
+   "text": "The interpreter also adapts. An instruction that keeps seeing the same types is rewritten in place into a specialised one: at its second addition, the generic add became an add for integers only.",
+   "at": 168.023,
+   "pieces": [
+    {
+     "start": 168.023,
+     "end": 170.191,
+     "text": "The interpreter also adapts.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 170.293,
+     "end": 175.89,
+     "text": "An instruction that keeps seeing the same types is rewritten in place into a specialised one:",
+     "extra_pause": 0.102
+    },
+    {
+     "start": 175.895,
+     "end": 177.507,
+     "text": "at its second addition,",
+     "extra_pause": 0.004
+    },
+    {
+     "start": 177.509,
+     "end": 180.611,
+     "text": "the generic add became an add for integers only.",
+     "extra_pause": 0.002
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "adapts",
+     "kind": "cue",
+     "picture": 169.0,
+     "word": 169.308,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "keeps seeing",
+     "kind": "cue",
+     "picture": 171.167,
+     "word": 171.46,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "rewritten in place",
+     "kind": "cue",
+     "picture": 172.867,
+     "word": 173.173,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "integers only",
+     "kind": "cue",
+     "picture": 179.217,
+     "word": 179.516,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Objects",
+   "text": "Everything those instructions push and pop is an object. And in the standard build, every object starts with the same two fields: a reference count, and a pointer to its type.",
+   "at": 185.107,
+   "pieces": [
+    {
+     "start": 185.107,
+     "end": 188.729,
+     "text": "Everything those instructions push and pop is an object.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 188.816,
+     "end": 190.374,
+     "text": "And in the standard build,",
+     "extra_pause": 0.087
+    },
+    {
+     "start": 190.374,
+     "end": 193.277,
+     "text": "every object starts with the same two fields:",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 193.304,
+     "end": 194.606,
+     "text": "a reference count,",
+     "extra_pause": 0.027
+    },
+    {
+     "start": 194.606,
+     "end": 196.194,
+     "text": "and a pointer to its type.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "is an object",
+     "kind": "cue",
+     "picture": 187.35,
+     "word": 187.655,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "reference count",
+     "kind": "cue",
+     "picture": 193.317,
+     "word": 193.607,
+     "after_picture": 0.29
+    },
+    {
+     "phrase": "pointer to its type",
+     "kind": "cue",
+     "picture": 194.583,
+     "word": 194.894,
+     "after_picture": 0.31
+    }
+   ]
+  },
+  {
+   "scene": "Objects",
+   "text": "That is why this integer takes twenty-eight bytes, where C would use eight: the header comes first, the number itself last.",
+   "at": 196.857,
+   "pieces": [
+    {
+     "start": 196.857,
+     "end": 199.489,
+     "text": "That is why this integer takes twenty-eight bytes,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 199.489,
+     "end": 200.849,
+     "text": "where C would use eight:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 200.874,
+     "end": 202.289,
+     "text": "the header comes first,",
+     "extra_pause": 0.025
+    },
+    {
+     "start": 202.358,
+     "end": 203.836,
+     "text": "the number itself last.",
+     "extra_pause": 0.069
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "this integer",
+     "kind": "cue",
+     "picture": 197.183,
+     "word": 197.492,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "twenty-eight bytes",
+     "kind": "cue",
+     "picture": 198.083,
+     "word": 198.392,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "C would use",
+     "kind": "cue",
+     "picture": 199.45,
+     "word": 199.754,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "the header comes first",
+     "kind": "cue",
+     "picture": 200.75,
+     "word": 201.067,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "the number itself",
+     "kind": "cue",
+     "picture": 202.1,
+     "word": 202.386,
+     "after_picture": 0.286
+    }
+   ]
+  },
+  {
+   "scene": "Objects",
+   "text": "A variable is not a box that holds a value. It is a name, bound to an object. Bind a second name to the same list, append through it, and the first name sees four items: there is only one list.",
+   "at": 204.44,
+   "pieces": [
+    {
+     "start": 204.44,
+     "end": 207.257,
+     "text": "A variable is not a box that holds a value.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 207.382,
+     "end": 208.572,
+     "text": "It is a name,",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 208.573,
+     "end": 210.068,
+     "text": "bound to an object.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 210.094,
+     "end": 212.346,
+     "text": "Bind a second name to the same list,",
+     "extra_pause": 0.026
+    },
+    {
+     "start": 212.346,
+     "end": 213.449,
+     "text": "append through it,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 213.449,
+     "end": 215.541,
+     "text": "and the first name sees four items:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 215.732,
+     "end": 217.252,
+     "text": "there is only one list.",
+     "extra_pause": 0.19
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "a name, bound",
+     "kind": "cue",
+     "picture": 207.567,
+     "word": 207.875,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "Bind a second name",
+     "kind": "cue",
+     "picture": 210.067,
+     "word": 210.352,
+     "after_picture": 0.285
+    },
+    {
+     "phrase": "append through it",
+     "kind": "cue",
+     "picture": 212.05,
+     "word": 212.352,
+     "after_picture": 0.301
+    },
+    {
+     "phrase": "the first name sees",
+     "kind": "cue",
+     "picture": 213.25,
+     "word": 213.564,
+     "after_picture": 0.314
+    },
+    {
+     "phrase": "only one list",
+     "kind": "cue",
+     "picture": 215.867,
+     "word": 216.167,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Objects",
+   "text": "Equals compares values. Is compares identity: the address. Two equal lists are still two objects. And CPython keeps one shared copy of each small integer, from minus five to two hundred fifty-six: so comparing with is gives true for two fifty-six, and false for a two fifty-seven built at run time. Keep is for None, never for numbers.",
+   "at": 217.939,
+   "pieces": [
+    {
+     "start": 217.939,
+     "end": 219.659,
+     "text": "Equals compares values.",
+     "extra_pause": 0.015
+    },
+    {
+     "start": 219.839,
+     "end": 221.444,
+     "text": "Is compares identity:",
+     "extra_pause": 0.18
+    },
+    {
+     "start": 221.684,
+     "end": 222.746,
+     "text": "the address.",
+     "extra_pause": 0.24
+    },
+    {
+     "start": 222.861,
+     "end": 225.459,
+     "text": "Two equal lists are still two objects.",
+     "extra_pause": 0.115
+    },
+    {
+     "start": 225.619,
+     "end": 229.309,
+     "text": "And CPython keeps one shared copy of each small integer,",
+     "extra_pause": 0.16
+    },
+    {
+     "start": 229.309,
+     "end": 231.896,
+     "text": "from minus five to two hundred fifty-six:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 232.111,
+     "end": 238.116,
+     "text": "so comparing with is gives true for two fifty-six, and false for a two fifty-seven built at run time.",
+     "extra_pause": 0.215
+    },
+    {
+     "start": 238.116,
+     "end": 239.516,
+     "text": "Keep is for None,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 239.516,
+     "end": 240.701,
+     "text": "never for numbers.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Equals compares",
+     "kind": "cue",
+     "picture": 217.733,
+     "word": 217.999,
+     "after_picture": 0.265
+    },
+    {
+     "phrase": "Is compares identity",
+     "kind": "cue",
+     "picture": 219.733,
+     "word": 220.004,
+     "after_picture": 0.27
+    },
+    {
+     "phrase": "still two objects",
+     "kind": "cue",
+     "picture": 223.783,
+     "word": 224.084,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "one shared copy",
+     "kind": "cue",
+     "picture": 226.6,
+     "word": 226.907,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "from minus five",
+     "kind": "cue",
+     "picture": 229.0,
+     "word": 229.319,
+     "after_picture": 0.319
+    },
+    {
+     "phrase": "so comparing",
+     "kind": "span",
+     "picture": 231.906,
+     "word": 232.222,
+     "after_picture": 0.315
+    },
+    {
+     "phrase": "true for two fifty-six",
+     "kind": "cue",
+     "picture": 233.267,
+     "word": 233.572,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "false for a two fifty-seven",
+     "kind": "cue",
+     "picture": 234.95,
+     "word": 235.272,
+     "after_picture": 0.321
+    },
+    {
+     "phrase": "Keep is for None",
+     "kind": "cue",
+     "picture": 238.083,
+     "word": 238.384,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Memory",
+   "text": "Who frees all these objects? First, the count itself. A new reference adds one; a reference that goes away takes one off. The moment it reaches zero, the object is freed.",
+   "at": 243.757,
+   "pieces": [
+    {
+     "start": 243.757,
+     "end": 245.549,
+     "text": "Who frees all these objects?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 245.788,
+     "end": 246.476,
+     "text": "First,",
+     "extra_pause": 0.239
+    },
+    {
+     "start": 246.477,
+     "end": 247.812,
+     "text": "the count itself.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 247.902,
+     "end": 249.83,
+     "text": "A new reference adds one;",
+     "extra_pause": 0.09
+    },
+    {
+     "start": 249.83,
+     "end": 252.43,
+     "text": "a reference that goes away takes one off.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 252.555,
+     "end": 254.257,
+     "text": "The moment it reaches zero,",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 254.257,
+     "end": 255.598,
+     "text": "the object is freed.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "all these objects",
+     "kind": "cue",
+     "picture": 244.067,
+     "word": 244.367,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "the count itself",
+     "kind": "cue",
+     "picture": 246.183,
+     "word": 246.482,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "adds one",
+     "kind": "cue",
+     "picture": 248.667,
+     "word": 248.96,
+     "after_picture": 0.293
+    },
+    {
+     "phrase": "takes one off",
+     "kind": "cue",
+     "picture": 251.033,
+     "word": 251.322,
+     "after_picture": 0.289
+    },
+    {
+     "phrase": "reaches zero",
+     "kind": "cue",
+     "picture": 252.967,
+     "word": 253.272,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "is freed",
+     "kind": "cue",
+     "picture": 254.533,
+     "word": 254.847,
+     "after_picture": 0.314
+    }
+   ]
+  },
+  {
+   "scene": "Memory",
+   "text": "But counting cannot see a cycle. Two objects that refer to each other keep each other at one, even when no name can reach them.",
+   "at": 256.353,
+   "pieces": [
+    {
+     "start": 256.353,
+     "end": 258.573,
+     "text": "But counting cannot see a cycle.",
+     "extra_pause": 0.096
+    },
+    {
+     "start": 258.603,
+     "end": 262.13,
+     "text": "Two objects that refer to each other keep each other at one,",
+     "extra_pause": 0.03
+    },
+    {
+     "start": 262.13,
+     "end": 264.018,
+     "text": "even when no name can reach them.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "a cycle",
+     "kind": "cue",
+     "picture": 257.567,
+     "word": 257.688,
+     "after_picture": 0.121
+    },
+    {
+     "phrase": "refer to each other",
+     "kind": "cue",
+     "picture": 259.383,
+     "word": 259.768,
+     "after_picture": 0.385
+    },
+    {
+     "phrase": "no name can reach",
+     "kind": "cue",
+     "picture": 262.333,
+     "word": 262.718,
+     "after_picture": 0.385
+    }
+   ]
+  },
+  {
+   "scene": "Memory",
+   "text": "So CPython also runs a garbage collector. It tracks the objects that can hold references, and looks for groups that only refer to one another. Young objects are checked often; the ones that survive, more rarely.",
+   "at": 264.607,
+   "pieces": [
+    {
+     "start": 264.607,
+     "end": 267.687,
+     "text": "So CPython also runs a garbage collector.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 267.787,
+     "end": 270.669,
+     "text": "It tracks the objects that can hold references,",
+     "extra_pause": 0.1
+    },
+    {
+     "start": 270.669,
+     "end": 273.589,
+     "text": "and looks for groups that only refer to one another.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 273.589,
+     "end": 275.787,
+     "text": "Young objects are checked often;",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 275.787,
+     "end": 277.287,
+     "text": "the ones that survive,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 277.287,
+     "end": 278.161,
+     "text": "more rarely.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "garbage collector",
+     "kind": "cue",
+     "picture": 266.167,
+     "word": 266.467,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "tracks the objects",
+     "kind": "cue",
+     "picture": 267.833,
+     "word": 268.142,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "only refer to one another",
+     "kind": "cue",
+     "picture": 271.467,
+     "word": 271.767,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "Young objects",
+     "kind": "cue",
+     "picture": 273.617,
+     "word": 273.929,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "more rarely",
+     "kind": "cue",
+     "picture": 277.017,
+     "word": 277.33,
+     "after_picture": 0.313
+    }
+   ]
+  },
+  {
+   "scene": "Memory",
+   "text": "Underneath sits CPython's own allocator, for small objects. Asking the system is slow, so it takes a megabyte at a time, an arena, cuts it into pools, and each pool into blocks of one size. A freed block goes to the next object of that size.",
+   "at": 278.823,
+   "pieces": [
+    {
+     "start": 278.823,
+     "end": 281.368,
+     "text": "Underneath sits CPython's own allocator,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 281.368,
+     "end": 282.808,
+     "text": "for small objects.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 282.868,
+     "end": 284.873,
+     "text": "Asking the system is slow,",
+     "extra_pause": 0.06
+    },
+    {
+     "start": 284.873,
+     "end": 286.678,
+     "text": "so it takes a megabyte at a time,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 286.678,
+     "end": 287.486,
+     "text": "an arena,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 287.486,
+     "end": 288.903,
+     "text": "cuts it into pools,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 288.903,
+     "end": 291.546,
+     "text": "and each pool into blocks of one size.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 291.546,
+     "end": 294.879,
+     "text": "A freed block goes to the next object of that size.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "own allocator",
+     "kind": "cue",
+     "picture": 280.15,
+     "word": 280.459,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "a megabyte",
+     "kind": "cue",
+     "picture": 285.117,
+     "word": 285.406,
+     "after_picture": 0.289
+    },
+    {
+     "phrase": "cuts it into pools",
+     "kind": "cue",
+     "picture": 287.3,
+     "word": 287.606,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "each pool into blocks",
+     "kind": "cue",
+     "picture": 288.8,
+     "word": 289.106,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "A freed block",
+     "kind": "cue",
+     "picture": 291.5,
+     "word": 291.806,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "next object",
+     "kind": "cue",
+     "picture": 292.933,
+     "word": 293.244,
+     "after_picture": 0.31
+    }
+   ]
+  },
+  {
+   "scene": "List",
+   "text": "A list is an array of references, with spare room at the end. Reading item i is a single step: its address is computed, not searched for.",
+   "at": 297.757,
+   "pieces": [
+    {
+     "start": 297.757,
+     "end": 299.772,
+     "text": "A list is an array of references,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 299.772,
+     "end": 301.432,
+     "text": "with spare room at the end.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 301.432,
+     "end": 303.969,
+     "text": "Reading item i is a single step:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 304.104,
+     "end": 305.724,
+     "text": "its address is computed,",
+     "extra_pause": 0.135
+    },
+    {
+     "start": 305.724,
+     "end": 306.764,
+     "text": "not searched for.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "array of references",
+     "kind": "cue",
+     "picture": 298.117,
+     "word": 298.417,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "spare room",
+     "kind": "cue",
+     "picture": 299.667,
+     "word": 299.979,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "Reading item",
+     "kind": "cue",
+     "picture": 301.383,
+     "word": 301.692,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "single step",
+     "kind": "cue",
+     "picture": 302.7,
+     "word": 303.005,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "computed",
+     "kind": "cue",
+     "picture": 304.667,
+     "word": 304.977,
+     "after_picture": 0.31
+    }
+   ]
+  },
+  {
+   "scene": "List",
+   "text": "Append fills the next free slot. When the room runs out, the list asks for a bigger block, with extra space, so the next appends are free again. A million appends ask for more room only eighty-six times: constant time, on average.",
+   "at": 307.503,
+   "pieces": [
+    {
+     "start": 307.503,
+     "end": 309.67,
+     "text": "Append fills the next free slot.",
+     "extra_pause": 0.063
+    },
+    {
+     "start": 309.795,
+     "end": 311.183,
+     "text": "When the room runs out,",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 311.183,
+     "end": 313.07,
+     "text": "the list asks for a bigger block,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 313.07,
+     "end": 314.395,
+     "text": "with extra space,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 314.395,
+     "end": 316.528,
+     "text": "so the next appends are free again.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 316.528,
+     "end": 320.53,
+     "text": "A million appends ask for more room only eighty-six times:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 320.595,
+     "end": 322.608,
+     "text": "constant time, on average.",
+     "extra_pause": 0.065
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Append fills",
+     "kind": "cue",
+     "picture": 307.65,
+     "word": 307.563,
+     "after_picture": -0.087
+    },
+    {
+     "phrase": "room runs out",
+     "kind": "cue",
+     "picture": 309.85,
+     "word": 310.226,
+     "after_picture": 0.375
+    },
+    {
+     "phrase": "a bigger block",
+     "kind": "cue",
+     "picture": 311.8,
+     "word": 312.176,
+     "after_picture": 0.375
+    },
+    {
+     "phrase": "free again",
+     "kind": "cue",
+     "picture": 315.183,
+     "word": 315.551,
+     "after_picture": 0.367
+    },
+    {
+     "phrase": "A million appends",
+     "kind": "cue",
+     "picture": 316.417,
+     "word": 316.788,
+     "after_picture": 0.371
+    },
+    {
+     "phrase": "only",
+     "kind": "span",
+     "picture": 318.437,
+     "word": 318.801,
+     "after_picture": 0.363
+    },
+    {
+     "phrase": "constant time",
+     "kind": "cue",
+     "picture": 320.417,
+     "word": 320.766,
+     "after_picture": 0.349
+    }
+   ]
+  },
+  {
+   "scene": "List",
+   "text": "But inserting at the front shifts every item, and in checks them one by one. On a million items, the insert takes a quarter of a millisecond, and the search for a missing value, five point six milliseconds. A set answers the same question in seven nanoseconds.",
+   "at": 323.223,
+   "pieces": [
+    {
+     "start": 323.223,
+     "end": 325.866,
+     "text": "But inserting at the front shifts every item,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 325.866,
+     "end": 328.118,
+     "text": "and in checks them one by one.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 328.118,
+     "end": 329.766,
+     "text": "On a million items,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 329.766,
+     "end": 332.228,
+     "text": "the insert takes a quarter of a millisecond,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 332.234,
+     "end": 334.111,
+     "text": "and the search for a missing value,",
+     "extra_pause": 0.006
+    },
+    {
+     "start": 334.117,
+     "end": 336.332,
+     "text": "five point six milliseconds.",
+     "extra_pause": 0.006
+    },
+    {
+     "start": 336.367,
+     "end": 340.178,
+     "text": "A set answers the same question in seven nanoseconds.",
+     "extra_pause": 0.035
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "inserting at the front",
+     "kind": "cue",
+     "picture": 323.1,
+     "word": 323.409,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "in checks them",
+     "kind": "cue",
+     "picture": 325.8,
+     "word": 326.109,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "On a million items",
+     "kind": "cue",
+     "picture": 328.083,
+     "word": 328.396,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "a quarter of a millisecond",
+     "kind": "cue",
+     "picture": 330.367,
+     "word": 330.671,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "five point six milliseconds",
+     "kind": "cue",
+     "picture": 333.95,
+     "word": 334.245,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "A set",
+     "kind": "cue",
+     "picture": 336.3,
+     "word": 336.605,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Dict",
+   "text": "The dict is the structure Python itself runs on: a module's globals are a dict; so is an object's dunder dict; so are the keyword arguments a function collects.",
+   "at": 342.94,
+   "pieces": [
+    {
+     "start": 342.94,
+     "end": 346.037,
+     "text": "The dict is the structure Python itself runs on:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 346.092,
+     "end": 348.32,
+     "text": "a module's globals are a dict;",
+     "extra_pause": 0.055
+    },
+    {
+     "start": 348.331,
+     "end": 350.524,
+     "text": "so is an object's dunder dict;",
+     "extra_pause": 0.011
+    },
+    {
+     "start": 350.524,
+     "end": 353.31,
+     "text": "so are the keyword arguments a function collects.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "the structure",
+     "kind": "cue",
+     "picture": 343.317,
+     "word": 343.625,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "a module's globals",
+     "kind": "cue",
+     "picture": 345.967,
+     "word": 346.268,
+     "after_picture": 0.301
+    },
+    {
+     "phrase": "an object's dunder dict",
+     "kind": "cue",
+     "picture": 348.583,
+     "word": 348.879,
+     "after_picture": 0.295
+    },
+    {
+     "phrase": "keyword arguments",
+     "kind": "cue",
+     "picture": 350.85,
+     "word": 351.154,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Dict",
+   "text": "To store a key, Python hashes it: a number computed from its contents. The low bits of the hash choose a slot in a small index table, and the slot points to an entry: the key and its value, kept in insertion order.",
+   "at": 354.823,
+   "pieces": [
+    {
+     "start": 354.823,
+     "end": 355.766,
+     "text": "To store a key,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 355.766,
+     "end": 357.081,
+     "text": "Python hashes it:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 357.161,
+     "end": 359.696,
+     "text": "a number computed from its contents.",
+     "extra_pause": 0.08
+    },
+    {
+     "start": 359.696,
+     "end": 363.741,
+     "text": "The low bits of the hash choose a slot in a small index table,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 363.741,
+     "end": 365.608,
+     "text": "and the slot points to an entry:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 365.658,
+     "end": 367.346,
+     "text": "the key and its value,",
+     "extra_pause": 0.05
+    },
+    {
+     "start": 367.346,
+     "end": 369.076,
+     "text": "kept in insertion order.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "store a key",
+     "kind": "cue",
+     "picture": 354.667,
+     "word": 354.983,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "hashes it",
+     "kind": "cue",
+     "picture": 355.95,
+     "word": 356.258,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "low bits",
+     "kind": "cue",
+     "picture": 359.783,
+     "word": 360.088,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "choose a slot",
+     "kind": "cue",
+     "picture": 360.817,
+     "word": 361.126,
+     "after_picture": 0.309
+    },
+    {
+     "phrase": "points to an entry",
+     "kind": "cue",
+     "picture": 364.05,
+     "word": 364.351,
+     "after_picture": 0.301
+    },
+    {
+     "phrase": "the key and its value",
+     "kind": "cue",
+     "picture": 365.533,
+     "word": 365.838,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "insertion order",
+     "kind": "cue",
+     "picture": 367.6,
+     "word": 367.913,
+     "after_picture": 0.313
+    }
+   ]
+  },
+  {
+   "scene": "Dict",
+   "text": "When two keys want the same slot, that is a collision. Python just tries another slot, in a sequence derived from the hash, until it finds a free one.",
+   "at": 370.957,
+   "pieces": [
+    {
+     "start": 370.957,
+     "end": 372.962,
+     "text": "When two keys want the same slot,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 372.962,
+     "end": 374.35,
+     "text": "that is a collision.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 374.351,
+     "end": 376.714,
+     "text": "Python just tries another slot,",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 376.714,
+     "end": 378.834,
+     "text": "in a sequence derived from the hash,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 378.834,
+     "end": 380.227,
+     "text": "until it finds a free one.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "two keys",
+     "kind": "cue",
+     "picture": 370.9,
+     "word": 371.204,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "the same slot",
+     "kind": "cue",
+     "picture": 371.7,
+     "word": 372.004,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "tries another slot",
+     "kind": "cue",
+     "picture": 375.1,
+     "word": 375.394,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "a free one",
+     "kind": "cue",
+     "picture": 379.2,
+     "word": 379.506,
+     "after_picture": 0.306
+    }
+   ]
+  },
+  {
+   "scene": "Dict",
+   "text": "A lookup repeats the walk: hash, slot, compare the key, read the value. Five keys or five million, it tries one or two slots: constant time, on average. The big dict is still slower, because its table no longer fits in the processor's cache.",
+   "at": 382.451,
+   "pieces": [
+    {
+     "start": 382.451,
+     "end": 384.131,
+     "text": "A lookup repeats the walk:",
+     "extra_pause": 0.028
+    },
+    {
+     "start": 384.326,
+     "end": 385.451,
+     "text": "hash, slot,",
+     "extra_pause": 0.195
+    },
+    {
+     "start": 385.529,
+     "end": 387.584,
+     "text": "compare the key, read the value.",
+     "extra_pause": 0.078
+    },
+    {
+     "start": 387.624,
+     "end": 389.762,
+     "text": "Five keys or five million,",
+     "extra_pause": 0.04
+    },
+    {
+     "start": 389.762,
+     "end": 391.446,
+     "text": "it tries one or two slots:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 391.572,
+     "end": 393.656,
+     "text": "constant time, on average.",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 393.702,
+     "end": 395.696,
+     "text": "The big dict is still slower,",
+     "extra_pause": 0.045
+    },
+    {
+     "start": 395.696,
+     "end": 398.896,
+     "text": "because its table no longer fits in the processor's cache.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "A lookup",
+     "kind": "cue",
+     "picture": 382.233,
+     "word": 382.511,
+     "after_picture": 0.278
+    },
+    {
+     "phrase": "slot,",
+     "kind": "cue",
+     "picture": 384.633,
+     "word": 384.968,
+     "after_picture": 0.335
+    },
+    {
+     "phrase": "compare the key",
+     "kind": "cue",
+     "picture": 385.433,
+     "word": 385.559,
+     "after_picture": 0.126
+    },
+    {
+     "phrase": "read the value",
+     "kind": "cue",
+     "picture": 386.5,
+     "word": 386.522,
+     "after_picture": 0.022
+    },
+    {
+     "phrase": "Five keys",
+     "kind": "cue",
+     "picture": 387.45,
+     "word": 387.862,
+     "after_picture": 0.412
+    },
+    {
+     "phrase": "five million",
+     "kind": "cue",
+     "picture": 388.467,
+     "word": 388.887,
+     "after_picture": 0.42
+    },
+    {
+     "phrase": "constant time",
+     "kind": "cue",
+     "picture": 391.317,
+     "word": 391.712,
+     "after_picture": 0.395
+    },
+    {
+     "phrase": "still slower",
+     "kind": "cue",
+     "picture": 394.333,
+     "word": 394.744,
+     "after_picture": 0.411
+    }
+   ]
+  },
+  {
+   "scene": "Dict",
+   "text": "Two rules follow. The table is kept at most two thirds full: past that, it is rebuilt, here with twice the slots. And a key's hash must never change: so keys must be hashable, like strings, numbers and tuples of those, and unlike lists.",
+   "at": 399.473,
+   "pieces": [
+    {
+     "start": 399.473,
+     "end": 400.773,
+     "text": "Two rules follow.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 400.913,
+     "end": 403.443,
+     "text": "The table is kept at most two thirds full:",
+     "extra_pause": 0.14
+    },
+    {
+     "start": 403.513,
+     "end": 404.388,
+     "text": "past that,",
+     "extra_pause": 0.07
+    },
+    {
+     "start": 404.388,
+     "end": 405.358,
+     "text": "it is rebuilt,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 405.358,
+     "end": 407.051,
+     "text": "here with twice the slots.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 407.126,
+     "end": 409.488,
+     "text": "And a key's hash must never change:",
+     "extra_pause": 0.075
+    },
+    {
+     "start": 409.638,
+     "end": 411.481,
+     "text": "so keys must be hashable,",
+     "extra_pause": 0.15
+    },
+    {
+     "start": 411.481,
+     "end": 415.029,
+     "text": "like strings, numbers and tuples of those, and unlike lists.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "two thirds full",
+     "kind": "cue",
+     "picture": 402.067,
+     "word": 402.373,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "rebuilt",
+     "kind": "cue",
+     "picture": 404.383,
+     "word": 404.693,
+     "after_picture": 0.31
+    },
+    {
+     "phrase": "must never change",
+     "kind": "cue",
+     "picture": 407.983,
+     "word": 408.268,
+     "after_picture": 0.285
+    },
+    {
+     "phrase": "hashable",
+     "kind": "cue",
+     "picture": 410.45,
+     "word": 410.756,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "unlike lists",
+     "kind": "cue",
+     "picture": 413.733,
+     "word": 414.043,
+     "after_picture": 0.31
+    }
+   ]
+  },
+  {
+   "scene": "Gil",
+   "text": "Threads share one process: the same objects, and the same reference counts. If two threads changed one count at the same instant, an update could be lost, and memory corrupted.",
+   "at": 419.127,
+   "pieces": [
+    {
+     "start": 419.127,
+     "end": 420.902,
+     "text": "Threads share one process:",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 421.092,
+     "end": 424.059,
+     "text": "the same objects, and the same reference counts.",
+     "extra_pause": 0.19
+    },
+    {
+     "start": 424.084,
+     "end": 427.424,
+     "text": "If two threads changed one count at the same instant,",
+     "extra_pause": 0.025
+    },
+    {
+     "start": 427.424,
+     "end": 428.914,
+     "text": "an update could be lost,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 428.914,
+     "end": 430.227,
+     "text": "and memory corrupted.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Threads share",
+     "kind": "cue",
+     "picture": 418.933,
+     "word": 419.186,
+     "after_picture": 0.253
+    },
+    {
+     "phrase": "the same reference counts",
+     "kind": "cue",
+     "picture": 422.083,
+     "word": 422.389,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "two threads changed",
+     "kind": "cue",
+     "picture": 424.233,
+     "word": 424.539,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "at the same instant",
+     "kind": "cue",
+     "picture": 425.9,
+     "word": 426.214,
+     "after_picture": 0.314
+    },
+    {
+     "phrase": "an update could be lost",
+     "kind": "cue",
+     "picture": 427.133,
+     "word": 427.451,
+     "after_picture": 0.318
+    },
+    {
+     "phrase": "memory corrupted",
+     "kind": "cue",
+     "picture": 428.8,
+     "word": 429.101,
+     "after_picture": 0.302
+    }
+   ]
+  },
+  {
+   "scene": "Gil",
+   "text": "CPython's answer is one lock: the global interpreter lock, or GIL. A thread must hold it to run Python bytecode, and one that has waited five milliseconds asks the holder to pass it on. Here are four threads, traced: one runs at a time.",
+   "at": 430.89,
+   "pieces": [
+    {
+     "start": 430.89,
+     "end": 433.107,
+     "text": "CPython's answer is one lock:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 433.284,
+     "end": 435.119,
+     "text": "the global interpreter lock,",
+     "extra_pause": 0.176
+    },
+    {
+     "start": 435.119,
+     "end": 436.062,
+     "text": "or GIL.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 436.064,
+     "end": 439.279,
+     "text": "A thread must hold it to run Python bytecode,",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 439.279,
+     "end": 443.491,
+     "text": "and one that has waited five milliseconds asks the holder to pass it on.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 443.546,
+     "end": 445.511,
+     "text": "Here are four threads, traced:",
+     "extra_pause": 0.055
+    },
+    {
+     "start": 445.656,
+     "end": 447.031,
+     "text": "one runs at a time.",
+     "extra_pause": 0.145
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "one lock",
+     "kind": "cue",
+     "picture": 432.033,
+     "word": 432.337,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "must hold it",
+     "kind": "cue",
+     "picture": 436.583,
+     "word": 436.879,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "waited five milliseconds",
+     "kind": "cue",
+     "picture": 439.666,
+     "word": 439.966,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "Here are four threads",
+     "kind": "cue",
+     "picture": 443.466,
+     "word": 443.771,
+     "after_picture": 0.305
+    }
+   ]
+  },
+  {
+   "scene": "Gil",
+   "text": "So for pure Python computing, threads buy nothing: four jobs on four threads take two point six seconds, no faster than four jobs in a row. On four processes, each with its own interpreter and its own lock: zero point seven.",
+   "at": 448.006,
+   "pieces": [
+    {
+     "start": 448.006,
+     "end": 449.867,
+     "text": "So for pure Python computing,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 449.867,
+     "end": 451.212,
+     "text": "threads buy nothing:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 451.252,
+     "end": 454.849,
+     "text": "four jobs on four threads take two point six seconds,",
+     "extra_pause": 0.04
+    },
+    {
+     "start": 454.855,
+     "end": 457.514,
+     "text": "no faster than four jobs in a row.",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 457.514,
+     "end": 459.232,
+     "text": "On four processes,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 459.232,
+     "end": 461.915,
+     "text": "each with its own interpreter and its own lock:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 462.05,
+     "end": 463.481,
+     "text": "zero point seven.",
+     "extra_pause": 0.135
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "threads buy nothing",
+     "kind": "cue",
+     "picture": 449.617,
+     "word": 449.929,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "four jobs on four threads",
+     "kind": "cue",
+     "picture": 451.15,
+     "word": 451.456,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "no faster than",
+     "kind": "cue",
+     "picture": 454.633,
+     "word": 454.924,
+     "after_picture": 0.291
+    },
+    {
+     "phrase": "On four processes",
+     "kind": "cue",
+     "picture": 457.533,
+     "word": 457.824,
+     "after_picture": 0.291
+    },
+    {
+     "phrase": "its own lock",
+     "kind": "cue",
+     "picture": 460.633,
+     "word": 460.949,
+     "after_picture": 0.316
+    }
+   ]
+  },
+  {
+   "scene": "Gil",
+   "text": "Two things soften this. A thread that waits, on the network or the disk, releases the lock while it waits, so threads still help with input and output. And since version three thirteen, there is an optional build with no global lock: there, the four threads take zero point eight seconds.",
+   "at": 464.156,
+   "pieces": [
+    {
+     "start": 464.156,
+     "end": 465.806,
+     "text": "Two things soften this.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 465.917,
+     "end": 468.754,
+     "text": "A thread that waits, on the network or the disk,",
+     "extra_pause": 0.11
+    },
+    {
+     "start": 468.754,
+     "end": 470.68,
+     "text": "releases the lock while it waits,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 470.68,
+     "end": 473.685,
+     "text": "so threads still help with input and output.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 473.768,
+     "end": 475.9,
+     "text": "And since version three thirteen,",
+     "extra_pause": 0.083
+    },
+    {
+     "start": 475.9,
+     "end": 478.783,
+     "text": "there is an optional build with no global lock:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 478.788,
+     "end": 479.53,
+     "text": "there,",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 479.53,
+     "end": 482.217,
+     "text": "the four threads take zero point eight seconds.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "A thread that waits",
+     "kind": "cue",
+     "picture": 465.8,
+     "word": 466.114,
+     "after_picture": 0.314
+    },
+    {
+     "phrase": "input and output",
+     "kind": "span",
+     "picture": 471.839,
+     "word": 472.14,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "since version",
+     "kind": "cue",
+     "picture": 473.867,
+     "word": 474.16,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "the four threads take",
+     "kind": "span",
+     "picture": 479.231,
+     "word": 479.54,
+     "after_picture": 0.309
+    }
+   ]
+  },
+  {
+   "scene": "Gil",
+   "text": "Either way, the lock protects the interpreter, not your program: data shared between threads still needs locks of its own.",
+   "at": 482.89,
+   "pieces": [
+    {
+     "start": 482.89,
+     "end": 485.457,
+     "text": "Either way, the lock protects the interpreter,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 485.457,
+     "end": 486.737,
+     "text": "not your program:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 486.737,
+     "end": 490.258,
+     "text": "data shared between threads still needs locks of its own.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "not your program",
+     "kind": "cue",
+     "picture": 485.267,
+     "word": 485.575,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "locks of its own",
+     "kind": "cue",
+     "picture": 488.883,
+     "word": 489.187,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Syscall",
+   "text": "A process cannot touch the screen, the disk or the network. They belong to the kernel. To print, Python has to ask, with a system call: write, on descriptor one.",
+   "at": 493.673,
+   "pieces": [
+    {
+     "start": 493.673,
+     "end": 497.228,
+     "text": "A process cannot touch the screen, the disk or the network.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 497.378,
+     "end": 499.046,
+     "text": "They belong to the kernel.",
+     "extra_pause": 0.15
+    },
+    {
+     "start": 499.151,
+     "end": 499.916,
+     "text": "To print,",
+     "extra_pause": 0.105
+    },
+    {
+     "start": 499.916,
+     "end": 502.366,
+     "text": "Python has to ask, with a system call:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 502.491,
+     "end": 503.178,
+     "text": "write,",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 503.178,
+     "end": 504.414,
+     "text": "on descriptor one.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "cannot touch",
+     "kind": "cue",
+     "picture": 493.983,
+     "word": 494.283,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "belong to the kernel",
+     "kind": "cue",
+     "picture": 497.45,
+     "word": 497.733,
+     "after_picture": 0.283
+    },
+    {
+     "phrase": "has to ask",
+     "kind": "cue",
+     "picture": 500.133,
+     "word": 500.438,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "a system call",
+     "kind": "cue",
+     "picture": 501.033,
+     "word": 501.351,
+     "after_picture": 0.318
+    },
+    {
+     "phrase": "descriptor one",
+     "kind": "cue",
+     "picture": 503.05,
+     "word": 503.363,
+     "after_picture": 0.313
+    }
+   ]
+  },
+  {
+   "scene": "Syscall",
+   "text": "The processor switches to kernel mode, the kernel does the work, and switches back. That round trip costs several times more than a write into Python's own memory. So output is buffered: a thousand prints to a file become a single system call.",
+   "at": 505.073,
+   "pieces": [
+    {
+     "start": 505.073,
+     "end": 507.411,
+     "text": "The processor switches to kernel mode,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 507.411,
+     "end": 508.728,
+     "text": "the kernel does the work,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 508.728,
+     "end": 510.011,
+     "text": "and switches back.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 510.086,
+     "end": 514.961,
+     "text": "That round trip costs several times more than a write into Python's own memory.",
+     "extra_pause": 0.075
+    },
+    {
+     "start": 515.006,
+     "end": 516.843,
+     "text": "So output is buffered:",
+     "extra_pause": 0.045
+    },
+    {
+     "start": 516.953,
+     "end": 520.52,
+     "text": "a thousand prints to a file become a single system call.",
+     "extra_pause": 0.11
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "switches to kernel mode",
+     "kind": "cue",
+     "picture": 505.517,
+     "word": 505.82,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "does the work",
+     "kind": "cue",
+     "picture": 507.616,
+     "word": 507.933,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "switches back",
+     "kind": "cue",
+     "picture": 508.583,
+     "word": 508.895,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "round trip",
+     "kind": "cue",
+     "picture": 510.267,
+     "word": 510.583,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "Python's own memory",
+     "kind": "cue",
+     "picture": 513.15,
+     "word": 513.433,
+     "after_picture": 0.283
+    },
+    {
+     "phrase": "output is buffered",
+     "kind": "cue",
+     "picture": 515.233,
+     "word": 515.54,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "become",
+     "kind": "span",
+     "picture": 518.463,
+     "word": 518.763,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "a single system call",
+     "kind": "cue",
+     "picture": 518.8,
+     "word": 519.113,
+     "after_picture": 0.313
+    }
+   ]
+  },
+  {
+   "scene": "Syscall",
+   "text": "And when the answer is not there yet, a read on an empty socket, the kernel puts the thread to sleep. It uses no processor, and the core runs another thread instead. When the data arrives, the kernel wakes it up. Giving up the core like this is a voluntary context switch: a hundred reads, a hundred of them.",
+   "at": 522.19,
+   "pieces": [
+    {
+     "start": 522.19,
+     "end": 524.095,
+     "text": "And when the answer is not there yet,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 524.095,
+     "end": 525.95,
+     "text": "a read on an empty socket,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 525.95,
+     "end": 528.065,
+     "text": "the kernel puts the thread to sleep.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 528.155,
+     "end": 529.95,
+     "text": "It uses no processor,",
+     "extra_pause": 0.09
+    },
+    {
+     "start": 529.95,
+     "end": 532.455,
+     "text": "and the core runs another thread instead.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 532.495,
+     "end": 533.95,
+     "text": "When the data arrives,",
+     "extra_pause": 0.04
+    },
+    {
+     "start": 533.95,
+     "end": 535.347,
+     "text": "the kernel wakes it up.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 535.392,
+     "end": 539.16,
+     "text": "Giving up the core like this is a voluntary context switch:",
+     "extra_pause": 0.045
+    },
+    {
+     "start": 539.46,
+     "end": 540.69,
+     "text": "a hundred reads,",
+     "extra_pause": 0.3
+    },
+    {
+     "start": 540.69,
+     "end": 541.776,
+     "text": "a hundred of them.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "a read on an empty socket",
+     "kind": "cue",
+     "picture": 523.9,
+     "word": 524.212,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "puts the thread to sleep",
+     "kind": "cue",
+     "picture": 526.3,
+     "word": 526.6,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "no processor",
+     "kind": "cue",
+     "picture": 528.583,
+     "word": 528.89,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "another thread",
+     "kind": "cue",
+     "picture": 530.533,
+     "word": 530.84,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "When the data arrives",
+     "kind": "cue",
+     "picture": 532.433,
+     "word": 532.73,
+     "after_picture": 0.297
+    },
+    {
+     "phrase": "wakes it up",
+     "kind": "cue",
+     "picture": 534.167,
+     "word": 534.48,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "context switch",
+     "kind": "cue",
+     "picture": 537.6,
+     "word": 537.9,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Waiting",
+   "text": "Most servers wait far more than they compute. Take fifty requests that each take a tenth of a second. One after the other: five seconds.",
+   "at": 544.859,
+   "pieces": [
+    {
+     "start": 544.859,
+     "end": 547.564,
+     "text": "Most servers wait far more than they compute.",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 547.689,
+     "end": 550.969,
+     "text": "Take fifty requests that each take a tenth of a second.",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 551.059,
+     "end": 552.499,
+     "text": "One after the other:",
+     "extra_pause": 0.09
+    },
+    {
+     "start": 552.789,
+     "end": 553.91,
+     "text": "five seconds.",
+     "extra_pause": 0.29
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "requests",
+     "kind": "cue",
+     "picture": 548.15,
+     "word": 548.444,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "seconds",
+     "kind": "span",
+     "picture": 552.917,
+     "word": 553.225,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Waiting",
+   "text": "Give each request its own thread, and the waits overlap: the whole batch takes a tenth of a second. The price is fifty threads, each with its own stack, for the kernel to schedule.",
+   "at": 554.573,
+   "pieces": [
+    {
+     "start": 554.573,
+     "end": 556.626,
+     "text": "Give each request its own thread,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 556.626,
+     "end": 558.161,
+     "text": "and the waits overlap:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 558.226,
+     "end": 560.768,
+     "text": "the whole batch takes a tenth of a second.",
+     "extra_pause": 0.065
+    },
+    {
+     "start": 560.868,
+     "end": 562.783,
+     "text": "The price is fifty threads,",
+     "extra_pause": 0.1
+    },
+    {
+     "start": 562.783,
+     "end": 564.226,
+     "text": "each with its own stack,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 564.226,
+     "end": 565.68,
+     "text": "for the kernel to schedule.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "its own thread",
+     "kind": "cue",
+     "picture": 555.3,
+     "word": 555.609,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "the waits overlap",
+     "kind": "cue",
+     "picture": 556.483,
+     "word": 556.795,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "a tenth of a second",
+     "kind": "cue",
+     "picture": 559.167,
+     "word": 559.473,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "The price",
+     "kind": "cue",
+     "picture": 560.766,
+     "word": 561.073,
+     "after_picture": 0.307
+    }
+   ]
+  },
+  {
+   "scene": "Waiting",
+   "text": "Asyncio gets the same result with a single thread. A coroutine runs until it awaits something that is not ready; then it is paused, and an event loop asks the kernel which sockets have data, and resumes the coroutines that can go on.",
+   "at": 566.262,
+   "pieces": [
+    {
+     "start": 566.262,
+     "end": 569.8,
+     "text": "Asyncio gets the same result with a single thread.",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 569.8,
+     "end": 573.774,
+     "text": "A coroutine runs until it awaits something that is not ready;",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 573.774,
+     "end": 575.254,
+     "text": "then it is paused,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 575.254,
+     "end": 578.732,
+     "text": "and an event loop asks the kernel which sockets have data,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 578.732,
+     "end": 581.298,
+     "text": "and resumes the coroutines that can go on.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Asyncio",
+     "kind": "cue",
+     "picture": 566.067,
+     "word": 566.322,
+     "after_picture": 0.255
+    },
+    {
+     "phrase": "a single thread",
+     "kind": "cue",
+     "picture": 568.167,
+     "word": 568.485,
+     "after_picture": 0.318
+    },
+    {
+     "phrase": "A coroutine runs",
+     "kind": "cue",
+     "picture": 569.766,
+     "word": 570.072,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "it is paused",
+     "kind": "cue",
+     "picture": 573.917,
+     "word": 574.221,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "asks the kernel",
+     "kind": "cue",
+     "picture": 575.95,
+     "word": 576.26,
+     "after_picture": 0.31
+    },
+    {
+     "phrase": "resumes",
+     "kind": "cue",
+     "picture": 578.667,
+     "word": 578.971,
+     "after_picture": 0.305
+    }
+   ]
+  },
+  {
+   "scene": "Waiting",
+   "text": "So the rule is short. If the program waits, on input and output: threads, or asyncio and its single thread. If it computes, in pure Python: processes. And measure before you choose.",
+   "at": 581.973,
+   "pieces": [
+    {
+     "start": 581.973,
+     "end": 583.541,
+     "text": "So the rule is short.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 583.666,
+     "end": 585.046,
+     "text": "If the program waits,",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 585.046,
+     "end": 586.571,
+     "text": "on input and output:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 586.706,
+     "end": 589.696,
+     "text": "threads, or asyncio and its single thread.",
+     "extra_pause": 0.135
+    },
+    {
+     "start": 589.761,
+     "end": 592.026,
+     "text": "If it computes, in pure Python:",
+     "extra_pause": 0.065
+    },
+    {
+     "start": 592.421,
+     "end": 593.456,
+     "text": "processes.",
+     "extra_pause": 0.395
+    },
+    {
+     "start": 593.871,
+     "end": 595.631,
+     "text": "And measure before you choose.",
+     "extra_pause": 0.415
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "If the program waits",
+     "kind": "cue",
+     "picture": 583.55,
+     "word": 583.859,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "threads, or asyncio",
+     "kind": "cue",
+     "picture": 586.567,
+     "word": 586.869,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "If it computes",
+     "kind": "cue",
+     "picture": 589.7,
+     "word": 589.984,
+     "after_picture": 0.283
+    },
+    {
+     "phrase": "processes",
+     "kind": "cue",
+     "picture": 592.116,
+     "word": 592.428,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "measure",
+     "kind": "cue",
+     "picture": 593.8,
+     "word": 594.106,
+     "after_picture": 0.306
+    }
+   ]
+  },
+  {
+   "scene": "Recap",
+   "text": "So: python app.py. The kernel makes a process. CPython compiles the file to bytecode, and a loop written in C runs it, frame by frame.",
+   "at": 599.09,
+   "pieces": [
+    {
+     "start": 599.09,
+     "end": 600.837,
+     "text": "So: python app.py.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 601.072,
+     "end": 602.945,
+     "text": "The kernel makes a process.",
+     "extra_pause": 0.235
+    },
+    {
+     "start": 603.058,
+     "end": 605.833,
+     "text": "CPython compiles the file to bytecode,",
+     "extra_pause": 0.113
+    },
+    {
+     "start": 605.833,
+     "end": 607.688,
+     "text": "and a loop written in C runs it,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 607.688,
+     "end": 608.925,
+     "text": "frame by frame.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "makes a process",
+     "kind": "cue",
+     "picture": 601.4,
+     "word": 601.71,
+     "after_picture": 0.31
+    },
+    {
+     "phrase": "compiles the file",
+     "kind": "cue",
+     "picture": 603.65,
+     "word": 603.948,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "a loop written in C",
+     "kind": "cue",
+     "picture": 605.683,
+     "word": 605.985,
+     "after_picture": 0.302
+    }
+   ]
+  },
+  {
+   "scene": "Recap",
+   "text": "Every value is an object, with a count and a type, freed when the count reaches zero. Lists are arrays. Dicts are hash tables.",
+   "at": 609.606,
+   "pieces": [
+    {
+     "start": 609.606,
+     "end": 611.174,
+     "text": "Every value is an object,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 611.176,
+     "end": 612.441,
+     "text": "with a count and a type,",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 612.443,
+     "end": 614.37,
+     "text": "freed when the count reaches zero.",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 614.48,
+     "end": 616.02,
+     "text": "Lists are arrays.",
+     "extra_pause": 0.11
+    },
+    {
+     "start": 616.23,
+     "end": 617.914,
+     "text": "Dicts are hash tables.",
+     "extra_pause": 0.21
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "is an object",
+     "kind": "cue",
+     "picture": 610.033,
+     "word": 610.342,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "freed when",
+     "kind": "cue",
+     "picture": 612.25,
+     "word": 612.545,
+     "after_picture": 0.295
+    },
+    {
+     "phrase": "Lists are arrays",
+     "kind": "cue",
+     "picture": 614.383,
+     "word": 614.68,
+     "after_picture": 0.297
+    },
+    {
+     "phrase": "Dicts are hash tables",
+     "kind": "cue",
+     "picture": 616.083,
+     "word": 616.39,
+     "after_picture": 0.307
+    }
+   ]
+  },
+  {
+   "scene": "Recap",
+   "text": "One lock lets one thread run Python at a time. Everything outside the process goes through the kernel. And a program that waits wants threads or asyncio; one that computes wants processes. Ten pictures: now they are yours.",
+   "at": 618.604,
+   "pieces": [
+    {
+     "start": 618.604,
+     "end": 621.826,
+     "text": "One lock lets one thread run Python at a time.",
+     "extra_pause": 0.014
+    },
+    {
+     "start": 621.931,
+     "end": 625.044,
+     "text": "Everything outside the process goes through the kernel.",
+     "extra_pause": 0.105
+    },
+    {
+     "start": 625.154,
+     "end": 628.676,
+     "text": "And a program that waits wants threads or asyncio;",
+     "extra_pause": 0.11
+    },
+    {
+     "start": 628.677,
+     "end": 631.084,
+     "text": "one that computes wants processes.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 631.176,
+     "end": 632.403,
+     "text": "Ten pictures:",
+     "extra_pause": 0.091
+    },
+    {
+     "start": 632.638,
+     "end": 633.986,
+     "text": "now they are yours.",
+     "extra_pause": 0.235
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "One lock",
+     "kind": "cue",
+     "picture": 618.4,
+     "word": 618.664,
+     "after_picture": 0.264
+    },
+    {
+     "phrase": "goes through the kernel",
+     "kind": "cue",
+     "picture": 623.433,
+     "word": 623.744,
+     "after_picture": 0.31
+    },
+    {
+     "phrase": "a program that waits",
+     "kind": "cue",
+     "picture": 625.167,
+     "word": 625.491,
+     "after_picture": 0.325
+    },
+    {
+     "phrase": "Ten pictures",
+     "kind": "cue",
+     "picture": 631.083,
+     "word": 631.383,
+     "after_picture": 0.3
+    }
+   ]
+  }
+ ],
+ "video": {
+  "file": "media/CPythonInternals_1080p60-narrated.mp4",
+  "seconds": 647.4,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.01,
+  "true_peak_db": -1.98
+ }
+}
