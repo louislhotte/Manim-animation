@@ -1,0 +1,451 @@
+{
+ "models": {
+  "flash": {
+   "repo": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "card_total_b": 422.1,
+   "card_active_b": 24.1,
+   "dim": 5632,
+   "pattern": "M-M-M*EMEMEM*EMEMEM*EMEMEM*EMEMEM*EMEMEM*EMEMEM*EMEMEMEM*EMEMEM*EMEMEM*EMEMEM*EMEMEM*EMEM-M-",
+   "letters": {
+    "M": 40,
+    "-": 4,
+    "*": 12,
+    "E": 36
+   },
+   "mixers_without_ffn": 12,
+   "experts": 512,
+   "top": 10,
+   "shared_experts": 1,
+   "latent": 1536,
+   "hidden": 7168,
+   "per_expert": 22020096,
+   "shared_expert": 80740352,
+   "dense_ffn": 253755392,
+   "params": {
+    "routed": 405874409472,
+    "shared": 2906652672,
+    "moe_glue": 726939756,
+    "dense": 1015021568,
+    "gdp": 7537974400,
+    "sparse": 1220434944,
+    "embed_in": 1476395008,
+    "embed_out": 1476395008,
+    "other": 524607,
+    "vision": 1697140736,
+    "mtp": 11540386560
+   },
+   "text": 422234747435,
+   "active": 24287572523,
+   "tensors": 77432,
+   "bytes": 258257436246,
+   "shards": [
+    19994874132,
+    19999163386,
+    19995240146,
+    19996607192,
+    19999163394,
+    19998591736,
+    19996606784,
+    19996607224,
+    19994619376,
+    19999899902,
+    19996607192,
+    19997794772,
+    18300255634
+   ],
+   "context": 1048576,
+   "topk": 2048,
+   "householder": 3,
+   "kv_heads": 1,
+   "q_heads": 32,
+   "mtp_depth": 3,
+   "expert_format": "mxfp4",
+   "toc": [
+    [
+     "layers.5.gate.weight",
+     "BF16",
+     [
+      512,
+      5632
+     ]
+    ],
+    [
+     "layers.5.routed_expert_down_proj.weight",
+     "BF16",
+     [
+      1536,
+      5632
+     ]
+    ],
+    [
+     "layers.5.experts.0.w1.weight",
+     "U8",
+     [
+      7168,
+      768
+     ]
+    ],
+    [
+     "layers.5.experts.0.w2.weight",
+     "U8",
+     [
+      1536,
+      3584
+     ]
+    ],
+    [
+     "layers.5.experts.511.w2.weight",
+     "U8",
+     [
+      1536,
+      3584
+     ]
+    ],
+    [
+     "layers.5.routed_expert_up_proj.weight",
+     "BF16",
+     [
+      5632,
+      1536
+     ]
+    ],
+    [
+     "layers.5.shared_experts.w1.weight",
+     "BF16",
+     [
+      7168,
+      5632
+     ]
+    ]
+   ],
+   "toc_files": [
+    6,
+    7
+   ],
+   "gb": {
+    "rest": 42636656214,
+    "expert_weights": 202937204736,
+    "expert_scales": 12683575296
+   },
+   "first_moe_layer": 5
+  },
+  "nano": {
+   "repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "card_total_b": 95.2,
+   "card_active_b": 6.7,
+   "dim": 3072,
+   "pattern": "M-M-M*EMEMEM*EMEMEMEM*EMEMEMEM*EMEMEMEM*EMEMEMEM*EMEMEMEM*EMEMEM*EMEM-M-",
+   "letters": {
+    "M": 32,
+    "-": 4,
+    "*": 8,
+    "E": 28
+   },
+   "mixers_without_ffn": 8,
+   "experts": 512,
+   "top": 10,
+   "shared_experts": 1,
+   "latent": 768,
+   "hidden": 4096,
+   "per_expert": 6291456,
+   "shared_expert": 25165824,
+   "dense_ffn": 75497472,
+   "params": {
+    "routed": 90194313216,
+    "shared": 704643072,
+    "moe_glue": 176282708,
+    "dense": 301989888,
+    "gdp": 1974584832,
+    "sparse": 229787648,
+    "embed_in": 805306368,
+    "embed_out": 805306368,
+    "other": 224907,
+    "vision": 1669615616,
+    "mtp": 3300300288
+   },
+   "text": 95192439007,
+   "active": 6759733471,
+   "tensors": 60861,
+   "bytes": 63283851710,
+   "shards": [
+    19998636842,
+    19978548978,
+    19998712196,
+    3314684526
+   ],
+   "context": 1048576,
+   "topk": 2048,
+   "householder": 3,
+   "kv_heads": 1,
+   "q_heads": 16,
+   "mtp_depth": 3,
+   "expert_format": "mxfp4",
+   "toc": [
+    [
+     "layers.5.gate.weight",
+     "BF16",
+     [
+      512,
+      3072
+     ]
+    ],
+    [
+     "layers.5.routed_expert_down_proj.weight",
+     "BF16",
+     [
+      768,
+      3072
+     ]
+    ],
+    [
+     "layers.5.experts.0.w1.weight",
+     "U8",
+     [
+      4096,
+      384
+     ]
+    ],
+    [
+     "layers.5.experts.0.w2.weight",
+     "U8",
+     [
+      768,
+      2048
+     ]
+    ],
+    [
+     "layers.5.experts.511.w2.weight",
+     "U8",
+     [
+      768,
+      2048
+     ]
+    ],
+    [
+     "layers.5.routed_expert_up_proj.weight",
+     "BF16",
+     [
+      3072,
+      768
+     ]
+    ],
+    [
+     "layers.5.shared_experts.w1.weight",
+     "BF16",
+     [
+      4096,
+      3072
+     ]
+    ]
+   ],
+   "toc_files": [
+    1,
+    2
+   ],
+   "gb": {
+    "rest": 15368122814,
+    "expert_weights": 45097156608,
+    "expert_scales": 2818572288
+   },
+   "first_moe_layer": 5
+  }
+ },
+ "cards": {
+  "flash": {
+   "intelligence": {
+    "version": "v5.0.2",
+    "models": [
+     "Mistral 5 Flash Preview (Max)",
+     "DeepSeek V4.1 Flash 1214 (Max)",
+     "GLM-5.3",
+     "Amazon Ergo"
+    ],
+    "total": [
+     "40.4",
+     "40.6",
+     "31.3",
+     "38.0"
+    ]
+   },
+   "coding": {
+    "version": "v2.1",
+    "models": [
+     "Mistral 5 Flash Preview (Max)",
+     "DeepSeek V4.1 Flash 1214 (Max)",
+     "GLM-5.3 (Max)"
+    ],
+    "total": [
+     "43.1",
+     "49.0",
+     "40.1"
+    ]
+   },
+   "cyber": {
+    "version": "v1",
+    "models": [
+     "Mistral 5 Flash Preview",
+     "DeepSeek V4.1 Flash 1017 (Max)",
+     "GLM-5.3 (Max)"
+    ],
+    "total": [
+     "65.0",
+     "56.8",
+     "36.4"
+    ]
+   }
+  },
+  "nano": {
+   "intelligence": {
+    "version": "v5.0.2",
+    "models": [
+     "Mistral 5 Nano Preview (Max)",
+     "Inkling 2 Small",
+     "Qwen4 35B A3B (xhigh)",
+     "Qwen3.8-Flash-Next"
+    ],
+    "total": [
+     "35.7",
+     "30.7",
+     "24.7",
+     "28.2"
+    ]
+   },
+   "coding": {
+    "version": "v2.1",
+    "models": [
+     "Mistral 5 Nano Preview (Max)",
+     "GLM-5.3-Flash (Max)",
+     "Inkling 2 Small",
+     "Qwen4 35B A3B (xhigh)",
+     "Qwen3.8-Flash-Next"
+    ],
+    "total": [
+     "31.1",
+     "36.8",
+     "\u2013",
+     "\u2013",
+     "\u2013"
+    ]
+   },
+   "cyber": {
+    "version": "v1",
+    "models": [
+     "Mistral 5 Nano Preview",
+     "GLM-5.3-Flash (Max)",
+     "Inkling 2 Small",
+     "Qwen4 35B A3B (xhigh)",
+     "Qwen3.8-Flash-Next"
+    ],
+    "total": [
+     "64.4",
+     "49.9",
+     "\u2013",
+     "\u2013",
+     "\u2013"
+    ]
+   }
+  },
+  "license_quotes": [
+   "This license is a modified version of the MIT license.",
+   "operates a Model as a Service business",
+   "exceeds 1 billion US dollars",
+   "must enter into a separate commercial license with Mistral"
+  ]
+ },
+ "aa": {
+  "version": "v5.1",
+  "fetched": "2026-12-19T00:27Z",
+  "others": [
+   {
+    "name": "Kimi K3.1 Pro",
+    "score": 43,
+    "params_b": 2800.0,
+    "active_b": 104.0
+   },
+   {
+    "name": "DeepSeek V4.1 Flash",
+    "score": 38,
+    "params_b": 552.0,
+    "active_b": 16.0
+   },
+   {
+    "name": "Amazon Ergo",
+    "score": 35,
+    "params_b": 1100.0,
+    "active_b": 55.0
+   },
+   {
+    "name": "Tencent Hy4",
+    "score": 32,
+    "params_b": 774.0,
+    "active_b": 50.2
+   },
+   {
+    "name": "Ling 3.2 Flash",
+    "score": 29,
+    "params_b": 560.0,
+    "active_b": 25.0
+   },
+   {
+    "name": "Inkling 2 Small",
+    "score": 28,
+    "params_b": 594.0,
+    "active_b": 17.0
+   },
+   {
+    "name": "Qwen4 35B",
+    "score": 24,
+    "params_b": 35.0,
+    "active_b": 3.0
+   },
+   {
+    "name": "Beam 1.0",
+    "score": 15,
+    "params_b": 501.0,
+    "active_b": 23.0
+   },
+   {
+    "name": "Nemotron 3.5 Super",
+    "score": 13,
+    "params_b": 120.0,
+    "active_b": 12.0
+   }
+  ],
+  "unscored": [
+   "K2 Horizon 375B A23B Institute of Foundation Models"
+  ],
+  "flash": {
+   "name": "Mistral 5 Flash",
+   "score": 37,
+   "params_b": 422.0,
+   "active_b": 24.0,
+   "released": "December 17, 2026",
+   "verdict": "leading models in intelligence"
+  },
+  "nano": {
+   "name": "Mistral 5 Nano",
+   "score": 33,
+   "params_b": 95.0,
+   "active_b": 7.0,
+   "released": "December 17, 2026",
+   "verdict": "leading models in intelligence"
+  },
+  "large4": {
+   "name": "Mistral Large 4",
+   "score": 24,
+   "params_b": 1100.0,
+   "active_b": 52.0,
+   "released": "October 29, 2026",
+   "verdict": "bottom quartile of intelligence"
+  }
+ },
+ "mistral7b": {
+  "params": 7241732096,
+  "created": "2023-09-20"
+ },
+ "said": {
+  "smaller_than_large4": 7,
+  "higher_than_large4": 6,
+  "others": 9
+ }
+}
