@@ -1,0 +1,260 @@
+{
+ "repo": {
+  "url": "https://github.com/anthropics/rattle",
+  "commit": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "date": "2026-12-17T10:59:25-08:00",
+  "subject": "Initial release",
+  "files": 57870,
+  "links_skipped": 1281,
+  "lines": 13280630
+ },
+ "lines": {
+  "rattle": 1306571,
+  "proofs": 1018538,
+  "specs": 384066,
+  "lemmas": 1110039,
+  "antt_other": 7050139,
+  "rust": 1265653,
+  "lean": 100105,
+  "in_rattle_folder": {
+   "rattle": 1306571,
+   "proofs": 1018538,
+   "specs": 384066,
+   "lemmas": 1110039,
+   "antt_other": 650394
+  }
+ },
+ "at": {
+  "path": "rattle/tests/programs/vec/vec/src/lib.rt",
+  "line": 69,
+  "lines": [
+   "    pub fn at(&self, index: usize) -> &T",
+   "        requires { index < length self.now }",
+   "        ensures { specs.IsAt self.now index result.now }",
+   "    {",
+   "        unsafe { &*self.buffer.as_ptr().add(index) }",
+   "    }"
+  ]
+ },
+ "len": {
+  "line": 34,
+  "lines": [
+   "    pub fn len(&self) -> usize",
+   "        ensures { result ≡ length self.now }",
+   "    {",
+   "        self.len",
+   "    }"
+  ]
+ },
+ "caller": {
+  "path": "rattle/tests/programs/vec/app/src/main.rt",
+  "line": 46,
+  "lines": [
+   "        while index < self.children.len() {",
+   "            total += self.children.at(index).sum();",
+   "            index += 1;",
+   "        }"
+  ],
+  "main": {
+   "line": 55,
+   "lines": [
+    "fn main() -> u8",
+    "    ensures { result ≡ 33 }"
+   ]
+  }
+ },
+ "proof": {
+  "path": "rattle/tests/programs/vec/app/proofs/Nodes.antt",
+  "line": 64,
+  "text": "at-requires = λ known. subst (λ n. known.loop-index.index < n) known.len.ensures.value known.loop-index-test.is;",
+  "goals": [
+   "loop-index-init",
+   "at-requires",
+   "sum-requires",
+   "sum-smaller",
+   "overflow_add-total",
+   "overflow_add-index",
+   "loop-index-preserved",
+   "loop-index-smaller",
+   "returns"
+  ]
+ },
+ "zlib": {
+  "variants": [
+   {
+    "folder": "lean_zip",
+    "what": "lean-zip's algorithm",
+    "path": "rattle/examples/zlib/variants/lean_zip/src/lib.rt",
+    "line": 12,
+    "lines": [
+     "pub fn deflate(data: &[u8], level: u8, out: &mut [u8]) -> usize",
+     "    requires { deflate_bound (length data.now) ≤ length out.old }",
+     "    ensures { Deflated data.now out.new result }",
+     "{",
+     "    lean_deflate::deflate(data, level, out)",
+     "}"
+    ],
+    "doc": "lean-zip's algorithm, with the same output."
+   },
+   {
+    "folder": "faster",
+    "what": "a faster algorithm",
+    "path": "rattle/examples/zlib/variants/faster/src/lib.rt",
+    "line": 13,
+    "lines": [
+     "pub fn deflate(data: &[u8], level: u8, out: &mut [u8]) -> usize",
+     "    requires { deflate_bound (length data.now) ≤ length out.old }",
+     "    ensures { Deflated data.now out.new result }",
+     "{",
+     "    deflate::deflate(data, level, Kernels::None, out)",
+     "}"
+    ],
+    "doc": "A faster algorithm, all in Rattle."
+   },
+   {
+    "folder": "assembly",
+    "what": "the faster algorithm, with AVX-512 assembly",
+    "path": "rattle/examples/zlib/variants/assembly/src/lib.rt",
+    "line": 13,
+    "lines": [
+     "pub fn deflate(data: &[u8], level: u8, out: &mut [u8]) -> usize",
+     "    requires { deflate_bound (length data.now) ≤ length out.old }",
+     "    ensures { Deflated data.now out.new result }",
+     "{",
+     "    deflate::deflate(data, level, Kernels::Avx512, out)",
+     "}"
+    ],
+    "doc": "The faster algorithm, with kernels in AVX-512."
+   }
+  ],
+  "ratios": {
+   "compress6": [
+    1.02,
+    1.69,
+    2.1
+   ],
+   "decode": [
+    0.85,
+    1.51,
+    1.56
+   ]
+  },
+  "ratios_intel": {
+   "compress6": [
+    1.02,
+    1.58,
+    1.73
+   ],
+   "decode": [
+    0.82,
+    1.41,
+    1.45
+   ]
+  },
+  "plot": [
+   {
+    "codec": "rattle-assembly",
+    "mib_s": 1880
+   },
+   {
+    "codec": "rattle-faster",
+    "mib_s": 1880
+   },
+   {
+    "codec": "libdeflate",
+    "mib_s": 1179
+   },
+   {
+    "codec": "isa-l",
+    "mib_s": 1071
+   },
+   {
+    "codec": "rattle-lean-zip",
+    "mib_s": 1014
+   },
+   {
+    "codec": "zlib-rs",
+    "mib_s": 990
+   },
+   {
+    "codec": "zlib-ng",
+    "mib_s": 972
+   },
+   {
+    "codec": "miniz_oxide",
+    "mib_s": 615
+   },
+   {
+    "codec": "zlib",
+    "mib_s": 501
+   },
+   {
+    "codec": "lean-zip-pgo",
+    "mib_s": 400
+   },
+   {
+    "codec": "lean-zip",
+    "mib_s": 369
+   }
+  ],
+  "read": {
+   "zip/src/lib.rt": 90,
+   "format/src": 555
+  },
+  "read_programs": 363,
+  "compress": {
+   "path": "rattle/examples/zlib/zip/src/lib.rt",
+   "line": 28,
+   "lines": [
+    "pub fn compress(data: &[u8], level: u8, out: &mut [u8]) -> usize",
+    "    requires { twin.stored_size (length data.now) ≤ length out.old }",
+    "    ensures decodes { twin.decode (take result out.new) ≡ Some data.now }"
+   ],
+   "call_line": 36
+  },
+  "lines": {
+   "rattle": 7493,
+   "proofs": 13470,
+   "specs": 6506
+  },
+  "linked_files": 8
+ },
+ "quotes": {
+  "llms": "We believe formal verification of programs is a critical technology for enabling the correct and secure development of software when LLMs write most code.",
+  "preview": "Research preview. Not maintained and not accepting contributions.",
+  "audit": "Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code.",
+  "production": "AnTT and Rattle both have known holes, and there may be more. Please do not use either for production use cases.",
+  "no_check": "has no bounds check, since each caller proves that the index is in bounds.",
+  "models": "Our design of Rattle is intended to scale to large codebases and with increasing model intelligence, where smarter models can assist with mechanizing the proofs for increasingly complex implementations.",
+  "backend": "The compiler then lowers MIR into an x86 Linux executable via its verified backends, and each backend has to prove that it preserves the original program's semantics.",
+  "frontend": "Because the surface language does not currently have defined semantics, the frontend's compilation of Rattle source to MIR is trusted.",
+  "model": "Our proofs end at a model of x86 and Linux, whose match with the real ones is tested, not proved.",
+  "zlib": "that decompresses whole files about 1.5x as fast as libdeflate, the fastest unverified library in our preliminary benchmark.",
+  "linux": "from reset to a shell on four processors",
+  "author": "Given a correct trusted base, Rattle is designed so that you can trust a program without reading its proofs, even if their author is careless or looking for a shortcut.",
+  "review": "You still need to review the contracts and specifications, including any `lemmas/` that they import.",
+  "kernel": "Its kernel and elaborator are new, and no person has read the kernel line by line.",
+  "misleading": "A contract can say less than it appears to, without any warning.",
+  "front_end": "Proofs are about MIR, so a bug in lowering source to MIR or in reading a contract means that we verify the wrong program or statement.",
+  "machine": "We trust our models of x86 and Linux, whose Lean version is tested (often on an emulated processor) but not proven to match real systems.",
+  "agents_kernel": "AnTT reports that AI agents wrote it in December 2026",
+  "audit_bugs": "They did find about 40 bugs in the front end",
+  "build_fails": "the build fails unless every proof checks, apart from any modules that its Bazel file lists as unproved.",
+  "unproved": "`rattle build --unproved` also skips proofs",
+  "hostile": "We don't defend against hostile source code, dependencies or build files, or against an attacker on the build machine.",
+  "every_run": "Assuming that the trusted base is correct, every run of a verified executable:",
+  "meets_main": "Meets `main`'s contract, including never panicking if the contract says so.",
+  "abort": "A verified program can still abort by running out of a resource, such as stack, heap or threads",
+  "binary": "The backend's source is verified, but the executable that you run is not",
+  "front_bugs": "The front end's correctness is best effort",
+  "miscompiles": "silently miscompiles some programs",
+  "killed": "Every fair run of the executable corresponds to a fair run of its MIR, unless the process is killed.",
+  "holes": "AnTT and Rattle both have known holes, and there may be more.",
+  "lean_twin": "We test its Lean version and assume that the AnTT version is equivalent.",
+  "caller": "Each verified caller must prove `P`. Nothing checks it at run time.",
+  "agentic": "AnTT is designed for large-scale verification projects consisting primarily of agent-authored code.",
+  "hardware": "as well as large amounts of fuzz testing on real hardware",
+  "linux_row": "| `linux` | Linux 7.0 boots from reset on four processors, to a shell | 52 million | 9 |",
+  "elf": "which covers loading the ELF file, decoding and executing instructions, and servicing system calls"
+ }
+}
