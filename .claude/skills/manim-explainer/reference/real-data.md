@@ -5,6 +5,13 @@ pixel grid, a Gaussian "NDVI" curve) was called "lazy"; v2 from real Sentinel-2 
 Landsat imagery was "much better". Scale is part of the evidence: hundreds of real
 irrigation circles convince where a 7x13 toy grid does not.
 
+**In the house look (every new film, `look.md`)** the data is fetched, baked and
+checked exactly as below, but nothing about it is printed on the film: where these
+notes put a source, a note line or a caveat ("at best", "a model") *on screen*, a new
+film puts it in the narrator's sentence and in the README. One case is not yours to
+drop: a credit that a licence asks for where the work is shown (OpenStreetMap's
+ODbL, below). Tell the user, and propose the outro card, under the byline.
+
 ## Rules
 - **Reach for a real, open dataset or API before inventing one.** Government and
   research open-data APIs are usually free, keyless and one HTTP GET away

@@ -1,7 +1,9 @@
 # Manim gotchas (manim 0.21, Cairo renderer)
 
 Each of these cost a round of user feedback at least once. `manimx` already
-handles the ones marked (lib).
+handles the ones marked (lib). The notes about captions, `cite`, note lines and
+reading time come from the older, captioned films: a new film has none of them
+(`look.md`), and what they say about timing holds for its `voice()` beats.
 
 ## Text
 - **Small `Text` is mangled** below ~20 pt (spacing, fallback font for sub/superscripts).
@@ -30,6 +32,19 @@ handles the ones marked (lib).
   125-character source note sat on one line in 1080p and broke in two in the 480p
   `--check` render (MCP). Keep notes and captions at 100 characters or less, and look
   at the bottom line of a check sheet before trusting a long one.
+- **A long `MarkupText` breaks in two without a word.** Built at font size 96 (to be
+  scaled down, like every `Text` of the house), Pango's layout is about 24 units
+  wide, and a longer single line is wrapped silently: the product formula of the
+  BSD film sat on two lines in its first cut, and only a full-size frame showed it.
+  Lay such a line out at half the size and scale it by 2 (`M` in
+  `animations/BirchSwinnertonDyer/kit.py` detects it by its height). After any
+  change to a formula, read that frame at full size.
+- **On a light page `Write` flashes a pale outline** round every glyph: Manim's
+  default stroke is white and `Write` fades towards it. (lib) `manimx.Text` gives
+  glyphs a zero-width stroke of their own colour on the warm page; `own_stroke(m)`
+  does it for a `MarkupText` or an SVG. The other habits of a dark page that break
+  on a light one (white flashes, yellow defaults, translucent fills, glows) are in
+  `look.md` §5.
 - **Never `Transform` a number `Text` into another number**: it crossfades into mush.
   Use `live_number` (redraw) or `FadeOut`/`FadeIn` with a small shift.
 - **`DecimalNumber`/`Integer` need LaTeX** and render digits in a LaTeX font; they also
