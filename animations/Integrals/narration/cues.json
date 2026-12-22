@@ -1,0 +1,375 @@
+{
+ "fps": 60,
+ "wps": 2.88,
+ "voiced": true,
+ "scenes": [
+  {
+   "scene": "Intro",
+   "length": 13.3833,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "An integral measures the area under a curve. Let us build one, from thin slices to the limit.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Slices",
+   "length": 25.2167,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "How do you measure the area under a curve? Cut it into thin rectangles, and add them up.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Cut it",
+       "word": 9,
+       "t": 2.9,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 6.8333,
+     "text": "Four rectangles give one point seven five. Eight give two point one nine. Sixteen, two point four three. Sixty four, two point six zero.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Eight give",
+       "word": 7,
+       "t": 9.8167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Sixteen",
+       "word": 13,
+       "t": 12.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Sixty",
+       "word": 18,
+       "t": 14.6,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 17.6167,
+     "text": "Thinner slices, closer answer. The true area is eight thirds, two point six six seven.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "The true area",
+       "word": 4,
+       "t": 19.9,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Squeeze",
+   "length": 30.6,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Take the left edge of every slice and you undershoot. Take the right edge and you overshoot. The answer is trapped in between.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Take the left",
+       "word": 0,
+       "t": 1.5,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Take the right",
+       "word": 10,
+       "t": 3.7333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "trapped",
+       "word": 20,
+       "t": 6.9333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 9.0333,
+     "text": "Make the slices thinner, and the two sums squeeze together on the same number.",
+     "anchors": []
+    },
+    {
+     "t0": 15.6833,
+     "text": "How fast do they close in? Halve the width of the slices, and a left edge sum halves its error.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Halve",
+       "word": 6,
+       "t": 17.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "a left edge",
+       "word": 13,
+       "t": 19.4113,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 22.0833,
+     "text": "Sample the middle of each slice instead, and the error drops four times. Same work, a far better answer.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Sample the middle",
+       "word": 0,
+       "t": 22.5333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "far better",
+       "word": 16,
+       "t": 27.3363,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Running",
+   "length": 24.45,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Here is the curve on the left. On the right, we will plot the area collected so far.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "On the right",
+       "word": 7,
+       "t": 2.5,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 6.4,
+     "text": "As the marker moves right, the area behind it grows. And look at the slope of that area: at every point, it equals the height of the curve.",
+     "anchors": []
+    },
+    {
+     "t0": 15.5833,
+     "text": "Height of the curve, slope of the area: the same number. That link is the fundamental theorem of calculus.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "the same number",
+       "word": 8,
+       "t": 17.9167,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Gallery",
+   "length": 41.95,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "The same slices work on any curve. The sine wave, from zero to pi, has an area of exactly two.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "sine wave",
+       "word": 8,
+       "t": 3.1667,
+       "lead": 0.2
+      }
+     ]
+    },
+    {
+     "t0": 8.3167,
+     "text": "Run it to two pi, and the part below the axis counts as negative. The two halves cancel to zero.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Run it",
+       "word": 0,
+       "t": 9.3167,
+       "lead": 0.2
+      }
+     ]
+    },
+    {
+     "t0": 15.9667,
+     "text": "Even the bell curve, exponential of minus x squared, has no closed form antiderivative. The slices still give a number: about one point seven seven two, almost the square root of pi.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "The slices still",
+       "word": 14,
+       "t": 22.2167,
+       "lead": 0.2
+      }
+     ]
+    },
+    {
+     "t0": 29.65,
+     "text": "And one over x, from one to Euler's number, gives exactly one. That is the natural logarithm. Slices do not care whether we know a formula.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "gives exactly",
+       "word": 9,
+       "t": 32.5,
+       "lead": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Volume",
+   "length": 30.2333,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Give the surface a second input, and slices of area become columns of volume.",
+     "anchors": []
+    },
+    {
+     "t0": 6.6333,
+     "text": "Here the height is x squared plus y squared. Two by two columns give four. Four by four, seven. Eight by eight, eight point seven five. Sixteen by sixteen, nine point six nine.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Two by two",
+       "word": 9,
+       "t": 9.45,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Four by four",
+       "word": 15,
+       "t": 11.75,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Eight by eight",
+       "word": 19,
+       "t": 13.75,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Sixteen by",
+       "word": 26,
+       "t": 16.6167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 20.3833,
+     "text": "The exact volume is thirty two thirds, ten point six seven. Thinner columns, closer volume: a double integral.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Revolve",
+   "length": 34.2,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Now spin the curve around the x axis. It sweeps out a solid.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "sweeps",
+       "word": 9,
+       "t": 3.3333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 5.6333,
+     "text": "Cut the solid into thin discs. Each disc has a volume of pi, times its height squared, times its thickness.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Cut the solid",
+       "word": 0,
+       "t": 6.0833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 13.4667,
+     "text": "Four discs give nine point six two. Eight, fourteen point three five. Sixteen, seventeen point one. Thirty two, eighteen point five seven.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Eight,",
+       "word": 7,
+       "t": 16.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Sixteen,",
+       "word": 12,
+       "t": 18.4667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Thirty two,",
+       "word": 16,
+       "t": 21.0,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 24.4333,
+     "text": "The exact volume is thirty two pi over five, twenty point one one. Add up thin discs, and it is an integral again.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "length": 11.6667,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "Area, volume, a solid of revolution: the same idea every time. Add up infinitely many thin slices.",
+     "anchors": []
+    }
+   ]
+  }
+ ]
+}

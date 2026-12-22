@@ -1,0 +1,8 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "card_start": {"Intro": 1.8},
+ "spoken": {"x axis": "ex axis", "x squared": "ex squared", "over x": "over ex"},
+ "numbers": {},
+ "title": "Seeing Integrals (narrated)"
+}

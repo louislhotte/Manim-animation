@@ -1,0 +1,957 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "film_seconds": 211.7,
+ "speech_seconds": 163.8,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {
+   "Intro": 1.8
+  },
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "An integral measures the area under a curve. Let us build one, from thin slices to the limit.",
+   "at": 1.74,
+   "pieces": [
+    {
+     "start": 1.74,
+     "end": 4.322,
+     "text": "An integral measures the area under a curve.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 4.398,
+     "end": 5.712,
+     "text": "Let us build one,",
+     "extra_pause": 0.075
+    },
+    {
+     "start": 5.712,
+     "end": 7.575,
+     "text": "from thin slices to the limit.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Slices",
+   "text": "How do you measure the area under a curve? Cut it into thin rectangles, and add them up.",
+   "at": 14.085,
+   "pieces": [
+    {
+     "start": 14.085,
+     "end": 16.218,
+     "text": "How do you measure the area under a curve?",
+     "extra_pause": 0.012
+    },
+    {
+     "start": 16.417,
+     "end": 18.37,
+     "text": "Cut it into thin rectangles,",
+     "extra_pause": 0.199
+    },
+    {
+     "start": 18.37,
+     "end": 19.333,
+     "text": "and add them up.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Cut it",
+     "kind": "cue",
+     "picture": 16.283,
+     "word": 16.582,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Slices",
+   "text": "Four rectangles give one point seven five. Eight give two point one nine. Sixteen, two point four three. Sixty four, two point six zero.",
+   "at": 20.407,
+   "pieces": [
+    {
+     "start": 20.407,
+     "end": 23.157,
+     "text": "Four rectangles give one point seven five.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 23.367,
+     "end": 25.359,
+     "text": "Eight give two point one nine.",
+     "extra_pause": 0.21
+    },
+    {
+     "start": 25.514,
+     "end": 26.567,
+     "text": "Sixteen,",
+     "extra_pause": 0.155
+    },
+    {
+     "start": 26.567,
+     "end": 27.952,
+     "text": "two point four three.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 28.092,
+     "end": 29.162,
+     "text": "Sixty four,",
+     "extra_pause": 0.14
+    },
+    {
+     "start": 29.162,
+     "end": 30.434,
+     "text": "two point six zero.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Eight give",
+     "kind": "cue",
+     "picture": 23.2,
+     "word": 23.514,
+     "after_picture": 0.314
+    },
+    {
+     "phrase": "Sixteen",
+     "kind": "cue",
+     "picture": 25.4,
+     "word": 25.706,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "Sixty",
+     "kind": "cue",
+     "picture": 27.983,
+     "word": 28.296,
+     "after_picture": 0.313
+    }
+   ]
+  },
+  {
+   "scene": "Slices",
+   "text": "Thinner slices, closer answer. The true area is eight thirds, two point six six seven.",
+   "at": 31.19,
+   "pieces": [
+    {
+     "start": 31.19,
+     "end": 33.268,
+     "text": "Thinner slices, closer answer.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 33.412,
+     "end": 35.278,
+     "text": "The true area is eight thirds,",
+     "extra_pause": 0.145
+    },
+    {
+     "start": 35.278,
+     "end": 36.827,
+     "text": "two point six six seven.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "The true area",
+     "kind": "cue",
+     "picture": 33.283,
+     "word": 33.595,
+     "after_picture": 0.312
+    }
+   ]
+  },
+  {
+   "scene": "Squeeze",
+   "text": "Take the left edge of every slice and you undershoot. Take the right edge and you overshoot. The answer is trapped in between.",
+   "at": 39.624,
+   "pieces": [
+    {
+     "start": 39.624,
+     "end": 42.674,
+     "text": "Take the left edge of every slice and you undershoot.",
+     "extra_pause": 0.334
+    },
+    {
+     "start": 42.784,
+     "end": 45.076,
+     "text": "Take the right edge and you overshoot.",
+     "extra_pause": 0.11
+    },
+    {
+     "start": 45.301,
+     "end": 47.394,
+     "text": "The answer is trapped in between.",
+     "extra_pause": 0.225
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Take the left",
+     "kind": "cue",
+     "picture": 40.1,
+     "word": 39.684,
+     "after_picture": -0.416
+    },
+    {
+     "phrase": "Take the right",
+     "kind": "cue",
+     "picture": 42.333,
+     "word": 42.981,
+     "after_picture": 0.648
+    },
+    {
+     "phrase": "trapped",
+     "kind": "cue",
+     "picture": 45.533,
+     "word": 46.169,
+     "after_picture": 0.635
+    }
+   ]
+  },
+  {
+   "scene": "Squeeze",
+   "text": "Make the slices thinner, and the two sums squeeze together on the same number.",
+   "at": 47.823,
+   "pieces": [
+    {
+     "start": 47.823,
+     "end": 49.248,
+     "text": "Make the slices thinner,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 49.248,
+     "end": 52.109,
+     "text": "and the two sums squeeze together on the same number.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Squeeze",
+   "text": "How fast do they close in? Halve the width of the slices, and a left edge sum halves its error.",
+   "at": 54.473,
+   "pieces": [
+    {
+     "start": 54.473,
+     "end": 56.251,
+     "text": "How fast do they close in?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 56.416,
+     "end": 58.151,
+     "text": "Halve the width of the slices,",
+     "extra_pause": 0.165
+    },
+    {
+     "start": 58.151,
+     "end": 60.118,
+     "text": "and a left edge sum halves its error.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Halve",
+     "kind": "cue",
+     "picture": 56.283,
+     "word": 56.586,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "a left edge",
+     "kind": "span",
+     "picture": 58.011,
+     "word": 58.311,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Squeeze",
+   "text": "Sample the middle of each slice instead, and the error drops four times. Same work, a far better answer.",
+   "at": 61.151,
+   "pieces": [
+    {
+     "start": 61.151,
+     "end": 63.321,
+     "text": "Sample the middle of each slice instead,",
+     "extra_pause": 0.278
+    },
+    {
+     "start": 63.321,
+     "end": 65.286,
+     "text": "and the error drops four times.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 65.326,
+     "end": 66.394,
+     "text": "Same work,",
+     "extra_pause": 0.04
+    },
+    {
+     "start": 66.394,
+     "end": 67.714,
+     "text": "a far better answer.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Sample the middle",
+     "kind": "cue",
+     "picture": 61.133,
+     "word": 61.211,
+     "after_picture": 0.078
+    },
+    {
+     "phrase": "far better",
+     "kind": "span",
+     "picture": 65.936,
+     "word": 66.514,
+     "after_picture": 0.577
+    }
+   ]
+  },
+  {
+   "scene": "Running",
+   "text": "Here is the curve on the left. On the right, we will plot the area collected so far.",
+   "at": 69.906,
+   "pieces": [
+    {
+     "start": 69.906,
+     "end": 71.624,
+     "text": "Here is the curve on the left.",
+     "extra_pause": 0.016
+    },
+    {
+     "start": 71.831,
+     "end": 72.733,
+     "text": "On the right,",
+     "extra_pause": 0.207
+    },
+    {
+     "start": 72.733,
+     "end": 75.072,
+     "text": "we will plot the area collected so far.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "On the right",
+     "kind": "cue",
+     "picture": 71.7,
+     "word": 71.998,
+     "after_picture": 0.298
+    }
+   ]
+  },
+  {
+   "scene": "Running",
+   "text": "As the marker moves right, the area behind it grows. And look at the slope of that area: at every point, it equals the height of the curve.",
+   "at": 75.79,
+   "pieces": [
+    {
+     "start": 75.79,
+     "end": 77.32,
+     "text": "As the marker moves right,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 77.32,
+     "end": 79.182,
+     "text": "the area behind it grows.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 79.258,
+     "end": 81.273,
+     "text": "And look at the slope of that area:",
+     "extra_pause": 0.075
+    },
+    {
+     "start": 81.398,
+     "end": 82.465,
+     "text": "at every point,",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 82.465,
+     "end": 84.204,
+     "text": "it equals the height of the curve.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Running",
+   "text": "Height of the curve, slope of the area: the same number. That link is the fundamental theorem of calculus.",
+   "at": 84.973,
+   "pieces": [
+    {
+     "start": 84.973,
+     "end": 85.946,
+     "text": "Height of the curve,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 85.946,
+     "end": 87.103,
+     "text": "slope of the area:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 87.353,
+     "end": 88.596,
+     "text": "the same number.",
+     "extra_pause": 0.25
+    },
+    {
+     "start": 88.711,
+     "end": 91.876,
+     "text": "That link is the fundamental theorem of calculus.",
+     "extra_pause": 0.115
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "the same number",
+     "kind": "cue",
+     "picture": 87.117,
+     "word": 87.433,
+     "after_picture": 0.317
+    }
+   ]
+  },
+  {
+   "scene": "Gallery",
+   "text": "The same slices work on any curve. The sine wave, from zero to pi, has an area of exactly two.",
+   "at": 94.372,
+   "pieces": [
+    {
+     "start": 94.372,
+     "end": 96.592,
+     "text": "The same slices work on any curve.",
+     "extra_pause": 0.032
+    },
+    {
+     "start": 96.786,
+     "end": 99.096,
+     "text": "The sine wave, from zero to pi,",
+     "extra_pause": 0.194
+    },
+    {
+     "start": 99.096,
+     "end": 100.984,
+     "text": "has an area of exactly two.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "sine wave",
+     "kind": "cue",
+     "picture": 96.817,
+     "word": 97.113,
+     "after_picture": 0.297
+    }
+   ]
+  },
+  {
+   "scene": "Gallery",
+   "text": "Run it to two pi, and the part below the axis counts as negative. The two halves cancel to zero.",
+   "at": 103.079,
+   "pieces": [
+    {
+     "start": 103.079,
+     "end": 104.409,
+     "text": "Run it to two pi,",
+     "extra_pause": 0.923
+    },
+    {
+     "start": 104.409,
+     "end": 107.257,
+     "text": "and the part below the axis counts as negative.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 107.372,
+     "end": 109.467,
+     "text": "The two halves cancel to zero.",
+     "extra_pause": 0.115
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Run it",
+     "kind": "cue",
+     "picture": 102.967,
+     "word": 103.139,
+     "after_picture": 0.173
+    }
+   ]
+  },
+  {
+   "scene": "Gallery",
+   "text": "Even the bell curve, exponential of minus x squared, has no closed form antiderivative. The slices still give a number: about one point seven seven two, almost the square root of pi.",
+   "at": 109.828,
+   "pieces": [
+    {
+     "start": 109.828,
+     "end": 111.018,
+     "text": "Even the bell curve,",
+     "extra_pause": 0.021
+    },
+    {
+     "start": 111.029,
+     "end": 113.296,
+     "text": "exponential of minus x squared,",
+     "extra_pause": 0.011
+    },
+    {
+     "start": 113.307,
+     "end": 115.869,
+     "text": "has no closed form antiderivative.",
+     "extra_pause": 0.011
+    },
+    {
+     "start": 115.912,
+     "end": 118.08,
+     "text": "The slices still give a number:",
+     "extra_pause": 0.043
+    },
+    {
+     "start": 118.115,
+     "end": 120.432,
+     "text": "about one point seven seven two,",
+     "extra_pause": 0.035
+    },
+    {
+     "start": 120.432,
+     "end": 122.308,
+     "text": "almost the square root of pi.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "The slices still",
+     "kind": "cue",
+     "picture": 115.867,
+     "word": 116.165,
+     "after_picture": 0.298
+    }
+   ]
+  },
+  {
+   "scene": "Gallery",
+   "text": "And one over x, from one to Euler's number, gives exactly one. That is the natural logarithm. Slices do not care whether we know a formula.",
+   "at": 123.553,
+   "pieces": [
+    {
+     "start": 123.553,
+     "end": 126.38,
+     "text": "And one over x, from one to Euler's number,",
+     "extra_pause": 0.062
+    },
+    {
+     "start": 126.411,
+     "end": 127.854,
+     "text": "gives exactly one.",
+     "extra_pause": 0.031
+    },
+    {
+     "start": 127.964,
+     "end": 130.164,
+     "text": "That is the natural logarithm.",
+     "extra_pause": 0.11
+    },
+    {
+     "start": 130.354,
+     "end": 133.119,
+     "text": "Slices do not care whether we know a formula.",
+     "extra_pause": 0.19
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "gives exactly",
+     "kind": "cue",
+     "picture": 126.15,
+     "word": 126.444,
+     "after_picture": 0.294
+    }
+   ]
+  },
+  {
+   "scene": "Volume",
+   "text": "Give the surface a second input, and slices of area become columns of volume.",
+   "at": 136.29,
+   "pieces": [
+    {
+     "start": 136.29,
+     "end": 138.368,
+     "text": "Give the surface a second input,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 138.368,
+     "end": 141.307,
+     "text": "and slices of area become columns of volume.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Volume",
+   "text": "Here the height is x squared plus y squared. Two by two columns give four. Four by four, seven. Eight by eight, eight point seven five. Sixteen by sixteen, nine point six nine.",
+   "at": 142.423,
+   "pieces": [
+    {
+     "start": 142.423,
+     "end": 145.056,
+     "text": "Here the height is x squared plus y squared.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 145.151,
+     "end": 147.273,
+     "text": "Two by two columns give four.",
+     "extra_pause": 0.095
+    },
+    {
+     "start": 147.503,
+     "end": 149.328,
+     "text": "Four by four, seven.",
+     "extra_pause": 0.23
+    },
+    {
+     "start": 149.498,
+     "end": 150.558,
+     "text": "Eight by eight,",
+     "extra_pause": 0.17
+    },
+    {
+     "start": 150.558,
+     "end": 152.181,
+     "text": "eight point seven five.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 152.326,
+     "end": 153.953,
+     "text": "Sixteen by sixteen,",
+     "extra_pause": 0.145
+    },
+    {
+     "start": 153.953,
+     "end": 155.411,
+     "text": "nine point six nine.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Two by two",
+     "kind": "cue",
+     "picture": 145.05,
+     "word": 145.353,
+     "after_picture": 0.303
+    },
+    {
+     "phrase": "Four by four",
+     "kind": "cue",
+     "picture": 147.35,
+     "word": 147.658,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "Eight by eight",
+     "kind": "cue",
+     "picture": 149.35,
+     "word": 149.666,
+     "after_picture": 0.316
+    },
+    {
+     "phrase": "Sixteen by",
+     "kind": "cue",
+     "picture": 152.217,
+     "word": 152.523,
+     "after_picture": 0.307
+    }
+   ]
+  },
+  {
+   "scene": "Volume",
+   "text": "The exact volume is thirty two thirds, ten point six seven. Thinner columns, closer volume: a double integral.",
+   "at": 156.173,
+   "pieces": [
+    {
+     "start": 156.173,
+     "end": 158.656,
+     "text": "The exact volume is thirty two thirds,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 158.656,
+     "end": 160.231,
+     "text": "ten point six seven.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 160.236,
+     "end": 161.563,
+     "text": "Thinner columns,",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 161.563,
+     "end": 162.668,
+     "text": "closer volume:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 162.908,
+     "end": 164.066,
+     "text": "a double integral.",
+     "extra_pause": 0.24
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Revolve",
+   "text": "Now spin the curve around the x axis. It sweeps out a solid.",
+   "at": 166.523,
+   "pieces": [
+    {
+     "start": 166.523,
+     "end": 168.883,
+     "text": "Now spin the curve around the x axis.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 169.133,
+     "end": 170.584,
+     "text": "It sweeps out a solid.",
+     "extra_pause": 0.25
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "sweeps",
+     "kind": "cue",
+     "picture": 169.167,
+     "word": 169.47,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Revolve",
+   "text": "Cut the solid into thin discs. Each disc has a volume of pi, times its height squared, times its thickness.",
+   "at": 172.111,
+   "pieces": [
+    {
+     "start": 172.111,
+     "end": 174.114,
+     "text": "Cut the solid into thin discs.",
+     "extra_pause": 0.455
+    },
+    {
+     "start": 174.229,
+     "end": 176.464,
+     "text": "Each disc has a volume of pi,",
+     "extra_pause": 0.115
+    },
+    {
+     "start": 176.464,
+     "end": 177.691,
+     "text": "times its height squared,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 177.691,
+     "end": 178.835,
+     "text": "times its thickness.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Cut the solid",
+     "kind": "cue",
+     "picture": 171.917,
+     "word": 172.171,
+     "after_picture": 0.255
+    }
+   ]
+  },
+  {
+   "scene": "Revolve",
+   "text": "Four discs give nine point six two. Eight, fourteen point three five. Sixteen, seventeen point one. Thirty two, eighteen point five seven.",
+   "at": 179.49,
+   "pieces": [
+    {
+     "start": 179.49,
+     "end": 181.835,
+     "text": "Four discs give nine point six two.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 181.985,
+     "end": 182.573,
+     "text": "Eight,",
+     "extra_pause": 0.15
+    },
+    {
+     "start": 182.573,
+     "end": 184.263,
+     "text": "fourteen point three five.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 184.428,
+     "end": 186.823,
+     "text": "Sixteen, seventeen point one.",
+     "extra_pause": 0.165
+    },
+    {
+     "start": 186.948,
+     "end": 187.99,
+     "text": "Thirty two,",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 187.99,
+     "end": 189.69,
+     "text": "eighteen point five seven.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Eight,",
+     "kind": "cue",
+     "picture": 181.85,
+     "word": 182.162,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "Sixteen,",
+     "kind": "cue",
+     "picture": 184.3,
+     "word": 184.615,
+     "after_picture": 0.315
+    },
+    {
+     "phrase": "Thirty two,",
+     "kind": "cue",
+     "picture": 186.833,
+     "word": 187.14,
+     "after_picture": 0.307
+    }
+   ]
+  },
+  {
+   "scene": "Revolve",
+   "text": "The exact volume is thirty two pi over five, twenty point one one. Add up thin discs, and it is an integral again.",
+   "at": 190.457,
+   "pieces": [
+    {
+     "start": 190.457,
+     "end": 193.614,
+     "text": "The exact volume is thirty two pi over five,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 193.614,
+     "end": 195.139,
+     "text": "twenty point one one.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 195.164,
+     "end": 196.674,
+     "text": "Add up thin discs,",
+     "extra_pause": 0.025
+    },
+    {
+     "start": 196.674,
+     "end": 198.267,
+     "text": "and it is an integral again.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Outro",
+   "text": "Area, volume, a solid of revolution: the same idea every time. Add up infinitely many thin slices.",
+   "at": 200.223,
+   "pieces": [
+    {
+     "start": 200.223,
+     "end": 201.471,
+     "text": "Area, volume,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 201.471,
+     "end": 203.011,
+     "text": "a solid of revolution:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 203.176,
+     "end": 205.171,
+     "text": "the same idea every time.",
+     "extra_pause": 0.165
+    },
+    {
+     "start": 205.296,
+     "end": 207.747,
+     "text": "Add up infinitely many thin slices.",
+     "extra_pause": 0.125
+    }
+   ],
+   "cues": []
+  }
+ ],
+ "video": {
+  "file": "media/Integrals_1080p60-narrated.mp4",
+  "seconds": 211.7,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.0,
+  "true_peak_db": -1.99
+ }
+}

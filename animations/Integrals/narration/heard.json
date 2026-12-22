@@ -1,0 +1,242 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "Integrals_1080p60-narrated.mp4",
+ "script_words": 474,
+ "heard_words": 448,
+ "differences": [
+  {
+   "script": "one point seven five",
+   "heard": "1 .75",
+   "at": 21.63
+  },
+  {
+   "script": "two point one nine sixteen two point four three sixty four two point six zero",
+   "heard": "2 .19 16 2 .43 64 2 .60",
+   "at": 24.01
+  },
+  {
+   "script": "eight",
+   "heard": "8",
+   "at": 34.46
+  },
+  {
+   "script": "two point six six seven",
+   "heard": "2 .667",
+   "at": 35.33
+  },
+  {
+   "script": "squeeze",
+   "heard": "squeezed",
+   "at": 50.3
+  },
+  {
+   "script": "zero",
+   "heard": "0",
+   "at": 98.1
+  },
+  {
+   "script": "two",
+   "heard": "2",
+   "at": 100.51
+  },
+  {
+   "script": "two",
+   "heard": "2",
+   "at": 103.58
+  },
+  {
+   "script": "one point seven seven two",
+   "heard": "1 .772",
+   "at": 118.65
+  },
+  {
+   "script": "one",
+   "heard": "1",
+   "at": 123.78
+  },
+  {
+   "script": "one",
+   "heard": "1",
+   "at": 124.99
+  },
+  {
+   "script": "one",
+   "heard": "1",
+   "at": 127.29
+  },
+  {
+   "script": "discs",
+   "heard": "disks",
+   "at": 173.35
+  },
+  {
+   "script": "disc",
+   "heard": "disk",
+   "at": 174.74
+  },
+  {
+   "script": "four discs",
+   "heard": "4 disks",
+   "at": 179.55
+  },
+  {
+   "script": "nine point six two eight fourteen point three five sixteen seventeen point one thirty two eighteen point five seven",
+   "heard": "9 .62 8 14 .35 16 17 .1 32 18 .57",
+   "at": 180.4
+  },
+  {
+   "script": "thirty two",
+   "heard": "32",
+   "at": 191.75
+  },
+  {
+   "script": "five twenty point one one",
+   "heard": "5 20 .11",
+   "at": 192.93
+  },
+  {
+   "script": "discs",
+   "heard": "disks",
+   "at": 196.07
+  }
+ ],
+ "written_over_silence": [],
+ "word_median_offset": -0.018,
+ "word_95pct_spread": 0.095,
+ "word_max_spread": 0.395,
+ "cues": [
+  {
+   "phrase": "Cut it",
+   "picture": 16.283,
+   "placed": 16.582,
+   "heard": 16.58
+  },
+  {
+   "phrase": "Eight give",
+   "picture": 23.2,
+   "placed": 23.514,
+   "heard": 23.477
+  },
+  {
+   "phrase": "The true area",
+   "picture": 33.283,
+   "placed": 33.595,
+   "heard": 33.607
+  },
+  {
+   "phrase": "Take the left",
+   "picture": 40.1,
+   "placed": 39.684,
+   "heard": 39.655
+  },
+  {
+   "phrase": "Take the right",
+   "picture": 42.333,
+   "placed": 42.981,
+   "heard": 42.957
+  },
+  {
+   "phrase": "trapped",
+   "picture": 45.533,
+   "placed": 46.169,
+   "heard": 46.18
+  },
+  {
+   "phrase": "Halve",
+   "picture": 56.283,
+   "placed": 56.586,
+   "heard": 56.593
+  },
+  {
+   "phrase": "a left edge",
+   "picture": 58.011,
+   "placed": 58.311,
+   "heard": 58.32
+  },
+  {
+   "phrase": "Sample the middle",
+   "picture": 61.133,
+   "placed": 61.211,
+   "heard": 61.202
+  },
+  {
+   "phrase": "far better",
+   "picture": 65.936,
+   "placed": 66.514,
+   "heard": 66.54
+  },
+  {
+   "phrase": "On the right",
+   "picture": 71.7,
+   "placed": 71.998,
+   "heard": 72.042
+  },
+  {
+   "phrase": "the same number",
+   "picture": 87.117,
+   "placed": 87.433,
+   "heard": 87.442
+  },
+  {
+   "phrase": "sine wave",
+   "picture": 96.817,
+   "placed": 97.113,
+   "heard": 97.14
+  },
+  {
+   "phrase": "Run it",
+   "picture": 102.967,
+   "placed": 103.139,
+   "heard": 103.132
+  },
+  {
+   "phrase": "The slices still",
+   "picture": 115.867,
+   "placed": 116.165,
+   "heard": 116.17
+  },
+  {
+   "phrase": "gives exactly",
+   "picture": 126.15,
+   "placed": 126.444,
+   "heard": 126.41
+  },
+  {
+   "phrase": "Two by two",
+   "picture": 145.05,
+   "placed": 145.353,
+   "heard": 145.305
+  },
+  {
+   "phrase": "Four by four",
+   "picture": 147.35,
+   "placed": 147.658,
+   "heard": 147.625
+  },
+  {
+   "phrase": "Eight by eight",
+   "picture": 149.35,
+   "placed": 149.666,
+   "heard": 149.618
+  },
+  {
+   "phrase": "Sixteen by",
+   "picture": 152.217,
+   "placed": 152.523,
+   "heard": 152.495
+  },
+  {
+   "phrase": "sweeps",
+   "picture": 169.167,
+   "placed": 169.47,
+   "heard": 169.46
+  },
+  {
+   "phrase": "Cut the solid",
+   "picture": 171.917,
+   "placed": 172.171,
+   "heard": 172.172
+  }
+ ],
+ "text": "An integral measures the area under a curve. Let us build one from thin slices to the limit. How do you measure the area under a curve? Cut it into thin rectangles and add them up. Four rectangles give 1.75. Eight give 2.19. 16, 2.43. 64, 2.60. Thinner slices, closer answer. The true area is 8 thirds, 2.667. Take the left edge of every slice and you undershoot. Take the right edge and you overshoot. The answer is trapped in between. Make the slices thinner. and the two sums squeezed together on the same number. How fast do they close in? Halve the width of the slices, and a left edge sum halves its error. Sample the middle of each slice instead, and the error drops four times. Same work, a far better answer. Here is the curve on the left. On the right, we will plot the area collected so far. As the marker moves right, the area behind it grows. And look at the slope of that area. At every point, it equals the height of the curve. Height of the curve, slope of the area, the same number. That link is the fundamental theorem of calculus. The same slices work on any curve. The sine wave from 0 to pi has an area of exactly 2. Run it to 2 pi, and the part below the axis counts as negative. The two halves cancel to zero. Even the bell curve, exponential of minus x squared, has no closed form antiderivative. The slices still give a number, about 1.772, almost the square root of pi. And 1 over x from 1 to Euler's number gives exactly 1. That is the natural logarithm. Slices do not care whether we know a formula. Give the surface a second input, and slices of area become columns of volume. Here the height is x squared plus y squared. Two by two columns give four. Four by four, seven. Eight by eight, eight point seven five. Sixteen by sixteen, nine point six nine. The exact volume is thirty two thirds, ten point six seven. thinner columns, closer volume, a double integral. Now spin the curve around the x-axis. It sweeps out a solid. Cut the solid into thin disks. Each disk has a volume of pi times its height squared times its thickness. 4 disks give 9.62, 8 14.35, 16 17.1, 32 18.57. The exact volume is 32 pi over 5, 20.11. Add up thin disks, and it is an integral again. Area, volume, a solid of revolution. The same idea every time. Add up infinitely many thin slices."
+}
