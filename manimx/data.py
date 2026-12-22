@@ -14,8 +14,19 @@ from __future__ import annotations
 import numpy as np
 from manim import DOWN, RIGHT, Rectangle, Square, VGroup, always_redraw
 
-from .palette import AMBER, BG, INK, MUTED
+from .motion import mix
+from .palette import AMBER, BG, INK, MUTED, PANEL, THEME
 from .text import Text
+
+
+def _fill_cell(sq, color, op):
+    """Fill a cell for a value ``op`` in [0, 1]: the colour at that opacity. On the warm
+    page a film of colour over the paper turns grey, so the cell takes a flat tint
+    between the cream of the cards and the colour instead (re-tint a cell the same
+    way: ``cell.set_fill(mix(PANEL, color, v), opacity=1)``)."""
+    if THEME == "warm":
+        return sq.set_fill(mix(PANEL, color, op), opacity=1.0)
+    return sq.set_fill(color, opacity=op)
 
 
 def _norm(values, lo, hi):
@@ -29,7 +40,8 @@ def heatmap(values, color, cell=0.3, gap=0.04, lo=0.08, hi=0.95, stroke=BG):
     """A matrix as a grid of squares whose fill opacity encodes the value.
 
     ``values`` is 2-D (rows x cols). Returns a ``VGroup`` of rows; address a
-    cell as ``grid[r][c]``. Opacity is min-max normalised into ``[lo, hi]``.
+    cell as ``grid[r][c]``. Opacity is min-max normalised into ``[lo, hi]`` (on the
+    warm page: a flat tint from cream to the colour, see ``_fill_cell``).
     """
     ops = _norm(values, lo, hi)
     grid = VGroup()
@@ -37,7 +49,7 @@ def heatmap(values, color, cell=0.3, gap=0.04, lo=0.08, hi=0.95, stroke=BG):
         row = VGroup()
         for c in range(ops.shape[1]):
             s = Square(side_length=cell, stroke_width=1, stroke_color=stroke)
-            s.set_fill(color, opacity=float(ops[r, c]))
+            _fill_cell(s, color, float(ops[r, c]))
             row.add(s)
         row.arrange(RIGHT, buff=gap)
         grid.add(row)
@@ -57,7 +69,7 @@ def vcells(values, color, cw=0.2, lo=0.2, hi=0.9, stroke=BG, sw=1.0):
     cells = VGroup()
     for o in ops:
         s = Square(side_length=cw, stroke_width=sw, stroke_color=stroke)
-        s.set_fill(color, opacity=float(o))
+        _fill_cell(s, color, float(o))
         cells.add(s)
     return cells.arrange(DOWN, buff=0)
 

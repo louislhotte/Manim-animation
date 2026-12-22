@@ -8,18 +8,29 @@ Errors (exit 1) break a hard rule; warnings are smells worth a look:
   E101  Tex / MathTex / DecimalNumber / Integer: needs LaTeX (the repo is LaTeX-free)
   E102  em-dash in rendered text (reads as an "AI tell"; use . : or ,)
   E103  arr()/Arrow() endpoint is a bare name: pass box.get_right(), not box
+  E104  subtitles: narration/config.json asks for them, or a .srt sits beside a video
   W201  font size < 16: unreadable on a phone at 1080p
   W202  rendered string > 100 chars: Pango soft-wraps it; split the sentence
   W203  slide-deck smell: "in one card/breath", bullet glyphs, tick-lists
   W204  no on-screen cite() although the docstring names a paper / dataset
+        (captioned films only, the ones made before the house look)
   W205  CurvedArrow: verify the bow direction in a rendered frame
   W206  scene method has no visual besides text (a slide, not a picture)
+  W207  a sentence on screen (caption, source line, card subtitle): the house look is
+        a title and a picture; the voice carries the line, the README the sources
+  W208  white or yellow on a light page (WHITE, YELLOW, or an Indicate / Flash /
+        Circumscribe / SurroundingRectangle left at its yellow default): it washes out
+
+E104, W207 and W208 apply to films in the house look, that is on the warm page
+(``MX_THEME=warm`` in the film's render.sh, module or kit.py); W204 to films on
+another page that print captions. See .claude/skills/manim-explainer/reference/look.md.
 """
 
 from __future__ import annotations
 
 import argparse
 import ast
+import json
 import re
 from collections import Counter
 from pathlib import Path
@@ -148,6 +159,50 @@ TEXTY = TEXT_FUNCS | {
     "set_fill",
 }
 PAPER = re.compile(r"arXiv|et al\.|NeurIPS|ICLR|ICML|CVPR|ACL|dataset|benchmark", re.I)
+# the house look (a title and a picture on the warm page): what puts a sentence on screen
+SENTENCE_FUNCS = {
+    "caption",
+    "say",
+    "tell",
+    "cap",
+    "lead",
+    "keep",
+    "note",
+    "cite",
+    "takeaway",
+    "swap_cap",
+}
+CARD_TEXT = {"SUBTITLE", "TAGLINE", "RECAP"}  # the cards carry the title and the byline
+YELLOW_BY_DEFAULT = {"Indicate", "Flash", "Circumscribe", "SurroundingRectangle"}
+THEME_RE = re.compile(r"MX_THEME[\"']?\s*[=,]\s*[\"']?([A-Za-z]+)")
+_FOLDERS_SEEN: set = set()
+
+
+def theme_of(path: Path) -> str:
+    """The page a film is drawn on: ``MX_THEME`` as its folder sets it (the export in
+    render.sh, or a ``setdefault`` in the module or its kit.py); dark when it does not."""
+    for f in (path.parent / "render.sh", path, path.parent / "kit.py"):
+        if f.exists():
+            m = THEME_RE.search(f.read_text())
+            if m:
+                return m.group(1).lower()
+    return "dark"
+
+
+def subtitle_traces(folder: Path):
+    """What would put subtitles on a film of this folder: the flag that makes place.py
+    write a .srt, or a .srt beside a video of the same name (players load it by itself)."""
+    cfg = folder / "narration" / "config.json"
+    if cfg.exists():
+        try:
+            asked = json.loads(cfg.read_text()).get("subtitles")
+        except ValueError:
+            asked = False
+        if asked:
+            yield cfg, '"subtitles": true: a film never carries subtitles'
+    for srt in sorted(folder.glob("*.srt")) + sorted(folder.glob("media/*.srt")):
+        if any(srt.with_suffix(ext).exists() for ext in (".mp4", ".mov", ".mkv")):
+            yield srt, "a .srt beside its video is loaded as subtitles: delete it"
 
 
 def call_name(node: ast.Call) -> str:
@@ -177,10 +232,69 @@ def lint(path: Path):
 
     doc = ast.get_docstring(tree) or ""
     has_cite = "cite(" in src
+    house_look = theme_of(path) == "warm"
+    if house_look:
+        if path.parent not in _FOLDERS_SEEN:  # once per film, not once per module
+            _FOLDERS_SEEN.add(path.parent)
+            for where, why in subtitle_traces(path.parent):
+                out.append((where, 0, "E104", why))
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Name) and node.id in ("WHITE", "YELLOW"):
+                add(
+                    node,
+                    "W208",
+                    f"{node.id} washes out on a light page: darken the hue "
+                    "(mix(c, INK, t)) or use PANEL, the cream of the cards",
+                )
+            # SUBTITLE = "..."  or  TITLE, SUBTITLE = "...", "..."
+            if isinstance(node, ast.Assign):
+                pairs = []
+                for t in node.targets:
+                    if isinstance(t, ast.Name):
+                        pairs.append((t, node.value))
+                    elif isinstance(t, ast.Tuple) and isinstance(node.value, ast.Tuple):
+                        pairs += list(zip(t.elts, node.value.elts, strict=False))
+                for t, v in pairs:
+                    if (
+                        isinstance(t, ast.Name)
+                        and t.id in CARD_TEXT
+                        and not (isinstance(v, ast.Constant) and not v.value)
+                    ):
+                        add(
+                            t,
+                            "W207",
+                            f"{t.id} puts a sentence on a card: the cards carry "
+                            "the title and the byline only",
+                        )
     for node in ast.walk(tree):
         if not isinstance(node, ast.Call):
             continue
         name = call_name(node)
+        if (
+            house_look
+            and name in SENTENCE_FUNCS
+            and isinstance(node.func, ast.Attribute)
+        ):
+            add(
+                node,
+                "W207",
+                f"{name}() puts a sentence on screen: start the beat with voice(), "
+                "keep sources in the README",
+            )
+        if (
+            house_look
+            and name in YELLOW_BY_DEFAULT
+            and isinstance(node.func, ast.Name)
+            and not any(
+                kw.arg in ("color", "stroke_color", None) for kw in node.keywords
+            )
+        ):
+            add(
+                node,
+                "W208",
+                f"{name}() without color= is yellow, which washes out on a light "
+                "page: pass a hue, or the hue darkened with INK",
+            )
         if name in LATEX and isinstance(node.func, ast.Name):
             add(node, "E101", f"{name}() needs LaTeX; build it from Text / mtext()")
         if name in TEXT_FUNCS:
@@ -235,7 +349,15 @@ def lint(path: Path):
                             f"pass an edge point such as {a.id}.get_right()",
                         )
 
-    if PAPER.search(doc) and not has_cite:
+    # only a film that prints sentences owes the viewer its source on screen: one that
+    # is all voice and picture (the house look, on any page) keeps it in the README
+    captioned = any(
+        isinstance(n, ast.Call)
+        and isinstance(n.func, ast.Attribute)
+        and call_name(n) in SENTENCE_FUNCS - {"cite", "note"}
+        for n in ast.walk(tree)
+    )
+    if PAPER.search(doc) and not has_cite and captioned and not house_look:
         add(
             tree,
             "W204",

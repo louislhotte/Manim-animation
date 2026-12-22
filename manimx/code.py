@@ -21,7 +21,7 @@ from manim import (
     VGroup,
 )
 
-from .palette import CODE_BAR, CODE_BG, FAINT, GOLD, MONO, MUTED
+from .palette import CODE_BAR, CODE_BG, FAINT, GOLD, MONO, MUTED, THEME
 from .text import Text, safe_t2c, txt
 
 PLAIN = "#D6DEEB"  # default code text
@@ -30,6 +30,15 @@ KW = "#C792EA"  # keywords
 STR = "#C3E88D"  # string literals
 FUNC = "#82AAFF"  # function / method names
 NUM = "#F78C6C"  # numeric literals
+WINDOW_DOTS = ("#FF5F57", "#FEBC2E", "#28C840")  # the three buttons of the title bar
+if THEME == "warm":  # dark print on a cream card
+    PLAIN = "#2B2420"
+    COMMENT = "#9A8A7C"
+    KW = "#BD4E28"
+    STR = "#3E7D46"
+    FUNC = "#2F64AD"
+    NUM = "#A9650F"
+    WINDOW_DOTS = ("#E1A080", "#E8CD85", "#A1C1A0")
 CODE_FS = 19
 
 
@@ -92,7 +101,7 @@ def code_panel(
     # alone would leave the title bar offset in x.
     bar.move_to(bg).align_to(bg, UP)
     dots = VGroup(
-        *[Dot(radius=0.045, color=c) for c in ("#FF5F57", "#FEBC2E", "#28C840")]
+        *[Dot(radius=0.045, color=c) for c in WINDOW_DOTS]
     ).arrange(RIGHT, buff=0.11)
     dots.move_to([bg.get_left()[0] + 0.42, bar.get_center()[1], 0])
     ttl = txt(title, fs=15, color=MUTED, font=MONO)

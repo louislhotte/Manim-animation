@@ -5,7 +5,10 @@ plus the house layer:
 
 * crisp ``Text`` (rendered at >= 60 pt, scaled down) and the house font;
   ``line_txt`` for rows and columns of text that must share a baseline;
-* the palette (``BG INK MUTED FAINT PANEL GOLD GOOD BAD SKY MINT LILAC AMBER``);
+* the palette (``BG INK MUTED FAINT PANEL GOLD GOOD BAD SKY MINT LILAC AMBER``), in
+  three themes (``MX_THEME``): ``warm`` is the house look of every new film, a flat
+  peach page on which the helpers below draw flat (no glow, no translucent fills) and
+  ``card`` / ``soft_shadow`` lift a picture off the page;
 * ``Pace`` + ``ExplainerScene`` / ``Explainer3DScene`` / ``ExplainerMixin``
   (pacing, captions, wipes, intro/outro cards, code-line focus);
 * glyphs (``chip pill stamp plate arr wire make_tick make_cross dot_label``),
@@ -30,12 +33,14 @@ from manim import *  # noqa: F403
 from .code import CODE_FS, COMMENT, FUNC, KW, NUM, PLAIN, STR, code_panel, hl_lines
 from .components import (
     arr,
+    card,
     chip,
     dot_label,
     make_cross,
     make_tick,
     pill,
     plate,
+    soft_shadow,
     stamp,
     wire,
 )
@@ -119,6 +124,7 @@ from .text import (
     line_txt,
     mono,
     mtext,
+    own_stroke,
     safe_t2c,
     txt,
 )
@@ -139,6 +145,7 @@ __all__ = [
     "safe_t2c",
     "_safe_t2c",
     "clamp_width",
+    "own_stroke",
     # palette
     "BG",
     "PANEL",
@@ -181,6 +188,8 @@ __all__ = [
     "pill",
     "stamp",
     "plate",
+    "card",
+    "soft_shadow",
     "arr",
     "wire",
     "make_tick",

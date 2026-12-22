@@ -45,7 +45,7 @@ from manim import (
     smooth,
 )
 
-from .palette import GOOD
+from .palette import GOOD, PANEL, THEME
 
 
 class Shared:
@@ -232,7 +232,14 @@ class Pop(Animation):
 
 
 def glow_dot(color, r=0.07):
-    """A packet: a bright core inside two soft halos."""
+    """A packet: a bright core inside two soft halos. On the warm page nothing glows:
+    it is a flat dot with a cream rim, which reads on any line it runs along (so
+    ``stream`` sends flat packets there). The core is the last member on every page."""
+    if THEME == "warm":
+        return VGroup(
+            Circle(radius=r * 1.36, stroke_width=0, fill_color=PANEL, fill_opacity=1.0),
+            Circle(radius=r, stroke_width=0, fill_color=color, fill_opacity=1.0),
+        )
     return VGroup(
         Circle(radius=r * 2.6, stroke_width=0, fill_color=color, fill_opacity=0.12),
         Circle(radius=r * 1.7, stroke_width=0, fill_color=color, fill_opacity=0.22),

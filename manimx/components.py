@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import numpy as np
 from manim import (
+    DOWN,
     RIGHT,
     Arrow,
     Dot,
@@ -20,8 +21,64 @@ from manim import (
     VMobject,
 )
 
-from .palette import BAD, BG, GOOD, INK, MUTED
+from .motion import mix
+from .palette import BAD, BG, FAINT, GOOD, INK, MUTED, PANEL, THEME
 from .text import Text, txt
+
+# what a card's shadow is made of: a warm brown on the warm page, a slate on the white one
+SHADE = {"warm": "#8A5A3C", "light": "#4A5568"}.get(THEME, "#000000")
+
+
+def _tint(color, fill):
+    """The fill of a tinted box: the colour at opacity ``fill``. On the warm page a
+    film of colour over the paper turns grey, so the box takes a flat tint of the
+    cards' cream instead. Returns ``(fill_color, fill_opacity)``."""
+    if THEME == "warm":
+        return mix(PANEL, color, fill), 1.0
+    return color, fill
+
+
+def soft_shadow(mob, spread=0.22, drop=0.07, steps=9, strength=0.2, radius=0.16):
+    """A soft shadow for the card ``mob``: a few faint rounded rectangles, each a
+    little larger, slightly below it. Add it *before* the card (``VGroup(soft_shadow(
+    panel[0]), panel)``): it is what lifts a card off a light page."""
+    g = VGroup()
+    for k in range(steps, 0, -1):
+        d = spread * k / steps
+        g.add(
+            RoundedRectangle(
+                width=mob.width + 2 * d,
+                height=mob.height + 2 * d,
+                corner_radius=radius + d,
+                stroke_width=0,
+                fill_color=SHADE,
+                fill_opacity=strength / steps * (1 - 0.6 * (k - 1) / steps),
+            ).move_to(mob.get_center() + DOWN * drop)
+        )
+    return g
+
+
+def card(mob=None, w=None, h=None, pad=0.32, radius=0.16, shadow=True):
+    """A card to put a picture on: the panel colour (cream on the warm page), a
+    hairline edge and a soft shadow. Sized to ``mob`` plus ``pad`` and placed behind
+    it, or ``w`` x ``h``. It does not contain ``mob``: ``self.play(FadeIn(card(t)),
+    FadeIn(t))``. ``c.sheet`` is the card itself (for sizes and edges)."""
+    width = (mob.width + 2 * pad) if w is None else w
+    height = (mob.height + 2 * pad) if h is None else h
+    sheet = RoundedRectangle(
+        width=width,
+        height=height,
+        corner_radius=radius,
+        stroke_color=FAINT,
+        stroke_width=1.5,
+        fill_color=PANEL,
+        fill_opacity=1.0,
+    )
+    if mob is not None:
+        sheet.move_to(mob)
+    g = VGroup(soft_shadow(sheet, radius=radius), sheet) if shadow else VGroup(sheet)
+    g.sheet = sheet
+    return g
 
 
 def chip(
@@ -44,13 +101,14 @@ def chip(
     width = label.width + 0.5 if w is None else w
     if label.width > width - 0.3:
         label.scale((width - 0.3) / label.width)
+    fill_color, fill = _tint(color, fill)
     box = RoundedRectangle(
         width=width,
         height=h,
         corner_radius=radius,
         stroke_color=color,
         stroke_width=2.5,
-        fill_color=color,
+        fill_color=fill_color,
         fill_opacity=fill,
     )
     label.move_to(box)
@@ -63,13 +121,14 @@ def chip(
 def pill(text, color, fs=22, fill=0.16, weight="BOLD"):
     """A coloured tag (column headers, legends, "HIT" / "MISS" badges)."""
     t = txt(text, fs=fs, color=color, weight=weight)
+    fill_color, fill = _tint(color, fill)
     box = RoundedRectangle(
         width=t.width + 0.44,
         height=t.height + 0.26,
         corner_radius=0.13,
         stroke_color=color,
         stroke_width=2,
-        fill_color=color,
+        fill_color=fill_color,
         fill_opacity=fill,
     )
     box.move_to(t)

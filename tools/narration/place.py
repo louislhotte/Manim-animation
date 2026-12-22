@@ -18,9 +18,10 @@ no syllable is stretched, squeezed or said again, and no pause shrinks.
 
 writes ``media/narration/narration.wav`` (the voice alone, as long as the film),
 ``media/<Film>_1080p60-narrated.mp4`` (the film's own video stream, copied, with the
-voice at -16 LUFS), the subtitles of what is really said and when
-(``<Film>_1080p60-narrated.srt``) and ``narration/placement.json``: every piece,
-every pause that grew, and how far each word lands from its picture.
+voice at -16 LUFS) and ``narration/placement.json``: every piece, every pause that grew,
+and how far each word lands from its picture. Subtitles of what is really said and when
+(``<Film>_1080p60-narrated.srt``) are written only when the film's config asks for them
+(``"subtitles": true``): the films are made without subtitles.
 """
 
 from __future__ import annotations
@@ -238,11 +239,15 @@ def main():
             for ln in film for w, (a, b) in zip(ln["take"]["words"], ln["when"], strict=True)]  # fmt: skip
     (args.takes / "words.json").write_text(json.dumps(said) + "\n")  # for listen.py
 
-    subs = [s for ln in film for s in subtitles(ln["take"]["words"], ln["when"], ln["offset"])]
-    for s, nxt in zip(subs, subs[1:] + [{"start": total}], strict=True):
-        s["end"] = min(s["end"], nxt["start"] - 0.04)
-    srt = "\n".join(f"{i}\n{srt_time(s['start'])} --> {srt_time(s['end'])}\n{s['text']}\n" for i, s in enumerate(subs, 1))
-    (FILM / f"{NAME}.srt").write_text(srt)
+    # Subtitles are opt-in ("subtitles": true in narration/config.json): the films are made
+    # without them, and a .srt beside a video is loaded by players as if it were part of it.
+    want_subs = bool(info.cfg.get("subtitles", False))
+    subs = [s for ln in film for s in subtitles(ln["take"]["words"], ln["when"], ln["offset"])] if want_subs else []
+    if want_subs:
+        for s, nxt in zip(subs, subs[1:] + [{"start": total}], strict=True):
+            s["end"] = min(s["end"], nxt["start"] - 0.04)
+        srt = "\n".join(f"{i}\n{srt_time(s['start'])} --> {srt_time(s['end'])}\n{s['text']}\n" for i, s in enumerate(subs, 1))
+        (FILM / f"{NAME}.srt").write_text(srt)
 
     report = {
         "voice": {k: spoken[k] for k in ("model", "voice", "speed")},
@@ -271,12 +276,13 @@ def main():
         run(["ffmpeg", "-v", "error", "-xerror", "-i", out, "-f", "null", "-"])  # it decodes to the end
         assert stream_hash(out) == stream_hash(VIDEO), "the video stream changed"
         heard = loudness(out)
-        shutil.copyfile(FILM / f"{NAME}.srt", MEDIA / f"{NAME}.srt")  # players load it with the video
+        if want_subs:
+            shutil.copyfile(FILM / f"{NAME}.srt", MEDIA / f"{NAME}.srt")  # players load it with the video
         report["video"] = {"file": f"media/{NAME}.mp4", "seconds": round(seconds(out), 3), "video_stream_unchanged": True,
                            "loudness_lufs": float(heard["input_i"]), "true_peak_db": float(heard["input_tp"])}  # fmt: skip
         print(f"\n{out.relative_to(FILM)}: {seconds(out):.1f} s, {heard['input_i']} LUFS, peak {heard['input_tp']} dBTP, video stream unchanged")
     (HERE / "placement.json").write_text(json.dumps(report, indent=1) + "\n")
-    print(f"{len(subs)} subtitles -> {NAME}.srt; placement.json written")
+    print((f"{len(subs)} subtitles -> {NAME}.srt; " if want_subs else "no subtitles (opt-in); ") + "placement.json written")
 
 
 if __name__ == "__main__":

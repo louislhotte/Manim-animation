@@ -63,11 +63,15 @@ from manim import (
 
 from .code import hl_lines
 from .layout import CAPTION_W, CAPTION_Y
+from .motion import mix
 from .pacing import Pace
-from .palette import BG, GOLD, INK, MUTED, SKY
+from .palette import BG, GOLD, INK, MUTED, SKY, THEME
 from .text import Text, clamp_width, txt
 
 BYLINE = "Created by Ptolémé"
+# the byline of the cards: the series' blue, or a quiet ink on the warm page, whose
+# one accent is the rule under the title
+BYLINE_C = mix(MUTED, INK, 0.25) if THEME == "warm" else SKY
 
 
 def load_voice(path, prefix="MX"):
@@ -110,7 +114,7 @@ class ExplainerMixin:
     TAGLINE: str = ""
     RECAP: str = ""
     RULE_COLOR: str = GOLD
-    BYLINE_COLOR: str = SKY
+    BYLINE_COLOR: str = BYLINE_C
     SCENES: tuple[str, ...] = ()
 
     def setup(self):

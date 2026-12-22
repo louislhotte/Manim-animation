@@ -1,5 +1,6 @@
-"""The house palette: one dark theme shared by every explainer in the series, and a
-light one for films on a white page.
+"""The house palette: one dark theme shared by every explainer in the series, a
+light one for films on a white page, and a warm one (peach paper, cream cards, a
+clay accent: ``MX_THEME=warm``, first used by animations/BirchSwinnertonDyer).
 
 Neutral roles (``BG`` … ``BAD``) are identical in all films. The four hues are
 the series' recurring colour *language* (the Transformer's Q/K/V, RBAC's
@@ -57,8 +58,26 @@ if THEME == "light":
     MINT = "#0E9488"
     LILAC = "#8250C4"
     AMBER = "#E26A00"
+elif THEME == "warm":
+    # A flat, warm paper page with cream cards and one clay accent (the look of
+    # Claude's own pages). Every hue is deep enough to read on it: at least 3 : 1
+    # against BG, more against a cream card.
+    BG = "#E8D1BF"  # peach paper, one flat colour
+    PANEL = "#FAF7F2"  # cream card
+    INK = "#221C18"  # warm black
+    MUTED = "#7A695C"
+    FAINT = "#D2B7A3"  # hairlines, inactive cells
+    CODE_BG = "#FAF7F2"
+    CODE_BAR = "#F1E9DF"
+    GOLD = "#BD4E28"  # the accent is clay here, not gold
+    GOOD = "#3E7D46"
+    BAD = "#B3323C"
+    SKY = "#2F64AD"
+    MINT = "#167A78"
+    LILAC = "#7A4AA5"
+    AMBER = "#A9650F"
 elif THEME != "dark":
-    raise ValueError(f"MX_THEME must be 'dark' or 'light', not {THEME!r}")
+    raise ValueError(f"MX_THEME must be 'dark', 'light' or 'warm', not {THEME!r}")
 
 ACCENT = GOLD
 

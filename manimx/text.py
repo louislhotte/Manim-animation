@@ -18,7 +18,7 @@ import os
 from manim import DEFAULT_FONT_SIZE, DOWN, RIGHT, UP, VGroup, VMobject
 from manim import Text as BaseText
 
-from .palette import FONT, INK, MONO
+from .palette import FONT, INK, MONO, THEME
 
 _BaseText = BaseText  # legacy name used by older films
 TEXT_BASE = 60
@@ -29,11 +29,25 @@ if _font:
     BaseText.set_default(font=_font)
 
 
+def own_stroke(m):
+    """Give every glyph a zero-width stroke of its own colour. Manim's default stroke
+    is white and ``Write`` fades each glyph towards it: on a light page every letter
+    would flash a pale outline while it is written. ``Text`` does this by itself on
+    the warm page; call it on a ``MarkupText`` or an SVG that will be written."""
+    for g in m.family_members_with_points():
+        g.set_stroke(color=g.get_fill_color(), width=0)
+    return m
+
+
 def Text(text, font_size=DEFAULT_FONT_SIZE, **kw):  # noqa: N802 - shadows manim.Text
     """``manim.Text`` rendered at >= 60 pt and scaled down: correct spacing and font."""
     if font_size >= TEXT_BASE:
-        return BaseText(text, font_size=font_size, **kw)
-    return BaseText(text, font_size=TEXT_BASE, **kw).scale(font_size / TEXT_BASE)
+        m = BaseText(text, font_size=font_size, **kw)
+    else:
+        m = BaseText(text, font_size=TEXT_BASE, **kw).scale(font_size / TEXT_BASE)
+    if THEME == "warm" and not kw.get("stroke_width"):
+        own_stroke(m)
+    return m
 
 
 def txt(text, fs=24, color=INK, weight="NORMAL", font=None, slant=None, **extra):
