@@ -1,0 +1,12 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "card_start": {},
+ "spoken": {
+  "AnTT": "ant",
+  "seL4": "S-E-L-four"
+ },
+ "numbers": {},
+ "title": "Rattle: code that comes with a proof (narrated)",
+ "subtitles": false
+}

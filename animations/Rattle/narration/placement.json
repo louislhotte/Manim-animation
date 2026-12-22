@@ -1,0 +1,1342 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "film_seconds": 290.783,
+ "speech_seconds": 250.3,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {},
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "Rattle is a programming language that Anthropic published in December 2026. Anthropic built it for a time when, in its own words, LLMs write most code.",
+   "at": 1.69,
+   "pieces": [
+    {
+     "start": 1.69,
+     "end": 6.902,
+     "text": "Rattle is a programming language that Anthropic published in December 2026.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 6.918,
+     "end": 9.19,
+     "text": "Anthropic built it for a time when,",
+     "extra_pause": 0.015
+    },
+    {
+     "start": 9.19,
+     "end": 10.505,
+     "text": "in its own words,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 10.505,
+     "end": 12.425,
+     "text": "LLMs write most code.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Gap",
+   "text": "Code like that still has to be checked. Today, people read it and tests run it.",
+   "at": 15.007,
+   "pieces": [
+    {
+     "start": 15.007,
+     "end": 17.09,
+     "text": "Code like that still has to be checked.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 17.266,
+     "end": 17.998,
+     "text": "Today,",
+     "extra_pause": 0.176
+    },
+    {
+     "start": 17.998,
+     "end": 19.794,
+     "text": "people read it and tests run it.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "people read it",
+     "kind": "span",
+     "picture": 17.692,
+     "word": 17.994,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "people read it",
+     "kind": "cue",
+     "picture": 17.7,
+     "word": 17.994,
+     "after_picture": 0.293
+    },
+    {
+     "phrase": "tests run it",
+     "kind": "cue",
+     "picture": 18.55,
+     "word": 18.856,
+     "after_picture": 0.306
+    }
+   ]
+  },
+  {
+   "scene": "Gap",
+   "text": "Take this small function from Rattle's repository. It returns the element of a list at a given index. If the index is past the end, it reads memory outside the list.",
+   "at": 20.583,
+   "pieces": [
+    {
+     "start": 20.583,
+     "end": 23.823,
+     "text": "Take this small function from Rattle's repository.",
+     "extra_pause": 0.009
+    },
+    {
+     "start": 23.943,
+     "end": 27.3,
+     "text": "It returns the element of a list at a given index.",
+     "extra_pause": 0.12
+    },
+    {
+     "start": 27.435,
+     "end": 29.573,
+     "text": "If the index is past the end,",
+     "extra_pause": 0.135
+    },
+    {
+     "start": 29.573,
+     "end": 31.773,
+     "text": "it reads memory outside the list.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Take this small function",
+     "kind": "cue",
+     "picture": 20.383,
+     "word": 20.643,
+     "after_picture": 0.259
+    },
+    {
+     "phrase": "It returns",
+     "kind": "cue",
+     "picture": 23.833,
+     "word": 24.138,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "If the index is past",
+     "kind": "cue",
+     "picture": 27.3,
+     "word": 27.623,
+     "after_picture": 0.323
+    },
+    {
+     "phrase": "it reads memory",
+     "kind": "cue",
+     "picture": 29.383,
+     "word": 29.686,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "outside the list",
+     "kind": "cue",
+     "picture": 30.4,
+     "word": 30.711,
+     "after_picture": 0.31
+    }
+   ]
+  },
+  {
+   "scene": "Gap",
+   "text": "The same goes for a list of any length. A test tries one call. The index alone has eighteen billion billion possible values.",
+   "at": 32.541,
+   "pieces": [
+    {
+     "start": 32.541,
+     "end": 34.678,
+     "text": "The same goes for a list of any length.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 34.814,
+     "end": 36.769,
+     "text": "A test tries one call.",
+     "extra_pause": 0.136
+    },
+    {
+     "start": 36.849,
+     "end": 41.137,
+     "text": "The index alone has eighteen billion billion possible values.",
+     "extra_pause": 0.08
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "A test tries",
+     "kind": "span",
+     "picture": 34.698,
+     "word": 35.0,
+     "after_picture": 0.301
+    },
+    {
+     "phrase": "A test tries",
+     "kind": "cue",
+     "picture": 34.7,
+     "word": 35.0,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "The index alone",
+     "kind": "cue",
+     "picture": 36.767,
+     "word": 37.067,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Gap",
+   "text": "A proof is an argument that covers every case at once, and a machine can check each of its steps.",
+   "at": 41.907,
+   "pieces": [
+    {
+     "start": 41.907,
+     "end": 45.232,
+     "text": "A proof is an argument that covers every case at once,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 45.232,
+     "end": 47.63,
+     "text": "and a machine can check each of its steps.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "a machine can check",
+     "kind": "cue",
+     "picture": 45.2,
+     "word": 45.505,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Contract",
+   "text": "In Rattle, the function states a contract. Its requires clause says what every caller must prove, which here is that the index is below the length. Its ensures clause says what the function gives back, which is the element at that index.",
+   "at": 50.84,
+   "pieces": [
+    {
+     "start": 50.84,
+     "end": 51.568,
+     "text": "In Rattle,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 51.568,
+     "end": 53.435,
+     "text": "the function states a contract.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 53.515,
+     "end": 57.283,
+     "text": "Its requires clause says what every caller must prove,",
+     "extra_pause": 0.08
+    },
+    {
+     "start": 57.285,
+     "end": 60.093,
+     "text": "which here is that the index is below the length.",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 60.127,
+     "end": 63.405,
+     "text": "Its ensures clause says what the function gives back,",
+     "extra_pause": 0.034
+    },
+    {
+     "start": 63.408,
+     "end": 65.581,
+     "text": "which is the element at that index.",
+     "extra_pause": 0.003
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "states a contract",
+     "kind": "cue",
+     "picture": 51.817,
+     "word": 52.125,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "Its requires clause",
+     "kind": "cue",
+     "picture": 53.417,
+     "word": 53.73,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "which here is that the index",
+     "kind": "cue",
+     "picture": 57.033,
+     "word": 57.333,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "Its ensures clause",
+     "kind": "cue",
+     "picture": 60.067,
+     "word": 60.367,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "the element at that index",
+     "kind": "cue",
+     "picture": 63.533,
+     "word": 63.833,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Contract",
+   "text": "With that proved, the function does not check the index while the program runs.",
+   "at": 66.348,
+   "pieces": [
+    {
+     "start": 66.348,
+     "end": 67.49,
+     "text": "With that proved,",
+     "extra_pause": 0.008
+    },
+    {
+     "start": 67.494,
+     "end": 70.707,
+     "text": "the function does not check the index while the program runs.",
+     "extra_pause": 0.004
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "does not check",
+     "kind": "cue",
+     "picture": 67.85,
+     "word": 68.149,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Contract",
+   "text": "The check happens when the program is built. This loop calls the function, and it only runs while the index is below the length. The proof of the call is one line.",
+   "at": 71.487,
+   "pieces": [
+    {
+     "start": 71.487,
+     "end": 73.897,
+     "text": "The check happens when the program is built.",
+     "extra_pause": 0.014
+    },
+    {
+     "start": 74.037,
+     "end": 75.947,
+     "text": "This loop calls the function,",
+     "extra_pause": 0.14
+    },
+    {
+     "start": 75.947,
+     "end": 79.065,
+     "text": "and it only runs while the index is below the length.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 79.15,
+     "end": 81.46,
+     "text": "The proof of the call is one line.",
+     "extra_pause": 0.085
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "The check happens",
+     "kind": "cue",
+     "picture": 71.283,
+     "word": 71.547,
+     "after_picture": 0.264
+    },
+    {
+     "phrase": "This loop calls",
+     "kind": "cue",
+     "picture": 73.917,
+     "word": 74.225,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "it only runs while",
+     "kind": "cue",
+     "picture": 75.8,
+     "word": 76.1,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "The proof of the call",
+     "kind": "cue",
+     "picture": 79.033,
+     "word": 79.36,
+     "after_picture": 0.327
+    }
+   ]
+  },
+  {
+   "scene": "Contract",
+   "text": "A proof checker called AnTT reads that line and accepts it. Without a valid proof, the build fails, unless proofs are switched off.",
+   "at": 82.219,
+   "pieces": [
+    {
+     "start": 82.219,
+     "end": 85.509,
+     "text": "A proof checker called AnTT reads that line and accepts it.",
+     "extra_pause": 0.012
+    },
+    {
+     "start": 85.574,
+     "end": 87.046,
+     "text": "Without a valid proof,",
+     "extra_pause": 0.065
+    },
+    {
+     "start": 87.046,
+     "end": 88.154,
+     "text": "the build fails,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 88.154,
+     "end": 89.904,
+     "text": "unless proofs are switched off.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "A proof checker",
+     "kind": "cue",
+     "picture": 82.017,
+     "word": 82.279,
+     "after_picture": 0.262
+    },
+    {
+     "phrase": "accepts it",
+     "kind": "span",
+     "picture": 84.255,
+     "word": 84.566,
+     "after_picture": 0.311
+    },
+    {
+     "phrase": "Without a valid proof",
+     "kind": "cue",
+     "picture": 85.467,
+     "word": 85.794,
+     "after_picture": 0.327
+    },
+    {
+     "phrase": "unless proofs are switched off",
+     "kind": "cue",
+     "picture": 87.967,
+     "word": 88.269,
+     "after_picture": 0.302
+    }
+   ]
+  },
+  {
+   "scene": "Zlib",
+   "text": "The repository tries this on real software, a zlib compressor. Its contract says that a slow reference decoder, about five hundred lines long, must get the original data back from the output.",
+   "at": 92.373,
+   "pieces": [
+    {
+     "start": 92.373,
+     "end": 95.326,
+     "text": "The repository tries this on real software,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 95.326,
+     "end": 97.023,
+     "text": "a zlib compressor.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 97.023,
+     "end": 100.308,
+     "text": "Its contract says that a slow reference decoder,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 100.318,
+     "end": 102.365,
+     "text": "about five hundred lines long,",
+     "extra_pause": 0.01
+    },
+    {
+     "start": 102.365,
+     "end": 105.132,
+     "text": "must get the original data back from the output.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Its contract says",
+     "kind": "cue",
+     "picture": 96.983,
+     "word": 97.283,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "a slow reference decoder",
+     "kind": "cue",
+     "picture": 98.233,
+     "word": 98.545,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "about five hundred lines",
+     "kind": "cue",
+     "picture": 100.15,
+     "word": 100.443,
+     "after_picture": 0.293
+    },
+    {
+     "phrase": "must get the original data back",
+     "kind": "cue",
+     "picture": 102.2,
+     "word": 102.505,
+     "after_picture": 0.305
+    }
+   ]
+  },
+  {
+   "scene": "Zlib",
+   "text": "Three versions of the code meet this contract, and its counterpart for decompression. The first translates an existing verified library. It decompresses more slowly than libdeflate, the fastest unverified decompressor in the benchmark, and compresses about as fast.",
+   "at": 105.915,
+   "pieces": [
+    {
+     "start": 105.915,
+     "end": 108.54,
+     "text": "Three versions of the code meet this contract,",
+     "extra_pause": 0.008
+    },
+    {
+     "start": 108.54,
+     "end": 110.872,
+     "text": "and its counterpart for decompression.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 110.872,
+     "end": 114.84,
+     "text": "The first translates an existing verified library.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 114.93,
+     "end": 117.935,
+     "text": "It decompresses more slowly than libdeflate,",
+     "extra_pause": 0.09
+    },
+    {
+     "start": 117.935,
+     "end": 121.4,
+     "text": "the fastest unverified decompressor in the benchmark,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 121.4,
+     "end": 123.29,
+     "text": "and compresses about as fast.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Three versions",
+     "kind": "cue",
+     "picture": 105.717,
+     "word": 105.975,
+     "after_picture": 0.258
+    },
+    {
+     "phrase": "and its counterpart",
+     "kind": "cue",
+     "picture": 108.35,
+     "word": 108.675,
+     "after_picture": 0.325
+    },
+    {
+     "phrase": "The first translates",
+     "kind": "cue",
+     "picture": 110.833,
+     "word": 111.137,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "It decompresses more slowly",
+     "kind": "cue",
+     "picture": 114.833,
+     "word": 115.14,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "the fastest unverified",
+     "kind": "cue",
+     "picture": 117.767,
+     "word": 118.065,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "compresses about as fast",
+     "kind": "cue",
+     "picture": 121.283,
+     "word": 121.59,
+     "after_picture": 0.307
+    }
+   ]
+  },
+  {
+   "scene": "Zlib",
+   "text": "The second uses a faster algorithm, still all in Rattle. The third adds hand-written assembly, and the assembly is proved too.",
+   "at": 124.07,
+   "pieces": [
+    {
+     "start": 124.07,
+     "end": 126.32,
+     "text": "The second uses a faster algorithm,",
+     "extra_pause": 0.013
+    },
+    {
+     "start": 126.32,
+     "end": 127.885,
+     "text": "still all in Rattle.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 127.885,
+     "end": 130.153,
+     "text": "The third adds hand-written assembly,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 130.153,
+     "end": 131.943,
+     "text": "and the assembly is proved too.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "The second",
+     "kind": "cue",
+     "picture": 123.867,
+     "word": 124.13,
+     "after_picture": 0.263
+    },
+    {
+     "phrase": "The third",
+     "kind": "cue",
+     "picture": 127.833,
+     "word": 128.142,
+     "after_picture": 0.309
+    },
+    {
+     "phrase": "the assembly is proved too",
+     "kind": "cue",
+     "picture": 129.967,
+     "word": 130.292,
+     "after_picture": 0.326
+    }
+   ]
+  },
+  {
+   "scene": "Zlib",
+   "text": "In the repository's preliminary benchmark, on the processor it was tuned for, that version decompresses whole files about one and a half times as fast as libdeflate, and at level six it compresses them about twice as fast. The contract never changed.",
+   "at": 132.713,
+   "pieces": [
+    {
+     "start": 132.713,
+     "end": 135.37,
+     "text": "In the repository's preliminary benchmark,",
+     "extra_pause": 0.006
+    },
+    {
+     "start": 135.373,
+     "end": 137.378,
+     "text": "on the processor it was tuned for,",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 137.381,
+     "end": 142.814,
+     "text": "that version decompresses whole files about one and a half times as fast as libdeflate,",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 142.814,
+     "end": 146.736,
+     "text": "and at level six it compresses them about twice as fast.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 146.736,
+     "end": 148.879,
+     "text": "The contract never changed.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "decompresses whole files",
+     "kind": "cue",
+     "picture": 137.883,
+     "word": 138.179,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "it compresses them about twice",
+     "kind": "cue",
+     "picture": 143.833,
+     "word": 144.129,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "The contract never changed",
+     "kind": "cue",
+     "picture": 146.683,
+     "word": 146.991,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Changes",
+   "text": "Each square is one hundred lines of that zlib example. To trust it, the repository says a person needs to read the contract and the reference decoder, which come to about six hundred and fifty lines.",
+   "at": 151.34,
+   "pieces": [
+    {
+     "start": 151.34,
+     "end": 155.12,
+     "text": "Each square is one hundred lines of that zlib example.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 155.14,
+     "end": 156.255,
+     "text": "To trust it,",
+     "extra_pause": 0.02
+    },
+    {
+     "start": 156.255,
+     "end": 161.235,
+     "text": "the repository says a person needs to read the contract and the reference decoder,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 161.235,
+     "end": 164.206,
+     "text": "which come to about six hundred and fifty lines.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "To trust it",
+     "kind": "span",
+     "picture": 153.75,
+     "word": 155.383,
+     "after_picture": 1.633
+    },
+    {
+     "phrase": "a person needs to read",
+     "kind": "cue",
+     "picture": 157.133,
+     "word": 157.433,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "the contract",
+     "kind": "cue",
+     "picture": 158.433,
+     "word": 158.732,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "the reference decoder",
+     "kind": "cue",
+     "picture": 159.567,
+     "word": 159.858,
+     "after_picture": 0.291
+    },
+    {
+     "phrase": "about six hundred and fifty",
+     "kind": "cue",
+     "picture": 161.733,
+     "word": 162.045,
+     "after_picture": 0.312
+    }
+   ]
+  },
+  {
+   "scene": "Changes",
+   "text": "The other twenty seven thousand lines are the fast implementation and its proofs, and a machine checks those.",
+   "at": 165.018,
+   "pieces": [
+    {
+     "start": 165.018,
+     "end": 169.803,
+     "text": "The other twenty seven thousand lines are the fast implementation and its proofs,",
+     "extra_pause": 0.028
+    },
+    {
+     "start": 169.803,
+     "end": 171.565,
+     "text": "and a machine checks those.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "The other",
+     "kind": "cue",
+     "picture": 164.8,
+     "word": 165.078,
+     "after_picture": 0.278
+    },
+    {
+     "phrase": "and a machine",
+     "kind": "span",
+     "picture": 169.65,
+     "word": 169.978,
+     "after_picture": 0.328
+    }
+   ]
+  },
+  {
+   "scene": "Changes",
+   "text": "So it matters less who wrote them. Rattle's threat model says it is designed so that, given a correct trusted base, you can trust a program without reading its proofs, even if their author is careless or looking for a shortcut. That author can be an AI model. The same page adds that Rattle does not defend against hostile source code.",
+   "at": 172.326,
+   "pieces": [
+    {
+     "start": 172.326,
+     "end": 174.301,
+     "text": "So it matters less who wrote them.",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 174.341,
+     "end": 177.381,
+     "text": "Rattle's threat model says it is designed so that,",
+     "extra_pause": 0.04
+    },
+    {
+     "start": 177.381,
+     "end": 179.334,
+     "text": "given a correct trusted base,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 179.334,
+     "end": 182.166,
+     "text": "you can trust a program without reading its proofs,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 182.169,
+     "end": 185.856,
+     "text": "even if their author is careless or looking for a shortcut.",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 185.857,
+     "end": 188.272,
+     "text": "That author can be an AI model.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 188.346,
+     "end": 193.082,
+     "text": "The same page adds that Rattle does not defend against hostile source code.",
+     "extra_pause": 0.074
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "who wrote them",
+     "kind": "cue",
+     "picture": 173.05,
+     "word": 173.349,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "you can trust a program",
+     "kind": "cue",
+     "picture": 179.15,
+     "word": 179.451,
+     "after_picture": 0.301
+    },
+    {
+     "phrase": "even if their author",
+     "kind": "cue",
+     "picture": 182.017,
+     "word": 182.316,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "That author can be",
+     "kind": "span",
+     "picture": 185.823,
+     "word": 186.129,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "That author can be",
+     "kind": "cue",
+     "picture": 185.833,
+     "word": 186.129,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "The same page adds",
+     "kind": "cue",
+     "picture": 188.267,
+     "word": 188.566,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Changes",
+   "text": "The cost is the specifications and proofs, which outweigh the code here by more than two to one. In 2009, proving the seL4 operating system kernel took about twenty person-years. Rattle's design is meant to scale with smarter models, which can help write the proofs.",
+   "at": 193.842,
+   "pieces": [
+    {
+     "start": 193.842,
+     "end": 196.707,
+     "text": "The cost is the specifications and proofs,",
+     "extra_pause": 0.018
+    },
+    {
+     "start": 196.707,
+     "end": 199.942,
+     "text": "which outweigh the code here by more than two to one.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 199.942,
+     "end": 201.569,
+     "text": "In 2009,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 201.569,
+     "end": 206.397,
+     "text": "proving the seL4 operating system kernel took about twenty person-years.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 206.397,
+     "end": 209.962,
+     "text": "Rattle's design is meant to scale with smarter models,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 209.962,
+     "end": 211.565,
+     "text": "which can help write the proofs.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "The cost is",
+     "kind": "cue",
+     "picture": 193.633,
+     "word": 193.902,
+     "after_picture": 0.268
+    },
+    {
+     "phrase": "In 2009",
+     "kind": "cue",
+     "picture": 199.9,
+     "word": 200.214,
+     "after_picture": 0.314
+    },
+    {
+     "phrase": "took about twenty",
+     "kind": "cue",
+     "picture": 204.133,
+     "word": 204.439,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "Rattle's design is meant",
+     "kind": "cue",
+     "picture": 206.367,
+     "word": 206.677,
+     "after_picture": 0.31
+    }
+   ]
+  },
+  {
+   "scene": "Changes",
+   "text": "What stays with people is the contract and the definitions it rests on, which means stating precisely what the program must do.",
+   "at": 212.369,
+   "pieces": [
+    {
+     "start": 212.369,
+     "end": 216.659,
+     "text": "What stays with people is the contract and the definitions it rests on,",
+     "extra_pause": 0.045
+    },
+    {
+     "start": 216.659,
+     "end": 219.879,
+     "text": "which means stating precisely what the program must do.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "What stays with people",
+     "kind": "cue",
+     "picture": 212.133,
+     "word": 212.429,
+     "after_picture": 0.295
+    }
+   ]
+  },
+  {
+   "scene": "Trusted",
+   "text": "The proof starts one level below the source, on the compiler's intermediate code. The source code of the compiler's backend is proved to keep the program's meaning from there down to the bytes of the executable. So the guarantee is about every run of those bytes, on a mathematical model of the processor and of Linux.",
+   "at": 222.307,
+   "pieces": [
+    {
+     "start": 222.307,
+     "end": 225.004,
+     "text": "The proof starts one level below the source,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 225.006,
+     "end": 227.496,
+     "text": "on the compiler's intermediate code.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 227.501,
+     "end": 234.776,
+     "text": "The source code of the compiler's backend is proved to keep the program's meaning from there down to the bytes of the executable.",
+     "extra_pause": 0.006
+    },
+    {
+     "start": 234.777,
+     "end": 237.995,
+     "text": "So the guarantee is about every run of those bytes,",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 237.995,
+     "end": 241.778,
+     "text": "on a mathematical model of the processor and of Linux.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "one level below",
+     "kind": "cue",
+     "picture": 222.95,
+     "word": 223.267,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "The source code of the compiler's backend",
+     "kind": "cue",
+     "picture": 227.483,
+     "word": 227.786,
+     "after_picture": 0.303
+    },
+    {
+     "phrase": "is proved to keep",
+     "kind": "cue",
+     "picture": 229.767,
+     "word": 230.061,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "down to the bytes",
+     "kind": "cue",
+     "picture": 232.233,
+     "word": 232.536,
+     "after_picture": 0.303
+    },
+    {
+     "phrase": "So the guarantee",
+     "kind": "cue",
+     "picture": 234.75,
+     "word": 235.05,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Trusted",
+   "text": "The repository lists what is still trusted. A person must read the contract, and a contract can say less than it appears to. The compiler's first stage is trusted, and it has known bugs. The proof checker is trusted too, and it is new. AI agents wrote its kernel, and no person has read it line by line.",
+   "at": 242.542,
+   "pieces": [
+    {
+     "start": 242.542,
+     "end": 245.092,
+     "text": "The repository lists what is still trusted.",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 245.207,
+     "end": 250.057,
+     "text": "A person must read the contract, and a contract can say less than it appears to.",
+     "extra_pause": 0.114
+    },
+    {
+     "start": 250.067,
+     "end": 252.542,
+     "text": "The compiler's first stage is trusted,",
+     "extra_pause": 0.011
+    },
+    {
+     "start": 252.542,
+     "end": 254.177,
+     "text": "and it has known bugs.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 254.287,
+     "end": 256.422,
+     "text": "The proof checker is trusted too,",
+     "extra_pause": 0.11
+    },
+    {
+     "start": 256.422,
+     "end": 257.59,
+     "text": "and it is new.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 257.59,
+     "end": 259.938,
+     "text": "AI agents wrote its kernel,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 259.938,
+     "end": 262.2,
+     "text": "and no person has read it line by line.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "A person must read",
+     "kind": "cue",
+     "picture": 245.1,
+     "word": 245.404,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "a contract can say less",
+     "kind": "cue",
+     "picture": 247.183,
+     "word": 247.479,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "The compiler's first stage",
+     "kind": "cue",
+     "picture": 250.017,
+     "word": 250.315,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "it has known bugs",
+     "kind": "cue",
+     "picture": 252.467,
+     "word": 252.765,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "The proof checker is trusted",
+     "kind": "cue",
+     "picture": 254.183,
+     "word": 254.488,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "AI agents wrote",
+     "kind": "cue",
+     "picture": 257.567,
+     "word": 257.863,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "no person has read",
+     "kind": "cue",
+     "picture": 259.783,
+     "word": 260.088,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Trusted",
+   "text": "The match between the model and real chips is tested but not proved. Anthropic calls Rattle a research preview with known holes, and says not to use it in production.",
+   "at": 262.989,
+   "pieces": [
+    {
+     "start": 262.989,
+     "end": 267.396,
+     "text": "The match between the model and real chips is tested but not proved.",
+     "extra_pause": 0.016
+    },
+    {
+     "start": 267.396,
+     "end": 271.294,
+     "text": "Anthropic calls Rattle a research preview with known holes,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 271.294,
+     "end": 273.328,
+     "text": "and says not to use it in production.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "The match between",
+     "kind": "cue",
+     "picture": 262.783,
+     "word": 263.049,
+     "after_picture": 0.266
+    },
+    {
+     "phrase": "tested but not proved",
+     "kind": "cue",
+     "picture": 264.983,
+     "word": 265.287,
+     "after_picture": 0.303
+    },
+    {
+     "phrase": "a research preview",
+     "kind": "cue",
+     "picture": 268.817,
+     "word": 269.124,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "with known holes",
+     "kind": "cue",
+     "picture": 269.783,
+     "word": 270.099,
+     "after_picture": 0.316
+    },
+    {
+     "phrase": "not to use it in production",
+     "kind": "cue",
+     "picture": 271.417,
+     "word": 271.724,
+     "after_picture": 0.307
+    }
+   ]
+  },
+  {
+   "scene": "Trusted",
+   "text": "A machine checks the code. A person still reads the contract.",
+   "at": 274.091,
+   "pieces": [
+    {
+     "start": 274.091,
+     "end": 275.748,
+     "text": "A machine checks the code.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 275.975,
+     "end": 278.128,
+     "text": "A person still reads the contract.",
+     "extra_pause": 0.226
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "A person still",
+     "kind": "span",
+     "picture": 275.812,
+     "word": 276.115,
+     "after_picture": 0.303
+    },
+    {
+     "phrase": "A person still",
+     "kind": "cue",
+     "picture": 275.817,
+     "word": 276.115,
+     "after_picture": 0.298
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "text": "Thanks for watching.",
+   "at": 280.107,
+   "pieces": [
+    {
+     "start": 280.107,
+     "end": 281.323,
+     "text": "Thanks for watching.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  }
+ ],
+ "video": {
+  "file": "media/Rattle_1080p60-narrated.mp4",
+  "seconds": 290.8,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.01,
+  "true_peak_db": -1.99
+ }
+}

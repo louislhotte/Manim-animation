@@ -1,0 +1,544 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "Rattle_1080p60-narrated.mp4",
+ "script_words": 702,
+ "heard_words": 694,
+ "differences": [
+  {
+   "script": "eighteen",
+   "heard": "18",
+   "at": 38.27
+  },
+  {
+   "script": "antt reads",
+   "heard": "antreads",
+   "at": 83.28
+  },
+  {
+   "script": "five hundred",
+   "heard": "500",
+   "at": 100.78
+  },
+  {
+   "script": "hand written",
+   "heard": "handwritten",
+   "at": 128.93
+  },
+  {
+   "script": "one hundred",
+   "heard": "100",
+   "at": 152.29
+  },
+  {
+   "script": "six hundred and fifty",
+   "heard": "650",
+   "at": 162.38
+  },
+  {
+   "script": "twenty seven thousand",
+   "heard": "27 000",
+   "at": 165.5
+  },
+  {
+   "script": "two",
+   "heard": "2",
+   "at": 198.84
+  },
+  {
+   "script": "one",
+   "heard": "1",
+   "at": 199.25
+  },
+  {
+   "script": "twenty",
+   "heard": "20",
+   "at": 204.94
+  },
+  {
+   "script": "processor",
+   "heard": "process",
+   "at": 239.8
+  }
+ ],
+ "written_over_silence": [],
+ "word_median_offset": -0.02,
+ "word_95pct_spread": 0.137,
+ "word_max_spread": 0.591,
+ "cues": [
+  {
+   "phrase": "people read it",
+   "picture": 17.692,
+   "placed": 17.994,
+   "heard": 17.95
+  },
+  {
+   "phrase": "people read it",
+   "picture": 17.7,
+   "placed": 17.994,
+   "heard": 17.95
+  },
+  {
+   "phrase": "tests run it",
+   "picture": 18.55,
+   "placed": 18.856,
+   "heard": 18.86
+  },
+  {
+   "phrase": "Take this small function",
+   "picture": 20.383,
+   "placed": 20.643,
+   "heard": 20.635
+  },
+  {
+   "phrase": "It returns",
+   "picture": 23.833,
+   "placed": 24.138,
+   "heard": 24.17
+  },
+  {
+   "phrase": "If the index is past",
+   "picture": 27.3,
+   "placed": 27.623,
+   "heard": 27.638
+  },
+  {
+   "phrase": "it reads memory",
+   "picture": 29.383,
+   "placed": 29.686,
+   "heard": 29.665
+  },
+  {
+   "phrase": "outside the list",
+   "picture": 30.4,
+   "placed": 30.711,
+   "heard": 30.54
+  },
+  {
+   "phrase": "A test tries",
+   "picture": 34.698,
+   "placed": 35.0,
+   "heard": 35.055
+  },
+  {
+   "phrase": "A test tries",
+   "picture": 34.7,
+   "placed": 35.0,
+   "heard": 35.055
+  },
+  {
+   "phrase": "The index alone",
+   "picture": 36.767,
+   "placed": 37.067,
+   "heard": 37.09
+  },
+  {
+   "phrase": "a machine can check",
+   "picture": 45.2,
+   "placed": 45.505,
+   "heard": 45.52
+  },
+  {
+   "phrase": "states a contract",
+   "picture": 51.817,
+   "placed": 52.125,
+   "heard": 52.04
+  },
+  {
+   "phrase": "Its requires clause",
+   "picture": 53.417,
+   "placed": 53.73,
+   "heard": 53.735
+  },
+  {
+   "phrase": "which here is that the index",
+   "picture": 57.033,
+   "placed": 57.333,
+   "heard": 57.32
+  },
+  {
+   "phrase": "Its ensures clause",
+   "picture": 60.067,
+   "placed": 60.367,
+   "heard": 60.395
+  },
+  {
+   "phrase": "the element at that index",
+   "picture": 63.533,
+   "placed": 63.833,
+   "heard": 63.84
+  },
+  {
+   "phrase": "does not check",
+   "picture": 67.85,
+   "placed": 68.149,
+   "heard": 68.06
+  },
+  {
+   "phrase": "The check happens",
+   "picture": 71.283,
+   "placed": 71.547,
+   "heard": 71.567
+  },
+  {
+   "phrase": "This loop calls",
+   "picture": 73.917,
+   "placed": 74.225,
+   "heard": 74.205
+  },
+  {
+   "phrase": "it only runs while",
+   "picture": 75.8,
+   "placed": 76.1,
+   "heard": 76.1
+  },
+  {
+   "phrase": "The proof of the call",
+   "picture": 79.033,
+   "placed": 79.36,
+   "heard": 79.37
+  },
+  {
+   "phrase": "A proof checker",
+   "picture": 82.017,
+   "placed": 82.279,
+   "heard": 82.285
+  },
+  {
+   "phrase": "accepts it",
+   "picture": 84.255,
+   "placed": 84.566,
+   "heard": 84.56
+  },
+  {
+   "phrase": "Without a valid proof",
+   "picture": 85.467,
+   "placed": 85.794,
+   "heard": 85.723
+  },
+  {
+   "phrase": "unless proofs are switched off",
+   "picture": 87.967,
+   "placed": 88.269,
+   "heard": 88.118
+  },
+  {
+   "phrase": "Its contract says",
+   "picture": 96.983,
+   "placed": 97.283,
+   "heard": 97.27
+  },
+  {
+   "phrase": "a slow reference decoder",
+   "picture": 98.233,
+   "placed": 98.545,
+   "heard": 98.54
+  },
+  {
+   "phrase": "about five hundred lines",
+   "picture": 100.15,
+   "placed": 100.443,
+   "heard": 100.383
+  },
+  {
+   "phrase": "must get the original data back",
+   "picture": 102.2,
+   "placed": 102.505,
+   "heard": 102.477
+  },
+  {
+   "phrase": "Three versions",
+   "picture": 105.717,
+   "placed": 105.975,
+   "heard": 105.92
+  },
+  {
+   "phrase": "and its counterpart",
+   "picture": 108.35,
+   "placed": 108.675,
+   "heard": 108.688
+  },
+  {
+   "phrase": "The first translates",
+   "picture": 110.833,
+   "placed": 111.137,
+   "heard": 111.117
+  },
+  {
+   "phrase": "It decompresses more slowly",
+   "picture": 114.833,
+   "placed": 115.14,
+   "heard": 115.17
+  },
+  {
+   "phrase": "the fastest unverified",
+   "picture": 117.767,
+   "placed": 118.065,
+   "heard": 118.07
+  },
+  {
+   "phrase": "compresses about as fast",
+   "picture": 121.283,
+   "placed": 121.59,
+   "heard": 121.6
+  },
+  {
+   "phrase": "The second",
+   "picture": 123.867,
+   "placed": 124.13,
+   "heard": 124.147
+  },
+  {
+   "phrase": "The third",
+   "picture": 127.833,
+   "placed": 128.142,
+   "heard": 128.15
+  },
+  {
+   "phrase": "the assembly is proved too",
+   "picture": 129.967,
+   "placed": 130.292,
+   "heard": 130.3
+  },
+  {
+   "phrase": "decompresses whole files",
+   "picture": 137.883,
+   "placed": 138.179,
+   "heard": 138.1
+  },
+  {
+   "phrase": "it compresses them about twice",
+   "picture": 143.833,
+   "placed": 144.129,
+   "heard": 143.9
+  },
+  {
+   "phrase": "The contract never changed",
+   "picture": 146.683,
+   "placed": 146.991,
+   "heard": 147.027
+  },
+  {
+   "phrase": "To trust it",
+   "picture": 153.75,
+   "placed": 155.383,
+   "heard": 155.402
+  },
+  {
+   "phrase": "a person needs to read",
+   "picture": 157.133,
+   "placed": 157.433,
+   "heard": 157.42
+  },
+  {
+   "phrase": "the contract",
+   "picture": 158.433,
+   "placed": 158.732,
+   "heard": 158.72
+  },
+  {
+   "phrase": "the reference decoder",
+   "picture": 159.567,
+   "placed": 159.858,
+   "heard": 159.86
+  },
+  {
+   "phrase": "about six hundred and fifty",
+   "picture": 161.733,
+   "placed": 162.045,
+   "heard": 162.02
+  },
+  {
+   "phrase": "The other",
+   "picture": 164.8,
+   "placed": 165.078,
+   "heard": 165.095
+  },
+  {
+   "phrase": "and a machine",
+   "picture": 169.65,
+   "placed": 169.978,
+   "heard": 169.988
+  },
+  {
+   "phrase": "who wrote them",
+   "picture": 173.05,
+   "placed": 173.349,
+   "heard": 173.28
+  },
+  {
+   "phrase": "you can trust a program",
+   "picture": 179.15,
+   "placed": 179.451,
+   "heard": 179.45
+  },
+  {
+   "phrase": "even if their author",
+   "picture": 182.017,
+   "placed": 182.316,
+   "heard": 182.287
+  },
+  {
+   "phrase": "That author can be",
+   "picture": 185.823,
+   "placed": 186.129,
+   "heard": 186.145
+  },
+  {
+   "phrase": "That author can be",
+   "picture": 185.833,
+   "placed": 186.129,
+   "heard": 186.145
+  },
+  {
+   "phrase": "The same page adds",
+   "picture": 188.267,
+   "placed": 188.566,
+   "heard": 188.57
+  },
+  {
+   "phrase": "The cost is",
+   "picture": 193.633,
+   "placed": 193.902,
+   "heard": 193.908
+  },
+  {
+   "phrase": "In 2009",
+   "picture": 199.9,
+   "placed": 200.214,
+   "heard": 200.217
+  },
+  {
+   "phrase": "took about twenty",
+   "picture": 204.133,
+   "placed": 204.439,
+   "heard": 204.28
+  },
+  {
+   "phrase": "Rattle's design is meant",
+   "picture": 206.367,
+   "placed": 206.677,
+   "heard": 206.69
+  },
+  {
+   "phrase": "What stays with people",
+   "picture": 212.133,
+   "placed": 212.429,
+   "heard": 212.44
+  },
+  {
+   "phrase": "one level below",
+   "picture": 222.95,
+   "placed": 223.267,
+   "heard": 223.2
+  },
+  {
+   "phrase": "The source code of the compiler's backend",
+   "picture": 227.483,
+   "placed": 227.786,
+   "heard": 227.81
+  },
+  {
+   "phrase": "is proved to keep",
+   "picture": 229.767,
+   "placed": 230.061,
+   "heard": 229.62
+  },
+  {
+   "phrase": "down to the bytes",
+   "picture": 232.233,
+   "placed": 232.536,
+   "heard": 232.46
+  },
+  {
+   "phrase": "So the guarantee",
+   "picture": 234.75,
+   "placed": 235.05,
+   "heard": 235.04
+  },
+  {
+   "phrase": "A person must read",
+   "picture": 245.1,
+   "placed": 245.404,
+   "heard": 245.427
+  },
+  {
+   "phrase": "a contract can say less",
+   "picture": 247.183,
+   "placed": 247.479,
+   "heard": 247.48
+  },
+  {
+   "phrase": "The compiler's first stage",
+   "picture": 250.017,
+   "placed": 250.315,
+   "heard": 250.348
+  },
+  {
+   "phrase": "it has known bugs",
+   "picture": 252.467,
+   "placed": 252.765,
+   "heard": 252.76
+  },
+  {
+   "phrase": "The proof checker is trusted",
+   "picture": 254.183,
+   "placed": 254.488,
+   "heard": 254.54
+  },
+  {
+   "phrase": "AI agents wrote",
+   "picture": 257.567,
+   "placed": 257.863,
+   "heard": 257.723
+  },
+  {
+   "phrase": "no person has read",
+   "picture": 259.783,
+   "placed": 260.088,
+   "heard": 260.08
+  },
+  {
+   "phrase": "The match between",
+   "picture": 262.783,
+   "placed": 263.049,
+   "heard": 263.08
+  },
+  {
+   "phrase": "tested but not proved",
+   "picture": 264.983,
+   "placed": 265.287,
+   "heard": 265.26
+  },
+  {
+   "phrase": "a research preview",
+   "picture": 268.817,
+   "placed": 269.124,
+   "heard": 269.06
+  },
+  {
+   "phrase": "with known holes",
+   "picture": 269.783,
+   "placed": 270.099,
+   "heard": 270.04
+  },
+  {
+   "phrase": "not to use it in production",
+   "picture": 271.417,
+   "placed": 271.724,
+   "heard": 271.7
+  },
+  {
+   "phrase": "A person still",
+   "picture": 275.812,
+   "placed": 276.115,
+   "heard": 276.128
+  },
+  {
+   "phrase": "A person still",
+   "picture": 275.817,
+   "placed": 276.115,
+   "heard": 276.128
+  }
+ ],
+ "text": "Rattle is a programming language that Anthropic published in December 2026. Anthropic built it for a time when, in its own words, LLMs write most code. Code like that still has to be checked. Today, people read it and tests run it. Take this small function from Rattle's repository. It returns the element of a list at a given index. If the index is past the end, it reads memory outside the list. The same goes for a list of any length. A test tries one call. The index alone has 18 billion billion possible values. A proof is an argument that covers every case at once, and a machine can check each of its steps. In Rattle, the function states a contract. Its Requires clause says what every caller must prove, which here is that the index is below the length. Its Ensures clause says what the function gives back, which is the element at that index. With that proved, the function does not check the index while the program runs. The check happens when the program is built. This loop calls the function, and it only runs while the index is below the length. The proof of the call is one line. A proof checker called AntReads that line and accepts it. Without a valid proof, the build fails, unless proofs are switched off. The repository tries this on real software, a Zlib compressor. Its contract says that a slow reference decoder, about 500 lines long, must get the original data back from the output. Three versions of the code meet this contract, and its counterpart for decompression. The first translates an existing verified library. It decompresses more slowly than LibDeflate, the fastest unverified decompressor in the benchmark, and compresses about as fast. The second uses a faster algorithm, still all in rattle. The third adds handwritten assembly, and the assembly is proved too. In the repository's preliminary benchmark, on the processor it was tuned for, that version decompresses whole files about one and a half times as fast as libdeflate, and at level six it compresses them about twice as fast. The contract never changed. Each square is 100 lines of that zlib example. To trust it, the repository says a person needs to read the contract and the reference decoder, which come to about 650 lines. The other 27,000 lines are the fast implementation and its proofs, and a machine checks those. So it matters less who wrote them. Rattle's threat model says it is designed so that, given a correct trusted base, you can trust a program without reading its proofs, even if their author is careless or looking for a shortcut. That author can be an AI model. The same page adds that Rattle does not defend against hostile source code. The cost is the specifications and proofs, which outweigh the code here by more than 2 to 1. In 2009, proving the SEL4 operating system kernel took about 20 person years. Rattle's design is meant to scale with smarter models, which can help write the proofs. What stays with people is the contract and the definitions it rests on, which means stating precisely what the program must do. The proof starts one level below the source, on the compiler's intermediate code. The source code of the compiler's backend is proved to keep the program's meaning from there down to the bytes of the executable. So the guarantee is about every run of those bytes, on a mathematical model of the process and of Linux. The repository lists what is still trusted. A person must read the contract, and a contract can say less than it appears to. The compiler's first stage is trusted, and it has known bugs. The proof checker is trusted too, and it is new. AI agents wrote its kernel, and no person has read it line by line. The match between the model and real chips is tested, but not proved. Anthropic calls rattle a research preview with known holes and says not to use it in production. A machine checks the code. A person still reads the contract. Thanks for watching."
+}
