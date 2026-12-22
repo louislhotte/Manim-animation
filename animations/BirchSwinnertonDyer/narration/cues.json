@@ -1,0 +1,1197 @@
+{
+ "fps": 60,
+ "wps": 2.82,
+ "voiced": true,
+ "scenes": [
+  {
+   "scene": "Intro",
+   "length": 35.2167,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "In the year two thousand, seven problems in mathematics were each given a prize of one million dollars.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "seven problems",
+       "word": 5,
+       "t": 1.4833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 6.9167,
+     "text": "For twenty six years, only one of them fell.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "only one",
+       "word": 4,
+       "t": 8.5167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 10.1833,
+     "text": "Then, in the autumn of twenty twenty six, proofs written with AI began to arrive. Navier Stokes, in September. The Riemann hypothesis, in November.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "proofs written",
+       "word": 8,
+       "t": 12.3833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Navier",
+       "word": 15,
+       "t": 15.4167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "The Riemann",
+       "word": 19,
+       "t": 17.8833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 20.9,
+     "text": "And on the nineteenth of December, OpenAI posted a proof of one more: the conjecture of Birch and Swinnerton-Dyer.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "nineteenth",
+       "word": 3,
+       "t": 21.1667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "OpenAI posted",
+       "word": 6,
+       "t": 22.6,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 28.6333,
+     "text": "What does it say? Is the proof right? And how does it work?",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Curve",
+   "length": 46.7833,
+   "lines": [
+    {
+     "t0": 0.7,
+     "text": "Take an equation like this one: y squared equals x cubed, minus x, plus one. Its solutions draw a curve, called an elliptic curve.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "Its solutions",
+       "word": 15,
+       "t": 6.485,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Its solutions",
+       "word": 15,
+       "t": 6.5,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 10.45,
+     "text": "The old question is: which points of the curve have rational coordinates? Here is one: the point one, one.",
+     "anchors": []
+    },
+    {
+     "t0": 18.2667,
+     "text": "Rational points breed. Draw the tangent at this point. It meets the curve at exactly one other point, and that point is rational too. Flip it over the axis, and you have a new one.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Draw the tangent",
+       "word": 3,
+       "t": 20.2,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "exactly one other",
+       "word": 14,
+       "t": 23.3333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "rational too",
+       "word": 22,
+       "t": 25.6667,
+       "lead": 0.5
+      },
+      {
+       "kind": "cue",
+       "phrase": "Flip it",
+       "word": 24,
+       "t": 27.3667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 30.6167,
+     "text": "Join two of them with a line, and you get a third. Then a fourth, and a fifth. The process never ends, and the fractions get longer and longer.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Join two",
+       "word": 0,
+       "t": 30.6167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "you get a third",
+       "word": 8,
+       "t": 32.2167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Then a fourth",
+       "word": 12,
+       "t": 34.7167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 41.15,
+     "text": "By the fortieth point, the numbers are thirty five digits long.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "thirty five",
+       "word": 7,
+       "t": 43.1833,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Rank",
+   "length": 27.9833,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "In nineteen twenty two, Mordell proved that all the rational points of such a curve come from a finite list of generators. The number of independent generators is called the rank.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "finite list",
+       "word": 18,
+       "t": 5.5667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "called the rank",
+       "word": 28,
+       "t": 10.0167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 11.6667,
+     "text": "Rank zero: only finitely many points. Rank one: a line of points. Rank two: a plane. Rank three: a lattice in space.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Rank zero",
+       "word": 0,
+       "t": 11.6667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Rank one",
+       "word": 6,
+       "t": 14.9333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Rank two",
+       "word": 12,
+       "t": 17.1,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Rank three",
+       "word": 16,
+       "t": 19.0167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 22.3333,
+     "text": "But given an equation, there was no proven way to find its rank.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "no proven way",
+       "word": 6,
+       "t": 24.0667,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Count",
+   "length": 44.3833,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "In the early nineteen sixties, Bryan Birch and Peter Swinnerton-Dyer tried something else, on one of the first computers in Cambridge. They counted the solutions of the same equation, modulo a prime.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "They counted",
+       "word": 21,
+       "t": 8.112,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "counted the solutions",
+       "word": 22,
+       "t": 8.3,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "modulo a prime",
+       "word": 29,
+       "t": 10.8333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 12.7833,
+     "text": "Modulo five, our curve has eight points. Modulo seven, twelve. Modulo eleven, ten. Modulo thirteen, nineteen.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Modulo five",
+       "word": 0,
+       "t": 12.7833,
+       "lead": 0.5
+      },
+      {
+       "kind": "cue",
+       "phrase": "eight",
+       "word": 5,
+       "t": 14.4167,
+       "lead": 0.15
+      },
+      {
+       "kind": "cue",
+       "phrase": "Modulo seven",
+       "word": 7,
+       "t": 15.3333,
+       "lead": 0.5
+      },
+      {
+       "kind": "cue",
+       "phrase": "twelve",
+       "word": 9,
+       "t": 16.55,
+       "lead": 0.15
+      },
+      {
+       "kind": "cue",
+       "phrase": "Modulo eleven",
+       "word": 10,
+       "t": 17.2667,
+       "lead": 0.5
+      },
+      {
+       "kind": "cue",
+       "phrase": "ten.",
+       "word": 12,
+       "t": 18.55,
+       "lead": 0.15
+      },
+      {
+       "kind": "cue",
+       "phrase": "Modulo thirteen",
+       "word": 13,
+       "t": 19.1333,
+       "lead": 0.5
+      },
+      {
+       "kind": "cue",
+       "phrase": "nineteen",
+       "word": 15,
+       "t": 20.55,
+       "lead": 0.15
+      }
+     ]
+    },
+    {
+     "t0": 21.9333,
+     "text": "Then they multiplied these counts together, each divided by its prime, for more and more primes. For a curve of rank zero, the product stays flat. For rank one, it climbs. Rank two climbs faster. Rank three, faster still.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "multiplied",
+       "word": 2,
+       "t": 22.6333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "more and more",
+       "word": 12,
+       "t": 25.7333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "For a curve of rank zero",
+       "word": 16,
+       "t": 28.2333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "stays flat",
+       "word": 24,
+       "t": 29.2,
+       "lead": 0.45
+      },
+      {
+       "kind": "cue",
+       "phrase": "it climbs",
+       "word": 29,
+       "t": 31.45,
+       "lead": 0.45
+      },
+      {
+       "kind": "cue",
+       "phrase": "climbs faster",
+       "word": 33,
+       "t": 33.25,
+       "lead": 0.45
+      },
+      {
+       "kind": "cue",
+       "phrase": "faster still",
+       "word": 37,
+       "t": 35.7,
+       "lead": 0.45
+      }
+     ]
+    },
+    {
+     "t0": 37.6333,
+     "text": "The number of independent rational points is written in the counts modulo primes.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "is written",
+       "word": 6,
+       "t": 40.0333,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Conjecture",
+   "length": 33.5167,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "To make that precise, all the counts are packed into a single function of a variable s: the L function of the curve. What matters is how it behaves at one point: s equals one.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "What matters",
+       "word": 23,
+       "t": 7.4833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 12.15,
+     "text": "For the curve of rank zero, it is not zero there. For rank one, it crosses zero. For rank two, it touches zero and comes back. For rank three, it flattens through zero: a triple root.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "rank zero",
+       "word": 4,
+       "t": 12.6667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "rank one",
+       "word": 12,
+       "t": 15.1833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "rank two",
+       "word": 18,
+       "t": 17.6167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "rank three",
+       "word": 27,
+       "t": 20.7833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 25.05,
+     "text": "That is the conjecture. The rank of the curve equals the order of the zero of its L function at one.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "equals",
+       "word": 9,
+       "t": 27.95,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Paper",
+   "length": 40.8667,
+   "lines": [
+    {
+     "t0": 0.7,
+     "text": "What OpenAI posted is a paper of eight hundred and ninety six pages, written by an unreleased model. Its first theorem is the conjecture itself, for every elliptic curve over the rationals.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "Its first theorem",
+       "word": 18,
+       "t": 7.5,
+       "lead": 0.6
+      },
+      {
+       "kind": "cue",
+       "phrase": "Its first theorem",
+       "word": 18,
+       "t": 7.8,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 13.8833,
+     "text": "No referee can check that in a weekend. But the proof also exists in Lean, a language in which a computer verifies every logical step. That version has about fifteen thousand files, and two million lines.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "But the proof also",
+       "word": 8,
+       "t": 16.5667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "about fifteen thousand",
+       "word": 28,
+       "t": 24.1167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "two million",
+       "word": 33,
+       "t": 26.3667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 28.4667,
+     "text": "Within a day, it had been rebuilt independently, and Andrew Sutherland, at MIT, ran it and five related theorems through eight checks each. All forty eight passed.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "rebuilt",
+       "word": 6,
+       "t": 29.4667,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "ran it",
+       "word": 13,
+       "t": 33.4287,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "All forty eight",
+       "word": 23,
+       "t": 37.3317,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "All forty eight",
+       "word": 23,
+       "t": 37.3333,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Statement",
+   "length": 32.25,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "So the logic holds. What a checker cannot tell you is whether the statement it verified is really the conjecture. That statement is short. It was written by other people, in a public library of open problems, two months before the proof was posted. On one side, the rank. On the other, the order of the zero.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "That statement is short",
+       "word": 20,
+       "t": 6.7667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "written by other people",
+       "word": 26,
+       "t": 9.0833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "On one side",
+       "word": 44,
+       "t": 15.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "On the other",
+       "word": 49,
+       "t": 17.3,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 20.25,
+     "text": "What is still missing is human. No expert has yet vouched for the written proof, and the prize rules ask for a refereed publication, followed by two years of scrutiny.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "refereed publication",
+       "word": 22,
+       "t": 26.7833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "two years",
+       "word": 26,
+       "t": 28.9667,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Bridge",
+   "length": 45.7667,
+   "lines": [
+    {
+     "t0": 0.7,
+     "text": "The proof has two halves. First: rational points force the L function to vanish. If the curve has m independent points, the zero has order at least m. Second, the converse: a zero of order r forces r independent points to exist.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "two halves",
+       "word": 3,
+       "t": 1.7,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "First",
+       "word": 5,
+       "t": 3.2,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Second",
+       "word": 28,
+       "t": 11.3667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 17.8833,
+     "text": "Both halves cross the same bridge: the counts modulo primes. Add them up with the right weights, over all prime powers below a bound, and the sum converges to the order of the zero. That step rests on a Riemann hypothesis, for the L function of the curve itself, proved in a companion paper nine hundred and eighty eight pages long. Here it is for our four curves, with every prime below one million: it heads for zero, one, two and three.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "the counts",
+       "word": 6,
+       "t": 19.2333,
+       "lead": 1.1
+      },
+      {
+       "kind": "span",
+       "phrase": "Add them up",
+       "word": 10,
+       "t": 21.8903,
+       "lead": 0.5
+      },
+      {
+       "kind": "cue",
+       "phrase": "the sum converges",
+       "word": 25,
+       "t": 26.0833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "That step rests",
+       "word": 34,
+       "t": 28.8167,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "proved in",
+       "word": 49,
+       "t": 33.2167,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "Here it is",
+       "word": 61,
+       "t": 37.0533,
+       "lead": 0.8
+      },
+      {
+       "kind": "span",
+       "phrase": "it heads",
+       "word": 74,
+       "t": 41.2903,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "it heads",
+       "word": 74,
+       "t": 41.3,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Forward",
+   "length": 42.6,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "Why would points force zeros? A rational point lets you slide the curve along itself: every point moves, and the curve as a whole stays put.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "A rational point",
+       "word": 5,
+       "t": 2.0333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "slide the curve",
+       "word": 10,
+       "t": 3.4333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "every point",
+       "word": 15,
+       "t": 5.473,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "every point",
+       "word": 15,
+       "t": 5.473,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 9.8667,
+     "text": "The proof follows the functions that vanish at chosen points of the curve. Slide the points, and the space of those functions keeps its dimension, but its height, a measure of arithmetic size, can change.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "vanish at chosen",
+       "word": 6,
+       "t": 11.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Slide the points",
+       "word": 13,
+       "t": 14.3167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "its height",
+       "word": 26,
+       "t": 18.6833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 23.45,
+     "text": "Then it bounds the total change in two ways. Counted along the rows, it is at least two m. Counted along the columns, it is at most m, plus a correction. So the correction is at least m. And on average, that correction is the weighted sum of counts: the order of the zero.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "in two ways",
+       "word": 6,
+       "t": 25.1167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Counted along the rows",
+       "word": 9,
+       "t": 26.5667,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "two m",
+       "word": 17,
+       "t": 28.588,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Counted along the columns",
+       "word": 19,
+       "t": 29.1667,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "at most m",
+       "word": 25,
+       "t": 31.125,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "So the correction",
+       "word": 31,
+       "t": 33.65,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "on average",
+       "word": 39,
+       "t": 35.5333,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Backward",
+   "length": 52.35,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "The converse is the surprising half. Now there are no points to slide by: only a zero of order r. But the zero leaves a trace in the same counts, and from it the proof builds a table of inner products. Its rank shows that there are r independent directions in which the curve can slide, before a single point is known.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "only a zero",
+       "word": 14,
+       "t": 4.968,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "leaves a trace",
+       "word": 23,
+       "t": 7.2833,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "a table of inner products",
+       "word": 36,
+       "t": 10.905,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Its rank",
+       "word": 41,
+       "t": 13.0667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "independent directions",
+       "word": 48,
+       "t": 15.2667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 20.6167,
+     "text": "Each direction is then pinned to a single point of the curve. Tests at large primes force its coordinates to be rational. And since the directions are perpendicular, the r points are independent.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "pinned",
+       "word": 4,
+       "t": 21.9167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Tests at large primes",
+       "word": 12,
+       "t": 24.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "rational",
+       "word": 21,
+       "t": 27.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "rational",
+       "word": 21,
+       "t": 27.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "perpendicular",
+       "word": 27,
+       "t": 30.1333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 34.4333,
+     "text": "Underneath all this is new machinery, called arithmetic tensor geometry, posted by OpenAI eight days earlier. With its companion papers, the proof runs to about two thousand nine hundred pages. Experts are only starting to study it.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "arithmetic tensor geometry",
+       "word": 7,
+       "t": 36.8833,
+       "lead": 0.5
+      },
+      {
+       "kind": "cue",
+       "phrase": "eight days earlier",
+       "word": 13,
+       "t": 40.7167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "With its companion",
+       "word": 16,
+       "t": 42.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "about two thousand",
+       "word": 24,
+       "t": 45.2333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "Experts",
+       "word": 30,
+       "t": 47.7953,
+       "lead": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Impact",
+   "length": 59.9333,
+   "lines": [
+    {
+     "t0": 0.7,
+     "text": "If the proof stands, an ancient puzzle is closed. Which whole numbers are the area of a right triangle with rational sides? Six is: three, four, five. Five is, with stranger sides. One, two and three are not.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "Which whole numbers",
+       "word": 9,
+       "t": 3.78,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Six is",
+       "word": 22,
+       "t": 8.1333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Five is",
+       "word": 27,
+       "t": 11.1333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "One, two and three",
+       "word": 32,
+       "t": 13.5833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 16.1167,
+     "text": "In nineteen eighty three, Tunnell found a quick test: count the solutions of two simple equations, and compare. But one half of his test depended on this conjecture. That half would now be a theorem.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "a quick test",
+       "word": 6,
+       "t": 18.1333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "But one half",
+       "word": 18,
+       "t": 23.4297,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "But one half",
+       "word": 18,
+       "t": 23.4333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "would now be",
+       "word": 30,
+       "t": 27.3167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 29.9333,
+     "text": "The rank would also become computable. Search for points, to push a lower bound up. Compute derivatives of the L function, to bring an upper bound down. The two would be guaranteed to meet.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Search for points",
+       "word": 6,
+       "t": 32.5,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Compute derivatives",
+       "word": 15,
+       "t": 35.6,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "guaranteed",
+       "word": 31,
+       "t": 40.5667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 43.1,
+     "text": "And two limits. The finer formula of Birch and Swinnerton-Dyer, which predicts the exact size of the first nonzero term, is still open in general. And by itself, this does not break the elliptic curves that protect your messages.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "the exact size",
+       "word": 12,
+       "t": 48.1,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "still open",
+       "word": 21,
+       "t": 51.3,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "does not break",
+       "word": 29,
+       "t": 54.65,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Close",
+   "length": 29.2167,
+   "lines": [
+    {
+     "t0": 0.7,
+     "text": "So, is another Millennium problem solved? A machine wrote the proof. Other machines checked every step. And the statement they checked is the one a computer led Birch and Swinnerton-Dyer to, sixty years ago.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "A machine wrote",
+       "word": 6,
+       "t": 3.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Other machines",
+       "word": 11,
+       "t": 5.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "And the statement",
+       "word": 16,
+       "t": 8.15,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "And the statement",
+       "word": 16,
+       "t": 8.1667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the one a computer",
+       "word": 22,
+       "t": 9.5667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 14.7833,
+     "text": "Count the points of a curve modulo primes, and you know how many independent rational points it has.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "modulo primes",
+       "word": 6,
+       "t": 16.3833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 20.9667,
+     "text": "What remains is the human part: reading two thousand nine hundred pages, and understanding why it works.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "understanding",
+       "word": 13,
+       "t": 25.6167,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "length": 7.3,
+   "lines": []
+  }
+ ]
+}
