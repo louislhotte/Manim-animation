@@ -21,7 +21,7 @@ missing. Run standalone with::
     python generate_assets.py            # regenerate assets/nn_learn.npz
     python generate_assets.py --debug    # + a montage PNG to eyeball the shapes
 
-Dependencies: numpy, pillow (see requirements.txt).
+Dependencies: numpy, pillow (see pyproject.toml).
 """
 from __future__ import annotations
 
