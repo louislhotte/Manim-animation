@@ -2,7 +2,6 @@
 ![Manim Animation Repository](assets/Manim.png)
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat)](http://choosealicense.com/licenses/mit/)
-[![Subscribe on YouTube](https://img.shields.io/badge/YouTube-Subscribe-red?style=flat)](https://youtube.com/channel/UC_lqYWX_kD00D7yiZcrtBng/) 
 
 ## Overview
 
