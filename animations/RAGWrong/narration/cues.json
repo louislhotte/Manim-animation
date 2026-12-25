@@ -1,0 +1,773 @@
+{
+ "fps": 60,
+ "wps": 2.78,
+ "voiced": true,
+ "scenes": [
+  {
+   "scene": "Intro",
+   "length": 7.9167,
+   "lines": [
+    {
+     "t0": 1.6,
+     "text": "If your RAG benchmark only grades recall, I have a cheat code for you.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Cheat",
+   "length": 54.85,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Dump the entire PDF into the prompt. Zero false negatives. Mathematically unbeatable.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Zero false negatives",
+       "word": 7,
+       "t": 3.25,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 8.0,
+     "text": "Here is the test. Eight hundred real questions about research papers, where people marked the paragraphs that hold each answer. Recall is the share of those paragraphs that reach the prompt. The whole paper gets all of them. The top three paragraphs of a search get about half.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Here is the test",
+       "word": 0,
+       "t": 8.0,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Eight hundred",
+       "word": 4,
+       "t": 9.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "The whole paper gets",
+       "word": 31,
+       "t": 20.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "The top three paragraphs",
+       "word": 38,
+       "t": 22.15,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 25.85,
+     "text": "Now turn on the meter. The whole paper costs about forty eight hundred tokens a question. Three paragraphs cost three hundred and sixty. That is about thirteen times more, on average.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "turn on the meter",
+       "word": 1,
+       "t": 26.0333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "The whole paper costs",
+       "word": 5,
+       "t": 27.45,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "a question",
+       "word": 14,
+       "t": 29.25,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Three paragraphs cost",
+       "word": 16,
+       "t": 31.6333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "thirteen times",
+       "word": 26,
+       "t": 35.6167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 38.8333,
+     "text": "And only four percent of what the model reads is evidence. The rest is noise, and your bill catches fire.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "only four percent",
+       "word": 1,
+       "t": 38.9333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "your bill catches fire",
+       "word": 16,
+       "t": 44.05,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 46.7,
+     "text": "Everyone is arguing about RAG like recall is a scoreboard, when on its own, it is a loophole.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "like recall is a scoreboard",
+       "word": 5,
+       "t": 48.45,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "it is a loophole",
+       "word": 14,
+       "t": 51.55,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Agent",
+   "length": 40.45,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "The fix everyone is selling is agentic search. Rewrite the query. Fan out five sub-searches. Rerank. Retry.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "agentic search",
+       "word": 6,
+       "t": 2.0333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Rewrite the query",
+       "word": 8,
+       "t": 3.5667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Fan out",
+       "word": 11,
+       "t": 5.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Rerank",
+       "word": 15,
+       "t": 7.3833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Retry",
+       "word": 16,
+       "t": 8.5833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 10.1333,
+     "text": "Sometimes that helps. But count what it reads. Five searches of three paragraphs put fifteen in front of a model that reranks them, before the answer reads its three.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "count what it reads",
+       "word": 4,
+       "t": 12.1,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Five searches",
+       "word": 8,
+       "t": 13.7333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "in front of a model",
+       "word": 15,
+       "t": 16.4167,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "before the answer",
+       "word": 23,
+       "t": 18.5233,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "reads its three",
+       "word": 26,
+       "t": 19.4333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 21.4167,
+     "text": "That is about six times the tokens of a single search, and ten times with one retry. Three model calls in a row instead of one, and five with the retry.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "about six times",
+       "word": 2,
+       "t": 21.6333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "ten times with one retry",
+       "word": 12,
+       "t": 24.8,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Three model calls in a row",
+       "word": 17,
+       "t": 27.7,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "and five with the retry",
+       "word": 26,
+       "t": 29.85,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 32.4,
+     "text": "All that, for a paragraph that a single search, one that knows the headings, already ranks second.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "a single search",
+       "word": 6,
+       "t": 33.8,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "ranks second",
+       "word": 15,
+       "t": 37.05,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Structure",
+   "length": 76.8333,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Before you build a committee of search agents, try being boring. Start with the structure. Sections and headings, the skeleton the author already gave you.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Start with the structure",
+       "word": 11,
+       "t": 4.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Sections and headings",
+       "word": 15,
+       "t": 6.3667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 11.0333,
+     "text": "The tempting move is to filter. Match the question to the headings, and read the best section first. Here, the best match is Methodology. The evidence is under Corpora.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Match the question",
+       "word": 6,
+       "t": 13.4667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "read the best section first",
+       "word": 13,
+       "t": 15.3833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the best match is Methodology",
+       "word": 19,
+       "t": 18.2333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "The evidence is under Corpora",
+       "word": 24,
+       "t": 20.5833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 23.3,
+     "text": "Across all eight hundred questions, that filter finds thirty five percent of the evidence with three paragraphs. The best of three filters we tried finds forty four, still less than no filter at all, at forty six.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "that filter finds",
+       "word": 5,
+       "t": 25.55,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "The best of three filters",
+       "word": 17,
+       "t": 30.35,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "no filter at all",
+       "word": 30,
+       "t": 34.7167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 38.0167,
+     "text": "So do not filter on the structure. Carry it. Glue each paragraph's headings onto it before you embed it, then pull a tight top k. Here, the evidence comes second.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Carry it",
+       "word": 7,
+       "t": 40.25,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Glue each paragraph's headings",
+       "word": 9,
+       "t": 41.4333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "then pull a tight",
+       "word": 19,
+       "t": 43.6333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a tight top k",
+       "word": 21,
+       "t": 45.3333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the evidence comes second",
+       "word": 26,
+       "t": 46.85,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 49.3333,
+     "text": "With the headings, three paragraphs find fifty one percent of the evidence, against forty six without them, for about the same three hundred and sixty tokens.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "fifty one percent",
+       "word": 6,
+       "t": 51.6,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "against forty six",
+       "word": 12,
+       "t": 53.75,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 59.8,
+     "text": "No loops. No hidden fan out. One call, and a predictable latency.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "One call",
+       "word": 6,
+       "t": 62.6667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 65.7333,
+     "text": "And for almost half of the questions, those three paragraphs already hold every piece of the evidence. There is nothing left for a smarter search to find.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "for almost half",
+       "word": 1,
+       "t": 65.8333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "already hold every piece",
+       "word": 10,
+       "t": 69.0667,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Curve",
+   "length": 49.75,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "So how do you actually judge a retriever? Stop plotting recall in isolation.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Stop plotting recall",
+       "word": 8,
+       "t": 2.9333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 6.0667,
+     "text": "Plot it against what each question costs, in tokens. That is your bill.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Plot it against what",
+       "word": 0,
+       "t": 6.0667,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "That is your bill",
+       "word": 9,
+       "t": 9.2667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "your bill",
+       "word": 11,
+       "t": 9.8167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 11.3,
+     "text": "The whole paper sits in the top right corner. High recall, terrible economics.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "top right corner",
+       "word": 6,
+       "t": 12.4167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 17.3,
+     "text": "Top k with headings traces the frontier. No other line finds more for the same tokens, and the more paragraphs you add, the less each one buys.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "traces the frontier",
+       "word": 4,
+       "t": 18.4333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "No other line",
+       "word": 7,
+       "t": 20.2667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the more paragraphs you add",
+       "word": 17,
+       "t": 23.4833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 27.75,
+     "text": "The agent sits in the middle, at about twenty three hundred tokens, six times a top three. We did not run it, so its recall could land anywhere on this line. With one retry, it costs four fifths of the whole paper.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "The agent sits in the middle",
+       "word": 0,
+       "t": 27.75,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "six times a top three",
+       "word": 12,
+       "t": 31.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "could land anywhere",
+       "word": 25,
+       "t": 35.6667,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "With one retry",
+       "word": 31,
+       "t": 38.025,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "With one retry",
+       "word": 31,
+       "t": 38.0333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "four fifths of the whole paper",
+       "word": 36,
+       "t": 39.8167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 42.3333,
+     "text": "That curve is for the average question. It sags when the question gets genuinely messy.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "the average question",
+       "word": 4,
+       "t": 43.25,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "It sags",
+       "word": 7,
+       "t": 44.9667,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Boundary",
+   "length": 38.9,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Where does a fixed top k actually break? When the answer needs more than one paragraph.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "When the answer needs",
+       "word": 8,
+       "t": 3.15,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 6.5333,
+     "text": "Give it five paragraphs. Eighty percent of these questions need just one, and five paragraphs find it sixty seven percent of the time. When the answer needs several paragraphs from one section, they find forty six percent. From several sections, thirty eight.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Give it five paragraphs",
+       "word": 0,
+       "t": 6.5333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Eighty percent",
+       "word": 4,
+       "t": 8.55,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "sixty seven percent",
+       "word": 17,
+       "t": 12.9,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "from one section",
+       "word": 29,
+       "t": 17.25,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "From several sections",
+       "word": 37,
+       "t": 20.9333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 24.1167,
+     "text": "That is when you have to piece together claims from different places, and invent the search terms as you go.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "piece together claims",
+       "word": 6,
+       "t": 25.1333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "invent the search terms",
+       "word": 13,
+       "t": 28.0333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 31.1333,
+     "text": "That is where an agent has room to earn its keep. Not as step one. As a fallback.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "earn its keep",
+       "word": 8,
+       "t": 32.7,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "As a fallback",
+       "word": 15,
+       "t": 35.6,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Rule",
+   "length": 14.05,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "So the rule is simple. Structure first, carried into every chunk. Top k second. And agents only when one search is not enough.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Structure first",
+       "word": 5,
+       "t": 2.2,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Top k second",
+       "word": 11,
+       "t": 5.1833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "only when one search",
+       "word": 16,
+       "t": 7.4667,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "length": 10.8667,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "Please like and subscribe.",
+     "anchors": []
+    }
+   ]
+  }
+ ]
+}

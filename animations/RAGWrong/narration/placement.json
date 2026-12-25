@@ -1,0 +1,1491 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.9
+ },
+ "film_seconds": 293.617,
+ "speech_seconds": 240.2,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {},
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "If your RAG benchmark only grades recall, I have a cheat code for you.",
+   "at": 1.79,
+   "pieces": [
+    {
+     "start": 1.79,
+     "end": 4.495,
+     "text": "If your RAG benchmark only grades recall,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 4.495,
+     "end": 6.126,
+     "text": "I have a cheat code for you.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Cheat",
+   "text": "Dump the entire PDF into the prompt. Zero false negatives. Mathematically unbeatable.",
+   "at": 8.607,
+   "pieces": [
+    {
+     "start": 8.607,
+     "end": 11.124,
+     "text": "Dump the entire PDF into the prompt.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 11.269,
+     "end": 13.097,
+     "text": "Zero false negatives.",
+     "extra_pause": 0.145
+    },
+    {
+     "start": 13.347,
+     "end": 15.324,
+     "text": "Mathematically unbeatable.",
+     "extra_pause": 0.25
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Zero false negatives",
+     "kind": "cue",
+     "picture": 11.167,
+     "word": 11.475,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Cheat",
+   "text": "Here is the test. Eight hundred real questions about research papers, where people marked the paragraphs that hold each answer. Recall is the share of those paragraphs that reach the prompt. The whole paper gets all of them. The top three paragraphs of a search get about half.",
+   "at": 16.119,
+   "pieces": [
+    {
+     "start": 16.119,
+     "end": 17.494,
+     "text": "Here is the test.",
+     "extra_pause": 0.013
+    },
+    {
+     "start": 17.654,
+     "end": 20.834,
+     "text": "Eight hundred real questions about research papers,",
+     "extra_pause": 0.16
+    },
+    {
+     "start": 20.834,
+     "end": 24.072,
+     "text": "where people marked the paragraphs that hold each answer.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 24.072,
+     "end": 27.917,
+     "text": "Recall is the share of those paragraphs that reach the prompt.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 28.052,
+     "end": 30.089,
+     "text": "The whole paper gets all of them.",
+     "extra_pause": 0.135
+    },
+    {
+     "start": 30.15,
+     "end": 33.183,
+     "text": "The top three paragraphs of a search get about half.",
+     "extra_pause": 0.06
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Here is the test",
+     "kind": "cue",
+     "picture": 15.917,
+     "word": 16.18,
+     "after_picture": 0.263
+    },
+    {
+     "phrase": "Eight hundred",
+     "kind": "cue",
+     "picture": 17.5,
+     "word": 17.827,
+     "after_picture": 0.327
+    },
+    {
+     "phrase": "The whole paper gets",
+     "kind": "cue",
+     "picture": 27.933,
+     "word": 28.237,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "The top three paragraphs",
+     "kind": "cue",
+     "picture": 30.067,
+     "word": 30.372,
+     "after_picture": 0.305
+    }
+   ]
+  },
+  {
+   "scene": "Cheat",
+   "text": "Now turn on the meter. The whole paper costs about forty eight hundred tokens a question. Three paragraphs cost three hundred and sixty. That is about thirteen times more, on average.",
+   "at": 33.957,
+   "pieces": [
+    {
+     "start": 33.957,
+     "end": 35.372,
+     "text": "Now turn on the meter.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 35.462,
+     "end": 39.597,
+     "text": "The whole paper costs about forty eight hundred tokens a question.",
+     "extra_pause": 0.09
+    },
+    {
+     "start": 39.607,
+     "end": 42.874,
+     "text": "Three paragraphs cost three hundred and sixty.",
+     "extra_pause": 0.01
+    },
+    {
+     "start": 42.969,
+     "end": 45.219,
+     "text": "That is about thirteen times more,",
+     "extra_pause": 0.095
+    },
+    {
+     "start": 45.219,
+     "end": 46.153,
+     "text": "on average.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "turn on the meter",
+     "kind": "cue",
+     "picture": 33.95,
+     "word": 34.254,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "The whole paper costs",
+     "kind": "cue",
+     "picture": 35.367,
+     "word": 35.67,
+     "after_picture": 0.303
+    },
+    {
+     "phrase": "a question",
+     "kind": "span",
+     "picture": 37.167,
+     "word": 38.644,
+     "after_picture": 1.477
+    },
+    {
+     "phrase": "Three paragraphs cost",
+     "kind": "cue",
+     "picture": 39.55,
+     "word": 39.855,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "thirteen times",
+     "kind": "cue",
+     "picture": 43.533,
+     "word": 43.837,
+     "after_picture": 0.303
+    }
+   ]
+  },
+  {
+   "scene": "Cheat",
+   "text": "And only four percent of what the model reads is evidence. The rest is noise, and your bill catches fire.",
+   "at": 46.94,
+   "pieces": [
+    {
+     "start": 46.94,
+     "end": 50.415,
+     "text": "And only four percent of what the model reads is evidence.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 50.48,
+     "end": 52.08,
+     "text": "The rest is noise,",
+     "extra_pause": 0.065
+    },
+    {
+     "start": 52.082,
+     "end": 53.729,
+     "text": "and your bill catches fire.",
+     "extra_pause": 0.001
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "only four percent",
+     "kind": "cue",
+     "picture": 46.85,
+     "word": 47.151,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "your bill catches fire",
+     "kind": "cue",
+     "picture": 51.967,
+     "word": 52.267,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Cheat",
+   "text": "Everyone is arguing about RAG like recall is a scoreboard, when on its own, it is a loophole.",
+   "at": 54.807,
+   "pieces": [
+    {
+     "start": 54.807,
+     "end": 58.499,
+     "text": "Everyone is arguing about RAG like recall is a scoreboard,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 58.499,
+     "end": 59.659,
+     "text": "when on its own,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 59.659,
+     "end": 60.827,
+     "text": "it is a loophole.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "like recall is a scoreboard",
+     "kind": "cue",
+     "picture": 56.367,
+     "word": 56.667,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "it is a loophole",
+     "kind": "cue",
+     "picture": 59.467,
+     "word": 59.779,
+     "after_picture": 0.312
+    }
+   ]
+  },
+  {
+   "scene": "Agent",
+   "text": "The fix everyone is selling is agentic search. Rewrite the query. Fan out five sub-searches. Rerank. Retry.",
+   "at": 63.457,
+   "pieces": [
+    {
+     "start": 63.457,
+     "end": 66.239,
+     "text": "The fix everyone is selling is agentic search.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 66.514,
+     "end": 67.764,
+     "text": "Rewrite the query.",
+     "extra_pause": 0.275
+    },
+    {
+     "start": 67.919,
+     "end": 70.027,
+     "text": "Fan out five sub-searches.",
+     "extra_pause": 0.155
+    },
+    {
+     "start": 70.377,
+     "end": 71.134,
+     "text": "Rerank.",
+     "extra_pause": 0.35
+    },
+    {
+     "start": 71.571,
+     "end": 72.384,
+     "text": "Retry.",
+     "extra_pause": 0.437
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "agentic search",
+     "kind": "cue",
+     "picture": 64.8,
+     "word": 65.117,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "Rewrite the query",
+     "kind": "cue",
+     "picture": 66.333,
+     "word": 66.629,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "Fan out",
+     "kind": "cue",
+     "picture": 67.783,
+     "word": 68.097,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "Rerank",
+     "kind": "cue",
+     "picture": 70.15,
+     "word": 70.459,
+     "after_picture": 0.309
+    },
+    {
+     "phrase": "Retry",
+     "kind": "cue",
+     "picture": 71.35,
+     "word": 71.647,
+     "after_picture": 0.296
+    }
+   ]
+  },
+  {
+   "scene": "Agent",
+   "text": "Sometimes that helps. But count what it reads. Five searches of three paragraphs put fifteen in front of a model that reranks them, before the answer reads its three.",
+   "at": 73.09,
+   "pieces": [
+    {
+     "start": 73.09,
+     "end": 74.665,
+     "text": "Sometimes that helps.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 74.855,
+     "end": 76.542,
+     "text": "But count what it reads.",
+     "extra_pause": 0.19
+    },
+    {
+     "start": 76.542,
+     "end": 81.555,
+     "text": "Five searches of three paragraphs put fifteen in front of a model that reranks them,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 81.555,
+     "end": 83.591,
+     "text": "before the answer reads its three.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "count what it reads",
+     "kind": "cue",
+     "picture": 74.867,
+     "word": 75.178,
+     "after_picture": 0.311
+    },
+    {
+     "phrase": "Five searches",
+     "kind": "cue",
+     "picture": 76.5,
+     "word": 76.803,
+     "after_picture": 0.303
+    },
+    {
+     "phrase": "in front of a model",
+     "kind": "cue",
+     "picture": 79.183,
+     "word": 79.49,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "before the answer",
+     "kind": "span",
+     "picture": 81.29,
+     "word": 81.59,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "reads its three",
+     "kind": "cue",
+     "picture": 82.2,
+     "word": 82.503,
+     "after_picture": 0.303
+    }
+   ]
+  },
+  {
+   "scene": "Agent",
+   "text": "That is about six times the tokens of a single search, and ten times with one retry. Three model calls in a row instead of one, and five with the retry.",
+   "at": 84.373,
+   "pieces": [
+    {
+     "start": 84.373,
+     "end": 87.591,
+     "text": "That is about six times the tokens of a single search,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 87.599,
+     "end": 89.919,
+     "text": "and ten times with one retry.",
+     "extra_pause": 0.008
+    },
+    {
+     "start": 90.188,
+     "end": 93.085,
+     "text": "Three model calls in a row instead of one,",
+     "extra_pause": 0.269
+    },
+    {
+     "start": 93.085,
+     "end": 94.848,
+     "text": "and five with the retry.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "about six times",
+     "kind": "cue",
+     "picture": 84.4,
+     "word": 84.709,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "ten times with one retry",
+     "kind": "cue",
+     "picture": 87.567,
+     "word": 87.879,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "Three model calls in a row",
+     "kind": "cue",
+     "picture": 90.467,
+     "word": 90.473,
+     "after_picture": 0.006
+    },
+    {
+     "phrase": "and five with the retry",
+     "kind": "cue",
+     "picture": 92.617,
+     "word": 93.198,
+     "after_picture": 0.581
+    }
+   ]
+  },
+  {
+   "scene": "Agent",
+   "text": "All that, for a paragraph that a single search, one that knows the headings, already ranks second.",
+   "at": 95.357,
+   "pieces": [
+    {
+     "start": 95.357,
+     "end": 98.004,
+     "text": "All that, for a paragraph that a single search,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 98.004,
+     "end": 99.602,
+     "text": "one that knows the headings,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 99.602,
+     "end": 101.077,
+     "text": "already ranks second.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "a single search",
+     "kind": "cue",
+     "picture": 96.567,
+     "word": 96.879,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "ranks second",
+     "kind": "cue",
+     "picture": 99.817,
+     "word": 100.117,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Structure",
+   "text": "Before you build a committee of search agents, try being boring. Start with the structure. Sections and headings, the skeleton the author already gave you.",
+   "at": 103.907,
+   "pieces": [
+    {
+     "start": 103.907,
+     "end": 106.394,
+     "text": "Before you build a committee of search agents,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 106.394,
+     "end": 107.819,
+     "text": "try being boring.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 107.994,
+     "end": 109.619,
+     "text": "Start with the structure.",
+     "extra_pause": 0.175
+    },
+    {
+     "start": 109.619,
+     "end": 111.332,
+     "text": "Sections and headings,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 111.332,
+     "end": 113.654,
+     "text": "the skeleton the author already gave you.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Start with the structure",
+     "kind": "cue",
+     "picture": 107.9,
+     "word": 108.192,
+     "after_picture": 0.292
+    },
+    {
+     "phrase": "Sections and headings",
+     "kind": "cue",
+     "picture": 109.583,
+     "word": 109.892,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Structure",
+   "text": "The tempting move is to filter. Match the question to the headings, and read the best section first. Here, the best match is Methodology. The evidence is under Corpora.",
+   "at": 114.44,
+   "pieces": [
+    {
+     "start": 114.44,
+     "end": 116.675,
+     "text": "The tempting move is to filter.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 116.745,
+     "end": 118.718,
+     "text": "Match the question to the headings,",
+     "extra_pause": 0.07
+    },
+    {
+     "start": 118.718,
+     "end": 120.848,
+     "text": "and read the best section first.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 120.912,
+     "end": 121.712,
+     "text": "Here,",
+     "extra_pause": 0.065
+    },
+    {
+     "start": 121.712,
+     "end": 123.758,
+     "text": "the best match is Methodology.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 123.962,
+     "end": 125.928,
+     "text": "The evidence is under Corpora.",
+     "extra_pause": 0.205
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Match the question",
+     "kind": "cue",
+     "picture": 116.683,
+     "word": 116.97,
+     "after_picture": 0.287
+    },
+    {
+     "phrase": "read the best section first",
+     "kind": "cue",
+     "picture": 118.6,
+     "word": 118.908,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "the best match is Methodology",
+     "kind": "cue",
+     "picture": 121.45,
+     "word": 121.76,
+     "after_picture": 0.31
+    },
+    {
+     "phrase": "The evidence is under Corpora",
+     "kind": "cue",
+     "picture": 123.8,
+     "word": 124.115,
+     "after_picture": 0.315
+    }
+   ]
+  },
+  {
+   "scene": "Structure",
+   "text": "Across all eight hundred questions, that filter finds thirty five percent of the evidence with three paragraphs. The best of three filters we tried finds forty four, still less than no filter at all, at forty six.",
+   "at": 126.707,
+   "pieces": [
+    {
+     "start": 126.707,
+     "end": 128.982,
+     "text": "Across all eight hundred questions,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 128.982,
+     "end": 133.57,
+     "text": "that filter finds thirty five percent of the evidence with three paragraphs.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 133.582,
+     "end": 137.249,
+     "text": "The best of three filters we tried finds forty four,",
+     "extra_pause": 0.012
+    },
+    {
+     "start": 137.253,
+     "end": 139.498,
+     "text": "still less than no filter at all,",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 139.498,
+     "end": 140.66,
+     "text": "at forty six.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "that filter finds",
+     "kind": "cue",
+     "picture": 128.767,
+     "word": 129.068,
+     "after_picture": 0.301
+    },
+    {
+     "phrase": "The best of three filters",
+     "kind": "cue",
+     "picture": 133.567,
+     "word": 133.867,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "no filter at all",
+     "kind": "cue",
+     "picture": 137.933,
+     "word": 138.233,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Structure",
+   "text": "So do not filter on the structure. Carry it. Glue each paragraph's headings onto it before you embed it, then pull a tight top k. Here, the evidence comes second.",
+   "at": 141.423,
+   "pieces": [
+    {
+     "start": 141.423,
+     "end": 143.418,
+     "text": "So do not filter on the structure.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 143.618,
+     "end": 144.656,
+     "text": "Carry it.",
+     "extra_pause": 0.2
+    },
+    {
+     "start": 144.701,
+     "end": 148.366,
+     "text": "Glue each paragraph's headings onto it before you embed it,",
+     "extra_pause": 0.045
+    },
+    {
+     "start": 148.366,
+     "end": 150.288,
+     "text": "then pull a tight top k. Here,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 150.288,
+     "end": 151.954,
+     "text": "the evidence comes second.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Carry it",
+     "kind": "cue",
+     "picture": 143.467,
+     "word": 143.771,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "Glue each paragraph's headings",
+     "kind": "cue",
+     "picture": 144.65,
+     "word": 144.954,
+     "after_picture": 0.303
+    },
+    {
+     "phrase": "then pull a tight",
+     "kind": "span",
+     "picture": 146.85,
+     "word": 148.404,
+     "after_picture": 1.553
+    },
+    {
+     "phrase": "a tight top k",
+     "kind": "cue",
+     "picture": 148.55,
+     "word": 148.854,
+     "after_picture": 0.303
+    },
+    {
+     "phrase": "the evidence comes second",
+     "kind": "cue",
+     "picture": 150.067,
+     "word": 150.379,
+     "after_picture": 0.312
+    }
+   ]
+  },
+  {
+   "scene": "Structure",
+   "text": "With the headings, three paragraphs find fifty one percent of the evidence, against forty six without them, for about the same three hundred and sixty tokens.",
+   "at": 152.74,
+   "pieces": [
+    {
+     "start": 152.74,
+     "end": 153.742,
+     "text": "With the headings,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 153.742,
+     "end": 157.088,
+     "text": "three paragraphs find fifty one percent of the evidence,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 157.091,
+     "end": 159.281,
+     "text": "against forty six without them,",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 159.281,
+     "end": 162.44,
+     "text": "for about the same three hundred and sixty tokens.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "fifty one percent",
+     "kind": "cue",
+     "picture": 154.817,
+     "word": 155.125,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "against forty six",
+     "kind": "cue",
+     "picture": 156.967,
+     "word": 157.266,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Structure",
+   "text": "No loops. No hidden fan out. One call, and a predictable latency.",
+   "at": 163.207,
+   "pieces": [
+    {
+     "start": 163.207,
+     "end": 164.092,
+     "text": "No loops.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 164.432,
+     "end": 165.789,
+     "text": "No hidden fan out.",
+     "extra_pause": 0.34
+    },
+    {
+     "start": 166.084,
+     "end": 168.362,
+     "text": "One call, and a predictable latency.",
+     "extra_pause": 0.295
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "One call",
+     "kind": "cue",
+     "picture": 165.883,
+     "word": 166.189,
+     "after_picture": 0.306
+    }
+   ]
+  },
+  {
+   "scene": "Structure",
+   "text": "And for almost half of the questions, those three paragraphs already hold every piece of the evidence. There is nothing left for a smarter search to find.",
+   "at": 169.14,
+   "pieces": [
+    {
+     "start": 169.14,
+     "end": 171.278,
+     "text": "And for almost half of the questions,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 171.278,
+     "end": 175.148,
+     "text": "those three paragraphs already hold every piece of the evidence.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 175.172,
+     "end": 178.262,
+     "text": "There is nothing left for a smarter search to find.",
+     "extra_pause": 0.025
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "for almost half",
+     "kind": "cue",
+     "picture": 169.05,
+     "word": 169.35,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "already hold every piece",
+     "kind": "cue",
+     "picture": 172.283,
+     "word": 172.588,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Curve",
+   "text": "So how do you actually judge a retriever? Stop plotting recall in isolation.",
+   "at": 180.74,
+   "pieces": [
+    {
+     "start": 180.74,
+     "end": 182.948,
+     "text": "So how do you actually judge a retriever?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 183.092,
+     "end": 185.522,
+     "text": "Stop plotting recall in isolation.",
+     "extra_pause": 0.145
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Stop plotting recall",
+     "kind": "cue",
+     "picture": 182.983,
+     "word": 183.295,
+     "after_picture": 0.312
+    }
+   ]
+  },
+  {
+   "scene": "Curve",
+   "text": "Plot it against what each question costs, in tokens. That is your bill.",
+   "at": 186.307,
+   "pieces": [
+    {
+     "start": 186.307,
+     "end": 189.422,
+     "text": "Plot it against what each question costs, in tokens.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 189.602,
+     "end": 190.784,
+     "text": "That is your bill.",
+     "extra_pause": 0.18
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Plot it against what",
+     "kind": "cue",
+     "picture": 186.117,
+     "word": 186.367,
+     "after_picture": 0.25
+    },
+    {
+     "phrase": "That is your bill",
+     "kind": "span",
+     "picture": 189.317,
+     "word": 189.784,
+     "after_picture": 0.467
+    },
+    {
+     "phrase": "your bill",
+     "kind": "cue",
+     "picture": 189.867,
+     "word": 190.172,
+     "after_picture": 0.305
+    }
+   ]
+  },
+  {
+   "scene": "Curve",
+   "text": "The whole paper sits in the top right corner. High recall, terrible economics.",
+   "at": 191.54,
+   "pieces": [
+    {
+     "start": 191.54,
+     "end": 194.008,
+     "text": "The whole paper sits in the top right corner.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 194.082,
+     "end": 195.365,
+     "text": "High recall,",
+     "extra_pause": 0.075
+    },
+    {
+     "start": 195.365,
+     "end": 196.763,
+     "text": "terrible economics.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "top right corner",
+     "kind": "cue",
+     "picture": 192.467,
+     "word": 192.775,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Curve",
+   "text": "Top k with headings traces the frontier. No other line finds more for the same tokens, and the more paragraphs you add, the less each one buys.",
+   "at": 197.54,
+   "pieces": [
+    {
+     "start": 197.54,
+     "end": 200.345,
+     "text": "Top k with headings traces the frontier.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 200.345,
+     "end": 203.665,
+     "text": "No other line finds more for the same tokens,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 203.665,
+     "end": 205.5,
+     "text": "and the more paragraphs you add,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 205.5,
+     "end": 207.213,
+     "text": "the less each one buys.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "traces the frontier",
+     "kind": "cue",
+     "picture": 198.483,
+     "word": 198.788,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "No other line",
+     "kind": "cue",
+     "picture": 200.317,
+     "word": 200.625,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "the more paragraphs you add",
+     "kind": "cue",
+     "picture": 203.533,
+     "word": 203.838,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Curve",
+   "text": "The agent sits in the middle, at about twenty three hundred tokens, six times a top three. We did not run it, so its recall could land anywhere on this line. With one retry, it costs four fifths of the whole paper.",
+   "at": 208.001,
+   "pieces": [
+    {
+     "start": 208.001,
+     "end": 209.633,
+     "text": "The agent sits in the middle,",
+     "extra_pause": 0.011
+    },
+    {
+     "start": 209.633,
+     "end": 211.846,
+     "text": "at about twenty three hundred tokens,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 211.846,
+     "end": 213.773,
+     "text": "six times a top three.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 213.773,
+     "end": 215.071,
+     "text": "We did not run it,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 215.071,
+     "end": 218.106,
+     "text": "so its recall could land anywhere on this line.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 218.156,
+     "end": 219.546,
+     "text": "With one retry,",
+     "extra_pause": 0.05
+    },
+    {
+     "start": 219.546,
+     "end": 221.812,
+     "text": "it costs four fifths of the whole paper.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "The agent sits in the middle",
+     "kind": "cue",
+     "picture": 207.8,
+     "word": 208.061,
+     "after_picture": 0.261
+    },
+    {
+     "phrase": "six times a top three",
+     "kind": "cue",
+     "picture": 211.633,
+     "word": 211.936,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "could land anywhere",
+     "kind": "cue",
+     "picture": 215.717,
+     "word": 216.036,
+     "after_picture": 0.319
+    },
+    {
+     "phrase": "With one retry",
+     "kind": "span",
+     "picture": 218.075,
+     "word": 218.386,
+     "after_picture": 0.311
+    },
+    {
+     "phrase": "With one retry",
+     "kind": "cue",
+     "picture": 218.083,
+     "word": 218.386,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "four fifths of the whole paper",
+     "kind": "cue",
+     "picture": 219.867,
+     "word": 220.173,
+     "after_picture": 0.307
+    }
+   ]
+  },
+  {
+   "scene": "Curve",
+   "text": "That curve is for the average question. It sags when the question gets genuinely messy.",
+   "at": 222.573,
+   "pieces": [
+    {
+     "start": 222.573,
+     "end": 225.013,
+     "text": "That curve is for the average question.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 225.133,
+     "end": 228.004,
+     "text": "It sags when the question gets genuinely messy.",
+     "extra_pause": 0.12
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "the average question",
+     "kind": "cue",
+     "picture": 223.3,
+     "word": 223.596,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "It sags",
+     "kind": "cue",
+     "picture": 225.017,
+     "word": 225.328,
+     "after_picture": 0.312
+    }
+   ]
+  },
+  {
+   "scene": "Boundary",
+   "text": "Where does a fixed top k actually break? When the answer needs more than one paragraph.",
+   "at": 230.493,
+   "pieces": [
+    {
+     "start": 230.493,
+     "end": 232.893,
+     "text": "Where does a fixed top k actually break?",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 233.09,
+     "end": 235.749,
+     "text": "When the answer needs more than one paragraph.",
+     "extra_pause": 0.196
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "When the answer needs",
+     "kind": "cue",
+     "picture": 232.95,
+     "word": 233.25,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Boundary",
+   "text": "Give it five paragraphs. Eighty percent of these questions need just one, and five paragraphs find it sixty seven percent of the time. When the answer needs several paragraphs from one section, they find forty six percent. From several sections, thirty eight.",
+   "at": 236.534,
+   "pieces": [
+    {
+     "start": 236.534,
+     "end": 238.374,
+     "text": "Give it five paragraphs.",
+     "extra_pause": 0.01
+    },
+    {
+     "start": 238.464,
+     "end": 241.309,
+     "text": "Eighty percent of these questions need just one,",
+     "extra_pause": 0.09
+    },
+    {
+     "start": 241.309,
+     "end": 245.054,
+     "text": "and five paragraphs find it sixty seven percent of the time.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 245.054,
+     "end": 248.574,
+     "text": "When the answer needs several paragraphs from one section,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 248.574,
+     "end": 250.762,
+     "text": "they find forty six percent.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 250.798,
+     "end": 252.431,
+     "text": "From several sections,",
+     "extra_pause": 0.037
+    },
+    {
+     "start": 252.431,
+     "end": 253.334,
+     "text": "thirty eight.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Give it five paragraphs",
+     "kind": "cue",
+     "picture": 236.333,
+     "word": 236.594,
+     "after_picture": 0.26
+    },
+    {
+     "phrase": "Eighty percent",
+     "kind": "cue",
+     "picture": 238.35,
+     "word": 238.671,
+     "after_picture": 0.321
+    },
+    {
+     "phrase": "sixty seven percent",
+     "kind": "cue",
+     "picture": 242.7,
+     "word": 243.009,
+     "after_picture": 0.309
+    },
+    {
+     "phrase": "from one section",
+     "kind": "cue",
+     "picture": 247.05,
+     "word": 247.359,
+     "after_picture": 0.309
+    },
+    {
+     "phrase": "From several sections",
+     "kind": "cue",
+     "picture": 250.733,
+     "word": 251.033,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Boundary",
+   "text": "That is when you have to piece together claims from different places, and invent the search terms as you go.",
+   "at": 254.107,
+   "pieces": [
+    {
+     "start": 254.107,
+     "end": 257.824,
+     "text": "That is when you have to piece together claims from different places,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 257.824,
+     "end": 260.205,
+     "text": "and invent the search terms as you go.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "piece together claims",
+     "kind": "cue",
+     "picture": 254.933,
+     "word": 255.242,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "invent the search terms",
+     "kind": "cue",
+     "picture": 257.833,
+     "word": 258.142,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Boundary",
+   "text": "That is where an agent has room to earn its keep. Not as step one. As a fallback.",
+   "at": 261.123,
+   "pieces": [
+    {
+     "start": 261.123,
+     "end": 263.751,
+     "text": "That is where an agent has room to earn its keep.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 263.944,
+     "end": 265.279,
+     "text": "Not as step one.",
+     "extra_pause": 0.193
+    },
+    {
+     "start": 265.602,
+     "end": 266.796,
+     "text": "As a fallback.",
+     "extra_pause": 0.323
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "earn its keep",
+     "kind": "cue",
+     "picture": 262.5,
+     "word": 262.808,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "As a fallback",
+     "kind": "cue",
+     "picture": 265.4,
+     "word": 265.7,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Rule",
+   "text": "So the rule is simple. Structure first, carried into every chunk. Top k second. And agents only when one search is not enough.",
+   "at": 269.39,
+   "pieces": [
+    {
+     "start": 269.39,
+     "end": 270.822,
+     "text": "So the rule is simple.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 271.028,
+     "end": 272.222,
+     "text": "Structure first,",
+     "extra_pause": 0.205
+    },
+    {
+     "start": 272.222,
+     "end": 273.87,
+     "text": "carried into every chunk.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 274.01,
+     "end": 275.465,
+     "text": "Top k second.",
+     "extra_pause": 0.14
+    },
+    {
+     "start": 275.715,
+     "end": 278.467,
+     "text": "And agents only when one search is not enough.",
+     "extra_pause": 0.25
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Structure first",
+     "kind": "cue",
+     "picture": 270.9,
+     "word": 271.205,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "Top k second",
+     "kind": "cue",
+     "picture": 273.883,
+     "word": 274.195,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "only when one search",
+     "kind": "cue",
+     "picture": 276.167,
+     "word": 276.483,
+     "after_picture": 0.316
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "text": "Please like and subscribe.",
+   "at": 282.94,
+   "pieces": [
+    {
+     "start": 282.94,
+     "end": 284.5,
+     "text": "Please like and subscribe.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  }
+ ],
+ "video": {
+  "file": "media/RAGWrong_1080p60-narrated.mp4",
+  "seconds": 293.7,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.01,
+  "true_peak_db": -1.99
+ }
+}

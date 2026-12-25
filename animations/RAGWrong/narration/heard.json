@@ -1,0 +1,558 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "RAGWrong_1080p60-narrated.mp4",
+ "script_words": 670,
+ "heard_words": 648,
+ "differences": [
+  {
+   "script": "eight hundred",
+   "heard": "800",
+   "at": 17.83
+  },
+  {
+   "script": "marked",
+   "heard": "mark",
+   "at": 21.39
+  },
+  {
+   "script": "forty eight hundred",
+   "heard": "4 800",
+   "at": 37.23
+  },
+  {
+   "script": "three hundred and sixty",
+   "heard": "360",
+   "at": 41.19
+  },
+  {
+   "script": "thirteen",
+   "heard": "13",
+   "at": 43.84
+  },
+  {
+   "script": "sub searches",
+   "heard": "subsearches",
+   "at": 69.05
+  },
+  {
+   "script": "fifteen",
+   "heard": "15",
+   "at": 78.92
+  },
+  {
+   "script": "reranks",
+   "heard": "re ranks",
+   "at": 80.56
+  },
+  {
+   "script": "eight hundred",
+   "heard": "800",
+   "at": 127.53
+  },
+  {
+   "script": "thirty five percent",
+   "heard": "35",
+   "at": 130.17
+  },
+  {
+   "script": "forty four",
+   "heard": "44",
+   "at": 136.22
+  },
+  {
+   "script": "forty six",
+   "heard": "46",
+   "at": 139.73
+  },
+  {
+   "script": "fifty one percent",
+   "heard": "51",
+   "at": 155.12
+  },
+  {
+   "script": "forty six",
+   "heard": "46",
+   "at": 157.72
+  },
+  {
+   "script": "three hundred and sixty",
+   "heard": "360",
+   "at": 160.44
+  },
+  {
+   "script": "twenty three hundred",
+   "heard": "2300",
+   "at": 210.12
+  },
+  {
+   "script": "eighty percent",
+   "heard": "80",
+   "at": 238.67
+  },
+  {
+   "script": "sixty seven percent",
+   "heard": "67",
+   "at": 243.01
+  },
+  {
+   "script": "forty six percent",
+   "heard": "46",
+   "at": 249.2
+  },
+  {
+   "script": "thirty eight",
+   "heard": "38",
+   "at": 252.48
+  }
+ ],
+ "written_over_silence": [
+  {
+   "heard": "thank you",
+   "at": 289.02
+  }
+ ],
+ "word_median_offset": -0.023,
+ "word_95pct_spread": 0.119,
+ "word_max_spread": 0.466,
+ "cues": [
+  {
+   "phrase": "Zero false negatives",
+   "picture": 11.167,
+   "placed": 11.475,
+   "heard": 11.332
+  },
+  {
+   "phrase": "Here is the test",
+   "picture": 15.917,
+   "placed": 16.18,
+   "heard": 16.165
+  },
+  {
+   "phrase": "The whole paper gets",
+   "picture": 27.933,
+   "placed": 28.237,
+   "heard": 28.242
+  },
+  {
+   "phrase": "The top three paragraphs",
+   "picture": 30.067,
+   "placed": 30.372,
+   "heard": 30.387
+  },
+  {
+   "phrase": "turn on the meter",
+   "picture": 33.95,
+   "placed": 34.254,
+   "heard": 34.18
+  },
+  {
+   "phrase": "The whole paper costs",
+   "picture": 35.367,
+   "placed": 35.67,
+   "heard": 35.687
+  },
+  {
+   "phrase": "a question",
+   "picture": 37.167,
+   "placed": 38.644,
+   "heard": 38.64
+  },
+  {
+   "phrase": "Three paragraphs cost",
+   "picture": 39.55,
+   "placed": 39.855,
+   "heard": 39.817
+  },
+  {
+   "phrase": "only four percent",
+   "picture": 46.85,
+   "placed": 47.151,
+   "heard": 47.16
+  },
+  {
+   "phrase": "your bill catches fire",
+   "picture": 51.967,
+   "placed": 52.267,
+   "heard": 52.28
+  },
+  {
+   "phrase": "like recall is a scoreboard",
+   "picture": 56.367,
+   "placed": 56.667,
+   "heard": 56.58
+  },
+  {
+   "phrase": "it is a loophole",
+   "picture": 59.467,
+   "placed": 59.779,
+   "heard": 59.782
+  },
+  {
+   "phrase": "agentic search",
+   "picture": 64.8,
+   "placed": 65.117,
+   "heard": 65.1
+  },
+  {
+   "phrase": "Rewrite the query",
+   "picture": 66.333,
+   "placed": 66.629,
+   "heard": 66.63
+  },
+  {
+   "phrase": "Fan out",
+   "picture": 67.783,
+   "placed": 68.097,
+   "heard": 68.055
+  },
+  {
+   "phrase": "Rerank",
+   "picture": 70.15,
+   "placed": 70.459,
+   "heard": 70.322
+  },
+  {
+   "phrase": "Retry",
+   "picture": 71.35,
+   "placed": 71.647,
+   "heard": 71.157
+  },
+  {
+   "phrase": "count what it reads",
+   "picture": 74.867,
+   "placed": 75.178,
+   "heard": 75.18
+  },
+  {
+   "phrase": "Five searches",
+   "picture": 76.5,
+   "placed": 76.803,
+   "heard": 76.674
+  },
+  {
+   "phrase": "in front of a model",
+   "picture": 79.183,
+   "placed": 79.49,
+   "heard": 79.34
+  },
+  {
+   "phrase": "before the answer",
+   "picture": 81.29,
+   "placed": 81.59,
+   "heard": 81.502
+  },
+  {
+   "phrase": "reads its three",
+   "picture": 82.2,
+   "placed": 82.503,
+   "heard": 82.4
+  },
+  {
+   "phrase": "about six times",
+   "picture": 84.4,
+   "placed": 84.709,
+   "heard": 84.72
+  },
+  {
+   "phrase": "ten times with one retry",
+   "picture": 87.567,
+   "placed": 87.879,
+   "heard": 87.88
+  },
+  {
+   "phrase": "Three model calls in a row",
+   "picture": 90.467,
+   "placed": 90.473,
+   "heard": 90.452
+  },
+  {
+   "phrase": "and five with the retry",
+   "picture": 92.617,
+   "placed": 93.198,
+   "heard": 93.147
+  },
+  {
+   "phrase": "a single search",
+   "picture": 96.567,
+   "placed": 96.879,
+   "heard": 96.88
+  },
+  {
+   "phrase": "ranks second",
+   "picture": 99.817,
+   "placed": 100.117,
+   "heard": 100.08
+  },
+  {
+   "phrase": "Start with the structure",
+   "picture": 107.9,
+   "placed": 108.192,
+   "heard": 108.148
+  },
+  {
+   "phrase": "Sections and headings",
+   "picture": 109.583,
+   "placed": 109.892,
+   "heard": 109.885
+  },
+  {
+   "phrase": "Match the question",
+   "picture": 116.683,
+   "placed": 116.97,
+   "heard": 116.93
+  },
+  {
+   "phrase": "read the best section first",
+   "picture": 118.6,
+   "placed": 118.908,
+   "heard": 118.88
+  },
+  {
+   "phrase": "the best match is Methodology",
+   "picture": 121.45,
+   "placed": 121.76,
+   "heard": 121.762
+  },
+  {
+   "phrase": "The evidence is under Corpora",
+   "picture": 123.8,
+   "placed": 124.115,
+   "heard": 124.117
+  },
+  {
+   "phrase": "that filter finds",
+   "picture": 128.767,
+   "placed": 129.068,
+   "heard": 129.055
+  },
+  {
+   "phrase": "The best of three filters",
+   "picture": 133.567,
+   "placed": 133.867,
+   "heard": 133.908
+  },
+  {
+   "phrase": "no filter at all",
+   "picture": 137.933,
+   "placed": 138.233,
+   "heard": 138.2
+  },
+  {
+   "phrase": "Carry it",
+   "picture": 143.467,
+   "placed": 143.771,
+   "heard": 143.69
+  },
+  {
+   "phrase": "Glue each paragraph's headings",
+   "picture": 144.65,
+   "placed": 144.954,
+   "heard": 144.857
+  },
+  {
+   "phrase": "then pull a tight",
+   "picture": 146.85,
+   "placed": 148.404,
+   "heard": 148.375
+  },
+  {
+   "phrase": "a tight top k",
+   "picture": 148.55,
+   "placed": 148.854,
+   "heard": 148.84
+  },
+  {
+   "phrase": "the evidence comes second",
+   "picture": 150.067,
+   "placed": 150.379,
+   "heard": 150.377
+  },
+  {
+   "phrase": "against forty six",
+   "picture": 156.967,
+   "placed": 157.266,
+   "heard": 157.15
+  },
+  {
+   "phrase": "One call",
+   "picture": 165.883,
+   "placed": 166.189,
+   "heard": 166.165
+  },
+  {
+   "phrase": "for almost half",
+   "picture": 169.05,
+   "placed": 169.35,
+   "heard": 169.36
+  },
+  {
+   "phrase": "already hold every piece",
+   "picture": 172.283,
+   "placed": 172.588,
+   "heard": 172.4
+  },
+  {
+   "phrase": "Stop plotting recall",
+   "picture": 182.983,
+   "placed": 183.295,
+   "heard": 183.23
+  },
+  {
+   "phrase": "Plot it against what",
+   "picture": 186.117,
+   "placed": 186.367,
+   "heard": 186.388
+  },
+  {
+   "phrase": "That is your bill",
+   "picture": 189.317,
+   "placed": 189.784,
+   "heard": 189.777
+  },
+  {
+   "phrase": "your bill",
+   "picture": 189.867,
+   "placed": 190.172,
+   "heard": 190.18
+  },
+  {
+   "phrase": "top right corner",
+   "picture": 192.467,
+   "placed": 192.775,
+   "heard": 192.8
+  },
+  {
+   "phrase": "traces the frontier",
+   "picture": 198.483,
+   "placed": 198.788,
+   "heard": 198.72
+  },
+  {
+   "phrase": "No other line",
+   "picture": 200.317,
+   "placed": 200.625,
+   "heard": 200.61
+  },
+  {
+   "phrase": "the more paragraphs you add",
+   "picture": 203.533,
+   "placed": 203.838,
+   "heard": 203.84
+  },
+  {
+   "phrase": "The agent sits in the middle",
+   "picture": 207.8,
+   "placed": 208.061,
+   "heard": 208.063
+  },
+  {
+   "phrase": "six times a top three",
+   "picture": 211.633,
+   "placed": 211.936,
+   "heard": 211.895
+  },
+  {
+   "phrase": "could land anywhere",
+   "picture": 215.717,
+   "placed": 216.036,
+   "heard": 215.96
+  },
+  {
+   "phrase": "With one retry",
+   "picture": 218.075,
+   "placed": 218.386,
+   "heard": 218.38
+  },
+  {
+   "phrase": "With one retry",
+   "picture": 218.083,
+   "placed": 218.386,
+   "heard": 218.38
+  },
+  {
+   "phrase": "four fifths of the whole paper",
+   "picture": 219.867,
+   "placed": 220.173,
+   "heard": 220.12
+  },
+  {
+   "phrase": "the average question",
+   "picture": 223.3,
+   "placed": 223.596,
+   "heard": 223.62
+  },
+  {
+   "phrase": "It sags",
+   "picture": 225.017,
+   "placed": 225.328,
+   "heard": 225.347
+  },
+  {
+   "phrase": "When the answer needs",
+   "picture": 232.95,
+   "placed": 233.25,
+   "heard": 233.283
+  },
+  {
+   "phrase": "Give it five paragraphs",
+   "picture": 236.333,
+   "placed": 236.594,
+   "heard": 236.605
+  },
+  {
+   "phrase": "from one section",
+   "picture": 247.05,
+   "placed": 247.359,
+   "heard": 247.24
+  },
+  {
+   "phrase": "From several sections",
+   "picture": 250.733,
+   "placed": 251.033,
+   "heard": 251.015
+  },
+  {
+   "phrase": "piece together claims",
+   "picture": 254.933,
+   "placed": 255.242,
+   "heard": 255.22
+  },
+  {
+   "phrase": "invent the search terms",
+   "picture": 257.833,
+   "placed": 258.142,
+   "heard": 258.16
+  },
+  {
+   "phrase": "earn its keep",
+   "picture": 262.5,
+   "placed": 262.808,
+   "heard": 262.8
+  },
+  {
+   "phrase": "As a fallback",
+   "picture": 265.4,
+   "placed": 265.7,
+   "heard": 265.713
+  },
+  {
+   "phrase": "Structure first",
+   "picture": 270.9,
+   "placed": 271.205,
+   "heard": 271.173
+  },
+  {
+   "phrase": "Top k second",
+   "picture": 273.883,
+   "placed": 274.195,
+   "heard": 274.15
+  },
+  {
+   "phrase": "only when one search",
+   "picture": 276.167,
+   "placed": 276.483,
+   "heard": 276.42
+  }
+ ],
+ "text": "If your RAG benchmark only grades Recall, I have a cheat code for you. Dump the entire PDF into the prompt. Zero false negatives. Mathematically unbeatable. Here is the test. 800 real questions about research papers where people mark the paragraphs that hold each answer. Recall is the share of those paragraphs that reach the prompt. the whole paper gets all of them the top three paragraphs of a search get about half now turn on the meter the whole paper costs about 4 800 tokens a question three paragraphs cost 360 that is about 13 times more on average and only four percent of what the model reads is evidence The rest is noise, and your bill catches fire. Everyone is arguing about rag like recall is a scoreboard, when on its own, it is a loophole. The fix everyone is selling is agentic search. Rewrite the query. Fan out five subsearches. Rerank. Retry. Sometimes that helps. But count what it reads. Five searches of three paragraphs put 15 in front of a model that re-ranks them before the answer reads its three. That is about six times the tokens of a single search and ten times with one retry. Three model calls in a row instead of one and five with the retry. All that for a paragraph that a single search, one that knows the headings, already ranks second. Before you build a committee of search agents, try being boring. Start with the structure. Sections and headings, the skeleton the author already gave you. The tempting move is to filter. Match the question to the headings and read the best section first. Here, the best match is methodology. The evidence is under corpora. Across all 800 questions, that filter finds 35% of the evidence with three paragraphs. The best of three filters we tried finds 44, still less than no filter at all, at 46. So do not filter on the structure. Carry it. Glue each paragraph's headings onto it before you embed it, then pull a tight top-K here, the evidence comes second. With the headings, three paragraphs find 51% of the evidence, against 46 without them, for about the same 360 tokens. No loops, no hidden fan out, one call and a predictable latency. And for almost half of the questions, those three paragraphs already hold every piece of the evidence. There is nothing left for a smarter search to find. So how do you actually judge a retriever? Stop plotting recall in isolation. Plot it against what each question costs in tokens. That is your bill. The whole paper sits in the top right corner. High recall, terrible economics. Top K with headings traces the frontier. No other line finds more for the same tokens, and the more paragraphs you add, the less each one buys. The agent sits in the middle at about 2300 tokens, six times a top three. We did not run it, so its recall could land anywhere on this line. With one retry, it costs four-fifths of the whole paper. That curve is for the average question. It sags when the question gets genuinely messy. Where does a fixed Top K actually break? When the answer needs more than one paragraph. Give it five paragraphs. 80% of these questions need just one, and five paragraphs find it 67% of the time. When the answer needs several paragraphs from one section, they find 46%. From several sections, 38. That is when you have to piece together claims from different places and invent the search terms as you go. That is where an agent has room to earn its keep, not as step one, as a fallback. So the rule is simple. Structure first, carried into every chunk, top K second, and agents only when one search is not enough. Please like and subscribe. Thank you."
+}

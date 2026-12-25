@@ -8,6 +8,7 @@ and ``narration/config.json``::
      "card_start": {"Intro": 1.8},                # a line over a title card starts here
      "spoken": {"ångströms": "angstroms"},        # how a word is handed to the voice
      "numbers": {"134": "one hundred thirty four"},  # how a recogniser writes a number
+     "subtitles": false,                          # true: place.py also writes a .srt (off by default)
      "title": "AlphaFold (narrated)"}
 
 What the steps write: ``narration/cues.json`` (lines and cue times), ``voice.json``
