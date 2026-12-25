@@ -1,0 +1,587 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "Mistral5_1080p60-narrated.mp4",
+ "script_words": 681,
+ "heard_words": 641,
+ "differences": [
+  {
+   "script": "twenty four",
+   "heard": "24",
+   "at": 24.96
+  },
+  {
+   "script": "",
+   "heard": "models",
+   "at": 28.04
+  },
+  {
+   "script": "two point eight",
+   "heard": "2 .8",
+   "at": 42.22
+  },
+  {
+   "script": "seventeenth",
+   "heard": "17th",
+   "at": 51.98
+  },
+  {
+   "script": "ninety five",
+   "heard": "95",
+   "at": 63.62
+  },
+  {
+   "script": "seven",
+   "heard": "7",
+   "at": 66.21
+  },
+  {
+   "script": "four",
+   "heard": "4",
+   "at": 73.13
+  },
+  {
+   "script": "sixty three",
+   "heard": "63",
+   "at": 75.15
+  },
+  {
+   "script": "thirty three nine",
+   "heard": "33 9",
+   "at": 83.06
+  },
+  {
+   "script": "thirty seven",
+   "heard": "37",
+   "at": 89.09
+  },
+  {
+   "script": "thirteen seventy seven thousand",
+   "heard": "13 77 000",
+   "at": 104.27
+  },
+  {
+   "script": "ninety six percent",
+   "heard": "96",
+   "at": 111.18
+  },
+  {
+   "script": "five hundred and twelve",
+   "heard": "512",
+   "at": 117.8
+  },
+  {
+   "script": "thirty six",
+   "heard": "36",
+   "at": 120.15
+  },
+  {
+   "script": "four",
+   "heard": "4",
+   "at": 123.53
+  },
+  {
+   "script": "two hundred and fifty eight",
+   "heard": "258",
+   "at": 126.33
+  },
+  {
+   "script": "ten",
+   "heard": "10",
+   "at": 132.82
+  },
+  {
+   "script": "two percent",
+   "heard": "2",
+   "at": 137.96
+  },
+  {
+   "script": "routed",
+   "heard": "rooted",
+   "at": 138.79
+  },
+  {
+   "script": "twenty four",
+   "heard": "24",
+   "at": 143.02
+  },
+  {
+   "script": "four hundred and twenty two",
+   "heard": "422",
+   "at": 144.99
+  },
+  {
+   "script": "six percent",
+   "heard": "6",
+   "at": 147.25
+  },
+  {
+   "script": "five thousand six hundred and thirty two",
+   "heard": "5 632",
+   "at": 155.02
+  },
+  {
+   "script": "fifteen hundred and thirty six",
+   "heard": "1 536",
+   "at": 161.14
+  },
+  {
+   "script": "twenty two",
+   "heard": "22",
+   "at": 165.51
+  },
+  {
+   "script": "eighty one",
+   "heard": "81",
+   "at": 170.53
+  },
+  {
+   "script": "ten",
+   "heard": "10",
+   "at": 179.84
+  },
+  {
+   "script": "ninety two",
+   "heard": "92",
+   "at": 194.3
+  },
+  {
+   "script": "twelve",
+   "heard": "12",
+   "at": 201.17
+  },
+  {
+   "script": "two thousand and forty eight",
+   "heard": "2 048",
+   "at": 208.22
+  },
+  {
+   "script": "five hundred and twelve",
+   "heard": "512",
+   "at": 212.13
+  },
+  {
+   "script": "forty",
+   "heard": "40",
+   "at": 215.35
+  },
+  {
+   "script": "deltaproduct",
+   "heard": "delta product",
+   "at": 218.22
+  },
+  {
+   "script": "deepseek",
+   "heard": "deepseq",
+   "at": 244.31
+  },
+  {
+   "script": "forty nine",
+   "heard": "49",
+   "at": 245.41
+  },
+  {
+   "script": "forty three",
+   "heard": "43",
+   "at": 246.2
+  },
+  {
+   "script": "licence",
+   "heard": "license",
+   "at": 256.95
+  },
+  {
+   "script": "pretrained",
+   "heard": "pre trained",
+   "at": 261.55
+  },
+  {
+   "script": "nemotron",
+   "heard": "nemetron",
+   "at": 265.3
+  },
+  {
+   "script": "deepseek",
+   "heard": "deepseq",
+   "at": 266.4
+  }
+ ],
+ "written_over_silence": [],
+ "word_median_offset": -0.027,
+ "word_95pct_spread": 0.114,
+ "word_max_spread": 0.483,
+ "cues": [
+  {
+   "phrase": "Large 4",
+   "picture": 14.983,
+   "placed": 15.193,
+   "heard": 15.18
+  },
+  {
+   "phrase": "a trillion",
+   "picture": 19.758,
+   "placed": 20.093,
+   "heard": 20.08
+  },
+  {
+   "phrase": "the bottom quartile",
+   "picture": 25.8,
+   "placed": 26.138,
+   "heard": 26.18
+  },
+  {
+   "phrase": "Now add",
+   "picture": 29.233,
+   "placed": 29.491,
+   "heard": 29.438
+  },
+  {
+   "phrase": "Most are smaller",
+   "picture": 33.723,
+   "placed": 34.031,
+   "heard": 34.01
+  },
+  {
+   "phrase": "Most score higher",
+   "picture": 35.383,
+   "placed": 35.691,
+   "heard": 35.638
+  },
+  {
+   "phrase": "The two best",
+   "picture": 37.05,
+   "placed": 37.366,
+   "heard": 37.383
+  },
+  {
+   "phrase": "Kimi",
+   "picture": 41.167,
+   "placed": 41.474,
+   "heard": 41.372
+  },
+  {
+   "phrase": "But Mistral's biggest",
+   "picture": 44.55,
+   "placed": 44.851,
+   "heard": 44.878
+  },
+  {
+   "phrase": "two magnet links",
+   "picture": 53.417,
+   "placed": 53.716,
+   "heard": 53.68
+  },
+  {
+   "phrase": "Mistral 7B",
+   "picture": 70.0,
+   "placed": 70.302,
+   "heard": 70.28
+  },
+  {
+   "phrase": "Four-bit",
+   "picture": 72.833,
+   "placed": 73.127,
+   "heard": 73.073
+  },
+  {
+   "phrase": "single GPU",
+   "picture": 77.5,
+   "placed": 77.809,
+   "heard": 77.82
+  },
+  {
+   "phrase": "Nano scores",
+   "picture": 81.9,
+   "placed": 82.208,
+   "heard": 82.077
+  },
+  {
+   "phrase": "less than a tenth",
+   "picture": 85.85,
+   "placed": 86.166,
+   "heard": 86.14
+  },
+  {
+   "phrase": "Flash scores",
+   "picture": 87.933,
+   "placed": 88.243,
+   "heard": 88.095
+  },
+  {
+   "phrase": "Only two",
+   "picture": 90.117,
+   "placed": 90.421,
+   "heard": 90.37
+  },
+  {
+   "phrase": "Open the big one",
+   "picture": 97.75,
+   "placed": 98.058,
+   "heard": 98.043
+  },
+  {
+   "phrase": "table of contents",
+   "picture": 101.55,
+   "placed": 101.845,
+   "heard": 101.86
+  },
+  {
+   "phrase": "We read all thirteen",
+   "picture": 103.267,
+   "placed": 103.57,
+   "heard": 103.578
+  },
+  {
+   "phrase": "and not one",
+   "picture": 107.04,
+   "placed": 107.342,
+   "heard": 107.355
+  },
+  {
+   "phrase": "Add up",
+   "picture": 109.55,
+   "placed": 109.814,
+   "heard": 109.772
+  },
+  {
+   "phrase": "small networks",
+   "picture": 115.05,
+   "placed": 115.352,
+   "heard": 115.308
+  },
+  {
+   "phrase": "the whole model fits",
+   "picture": 124.75,
+   "placed": 125.079,
+   "heard": 125.04
+  },
+  {
+   "phrase": "a router scores",
+   "picture": 130.067,
+   "placed": 130.371,
+   "heard": 130.395
+  },
+  {
+   "phrase": "only ten",
+   "picture": 132.208,
+   "placed": 132.508,
+   "heard": 132.48
+  },
+  {
+   "phrase": "One shared",
+   "picture": 133.5,
+   "placed": 133.803,
+   "heard": 133.725
+  },
+  {
+   "phrase": "under two percent",
+   "picture": 137.417,
+   "placed": 137.712,
+   "heard": 137.72
+  },
+  {
+   "phrase": "Add everything",
+   "picture": 140.1,
+   "placed": 140.404,
+   "heard": 140.385
+  },
+  {
+   "phrase": "about six percent",
+   "picture": 146.6,
+   "placed": 146.899,
+   "heard": 146.85
+  },
+  {
+   "phrase": "working vector",
+   "picture": 153.617,
+   "placed": 153.923,
+   "heard": 153.92
+  },
+  {
+   "phrase": "squeezed down",
+   "picture": 159.9,
+   "placed": 160.199,
+   "heard": 160.22
+  },
+  {
+   "phrase": "full width",
+   "picture": 168.783,
+   "placed": 169.077,
+   "heard": 169.04
+  },
+  {
+   "phrase": "Usually",
+   "picture": 174.733,
+   "placed": 175.037,
+   "heard": 174.965
+  },
+  {
+   "phrase": "Here, the router",
+   "picture": 178.233,
+   "placed": 178.402,
+   "heard": 178.245
+  },
+  {
+   "phrase": "at the same time",
+   "picture": 183.433,
+   "placed": 183.839,
+   "heard": 183.8
+  },
+  {
+   "phrase": "Only the shared",
+   "picture": 185.033,
+   "placed": 185.354,
+   "heard": 185.317
+  },
+  {
+   "phrase": "one letter",
+   "picture": 192.697,
+   "placed": 192.997,
+   "heard": 192.985
+  },
+  {
+   "phrase": "E is",
+   "picture": 196.333,
+   "placed": 196.584,
+   "heard": 196.447
+  },
+  {
+   "phrase": "The star",
+   "picture": 198.283,
+   "placed": 198.584,
+   "heard": 198.602
+  },
+  {
+   "phrase": "a million tokens",
+   "picture": 204.6,
+   "placed": 204.896,
+   "heard": 204.92
+  },
+  {
+   "phrase": "an indexer picks",
+   "picture": 206.55,
+   "placed": 206.859,
+   "heard": 206.9
+  },
+  {
+   "phrase": "one in five hundred",
+   "picture": 210.55,
+   "placed": 211.564,
+   "heard": 211.48
+  },
+  {
+   "phrase": "M marks",
+   "picture": 214.5,
+   "placed": 214.765,
+   "heard": 214.73
+  },
+  {
+   "phrase": "a memory of fixed size",
+   "picture": 219.7,
+   "placed": 220.007,
+   "heard": 219.98
+  },
+  {
+   "phrase": "three times",
+   "picture": 222.217,
+   "placed": 222.52,
+   "heard": 222.48
+  },
+  {
+   "phrase": "A longer context",
+   "picture": 224.033,
+   "placed": 224.357,
+   "heard": 224.387
+  },
+  {
+   "phrase": "For doing more",
+   "picture": 233.567,
+   "placed": 233.862,
+   "heard": 233.87
+  },
+  {
+   "phrase": "Flash is not",
+   "picture": 237.667,
+   "placed": 237.959,
+   "heard": 237.773
+  },
+  {
+   "phrase": "Kimi still leads",
+   "picture": 240.105,
+   "placed": 240.409,
+   "heard": 240.365
+  },
+  {
+   "phrase": "Kimi still leads",
+   "picture": 240.117,
+   "placed": 240.409,
+   "heard": 240.365
+  },
+  {
+   "phrase": "on coding agents",
+   "picture": 242.817,
+   "placed": 243.134,
+   "heard": 243.16
+  },
+  {
+   "phrase": "as a service",
+   "picture": 251.733,
+   "placed": 252.047,
+   "heard": 252.0
+  },
+  {
+   "phrase": "a billion dollars",
+   "picture": 253.433,
+   "placed": 253.747,
+   "heard": 253.74
+  },
+  {
+   "phrase": "separate licence",
+   "picture": 256.233,
+   "placed": 256.547,
+   "heard": 256.54
+  },
+  {
+   "phrase": "Mistral did not",
+   "picture": 258.367,
+   "placed": 258.672,
+   "heard": 258.625
+  },
+  {
+   "phrase": "parts of the design",
+   "picture": 263.017,
+   "placed": 263.322,
+   "heard": 263.32
+  },
+  {
+   "phrase": "NVIDIA's Nemotron",
+   "picture": 264.417,
+   "placed": 264.722,
+   "heard": 264.7
+  },
+  {
+   "phrase": "from DeepSeek",
+   "picture": 265.883,
+   "placed": 266.197,
+   "heard": 266.18
+  },
+  {
+   "phrase": "still previews",
+   "picture": 268.067,
+   "placed": 268.367,
+   "heard": 268.34
+  },
+  {
+   "phrase": "only a few percent",
+   "picture": 278.278,
+   "placed": 278.579,
+   "heard": 278.54
+  },
+  {
+   "phrase": "What they cannot show",
+   "picture": 280.4,
+   "placed": 280.7,
+   "heard": 280.73
+  }
+ ],
+ "text": "Why is everyone apologizing to Mistral? Start with a scoreboard, then open the weights. Start with large 4, shipped in October, Mistral's biggest model ever, with more than a trillion parameters. On today's artificial analysis index, it scores 24, the bottom quartile of large open models. models. Now add nine of the leading open weight models, as the board stands this week. Most are smaller. Most score higher. The two best are Chinese, and the very best is also the biggest, Kimi, at 2.8 trillion parameters. But Mistral's biggest model was being beaten by models half its size. Then, on December 17th, Mistral posts two magnet links. No words. Just two file names, the way it released its first models three years ago. Read the small one. 95 billion parameters. 7 billion active for each token. About the size of the whole Mistral 7B three years ago. 4-bit expert weights. 63 gigabytes in all, small enough for a single GPU. Now put them on the board. Nano scores 33, 9 points above large 4 at less than a tenth of its size. Flash scores 37. Only two open models beat it, and both have more parameters. How is it built? Open the big one, Flash. Every weight file begins with a table of contents. We read all 13, 77,000 tensors, and not one weight downloaded. Add up the shapes, and 96% of Flash's language model sits in one place, small networks called experts, 512 of them, in each of 36 layers. Each of their weights is stored in 4 bits, which is how the whole model fits in 258 gigabytes. For every token, a router scores all of them, and runs only 10. One shared expert always runs. So each token wakes up under 2% of the rooted experts. Add everything that always runs, and that is 24 billion parameters out of 422, about 6%. Each expert is small on purpose. Flash's working vector holds 5,632 numbers. Before the experts see it, it is squeezed down to 1,536. So one expert costs 22 million parameters. The shared expert works at full width and costs 81 million. And here is the shortcut. Usually, experts wait for attention to finish. Here, the router and the 10 experts read the token before attention runs, so both can work at the same time. Only the shared expert waits. Here is Flash's whole stack, the way Mistral wrote it. One letter per layer, 92 letters. E is an expert layer. The star is ordinary attention, and only 12 layers have it. Even that is sparse. With a million tokens of context, an indexer picks at most 2,048 of them for each new token, one in 512. M marks 40 layers of a linear attention called gated delta product. It keeps a memory of fixed size and rewrites it three times per token. A longer context does not make that memory bigger. So, is Mistral owed an apology? For doing more with less, yes. But read the fine print. Flash is not the best open model. Kimi still leads by six points. And on coding agents, DeepSeq wins 49 to 43. The weights are open, but not open source. Run them as a service or make more than a billion dollars a year in revenue, and you need a separate license from Mistral. Mistral did not do it alone. Both models were pre-trained with NVIDIA, and parts of the design come from NVIDIA's Nemetron and from DeepSeq. And both are still previews. So what changed in seven weeks? Not size. Mistral went smaller. The files show how each token wakes up only a few percent of the model. What they cannot show is the training that made those few percent this good. Not bigger, smaller, and better. Thanks for watching."
+}

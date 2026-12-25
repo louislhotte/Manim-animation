@@ -1,0 +1,1394 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "film_seconds": 298.05,
+ "speech_seconds": 245.8,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {
+   "Intro": 1.8
+  },
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "Why is everyone apologizing to Mistral? Start with a scoreboard. Then open the weights.",
+   "at": 1.74,
+   "pieces": [
+    {
+     "start": 1.74,
+     "end": 4.12,
+     "text": "Why is everyone apologizing to Mistral?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 4.39,
+     "end": 5.82,
+     "text": "Start with a scoreboard.",
+     "extra_pause": 0.27
+    },
+    {
+     "start": 6.11,
+     "end": 7.52,
+     "text": "Then open the weights.",
+     "extra_pause": 0.29
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Scoreboard",
+   "text": "Start with Large 4, shipped in October: Mistral's biggest model ever, with more than a trillion parameters. On today's Artificial Analysis index, it scores twenty four: the bottom quartile of large open models.",
+   "at": 14.708,
+   "pieces": [
+    {
+     "start": 14.708,
+     "end": 16.028,
+     "text": "Start with Large 4,",
+     "extra_pause": 0.035
+    },
+    {
+     "start": 16.028,
+     "end": 17.446,
+     "text": "shipped in October:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 17.446,
+     "end": 19.503,
+     "text": "Mistral's biggest model ever,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 19.503,
+     "end": 21.738,
+     "text": "with more than a trillion parameters.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 21.758,
+     "end": 24.443,
+     "text": "On today's Artificial Analysis index,",
+     "extra_pause": 0.02
+    },
+    {
+     "start": 24.443,
+     "end": 25.896,
+     "text": "it scores twenty four:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 25.971,
+     "end": 28.684,
+     "text": "the bottom quartile of large open models.",
+     "extra_pause": 0.075
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Large 4",
+     "kind": "cue",
+     "picture": 14.983,
+     "word": 15.193,
+     "after_picture": 0.21
+    },
+    {
+     "phrase": "a trillion",
+     "kind": "span",
+     "picture": 19.758,
+     "word": 20.093,
+     "after_picture": 0.335
+    },
+    {
+     "phrase": "twenty four",
+     "kind": "span",
+     "picture": 24.628,
+     "word": 24.963,
+     "after_picture": 0.335
+    },
+    {
+     "phrase": "the bottom quartile",
+     "kind": "cue",
+     "picture": 25.8,
+     "word": 26.138,
+     "after_picture": 0.338
+    }
+   ]
+  },
+  {
+   "scene": "Scoreboard",
+   "text": "Now add nine of the leading open-weight models, as the board stands this week. Most are smaller. Most score higher. The two best are Chinese, and the very best is also the biggest: Kimi, at two point eight trillion parameters. But Mistral's biggest model was being beaten by models half its size.",
+   "at": 29.432,
+   "pieces": [
+    {
+     "start": 29.432,
+     "end": 31.894,
+     "text": "Now add nine of the leading open-weight models,",
+     "extra_pause": 0.008
+    },
+    {
+     "start": 31.894,
+     "end": 33.757,
+     "text": "as the board stands this week.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 33.797,
+     "end": 35.284,
+     "text": "Most are smaller.",
+     "extra_pause": 0.04
+    },
+    {
+     "start": 35.569,
+     "end": 37.062,
+     "text": "Most score higher.",
+     "extra_pause": 0.285
+    },
+    {
+     "start": 37.162,
+     "end": 41.249,
+     "text": "The two best are Chinese, and the very best is also the biggest:",
+     "extra_pause": 0.1
+    },
+    {
+     "start": 41.294,
+     "end": 42.039,
+     "text": "Kimi,",
+     "extra_pause": 0.045
+    },
+    {
+     "start": 42.039,
+     "end": 44.464,
+     "text": "at two point eight trillion parameters.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 44.729,
+     "end": 48.52,
+     "text": "But Mistral's biggest model was being beaten by models half its size.",
+     "extra_pause": 0.265
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Now add",
+     "kind": "cue",
+     "picture": 29.233,
+     "word": 29.491,
+     "after_picture": 0.258
+    },
+    {
+     "phrase": "Most are smaller",
+     "kind": "span",
+     "picture": 33.723,
+     "word": 34.031,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "Most score higher",
+     "kind": "cue",
+     "picture": 35.383,
+     "word": 35.691,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "The two best",
+     "kind": "cue",
+     "picture": 37.05,
+     "word": 37.366,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "Kimi",
+     "kind": "cue",
+     "picture": 41.167,
+     "word": 41.474,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "But Mistral's biggest",
+     "kind": "cue",
+     "picture": 44.55,
+     "word": 44.851,
+     "after_picture": 0.302
+    }
+   ]
+  },
+  {
+   "scene": "Links",
+   "text": "Then, on December seventeenth, Mistral posts two magnet links. No words. Just two file names, the way it released its first models three years ago.",
+   "at": 50.993,
+   "pieces": [
+    {
+     "start": 50.993,
+     "end": 52.793,
+     "text": "Then, on December seventeenth,",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 52.794,
+     "end": 55.046,
+     "text": "Mistral posts two magnet links.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 55.121,
+     "end": 56.351,
+     "text": "No words.",
+     "extra_pause": 0.075
+    },
+    {
+     "start": 56.576,
+     "end": 58.224,
+     "text": "Just two file names,",
+     "extra_pause": 0.225
+    },
+    {
+     "start": 58.224,
+     "end": 60.818,
+     "text": "the way it released its first models three years ago.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "two magnet links",
+     "kind": "cue",
+     "picture": 53.417,
+     "word": 53.716,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Links",
+   "text": "Read the small one. Ninety five billion parameters. Seven billion active for each token: about the size of the whole Mistral 7B, three years ago. Four-bit expert weights. Sixty three gigabytes in all, small enough for a single GPU.",
+   "at": 61.89,
+   "pieces": [
+    {
+     "start": 61.89,
+     "end": 63.26,
+     "text": "Read the small one.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 63.46,
+     "end": 65.882,
+     "text": "Ninety five billion parameters.",
+     "extra_pause": 0.2
+    },
+    {
+     "start": 65.984,
+     "end": 68.577,
+     "text": "Seven billion active for each token:",
+     "extra_pause": 0.102
+    },
+    {
+     "start": 68.977,
+     "end": 71.637,
+     "text": "about the size of the whole Mistral 7B,",
+     "extra_pause": 0.4
+    },
+    {
+     "start": 71.637,
+     "end": 72.822,
+     "text": "three years ago.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 72.922,
+     "end": 74.812,
+     "text": "Four-bit expert weights.",
+     "extra_pause": 0.1
+    },
+    {
+     "start": 74.932,
+     "end": 76.809,
+     "text": "Sixty three gigabytes in all,",
+     "extra_pause": 0.12
+    },
+    {
+     "start": 76.809,
+     "end": 78.998,
+     "text": "small enough for a single GPU.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Ninety five",
+     "kind": "cue",
+     "picture": 63.317,
+     "word": 63.625,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "Seven billion",
+     "kind": "cue",
+     "picture": 65.917,
+     "word": 66.214,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "Mistral 7B",
+     "kind": "cue",
+     "picture": 70.0,
+     "word": 70.302,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "Four-bit",
+     "kind": "cue",
+     "picture": 72.833,
+     "word": 73.127,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "Sixty three",
+     "kind": "cue",
+     "picture": 74.85,
+     "word": 75.147,
+     "after_picture": 0.297
+    },
+    {
+     "phrase": "single GPU",
+     "kind": "cue",
+     "picture": 77.5,
+     "word": 77.809,
+     "after_picture": 0.309
+    }
+   ]
+  },
+  {
+   "scene": "Links",
+   "text": "Now put them on the board. Nano scores thirty three: nine points above Large 4, at less than a tenth of its size. Flash scores thirty seven. Only two open models beat it, and both have more parameters.",
+   "at": 80.373,
+   "pieces": [
+    {
+     "start": 80.373,
+     "end": 81.881,
+     "text": "Now put them on the board.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 82.006,
+     "end": 83.956,
+     "text": "Nano scores thirty three:",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 84.126,
+     "end": 85.986,
+     "text": "nine points above Large 4,",
+     "extra_pause": 0.17
+    },
+    {
+     "start": 85.986,
+     "end": 87.981,
+     "text": "at less than a tenth of its size.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 87.996,
+     "end": 90.073,
+     "text": "Flash scores thirty seven.",
+     "extra_pause": 0.015
+    },
+    {
+     "start": 90.263,
+     "end": 92.236,
+     "text": "Only two open models beat it,",
+     "extra_pause": 0.19
+    },
+    {
+     "start": 92.236,
+     "end": 94.11,
+     "text": "and both have more parameters.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Nano scores",
+     "kind": "cue",
+     "picture": 81.9,
+     "word": 82.208,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "nine points",
+     "kind": "cue",
+     "picture": 83.967,
+     "word": 84.278,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "less than a tenth",
+     "kind": "cue",
+     "picture": 85.85,
+     "word": 86.166,
+     "after_picture": 0.316
+    },
+    {
+     "phrase": "Flash scores",
+     "kind": "cue",
+     "picture": 87.933,
+     "word": 88.243,
+     "after_picture": 0.31
+    },
+    {
+     "phrase": "Only two",
+     "kind": "cue",
+     "picture": 90.117,
+     "word": 90.421,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Experts",
+   "text": "How is it built? Open the big one, Flash. Every weight file begins with a table of contents. We read all thirteen: seventy seven thousand tensors, and not one weight downloaded.",
+   "at": 96.59,
+   "pieces": [
+    {
+     "start": 96.59,
+     "end": 97.658,
+     "text": "How is it built?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 97.952,
+     "end": 99.86,
+     "text": "Open the big one, Flash.",
+     "extra_pause": 0.295
+    },
+    {
+     "start": 100.022,
+     "end": 103.292,
+     "text": "Every weight file begins with a table of contents.",
+     "extra_pause": 0.162
+    },
+    {
+     "start": 103.342,
+     "end": 105.075,
+     "text": "We read all thirteen:",
+     "extra_pause": 0.05
+    },
+    {
+     "start": 105.26,
+     "end": 107.32,
+     "text": "seventy seven thousand tensors,",
+     "extra_pause": 0.185
+    },
+    {
+     "start": 107.32,
+     "end": 108.968,
+     "text": "and not one weight downloaded.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Open the big one",
+     "kind": "cue",
+     "picture": 97.75,
+     "word": 98.058,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "table of contents",
+     "kind": "cue",
+     "picture": 101.55,
+     "word": 101.845,
+     "after_picture": 0.295
+    },
+    {
+     "phrase": "We read all thirteen",
+     "kind": "cue",
+     "picture": 103.267,
+     "word": 103.57,
+     "after_picture": 0.303
+    },
+    {
+     "phrase": "and not one",
+     "kind": "span",
+     "picture": 107.04,
+     "word": 107.342,
+     "after_picture": 0.302
+    }
+   ]
+  },
+  {
+   "scene": "Experts",
+   "text": "Add up the shapes, and ninety six percent of Flash's language model sits in one place: small networks called experts. Five hundred and twelve of them, in each of thirty six layers. Each of their weights is stored in four bits, which is how the whole model fits in two hundred and fifty eight gigabytes.",
+   "at": 109.754,
+   "pieces": [
+    {
+     "start": 109.754,
+     "end": 110.907,
+     "text": "Add up the shapes,",
+     "extra_pause": 0.014
+    },
+    {
+     "start": 110.907,
+     "end": 115.062,
+     "text": "and ninety six percent of Flash's language model sits in one place:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 115.137,
+     "end": 117.504,
+     "text": "small networks called experts.",
+     "extra_pause": 0.075
+    },
+    {
+     "start": 117.594,
+     "end": 119.439,
+     "text": "Five hundred and twelve of them,",
+     "extra_pause": 0.09
+    },
+    {
+     "start": 119.439,
+     "end": 121.739,
+     "text": "in each of thirty six layers.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 121.739,
+     "end": 124.407,
+     "text": "Each of their weights is stored in four bits,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 124.407,
+     "end": 128.409,
+     "text": "which is how the whole model fits in two hundred and fifty eight gigabytes.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Add up",
+     "kind": "cue",
+     "picture": 109.55,
+     "word": 109.814,
+     "after_picture": 0.264
+    },
+    {
+     "phrase": "ninety six",
+     "kind": "span",
+     "picture": 110.95,
+     "word": 111.177,
+     "after_picture": 0.227
+    },
+    {
+     "phrase": "small networks",
+     "kind": "cue",
+     "picture": 115.05,
+     "word": 115.352,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "Five hundred and twelve",
+     "kind": "cue",
+     "picture": 117.483,
+     "word": 117.804,
+     "after_picture": 0.321
+    },
+    {
+     "phrase": "thirty six layers",
+     "kind": "cue",
+     "picture": 119.833,
+     "word": 120.154,
+     "after_picture": 0.321
+    },
+    {
+     "phrase": "four bits",
+     "kind": "cue",
+     "picture": 123.217,
+     "word": 123.529,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "the whole model fits",
+     "kind": "cue",
+     "picture": 124.75,
+     "word": 125.079,
+     "after_picture": 0.329
+    }
+   ]
+  },
+  {
+   "scene": "Experts",
+   "text": "For every token, a router scores all of them, and runs only ten. One shared expert always runs. So each token wakes up under two percent of the routed experts. Add everything that always runs, and that is twenty four billion parameters out of four hundred and twenty two: about six percent.",
+   "at": 129.173,
+   "pieces": [
+    {
+     "start": 129.173,
+     "end": 130.293,
+     "text": "For every token,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 130.293,
+     "end": 131.968,
+     "text": "a router scores all of them,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 131.968,
+     "end": 133.533,
+     "text": "and runs only ten.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 133.553,
+     "end": 136.171,
+     "text": "One shared expert always runs.",
+     "extra_pause": 0.02
+    },
+    {
+     "start": 136.292,
+     "end": 140.147,
+     "text": "So each token wakes up under two percent of the routed experts.",
+     "extra_pause": 0.121
+    },
+    {
+     "start": 140.152,
+     "end": 142.544,
+     "text": "Add everything that always runs,",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 142.545,
+     "end": 146.637,
+     "text": "and that is twenty four billion parameters out of four hundred and twenty two:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 146.745,
+     "end": 148.155,
+     "text": "about six percent.",
+     "extra_pause": 0.107
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "a router scores",
+     "kind": "cue",
+     "picture": 130.067,
+     "word": 130.371,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "only ten",
+     "kind": "span",
+     "picture": 132.208,
+     "word": 132.508,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "One shared",
+     "kind": "cue",
+     "picture": 133.5,
+     "word": 133.803,
+     "after_picture": 0.303
+    },
+    {
+     "phrase": "under two percent",
+     "kind": "cue",
+     "picture": 137.417,
+     "word": 137.712,
+     "after_picture": 0.295
+    },
+    {
+     "phrase": "Add everything",
+     "kind": "cue",
+     "picture": 140.1,
+     "word": 140.404,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "twenty four billion",
+     "kind": "cue",
+     "picture": 142.717,
+     "word": 143.017,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "about six percent",
+     "kind": "cue",
+     "picture": 146.6,
+     "word": 146.899,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Shortcut",
+   "text": "Each expert is small on purpose. Flash's working vector holds five thousand six hundred and thirty two numbers. Before the experts see it, it is squeezed down to fifteen hundred and thirty six.",
+   "at": 150.623,
+   "pieces": [
+    {
+     "start": 150.623,
+     "end": 153.161,
+     "text": "Each expert is small on purpose.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 153.176,
+     "end": 158.083,
+     "text": "Flash's working vector holds five thousand six hundred and thirty two numbers.",
+     "extra_pause": 0.015
+    },
+    {
+     "start": 158.194,
+     "end": 159.842,
+     "text": "Before the experts see it,",
+     "extra_pause": 0.111
+    },
+    {
+     "start": 159.844,
+     "end": 163.086,
+     "text": "it is squeezed down to fifteen hundred and thirty six.",
+     "extra_pause": 0.003
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "working vector",
+     "kind": "cue",
+     "picture": 153.617,
+     "word": 153.923,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "squeezed down",
+     "kind": "cue",
+     "picture": 159.9,
+     "word": 160.199,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Shortcut",
+   "text": "So one expert costs twenty two million parameters. The shared expert works at full width, and costs eighty one million.",
+   "at": 164.164,
+   "pieces": [
+    {
+     "start": 164.164,
+     "end": 167.417,
+     "text": "So one expert costs twenty two million parameters.",
+     "extra_pause": 0.008
+    },
+    {
+     "start": 167.482,
+     "end": 169.827,
+     "text": "The shared expert works at full width,",
+     "extra_pause": 0.065
+    },
+    {
+     "start": 169.827,
+     "end": 171.721,
+     "text": "and costs eighty one million.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "twenty two million",
+     "kind": "cue",
+     "picture": 165.217,
+     "word": 165.512,
+     "after_picture": 0.295
+    },
+    {
+     "phrase": "full width",
+     "kind": "cue",
+     "picture": 168.783,
+     "word": 169.077,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "eighty one",
+     "kind": "cue",
+     "picture": 170.217,
+     "word": 170.527,
+     "after_picture": 0.31
+    }
+   ]
+  },
+  {
+   "scene": "Shortcut",
+   "text": "And here is the shortcut. Usually, experts wait for attention to finish. Here, the router and the ten experts read the token before attention runs, so both can work at the same time. Only the shared expert waits.",
+   "at": 173.091,
+   "pieces": [
+    {
+     "start": 173.091,
+     "end": 174.716,
+     "text": "And here is the shortcut.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 174.827,
+     "end": 175.722,
+     "text": "Usually,",
+     "extra_pause": 0.112
+    },
+    {
+     "start": 175.743,
+     "end": 178.046,
+     "text": "experts wait for attention to finish.",
+     "extra_pause": 0.021
+    },
+    {
+     "start": 178.164,
+     "end": 178.922,
+     "text": "Here,",
+     "extra_pause": 0.119
+    },
+    {
+     "start": 178.922,
+     "end": 182.894,
+     "text": "the router and the ten experts read the token before attention runs,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 182.894,
+     "end": 185.069,
+     "text": "so both can work at the same time.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 185.134,
+     "end": 187.334,
+     "text": "Only the shared expert waits.",
+     "extra_pause": 0.065
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Usually",
+     "kind": "cue",
+     "picture": 174.733,
+     "word": 175.037,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "Here, the router",
+     "kind": "cue",
+     "picture": 178.233,
+     "word": 178.402,
+     "after_picture": 0.169
+    },
+    {
+     "phrase": "at the same time",
+     "kind": "cue",
+     "picture": 183.433,
+     "word": 183.839,
+     "after_picture": 0.406
+    },
+    {
+     "phrase": "Only the shared",
+     "kind": "cue",
+     "picture": 185.033,
+     "word": 185.354,
+     "after_picture": 0.321
+    }
+   ]
+  },
+  {
+   "scene": "Stack",
+   "text": "Here is Flash's whole stack, the way Mistral wrote it: one letter per layer, ninety two letters.",
+   "at": 189.707,
+   "pieces": [
+    {
+     "start": 189.707,
+     "end": 191.324,
+     "text": "Here is Flash's whole stack,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 191.324,
+     "end": 192.779,
+     "text": "the way Mistral wrote it:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 192.784,
+     "end": 194.289,
+     "text": "one letter per layer,",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 194.289,
+     "end": 195.446,
+     "text": "ninety two letters.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "one letter",
+     "kind": "span",
+     "picture": 192.697,
+     "word": 192.997,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Stack",
+   "text": "E is an expert layer. The star is ordinary attention, and only twelve layers have it. Even that is sparse. With a million tokens of context, an indexer picks at most two thousand and forty eight of them for each new token: one in five hundred and twelve.",
+   "at": 196.523,
+   "pieces": [
+    {
+     "start": 196.523,
+     "end": 198.278,
+     "text": "E is an expert layer.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 198.378,
+     "end": 200.646,
+     "text": "The star is ordinary attention,",
+     "extra_pause": 0.1
+    },
+    {
+     "start": 200.646,
+     "end": 202.506,
+     "text": "and only twelve layers have it.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 202.631,
+     "end": 204.441,
+     "text": "Even that is sparse.",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 204.516,
+     "end": 206.761,
+     "text": "With a million tokens of context,",
+     "extra_pause": 0.075
+    },
+    {
+     "start": 206.761,
+     "end": 211.331,
+     "text": "an indexer picks at most two thousand and forty eight of them for each new token:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 211.336,
+     "end": 213.565,
+     "text": "one in five hundred and twelve.",
+     "extra_pause": 0.005
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "E is",
+     "kind": "cue",
+     "picture": 196.333,
+     "word": 196.584,
+     "after_picture": 0.25
+    },
+    {
+     "phrase": "The star",
+     "kind": "cue",
+     "picture": 198.283,
+     "word": 198.584,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "a million tokens",
+     "kind": "cue",
+     "picture": 204.6,
+     "word": 204.896,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "an indexer picks",
+     "kind": "cue",
+     "picture": 206.55,
+     "word": 206.859,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "one in five hundred",
+     "kind": "span",
+     "picture": 210.55,
+     "word": 211.564,
+     "after_picture": 1.013
+    }
+   ]
+  },
+  {
+   "scene": "Stack",
+   "text": "M marks forty layers of a linear attention called Gated DeltaProduct. It keeps a memory of fixed size, and rewrites it three times per token. A longer context does not make that memory bigger.",
+   "at": 214.705,
+   "pieces": [
+    {
+     "start": 214.705,
+     "end": 219.3,
+     "text": "M marks forty layers of a linear attention called Gated DeltaProduct.",
+     "extra_pause": 0.015
+    },
+    {
+     "start": 219.43,
+     "end": 221.715,
+     "text": "It keeps a memory of fixed size,",
+     "extra_pause": 0.13
+    },
+    {
+     "start": 221.715,
+     "end": 224.105,
+     "text": "and rewrites it three times per token.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 224.105,
+     "end": 227.296,
+     "text": "A longer context does not make that memory bigger.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "M marks",
+     "kind": "cue",
+     "picture": 214.5,
+     "word": 214.765,
+     "after_picture": 0.265
+    },
+    {
+     "phrase": "a memory of fixed size",
+     "kind": "cue",
+     "picture": 219.7,
+     "word": 220.007,
+     "after_picture": 0.307
+    },
+    {
+     "phrase": "three times",
+     "kind": "cue",
+     "picture": 222.217,
+     "word": 222.52,
+     "after_picture": 0.303
+    },
+    {
+     "phrase": "A longer context",
+     "kind": "cue",
+     "picture": 224.033,
+     "word": 224.357,
+     "after_picture": 0.324
+    }
+   ]
+  },
+  {
+   "scene": "FinePrint",
+   "text": "So, is Mistral owed an apology? For doing more with less, yes. But read the fine print. Flash is not the best open model: Kimi still leads by six points. And on coding agents, DeepSeek wins, forty nine to forty three.",
+   "at": 231.358,
+   "pieces": [
+    {
+     "start": 231.358,
+     "end": 233.408,
+     "text": "So, is Mistral owed an apology?",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 233.801,
+     "end": 235.581,
+     "text": "For doing more with less, yes.",
+     "extra_pause": 0.393
+    },
+    {
+     "start": 235.931,
+     "end": 237.691,
+     "text": "But read the fine print.",
+     "extra_pause": 0.35
+    },
+    {
+     "start": 237.701,
+     "end": 240.156,
+     "text": "Flash is not the best open model:",
+     "extra_pause": 0.01
+    },
+    {
+     "start": 240.256,
+     "end": 242.666,
+     "text": "Kimi still leads by six points.",
+     "extra_pause": 0.1
+    },
+    {
+     "start": 242.816,
+     "end": 245.359,
+     "text": "And on coding agents, DeepSeek wins,",
+     "extra_pause": 0.15
+    },
+    {
+     "start": 245.359,
+     "end": 247.031,
+     "text": "forty nine to forty three.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "For doing more",
+     "kind": "cue",
+     "picture": 233.567,
+     "word": 233.862,
+     "after_picture": 0.295
+    },
+    {
+     "phrase": "Flash is not",
+     "kind": "cue",
+     "picture": 237.667,
+     "word": 237.959,
+     "after_picture": 0.292
+    },
+    {
+     "phrase": "Kimi still leads",
+     "kind": "span",
+     "picture": 240.105,
+     "word": 240.409,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "Kimi still leads",
+     "kind": "cue",
+     "picture": 240.117,
+     "word": 240.409,
+     "after_picture": 0.292
+    },
+    {
+     "phrase": "on coding agents",
+     "kind": "cue",
+     "picture": 242.817,
+     "word": 243.134,
+     "after_picture": 0.317
+    }
+   ]
+  },
+  {
+   "scene": "FinePrint",
+   "text": "The weights are open, but not open source. Run them as a service, or make more than a billion dollars a year in revenue, and you need a separate licence from Mistral. Mistral did not do it alone: both models were pretrained with NVIDIA, and parts of the design come from NVIDIA's Nemotron and from DeepSeek. And both are still previews.",
+   "at": 248.407,
+   "pieces": [
+    {
+     "start": 248.407,
+     "end": 249.692,
+     "text": "The weights are open,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 249.692,
+     "end": 251.314,
+     "text": "but not open source.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 251.319,
+     "end": 252.969,
+     "text": "Run them as a service,",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 252.969,
+     "end": 255.949,
+     "text": "or make more than a billion dollars a year in revenue,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 255.949,
+     "end": 258.379,
+     "text": "and you need a separate licence from Mistral.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 258.379,
+     "end": 260.442,
+     "text": "Mistral did not do it alone:",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 260.542,
+     "end": 263.139,
+     "text": "both models were pretrained with NVIDIA,",
+     "extra_pause": 0.1
+    },
+    {
+     "start": 263.139,
+     "end": 267.262,
+     "text": "and parts of the design come from NVIDIA's Nemotron and from DeepSeek.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 267.406,
+     "end": 269.416,
+     "text": "And both are still previews.",
+     "extra_pause": 0.145
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "as a service",
+     "kind": "cue",
+     "picture": 251.733,
+     "word": 252.047,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "a billion dollars",
+     "kind": "cue",
+     "picture": 253.433,
+     "word": 253.747,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "separate licence",
+     "kind": "cue",
+     "picture": 256.233,
+     "word": 256.547,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "Mistral did not",
+     "kind": "cue",
+     "picture": 258.367,
+     "word": 258.672,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "pretrained with NVIDIA",
+     "kind": "cue",
+     "picture": 261.25,
+     "word": 261.547,
+     "after_picture": 0.297
+    },
+    {
+     "phrase": "parts of the design",
+     "kind": "cue",
+     "picture": 263.017,
+     "word": 263.322,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "NVIDIA's Nemotron",
+     "kind": "cue",
+     "picture": 264.417,
+     "word": 264.722,
+     "after_picture": 0.305
+    },
+    {
+     "phrase": "from DeepSeek",
+     "kind": "cue",
+     "picture": 265.883,
+     "word": 266.197,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "still previews",
+     "kind": "cue",
+     "picture": 268.067,
+     "word": 268.367,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "FinePrint",
+   "text": "So what changed in seven weeks? Not size: Mistral went smaller. The files show how each token wakes up only a few percent of the model. What they cannot show is the training that made those few percent this good.",
+   "at": 270.79,
+   "pieces": [
+    {
+     "start": 270.79,
+     "end": 272.833,
+     "text": "So what changed in seven weeks?",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 273.088,
+     "end": 274.175,
+     "text": "Not size:",
+     "extra_pause": 0.255
+    },
+    {
+     "start": 274.326,
+     "end": 276.021,
+     "text": "Mistral went smaller.",
+     "extra_pause": 0.15
+    },
+    {
+     "start": 276.081,
+     "end": 280.398,
+     "text": "The files show how each token wakes up only a few percent of the model.",
+     "extra_pause": 0.06
+    },
+    {
+     "start": 280.482,
+     "end": 284.6,
+     "text": "What they cannot show is the training that made those few percent this good.",
+     "extra_pause": 0.083
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "only a few percent",
+     "kind": "span",
+     "picture": 278.278,
+     "word": 278.579,
+     "after_picture": 0.301
+    },
+    {
+     "phrase": "What they cannot show",
+     "kind": "cue",
+     "picture": 280.4,
+     "word": 280.7,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "text": "Not bigger. Smaller, and better. Thanks for watching.",
+   "at": 286.573,
+   "pieces": [
+    {
+     "start": 286.573,
+     "end": 288.438,
+     "text": "Not bigger. Smaller, and better.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 288.728,
+     "end": 289.936,
+     "text": "Thanks for watching.",
+     "extra_pause": 0.29
+    }
+   ],
+   "cues": []
+  }
+ ],
+ "video": {
+  "file": "media/Mistral5_1080p60-narrated.mp4",
+  "seconds": 298.1,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.01,
+  "true_peak_db": -1.96
+ }
+}

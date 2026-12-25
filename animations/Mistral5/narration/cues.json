@@ -1,0 +1,692 @@
+{
+ "fps": 60,
+ "wps": 2.72,
+ "voiced": true,
+ "scenes": [
+  {
+   "scene": "Intro",
+   "length": 13.9833,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "Why is everyone apologizing to Mistral? Start with a scoreboard. Then open the weights.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Scoreboard",
+   "length": 36.3167,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Start with Large 4, shipped in October: Mistral's biggest model ever, with more than a trillion parameters. On today's Artificial Analysis index, it scores twenty four: the bottom quartile of large open models.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Large 4",
+       "word": 2,
+       "t": 1.0,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "a trillion",
+       "word": 14,
+       "t": 5.775,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "twenty four",
+       "word": 24,
+       "t": 10.645,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the bottom quartile",
+       "word": 26,
+       "t": 11.8167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 15.25,
+     "text": "Now add nine of the leading open-weight models, as the board stands this week. Most are smaller. Most score higher. The two best are Chinese, and the very best is also the biggest: Kimi, at two point eight trillion parameters. But Mistral's biggest model was being beaten by models half its size.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Now add",
+       "word": 0,
+       "t": 15.25,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "Most are smaller",
+       "word": 14,
+       "t": 19.74,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Most score higher",
+       "word": 17,
+       "t": 21.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "The two best",
+       "word": 20,
+       "t": 23.0667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Kimi",
+       "word": 33,
+       "t": 27.1833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "But Mistral's biggest",
+       "word": 40,
+       "t": 30.5667,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Links",
+   "length": 45.6,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Then, on December seventeenth, Mistral posts two magnet links. No words. Just two file names, the way it released its first models three years ago.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "two magnet links",
+       "word": 6,
+       "t": 3.1167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 11.4,
+     "text": "Read the small one. Ninety five billion parameters. Seven billion active for each token: about the size of the whole Mistral 7B, three years ago. Four-bit expert weights. Sixty three gigabytes in all, small enough for a single GPU.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Ninety five",
+       "word": 4,
+       "t": 13.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Seven billion",
+       "word": 8,
+       "t": 15.6167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Mistral 7B",
+       "word": 20,
+       "t": 19.7,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Four-bit",
+       "word": 25,
+       "t": 22.5333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Sixty three",
+       "word": 28,
+       "t": 24.55,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "single GPU",
+       "word": 37,
+       "t": 27.2,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 29.8833,
+     "text": "Now put them on the board. Nano scores thirty three: nine points above Large 4, at less than a tenth of its size. Flash scores thirty seven. Only two open models beat it, and both have more parameters.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Nano scores",
+       "word": 6,
+       "t": 31.6,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "nine points",
+       "word": 10,
+       "t": 33.6667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "less than a tenth",
+       "word": 16,
+       "t": 35.55,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Flash scores",
+       "word": 23,
+       "t": 37.6333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Only two",
+       "word": 27,
+       "t": 39.8167,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Experts",
+   "length": 54.0333,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "How is it built? Open the big one, Flash. Every weight file begins with a table of contents. We read all thirteen: seventy seven thousand tensors, and not one weight downloaded.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Open the big one",
+       "word": 4,
+       "t": 1.85,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "table of contents",
+       "word": 15,
+       "t": 5.65,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "We read all thirteen",
+       "word": 18,
+       "t": 7.3667,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "and not one",
+       "word": 26,
+       "t": 11.14,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 13.65,
+     "text": "Add up the shapes, and ninety six percent of Flash's language model sits in one place: small networks called experts. Five hundred and twelve of them, in each of thirty six layers. Each of their weights is stored in four bits, which is how the whole model fits in two hundred and fifty eight gigabytes.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Add up",
+       "word": 0,
+       "t": 13.65,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "ninety six",
+       "word": 5,
+       "t": 15.05,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "small networks",
+       "word": 16,
+       "t": 19.15,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Five hundred and twelve",
+       "word": 20,
+       "t": 21.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "thirty six layers",
+       "word": 29,
+       "t": 23.9333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "four bits",
+       "word": 39,
+       "t": 27.3167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "the whole model fits",
+       "word": 44,
+       "t": 28.85,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 33.0833,
+     "text": "For every token, a router scores all of them, and runs only ten. One shared expert always runs. So each token wakes up under two percent of the routed experts. Add everything that always runs, and that is twenty four billion parameters out of four hundred and twenty two: about six percent.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "a router scores",
+       "word": 3,
+       "t": 34.1667,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "only ten",
+       "word": 11,
+       "t": 36.3083,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "One shared",
+       "word": 13,
+       "t": 37.6,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "under two percent",
+       "word": 23,
+       "t": 41.5167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Add everything",
+       "word": 30,
+       "t": 44.2,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "twenty four billion",
+       "word": 38,
+       "t": 46.8167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "about six percent",
+       "word": 49,
+       "t": 50.7,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Shortcut",
+   "length": 39.0833,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Each expert is small on purpose. Flash's working vector holds five thousand six hundred and thirty two numbers. Before the experts see it, it is squeezed down to fifteen hundred and thirty six.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "working vector",
+       "word": 7,
+       "t": 3.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "squeezed down",
+       "word": 25,
+       "t": 9.9667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 14.0333,
+     "text": "So one expert costs twenty two million parameters. The shared expert works at full width, and costs eighty one million.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "twenty two million",
+       "word": 4,
+       "t": 15.2833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "full width",
+       "word": 13,
+       "t": 18.85,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "eighty one",
+       "word": 17,
+       "t": 20.2833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 22.9667,
+     "text": "And here is the shortcut. Usually, experts wait for attention to finish. Here, the router and the ten experts read the token before attention runs, so both can work at the same time. Only the shared expert waits.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Usually",
+       "word": 5,
+       "t": 24.8,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Here, the router",
+       "word": 12,
+       "t": 28.3,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "at the same time",
+       "word": 29,
+       "t": 33.5,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Only the shared",
+       "word": 33,
+       "t": 35.1,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Stack",
+   "length": 41.65,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Here is Flash's whole stack, the way Mistral wrote it: one letter per layer, ninety two letters.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "one letter",
+       "word": 10,
+       "t": 3.68,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 7.3167,
+     "text": "E is an expert layer. The star is ordinary attention, and only twelve layers have it. Even that is sparse. With a million tokens of context, an indexer picks at most two thousand and forty eight of them for each new token: one in five hundred and twelve.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "E is",
+       "word": 0,
+       "t": 7.3167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "The star",
+       "word": 5,
+       "t": 9.2667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a million tokens",
+       "word": 21,
+       "t": 15.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "an indexer picks",
+       "word": 26,
+       "t": 17.5333,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "one in five hundred",
+       "word": 42,
+       "t": 21.5333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 25.4833,
+     "text": "M marks forty layers of a linear attention called Gated DeltaProduct. It keeps a memory of fixed size, and rewrites it three times per token. A longer context does not make that memory bigger.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "M marks",
+       "word": 0,
+       "t": 25.4833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a memory of fixed size",
+       "word": 13,
+       "t": 30.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "three times",
+       "word": 21,
+       "t": 33.2,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "A longer context",
+       "word": 25,
+       "t": 35.0167,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "FinePrint",
+   "length": 55.7167,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "So, is Mistral owed an apology? For doing more with less, yes. But read the fine print. Flash is not the best open model: Kimi still leads by six points. And on coding agents, DeepSeek wins, forty nine to forty three.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "For doing more",
+       "word": 6,
+       "t": 2.9,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Flash is not",
+       "word": 17,
+       "t": 7.0,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "Kimi still leads",
+       "word": 24,
+       "t": 9.438,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Kimi still leads",
+       "word": 24,
+       "t": 9.45,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "on coding agents",
+       "word": 31,
+       "t": 12.15,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 17.55,
+     "text": "The weights are open, but not open source. Run them as a service, or make more than a billion dollars a year in revenue, and you need a separate licence from Mistral. Mistral did not do it alone: both models were pretrained with NVIDIA, and parts of the design come from NVIDIA's Nemotron and from DeepSeek. And both are still previews.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "as a service",
+       "word": 10,
+       "t": 21.0667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a billion dollars",
+       "word": 17,
+       "t": 22.7667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "separate licence",
+       "word": 28,
+       "t": 25.5667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Mistral did not",
+       "word": 32,
+       "t": 27.7,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "pretrained with NVIDIA",
+       "word": 41,
+       "t": 30.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "parts of the design",
+       "word": 45,
+       "t": 32.35,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "NVIDIA's Nemotron",
+       "word": 51,
+       "t": 33.75,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "from DeepSeek",
+       "word": 54,
+       "t": 35.2167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "still previews",
+       "word": 59,
+       "t": 37.4,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 39.9333,
+     "text": "So what changed in seven weeks? Not size: Mistral went smaller. The files show how each token wakes up only a few percent of the model. What they cannot show is the training that made those few percent this good.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "only a few percent",
+       "word": 19,
+       "t": 47.6113,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "What they cannot show",
+       "word": 26,
+       "t": 49.7333,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "length": 11.6667,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "Not bigger. Smaller, and better. Thanks for watching.",
+     "anchors": []
+    }
+   ]
+  }
+ ]
+}

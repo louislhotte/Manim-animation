@@ -1,0 +1,12 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "card_start": {
+  "Intro": 1.8
+ },
+ "spoken": {
+  "pretrained": "pre-trained"
+ },
+ "numbers": {},
+ "title": "Why is everyone apologizing to Mistral? (narrated)"
+}
