@@ -1,0 +1,40 @@
+{
+ "voice": "af_heart",
+ "speed": 0.9,
+ "card_start": {},
+ "spoken": {
+  "pretraining": "pre-training"
+ },
+ "numbers": {
+  "5": "five",
+  ".6": "point six",
+  ".2": "point two",
+  ".5": "point five",
+  "10": "ten",
+  "39": "thirty nine percent",
+  "82": "eighty two",
+  "65": "sixty five",
+  "91": "ninety one",
+  "4": "four",
+  "50": "fifty percent",
+  "14": "fourteen dollars",
+  "56": "fifty six",
+  "1": "one",
+  ".28": "dollar twenty eight",
+  "11th": "eleventh",
+  "62": "sixty two",
+  "70": "seventy",
+  "13": "thirteen",
+  "17": "seventeen",
+  "24": "twenty four",
+  "144": "a hundred and forty four",
+  "3d": "three d",
+  "12": "twelve",
+  "048": "thousand and forty eight",
+  "44": "forty four",
+  "540": "five hundred and forty",
+  "94": "ninety four percent",
+  "everyone": "every one"
+ },
+ "title": "Opus 5.6 is available. I am impressed (narrated)"
+}

@@ -1,0 +1,739 @@
+{
+ "fps": 60,
+ "wps": 2.71,
+ "voiced": true,
+ "scenes": [
+  {
+   "scene": "Intro",
+   "length": 17.6333,
+   "lines": [
+    {
+     "t0": 1.5,
+     "text": "A cheaper model just beat the one above it. Opus five point six is out. In Anthropic's own numbers, it scores above Fable, a model from the tier they placed above Opus. I'm impressed.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "I'm impressed",
+       "word": 32,
+       "t": 13.3333,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Scores",
+   "length": 47.3,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Ten benchmarks, straight from Anthropic's table. From coding to robotics. First, the old Opus.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "From coding",
+       "word": 6,
+       "t": 3.4833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "First, the old Opus",
+       "word": 10,
+       "t": 5.5667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 8.0333,
+     "text": "Now the new one. Robotics, in simulation, jumps from thirty nine percent to eighty two. Visual reasoning, from sixty five to ninety one.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Robotics",
+       "word": 4,
+       "t": 9.35,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Visual reasoning",
+       "word": 15,
+       "t": 14.3167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 18.0833,
+     "text": "Beating the old Opus is one thing. The real test is Fable five point two.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Fable five point two",
+       "word": 11,
+       "t": 21.45,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 23.8,
+     "text": "The first Fable came out in June as a Mythos class model, the tier Anthropic placed above Opus.",
+     "anchors": []
+    },
+    {
+     "t0": 30.5333,
+     "text": "And the new Opus is ahead of it. On every row.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "ahead of it",
+       "word": 5,
+       "t": 31.4167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 34.4667,
+     "text": "Two of those leads are three points or less, and the table has no error bars.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Two of those leads",
+       "word": 0,
+       "t": 34.4667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 39.8333,
+     "text": "It doesn't win everything. On business workflows, Gemini four Neon is still in front.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "On business workflows",
+       "word": 4,
+       "t": 41.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Gemini four Neon",
+       "word": 7,
+       "t": 43.0,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Cost",
+   "length": 51.7333,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "One catch. Those scores are at the top effort settings, the expensive ones.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "at the top effort settings",
+       "word": 5,
+       "t": 2.5667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 6.2167,
+     "text": "So take the coding benchmark, and plot score against cost per task. Each dot is an effort level.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "the coding benchmark",
+       "word": 2,
+       "t": 6.5833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "cost per task",
+       "word": 9,
+       "t": 9.05,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Each dot",
+       "word": 12,
+       "t": 10.7,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 13.3,
+     "text": "Fable gets better as you spend more, then tops out. Fifty percent, for fourteen dollars a task.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "then tops out",
+       "word": 7,
+       "t": 15.125,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "fourteen dollars",
+       "word": 13,
+       "t": 17.7167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 20.15,
+     "text": "Now Opus five point six, on its cheapest setting.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "on its cheapest setting",
+       "word": 5,
+       "t": 21.8833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 23.9667,
+     "text": "Fifty six percent. For a dollar twenty eight.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Fifty six",
+       "word": 0,
+       "t": 23.9667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a dollar twenty eight",
+       "word": 4,
+       "t": 25.8167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 27.8667,
+     "text": "Its cheapest setting beats Fable's best. At one eleventh of the cost.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "beats Fable's best",
+       "word": 3,
+       "t": 28.8833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "one eleventh",
+       "word": 7,
+       "t": 30.9,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 33.1833,
+     "text": "Spend the same on the old Opus, and you land far below.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "the old Opus",
+       "word": 4,
+       "t": 33.8333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "far below",
+       "word": 10,
+       "t": 35.6,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 37.2833,
+     "text": "Similar story on the general intelligence index. Fable's best is sixty two. The new Opus matches it for about an eighth of the cost, by Anthropic's estimate.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "sixty two",
+       "word": 10,
+       "t": 41.7667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "matches it",
+       "word": 15,
+       "t": 43.9167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "an eighth",
+       "word": 19,
+       "t": 45.0,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 48.65,
+     "text": "Then it keeps going.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Engineer",
+   "length": 37.7,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Enough charts. Anthropic also published videos of the work, sped up. First job, a circuit board that's also an electric motor.",
+     "anchors": []
+    },
+    {
+     "t0": 9.9167,
+     "text": "Each model starts from Anthropic's drawings and rules, with feedback along the way. It picks the parts, draws the circuit, lays out the board.",
+     "anchors": []
+    },
+    {
+     "t0": 19.4833,
+     "text": "Then the requirements change, and the board has to be reworked.",
+     "anchors": []
+    },
+    {
+     "t0": 25.8833,
+     "text": "At the end, seventy automated checks, in simulation. The old Opus never passed them all. The new one passed every check, in three runs out of five.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "The old Opus never",
+       "word": 8,
+       "t": 29.7333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "The new one",
+       "word": 15,
+       "t": 32.2,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "three runs",
+       "word": 22,
+       "t": 34.2,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Computer",
+   "length": 49.6,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Now take the code away. A jigsaw puzzle, solved the way you'd solve it. Look at the screen, move the mouse, one piece at a time.",
+     "anchors": []
+    },
+    {
+     "t0": 9.2167,
+     "text": "The new Opus finished in all five runs, in thirteen to seventeen minutes. In this run, the old one was stopped at twenty four pieces. Out of a hundred and forty four.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "all five runs",
+       "word": 5,
+       "t": 10.6333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 24.4333,
+     "text": "Same rule in Blender, a three D program. Mouse and keyboard, nothing else. The job is the Golden Gate Bridge.",
+     "anchors": []
+    },
+    {
+     "t0": 32.8,
+     "text": "Dawn.",
+     "anchors": []
+    },
+    {
+     "t0": 37.0,
+     "text": "Then midday.",
+     "anchors": []
+    },
+    {
+     "t0": 41.2,
+     "text": "Sunset.",
+     "anchors": []
+    },
+    {
+     "t0": 44.0,
+     "text": "And night.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Pictures",
+   "length": 53.8167,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "This is one continuous zoom. From above a redwood forest, down to the atoms inside a needle.",
+     "anchors": []
+    },
+    {
+     "t0": 7.4833,
+     "text": "Opus isn't an image model, or a video model. So it made this the way a programmer would. It wrote software that draws it.",
+     "anchors": []
+    },
+    {
+     "t0": 18.0833,
+     "text": "This one's a pancake commercial. Anthropic asked for a fluid simulator and a renderer. Opus built both from scratch.",
+     "anchors": []
+    },
+    {
+     "t0": 26.3,
+     "text": "And slow motion, from simulations it wrote and a three D program. A water balloon bursting. A match catching fire. Popcorn popping.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "A match",
+       "word": 16,
+       "t": 32.728,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "Popcorn",
+       "word": 20,
+       "t": 34.678,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 37.4,
+     "text": "It builds things people can use, too. A garden planner inside a spreadsheet. Five designs for one bakery. A whiteboard sketch, turned into an app prototype. Twelve interface controls, rethought.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "Five designs",
+       "word": 13,
+       "t": 42.835,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "A whiteboard sketch",
+       "word": 18,
+       "t": 45.31,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "Twelve interface controls",
+       "word": 26,
+       "t": 48.823,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Sonnet",
+   "length": 40.55,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Then there's Sonnet five point six, the everyday model. Per token, it costs half as much as Opus.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "half as much",
+       "word": 13,
+       "t": 4.9833,
+       "lead": 0.85
+      }
+     ]
+    },
+    {
+     "t0": 7.7667,
+     "text": "It's more dependable than Sonnet five point five on high volume work. Take one thousand and forty eight edits to a slide deck. It got every one right. The previous Sonnet missed forty four.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "Take",
+       "word": 12,
+       "t": 12.4037,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "one thousand and forty eight edits",
+       "word": 13,
+       "t": 12.6667,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "It got every one right",
+       "word": 23,
+       "t": 16.3317,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "The previous Sonnet",
+       "word": 28,
+       "t": 18.2667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 21.2833,
+     "text": "Or an audit. Five hundred and forty pages, with errors planted in them. It found ninety four percent. The previous Sonnet found sixty five.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "ninety four percent",
+       "word": 15,
+       "t": 27.7303,
+       "lead": -0.5
+      },
+      {
+       "kind": "cue",
+       "phrase": "The previous Sonnet",
+       "word": 18,
+       "t": 28.9333,
+       "lead": 0.1
+      },
+      {
+       "kind": "span",
+       "phrase": "sixty five",
+       "word": 22,
+       "t": 30.6653,
+       "lead": -0.3
+      }
+     ]
+    },
+    {
+     "t0": 31.85,
+     "text": "And it checks an app against its design, down to two pixels.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Block",
+   "length": 48.0833,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Opus five point six steps aside in four fields.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "steps aside",
+       "word": 4,
+       "t": 1.7167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 4.3833,
+     "text": "One is research on pretraining large language models. That means training data, tokenizers, architectures, optimizers, and scaling.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "research on pretraining",
+       "word": 2,
+       "t": 4.7333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "training data",
+       "word": 10,
+       "t": 8.65,
+       "lead": 0.25
+      },
+      {
+       "kind": "cue",
+       "phrase": "tokenizers",
+       "word": 12,
+       "t": 9.7667,
+       "lead": 0.25
+      },
+      {
+       "kind": "cue",
+       "phrase": "architectures",
+       "word": 13,
+       "t": 10.95,
+       "lead": 0.25
+      },
+      {
+       "kind": "cue",
+       "phrase": "optimizers",
+       "word": 14,
+       "t": 12.0167,
+       "lead": 0.25
+      },
+      {
+       "kind": "cue",
+       "phrase": "scaling",
+       "word": 16,
+       "t": 12.9833,
+       "lead": 0.25
+      }
+     ]
+    },
+    {
+     "t0": 14.3667,
+     "text": "A classifier catches those requests. It also catches some it shouldn't.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "It also catches",
+       "word": 5,
+       "t": 17.1167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 19.6333,
+     "text": "In Anthropic's apps, it hands them to Opus five point five, and you get a notice. Anthropic estimates that's fewer than one session in a thousand.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "it hands them",
+       "word": 3,
+       "t": 21.05,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a notice",
+       "word": 14,
+       "t": 24.1,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "fewer than one session",
+       "word": 19,
+       "t": 26.85,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 29.6833,
+     "text": "It was also trained to know less about pretraining research.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "to know less",
+       "word": 4,
+       "t": 30.6333,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 33.75,
+     "text": "One of Anthropic's reasons is that a model good at improving models could be used to build new ones with no safeguards.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "could be used to build",
+       "word": 12,
+       "t": 38.1833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "new ones with no safeguards",
+       "word": 17,
+       "t": 39.2667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 42.0167,
+     "text": "The decision has drawn criticism. Anthropic had said it would.",
+     "anchors": []
+    }
+   ]
+  },
+  {
+   "scene": "Close",
+   "length": 10.4667,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "So. In Anthropic's numbers, a model from the tier above just got beaten from below, at a fraction of the cost. I'm impressed.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "beaten from below",
+       "word": 12,
+       "t": 4.4,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a fraction of the cost",
+       "word": 16,
+       "t": 5.6833,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "length": 10.95,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "Thanks for watching.",
+     "anchors": []
+    }
+   ]
+  }
+ ]
+}

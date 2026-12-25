@@ -1,0 +1,427 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "Opus56_1080p60-narrated.mp4",
+ "script_words": 763,
+ "heard_words": 764,
+ "differences": [
+  {
+   "script": "anthropic's",
+   "heard": "anthropix's",
+   "at": 7.24
+  },
+  {
+   "script": "anthropic's",
+   "heard": "anthropix",
+   "at": 19.81
+  },
+  {
+   "script": "percent",
+   "heard": "",
+   "at": 89.8
+  },
+  {
+   "script": "a",
+   "heard": "one",
+   "at": 91.07
+  },
+  {
+   "script": "anthropic's",
+   "heard": "anthropics",
+   "at": 111.76
+  },
+  {
+   "script": "anthropic's",
+   "heard": "anthropics",
+   "at": 128.0
+  },
+  {
+   "script": "three",
+   "heard": "3",
+   "at": 151.16
+  },
+  {
+   "script": "two",
+   "heard": "2",
+   "at": 292.55
+  },
+  {
+   "script": "pretraining",
+   "heard": "pre training",
+   "at": 304.13
+  },
+  {
+   "script": "",
+   "heard": "that",
+   "at": 306.71
+  },
+  {
+   "script": "anthropic's",
+   "heard": "anthropics",
+   "at": 318.33
+  },
+  {
+   "script": "anthropic",
+   "heard": "anthropics",
+   "at": 323.98
+  },
+  {
+   "script": "pretraining",
+   "heard": "pre training",
+   "at": 330.27
+  },
+  {
+   "script": "thanks for watching",
+   "heard": "thank you",
+   "at": 357.13
+  }
+ ],
+ "written_over_silence": [],
+ "word_median_offset": -0.022,
+ "word_95pct_spread": 0.279,
+ "word_max_spread": 1.46,
+ "cues": [
+  {
+   "phrase": "I'm impressed",
+   "picture": 13.333,
+   "placed": 13.633,
+   "heard": 13.667
+  },
+  {
+   "phrase": "From coding",
+   "picture": 21.117,
+   "placed": 21.413,
+   "heard": 21.382
+  },
+  {
+   "phrase": "First, the old Opus",
+   "picture": 23.2,
+   "placed": 23.503,
+   "heard": 23.395
+  },
+  {
+   "phrase": "Robotics",
+   "picture": 26.983,
+   "placed": 27.299,
+   "heard": 27.132
+  },
+  {
+   "phrase": "Visual reasoning",
+   "picture": 31.95,
+   "placed": 32.249,
+   "heard": 32.235
+  },
+  {
+   "phrase": "Fable five point two",
+   "picture": 39.083,
+   "placed": 39.382,
+   "heard": 39.38
+  },
+  {
+   "phrase": "ahead of it",
+   "picture": 49.05,
+   "placed": 49.366,
+   "heard": 49.38
+  },
+  {
+   "phrase": "Two of those leads",
+   "picture": 52.1,
+   "placed": 52.395,
+   "heard": 52.377
+  },
+  {
+   "phrase": "On business workflows",
+   "picture": 59.217,
+   "placed": 59.506,
+   "heard": 59.525
+  },
+  {
+   "phrase": "Gemini four Neon",
+   "picture": 60.633,
+   "placed": 60.944,
+   "heard": 60.887
+  },
+  {
+   "phrase": "at the top effort settings",
+   "picture": 67.5,
+   "placed": 67.799,
+   "heard": 67.82
+  },
+  {
+   "phrase": "the coding benchmark",
+   "picture": 71.517,
+   "placed": 71.817,
+   "heard": 71.8
+  },
+  {
+   "phrase": "cost per task",
+   "picture": 73.983,
+   "placed": 74.282,
+   "heard": 74.22
+  },
+  {
+   "phrase": "Each dot",
+   "picture": 75.633,
+   "placed": 75.933,
+   "heard": 75.895
+  },
+  {
+   "phrase": "then tops out",
+   "picture": 80.058,
+   "placed": 80.358,
+   "heard": 80.345
+  },
+  {
+   "phrase": "fourteen dollars",
+   "picture": 82.65,
+   "placed": 82.95,
+   "heard": 82.94
+  },
+  {
+   "phrase": "on its cheapest setting",
+   "picture": 86.817,
+   "placed": 87.116,
+   "heard": 87.142
+  },
+  {
+   "phrase": "Fifty six",
+   "picture": 88.9,
+   "placed": 89.175,
+   "heard": 89.347
+  },
+  {
+   "phrase": "beats Fable's best",
+   "picture": 93.817,
+   "placed": 94.116,
+   "heard": 94.04
+  },
+  {
+   "phrase": "one eleventh",
+   "picture": 95.833,
+   "placed": 96.132,
+   "heard": 96.1
+  },
+  {
+   "phrase": "the old Opus",
+   "picture": 98.767,
+   "placed": 99.079,
+   "heard": 99.1
+  },
+  {
+   "phrase": "far below",
+   "picture": 100.533,
+   "placed": 100.832,
+   "heard": 100.76
+  },
+  {
+   "phrase": "sixty two",
+   "picture": 106.7,
+   "placed": 106.987,
+   "heard": 106.98
+  },
+  {
+   "phrase": "matches it",
+   "picture": 108.85,
+   "placed": 109.147,
+   "heard": 109.1
+  },
+  {
+   "phrase": "an eighth",
+   "picture": 109.933,
+   "placed": 110.247,
+   "heard": 110.2
+  },
+  {
+   "phrase": "The old Opus never",
+   "picture": 146.4,
+   "placed": 146.698,
+   "heard": 146.71
+  },
+  {
+   "phrase": "The new one",
+   "picture": 148.867,
+   "placed": 149.171,
+   "heard": 149.207
+  },
+  {
+   "phrase": "all five runs",
+   "picture": 165.0,
+   "placed": 165.3,
+   "heard": 165.28
+  },
+  {
+   "phrase": "A match",
+   "picture": 236.695,
+   "placed": 236.995,
+   "heard": 237.015
+  },
+  {
+   "phrase": "Popcorn",
+   "picture": 238.645,
+   "placed": 238.945,
+   "heard": 238.913
+  },
+  {
+   "phrase": "Five designs",
+   "picture": 246.802,
+   "placed": 247.102,
+   "heard": 247.025
+  },
+  {
+   "phrase": "A whiteboard sketch",
+   "picture": 249.277,
+   "placed": 249.577,
+   "heard": 249.583
+  },
+  {
+   "phrase": "Twelve interface controls",
+   "picture": 252.79,
+   "placed": 253.09,
+   "heard": 252.998
+  },
+  {
+   "phrase": "half as much",
+   "picture": 262.767,
+   "placed": 263.6,
+   "heard": 263.56
+  },
+  {
+   "phrase": "Take",
+   "picture": 270.187,
+   "placed": 270.487,
+   "heard": 270.466
+  },
+  {
+   "phrase": "one thousand and forty eight edits",
+   "picture": 270.45,
+   "placed": 270.762,
+   "heard": 270.74
+  },
+  {
+   "phrase": "It got every one right",
+   "picture": 274.115,
+   "placed": 274.415,
+   "heard": 274.43
+  },
+  {
+   "phrase": "The previous Sonnet",
+   "picture": 276.05,
+   "placed": 276.365,
+   "heard": 276.407
+  },
+  {
+   "phrase": "ninety four percent",
+   "picture": 285.514,
+   "placed": 285.358,
+   "heard": 285.32
+  },
+  {
+   "phrase": "The previous Sonnet",
+   "picture": 286.717,
+   "placed": 287.155,
+   "heard": 287.2
+  },
+  {
+   "phrase": "sixty five",
+   "picture": 288.449,
+   "placed": 288.493,
+   "heard": 288.42
+  },
+  {
+   "phrase": "steps aside",
+   "picture": 300.05,
+   "placed": 300.349,
+   "heard": 300.34
+  },
+  {
+   "phrase": "research on pretraining",
+   "picture": 303.067,
+   "placed": 303.367,
+   "heard": 303.38
+  },
+  {
+   "phrase": "training data",
+   "picture": 306.983,
+   "placed": 307.282,
+   "heard": 307.24
+  },
+  {
+   "phrase": "tokenizers",
+   "picture": 308.1,
+   "placed": 308.398,
+   "heard": 308.058
+  },
+  {
+   "phrase": "architectures",
+   "picture": 309.283,
+   "placed": 309.585,
+   "heard": 309.45
+  },
+  {
+   "phrase": "optimizers",
+   "picture": 310.35,
+   "placed": 310.651,
+   "heard": 310.593
+  },
+  {
+   "phrase": "scaling",
+   "picture": 311.317,
+   "placed": 311.614,
+   "heard": 311.62
+  },
+  {
+   "phrase": "It also catches",
+   "picture": 315.45,
+   "placed": 315.75,
+   "heard": 315.808
+  },
+  {
+   "phrase": "it hands them",
+   "picture": 319.383,
+   "placed": 319.683,
+   "heard": 319.702
+  },
+  {
+   "phrase": "a notice",
+   "picture": 322.433,
+   "placed": 322.733,
+   "heard": 322.74
+  },
+  {
+   "phrase": "fewer than one session",
+   "picture": 325.183,
+   "placed": 325.483,
+   "heard": 325.48
+  },
+  {
+   "phrase": "to know less",
+   "picture": 328.967,
+   "placed": 329.266,
+   "heard": 329.22
+  },
+  {
+   "phrase": "could be used to build",
+   "picture": 336.517,
+   "placed": 336.814,
+   "heard": 336.36
+  },
+  {
+   "phrase": "new ones with no safeguards",
+   "picture": 337.6,
+   "placed": 337.901,
+   "heard": 337.84
+  },
+  {
+   "phrase": "beaten from below",
+   "picture": 350.817,
+   "placed": 351.114,
+   "heard": 351.06
+  },
+  {
+   "phrase": "a fraction of the cost",
+   "picture": 352.1,
+   "placed": 352.414,
+   "heard": 352.44
+  }
+ ],
+ "text": "A cheaper model just beat the one above it. Opus 5.6 is out. In Anthropix's own numbers, it scores above Fable, a model from the tier they placed above Opus. I'm impressed. Ten benchmarks straight from Anthropix table. From coding to robotics. First, the old Opus. Now the new one. robotics in simulation jumps from 39% to 82, visual reasoning from 65 to 91. Beating the old opus is one thing. The real test is fable 5.2. The first fable came out in June as a mythos class model, the tier anthropic placed above opus. And the new opus is ahead of it, on every row. Two of those leads are three points or less, and the table has no error bars. It doesn't win everything. On business workflows, Gemini 4 Neon is still in front. One catch. Those scores are at the top effort settings, the expensive ones. So take the coding benchmark and plot score against cost per task. Each dot is an effort level. Fable gets better as you spend more, then tops out. 50% for $14 a task. Now Opus 5.6 on its cheapest setting. 56% for $1.28. Its cheapest setting beats Fable's Best at 1 11th of the cost. Spend the same on the old Opus and you land far below. Similar story on the General Intelligence Index. Fable's Best is 62. The new Opus matches it for about an eighth of the cost by anthropics estimate then it keeps going enough charts anthropic also published videos of the work sped up first job a circuit board that's also an electric motor each model starts from anthropics drawings and rules with feedback along the way it picks the parts draws the circuit lays out the board then the requirements change and the board has to be reworked. At the end, 70 automated checks in simulation. The old Opus never passed them all. The new one passed every check in 3 runs out of 5. Now take the code away. A jigsaw puzzle solved the way you'd solve it. Look at the screen, move the mouse one piece at a time. The new opus finished in all five runs in 13 to 17 minutes. In this run, the old one was stopped at 24 pieces, out of 144. Same rule in Blender, a 3D program. Mouse and keyboard, nothing else. The job is the Golden Gate Bridge. Dawn. Then midday. Sunset and night. This is one continuous zoom, from above a redwood forest down to the atoms inside a needle. Opus isn't an image model or a video model, so it made this the way a programmer would. It wrote software that draws it. This one's a pancake commercial. Anthropic asked for a fluid simulator and a renderer. Opus built both from scratch. And slow motion, from simulations it wrote and a 3D program. A water balloon bursting. A match catching fire. Popcorn popping. It builds things people can use, too. A garden planner inside a spreadsheet. Five designs for one bakery. A whiteboard sketch turned into an app prototype. 12 interface controls rethought. Then there's Sonnet 5.6, the everyday model. Per token, it costs half as much as Opus. It's more dependable than Sonnet 5.5 on high-volume work. Take 1,048 edits to a slide deck. It got every one right. The previous Sonnet missed 44. Or an audit. 540 pages with errors planted in them. It found 94%. The previous sonnet found 65. And it checks an app against its design, down to 2 pixels. Opus 5.6 steps aside in 4 fields. One is research on pre-training large language models. That That means training data, tokenizers, architectures, optimizers, and scaling. A classifier catches those requests. It also catches some it shouldn't. In Anthropics apps, it hands them to Opus 5.5 and you get a notice. Anthropics estimates that's fewer than one session in a thousand. It was also trained to know less about pre-training research. One of Anthropic's reasons is that a model good at improving models could be used to build new ones with no safeguards. The decision has drawn criticism. Anthropic had said it would. So, in Anthropic's numbers, a model from the tier above just got beaten from below at a fraction of the cost. I'm impressed. Thank you."
+}
