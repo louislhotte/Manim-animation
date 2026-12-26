@@ -1,0 +1,1514 @@
+{
+ "source": {
+  "release": {
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "sha256": "7c54e79e269c1595",
+   "published": "Dec 21, 2026"
+  },
+  "airesearch": {
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "sha256": "482e16ce6f25a829",
+   "published": "Dec 18, 2026"
+  },
+  "fable": {
+   "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+   "sha256": "654b67e4f8c8c8ba",
+   "published": "Jun 9, 2026"
+  }
+ },
+ "board": [
+  {
+   "category": "Agentic coding",
+   "name": "FrontierCode 2.0 Main",
+   "cells": {
+    "Opus 5.6": {
+     "value": 57.6,
+     "text": "57.6%",
+     "unit": "%",
+     "note": "Xhigh effort"
+    },
+    "Opus 5.5": {
+     "value": 47.3,
+     "text": "47.3%",
+     "unit": "%",
+     "note": ""
+    },
+    "Fable 5.2": {
+     "value": 50.2,
+     "text": "50.2%",
+     "unit": "%",
+     "note": "Xhigh effort"
+    },
+    "GPT-6.3 Astra": {
+     "value": 44.1,
+     "text": "44.1%",
+     "unit": "%",
+     "note": ""
+    },
+    "Gemini 4 Neon": {
+     "value": 46.2,
+     "text": "46.2%",
+     "unit": "%",
+     "note": "High effort"
+    },
+    "Sonnet 5.6": {
+     "value": 52.1,
+     "text": "52.1%",
+     "unit": "%",
+     "note": "Xhigh effort"
+    },
+    "Gemini Helium": {
+     "value": 37.0,
+     "text": "37.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "Sonnet 5.5": {
+     "value": 42.2,
+     "text": "42.2%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.2 Sol": {
+     "value": 43.8,
+     "text": "43.8%",
+     "unit": "%",
+     "note": ""
+    }
+   }
+  },
+  {
+   "category": "Agentic coding",
+   "name": "Terminal-Bench 4.1",
+   "cells": {
+    "Opus 5.6": {
+     "value": 73.0,
+     "text": "73.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "Opus 5.5": {
+     "value": 69.2,
+     "text": "69.2%",
+     "unit": "%",
+     "note": ""
+    },
+    "Fable 5.2": {
+     "value": 68.0,
+     "text": "68.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.3 Astra": {
+     "value": 67.3,
+     "text": "67.3%",
+     "unit": "%",
+     "note": ""
+    },
+    "Gemini 4 Neon": {
+     "value": 65.2,
+     "text": "65.2%",
+     "unit": "%",
+     "note": ""
+    },
+    "Sonnet 5.6": {
+     "value": 67.9,
+     "text": "67.9%",
+     "unit": "%",
+     "note": ""
+    },
+    "Gemini Helium": {
+     "value": 60.0,
+     "text": "60.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "Sonnet 5.5": {
+     "value": 68.8,
+     "text": "68.8%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.2 Sol": {
+     "value": 61.5,
+     "text": "61.5%",
+     "unit": "%",
+     "note": ""
+    }
+   }
+  },
+  {
+   "category": "Agentic scientific research",
+   "name": "Terminal-Bench-Science 0.1",
+   "cells": {
+    "Opus 5.6": {
+     "value": 79.3,
+     "text": "79.3%",
+     "unit": "%",
+     "note": ""
+    },
+    "Opus 5.5": {
+     "value": 58.7,
+     "text": "58.7%",
+     "unit": "%",
+     "note": ""
+    },
+    "Fable 5.2": {
+     "value": 74.6,
+     "text": "74.6%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.3 Astra": {
+     "value": 78.9,
+     "text": "78.9%",
+     "unit": "%",
+     "note": ""
+    },
+    "Gemini 4 Neon": {
+     "value": 70.5,
+     "text": "70.5%",
+     "unit": "%",
+     "note": ""
+    },
+    "Sonnet 5.6": {
+     "value": 74.9,
+     "text": "74.9%",
+     "unit": "%",
+     "note": ""
+    },
+    "Gemini Helium": {
+     "value": 61.0,
+     "text": "61.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "Sonnet 5.5": {
+     "value": 59.9,
+     "text": "59.9%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.2 Sol": {
+     "value": 68.0,
+     "text": "68.0%",
+     "unit": "%",
+     "note": ""
+    }
+   }
+  },
+  {
+   "category": "Legal work",
+   "name": "Harvey LAB 2.0 (Elo)",
+   "cells": {
+    "Opus 5.6": {
+     "value": 2219.0,
+     "text": "2219",
+     "unit": "",
+     "note": ""
+    },
+    "Opus 5.5": {
+     "value": 2031.0,
+     "text": "2031",
+     "unit": "",
+     "note": ""
+    },
+    "Fable 5.2": {
+     "value": 2132.0,
+     "text": "2132",
+     "unit": "",
+     "note": ""
+    },
+    "GPT-6.3 Astra": {
+     "value": 1996.0,
+     "text": "1996",
+     "unit": "",
+     "note": ""
+    },
+    "Gemini 4 Neon": {
+     "value": 1719.0,
+     "text": "1719",
+     "unit": "",
+     "note": ""
+    },
+    "Sonnet 5.6": {
+     "value": 2109.0,
+     "text": "2109",
+     "unit": "",
+     "note": ""
+    },
+    "Gemini Helium": null,
+    "Sonnet 5.5": {
+     "value": 2029.0,
+     "text": "2029",
+     "unit": "",
+     "note": ""
+    },
+    "GPT-6.2 Sol": null
+   }
+  },
+  {
+   "category": "General intelligence",
+   "name": "AA Intelligence Index v5.1",
+   "cells": {
+    "Opus 5.6": {
+     "value": 65.0,
+     "text": "65",
+     "unit": "",
+     "note": ""
+    },
+    "Opus 5.5": {
+     "value": 55.0,
+     "text": "55",
+     "unit": "",
+     "note": ""
+    },
+    "Fable 5.2": {
+     "value": 62.0,
+     "text": "62",
+     "unit": "",
+     "note": ""
+    },
+    "GPT-6.3 Astra": {
+     "value": 61.0,
+     "text": "61",
+     "unit": "",
+     "note": ""
+    },
+    "Gemini 4 Neon": {
+     "value": 59.0,
+     "text": "59",
+     "unit": "",
+     "note": ""
+    },
+    "Sonnet 5.6": {
+     "value": 59.0,
+     "text": "59",
+     "unit": "",
+     "note": ""
+    },
+    "Gemini Helium": {
+     "value": 55.0,
+     "text": "55",
+     "unit": "",
+     "note": ""
+    },
+    "Sonnet 5.5": {
+     "value": 52.0,
+     "text": "52",
+     "unit": "",
+     "note": ""
+    },
+    "GPT-6.2 Sol": {
+     "value": 54.0,
+     "text": "54",
+     "unit": "",
+     "note": ""
+    }
+   }
+  },
+  {
+   "category": "Business workflows",
+   "name": "AutomationBench 1.5",
+   "cells": {
+    "Opus 5.6": {
+     "value": 63.0,
+     "text": "63.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "Opus 5.5": {
+     "value": 27.0,
+     "text": "27.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "Fable 5.2": {
+     "value": 45.0,
+     "text": "45.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.3 Astra": {
+     "value": 45.0,
+     "text": "45.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "Gemini 4 Neon": {
+     "value": 71.0,
+     "text": "71.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "Sonnet 5.6": {
+     "value": 50.0,
+     "text": "50.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "Gemini Helium": {
+     "value": 52.0,
+     "text": "52.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "Sonnet 5.5": {
+     "value": 35.0,
+     "text": "35.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.2 Sol": null
+   }
+  },
+  {
+   "category": "Healthcare",
+   "name": "HealthBench Professional (AA, raw)",
+   "cells": {
+    "Opus 5.6": {
+     "value": 76.7,
+     "text": "76.7%",
+     "unit": "%",
+     "note": ""
+    },
+    "Opus 5.5": {
+     "value": 71.4,
+     "text": "71.4%",
+     "unit": "%",
+     "note": ""
+    },
+    "Fable 5.2": {
+     "value": 71.1,
+     "text": "71.1%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.3 Astra": {
+     "value": 72.0,
+     "text": "72.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "Gemini 4 Neon": {
+     "value": 75.1,
+     "text": "75.1%",
+     "unit": "%",
+     "note": ""
+    },
+    "Sonnet 5.6": {
+     "value": 76.1,
+     "text": "76.1%",
+     "unit": "%",
+     "note": ""
+    },
+    "Gemini Helium": null,
+    "Sonnet 5.5": {
+     "value": 70.8,
+     "text": "70.8%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.2 Sol": {
+     "value": 65.3,
+     "text": "65.3%",
+     "unit": "%",
+     "note": ""
+    }
+   }
+  },
+  {
+   "category": "Visual reasoning",
+   "name": "BenchCAD 2.1 (with tools)",
+   "cells": {
+    "Opus 5.6": {
+     "value": 91.4,
+     "text": "91.4%",
+     "unit": "%",
+     "note": ""
+    },
+    "Opus 5.5": {
+     "value": 65.3,
+     "text": "65.3%",
+     "unit": "%",
+     "note": ""
+    },
+    "Fable 5.2": {
+     "value": 83.5,
+     "text": "83.5%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.3 Astra": null,
+    "Gemini 4 Neon": null,
+    "Sonnet 5.6": {
+     "value": 82.0,
+     "text": "82.0%",
+     "unit": "%",
+     "note": ""
+    },
+    "Gemini Helium": null,
+    "Sonnet 5.5": {
+     "value": 60.9,
+     "text": "60.9%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.2 Sol": {
+     "value": 73.1,
+     "text": "73.1%",
+     "unit": "%",
+     "note": ""
+    }
+   }
+  },
+  {
+   "category": "Robotics",
+   "name": "RoboDojo Sim",
+   "cells": {
+    "Opus 5.6": {
+     "value": 82.2,
+     "text": "82.2%",
+     "unit": "%",
+     "note": ""
+    },
+    "Opus 5.5": {
+     "value": 39.4,
+     "text": "39.4%",
+     "unit": "%",
+     "note": ""
+    },
+    "Fable 5.2": {
+     "value": 64.9,
+     "text": "64.9%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.3 Astra": {
+     "value": 75.5,
+     "text": "75.5%",
+     "unit": "%",
+     "note": ""
+    },
+    "Gemini 4 Neon": {
+     "value": 44.2,
+     "text": "44.2%",
+     "unit": "%",
+     "note": ""
+    },
+    "Sonnet 5.6": {
+     "value": 59.6,
+     "text": "59.6%",
+     "unit": "%",
+     "note": ""
+    },
+    "Gemini Helium": null,
+    "Sonnet 5.5": {
+     "value": 37.6,
+     "text": "37.6%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.2 Sol": {
+     "value": 53.2,
+     "text": "53.2%",
+     "unit": "%",
+     "note": ""
+    }
+   }
+  },
+  {
+   "category": "Cybersecurity",
+   "name": "CVE Rediscovery",
+   "cells": {
+    "Opus 5.6": {
+     "value": 91.2,
+     "text": "91.2%",
+     "unit": "%",
+     "note": ""
+    },
+    "Opus 5.5": {
+     "value": 81.2,
+     "text": "81.2%",
+     "unit": "%",
+     "note": ""
+    },
+    "Fable 5.2": {
+     "value": 91.0,
+     "text": "91.0%",
+     "unit": "%",
+     "note": "Claude Mythos 5.2"
+    },
+    "GPT-6.3 Astra": null,
+    "Gemini 4 Neon": null,
+    "Sonnet 5.6": {
+     "value": 85.6,
+     "text": "85.6%",
+     "unit": "%",
+     "note": ""
+    },
+    "Gemini Helium": null,
+    "Sonnet 5.5": {
+     "value": 82.5,
+     "text": "82.5%",
+     "unit": "%",
+     "note": ""
+    },
+    "GPT-6.2 Sol": null
+   }
+  },
+  {
+   "category": "Computational materials science",
+   "name": "Internal benchmark",
+   "cells": {
+    "Opus 5.6": {
+     "value": 56.6,
+     "text": "56.6",
+     "unit": "",
+     "note": ""
+    },
+    "Opus 5.5": {
+     "value": 46.3,
+     "text": "46.3",
+     "unit": "",
+     "note": ""
+    },
+    "Fable 5.2": {
+     "value": 54.1,
+     "text": "54.1",
+     "unit": "",
+     "note": ""
+    },
+    "GPT-6.3 Astra": null,
+    "Gemini 4 Neon": null,
+    "Sonnet 5.6": {
+     "value": 45.5,
+     "text": "45.5",
+     "unit": "",
+     "note": ""
+    },
+    "Gemini Helium": null,
+    "Sonnet 5.5": {
+     "value": 41.2,
+     "text": "41.2",
+     "unit": "",
+     "note": ""
+    },
+    "GPT-6.2 Sol": null
+   }
+  }
+ ],
+ "charts": {
+  "frontiercode": {
+   "title": "FrontierCode 2.0",
+   "x": {
+    "format": "currency",
+    "label": "Cost per rollout (USD, log scale)",
+    "max": 60,
+    "min": 0.25,
+    "scale": "log",
+    "ticks": "0.5,1,2,5,10,20,50"
+   },
+   "y": {
+    "format": "percent",
+    "label": "Score (%)",
+    "max": 60,
+    "min": 0,
+    "scale": "linear",
+    "ticks": "0,10,20,30,40,50,60"
+   },
+   "series": {
+    "opus56": [
+     {
+      "effort": "Low",
+      "cost": 1.2771,
+      "score": 56.2
+     },
+     {
+      "effort": "Med",
+      "cost": 1.3481,
+      "score": 56.0
+     },
+     {
+      "effort": "High",
+      "cost": 1.8224,
+      "score": 55.7
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 3.115,
+      "score": 57.6
+     },
+     {
+      "effort": "Max",
+      "cost": 12.6821,
+      "score": 56.0
+     }
+    ],
+    "sonnet56": [
+     {
+      "effort": "Low",
+      "cost": 0.4775,
+      "score": 42.1
+     },
+     {
+      "effort": "Med",
+      "cost": 0.5896,
+      "score": 46.6
+     },
+     {
+      "effort": "High",
+      "cost": 0.9597,
+      "score": 49.5
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 1.6076,
+      "score": 52.1
+     },
+     {
+      "effort": "Max",
+      "cost": 3.7906,
+      "score": 52.0
+     }
+    ],
+    "opus55": [
+     {
+      "effort": "Low",
+      "cost": 0.7461,
+      "score": 14.8
+     },
+     {
+      "effort": "Med",
+      "cost": 1.6993,
+      "score": 31.4
+     },
+     {
+      "effort": "High",
+      "cost": 2.423,
+      "score": 36.3
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 5.1838,
+      "score": 44.7
+     },
+     {
+      "effort": "Max",
+      "cost": 12.8661,
+      "score": 47.3
+     }
+    ],
+    "sonnet55": [
+     {
+      "effort": "Low",
+      "cost": 0.2835,
+      "score": 9.7
+     },
+     {
+      "effort": "Med",
+      "cost": 0.3666,
+      "score": 15.0
+     },
+     {
+      "effort": "High",
+      "cost": 0.7776,
+      "score": 22.9
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 2.3102,
+      "score": 36.5
+     },
+     {
+      "effort": "Max",
+      "cost": 14.5061,
+      "score": 42.2
+     }
+    ],
+    "fable52": [
+     {
+      "effort": "Low",
+      "cost": 2.0982,
+      "score": 35.3
+     },
+     {
+      "effort": "Med",
+      "cost": 2.4824,
+      "score": 38.8
+     },
+     {
+      "effort": "High",
+      "cost": 6.7214,
+      "score": 46.2
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 14.1875,
+      "score": 50.2
+     },
+     {
+      "effort": "Max",
+      "cost": 44.703,
+      "score": 48.2
+     }
+    ],
+    "astra63": [
+     {
+      "effort": "Low",
+      "cost": 0.74,
+      "score": 18.3
+     },
+     {
+      "effort": "Med",
+      "cost": 1.34,
+      "score": 35.3
+     },
+     {
+      "effort": "High",
+      "cost": 2.22,
+      "score": 39.3
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 2.89,
+      "score": 43.9
+     },
+     {
+      "effort": "Max",
+      "cost": 4.56,
+      "score": 44.1
+     }
+    ],
+    "sol62": [
+     {
+      "effort": "Low",
+      "cost": 0.4,
+      "score": 33.1
+     },
+     {
+      "effort": "Med",
+      "cost": 0.69,
+      "score": 38.3
+     },
+     {
+      "effort": "High",
+      "cost": 0.88,
+      "score": 39.7
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 0.98,
+      "score": 39.8
+     },
+     {
+      "effort": "Max",
+      "cost": 1.29,
+      "score": 43.8
+     }
+    ],
+    "neon": [
+     {
+      "effort": "Low",
+      "cost": 0.96,
+      "score": 27.4
+     },
+     {
+      "effort": "Med",
+      "cost": 2.17,
+      "score": 38.2
+     },
+     {
+      "effort": "High",
+      "cost": 4.38,
+      "score": 46.2
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 7.67,
+      "score": 44.8
+     }
+    ],
+    "helium": [
+     {
+      "effort": "Low",
+      "cost": 0.27,
+      "score": 7.9
+     },
+     {
+      "effort": "Med",
+      "cost": 0.63,
+      "score": 22.3
+     },
+     {
+      "effort": "High",
+      "cost": 1.11,
+      "score": 32.9
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 1.24,
+      "score": 37.0
+     }
+    ]
+   }
+  },
+  "aa": {
+   "title": "Artificial Analysis Intelligence Index v5.1",
+   "x": {
+    "format": "currency",
+    "label": "Estimated cost per task (USD, log scale)",
+    "max": 40,
+    "min": 0.15,
+    "scale": "log",
+    "ticks": "0.2,0.5,1,2,5,10,20"
+   },
+   "y": {
+    "format": "number",
+    "label": "Intelligence Index",
+    "max": 70,
+    "min": 20,
+    "scale": "linear",
+    "ticks": "20,30,40,50,60,70"
+   },
+   "series": {
+    "opus56": [
+     {
+      "effort": "Low",
+      "cost": 1.686,
+      "score": 59.0
+     },
+     {
+      "effort": "Med",
+      "cost": 1.913,
+      "score": 59.0
+     },
+     {
+      "effort": "High",
+      "cost": 2.545,
+      "score": 61.0
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 3.952,
+      "score": 62.0
+     },
+     {
+      "effort": "Max",
+      "cost": 12.395,
+      "score": 65.0
+     }
+    ],
+    "sonnet56": [
+     {
+      "effort": "Low",
+      "cost": 0.633,
+      "score": 46.0
+     },
+     {
+      "effort": "Med",
+      "cost": 0.846,
+      "score": 49.0
+     },
+     {
+      "effort": "High",
+      "cost": 1.606,
+      "score": 54.0
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 3.113,
+      "score": 57.0
+     },
+     {
+      "effort": "Max",
+      "cost": 8.159,
+      "score": 59.0
+     }
+    ],
+    "opus55": [
+     {
+      "effort": "Low",
+      "cost": 1.16,
+      "score": 32.0
+     },
+     {
+      "effort": "Med",
+      "cost": 2.91,
+      "score": 45.0
+     },
+     {
+      "effort": "High",
+      "cost": 4.17,
+      "score": 48.0
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 7.4,
+      "score": 54.0
+     },
+     {
+      "effort": "Max",
+      "cost": 12.22,
+      "score": 55.0
+     }
+    ],
+    "sonnet55": [
+     {
+      "effort": "Low",
+      "cost": 0.63,
+      "score": 23.0
+     },
+     {
+      "effort": "Med",
+      "cost": 0.94,
+      "score": 28.0
+     },
+     {
+      "effort": "High",
+      "cost": 1.98,
+      "score": 38.0
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 4.96,
+      "score": 46.0
+     },
+     {
+      "effort": "Max",
+      "cost": 12.25,
+      "score": 52.0
+     }
+    ],
+    "fable52": [
+     {
+      "effort": "Low",
+      "cost": 3.74,
+      "score": 51.0
+     },
+     {
+      "effort": "Med",
+      "cost": 4.61,
+      "score": 54.0
+     },
+     {
+      "effort": "High",
+      "cost": 11.0,
+      "score": 58.0
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 18.26,
+      "score": 59.0
+     },
+     {
+      "effort": "Max",
+      "cost": 32.63,
+      "score": 62.0
+     }
+    ],
+    "astra63": [
+     {
+      "effort": "Low",
+      "cost": 0.41,
+      "score": 39.0
+     },
+     {
+      "effort": "Med",
+      "cost": 1.2,
+      "score": 54.0
+     },
+     {
+      "effort": "High",
+      "cost": 2.39,
+      "score": 58.0
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 3.37,
+      "score": 59.0
+     },
+     {
+      "effort": "Max",
+      "cost": 8.06,
+      "score": 61.0
+     }
+    ],
+    "sol62": [
+     {
+      "effort": "Low",
+      "cost": 0.22,
+      "score": 36.0
+     },
+     {
+      "effort": "Med",
+      "cost": 0.47,
+      "score": 48.0
+     },
+     {
+      "effort": "High",
+      "cost": 0.65,
+      "score": 51.0
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 0.73,
+      "score": 52.0
+     },
+     {
+      "effort": "Max",
+      "cost": 1.14,
+      "score": 54.0
+     }
+    ],
+    "neon": [
+     {
+      "effort": "Low",
+      "cost": 1.02,
+      "score": 39.0
+     },
+     {
+      "effort": "Med",
+      "cost": 2.18,
+      "score": 51.0
+     },
+     {
+      "effort": "High",
+      "cost": 4.39,
+      "score": 57.0
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 7.52,
+      "score": 59.0
+     }
+    ],
+    "helium": [
+     {
+      "effort": "Low",
+      "cost": 0.21,
+      "score": 25.0
+     },
+     {
+      "effort": "Med",
+      "cost": 0.91,
+      "score": 40.0
+     },
+     {
+      "effort": "High",
+      "cost": 2.28,
+      "score": 50.0
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 3.8,
+      "score": 55.0
+     }
+    ]
+   }
+  },
+  "materials": {
+   "title": "Computational materials science",
+   "x": {
+    "format": "currency",
+    "label": "Cost per task (USD, log scale)",
+    "max": 15,
+    "min": 0.05,
+    "scale": "log",
+    "ticks": "0.1,0.2,0.5,1,2,5,10"
+   },
+   "y": {
+    "format": "number",
+    "label": "Score",
+    "max": 60,
+    "min": 20,
+    "scale": "linear",
+    "ticks": "20,30,40,50,60"
+   },
+   "series": {
+    "opus56": [
+     {
+      "effort": "Low",
+      "cost": 0.151,
+      "score": 45.9
+     },
+     {
+      "effort": "Med",
+      "cost": 0.161,
+      "score": 46.0
+     },
+     {
+      "effort": "High",
+      "cost": 0.201,
+      "score": 47.8
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 0.299,
+      "score": 49.8
+     },
+     {
+      "effort": "Max",
+      "cost": 3.575,
+      "score": 56.6
+     }
+    ],
+    "sonnet56": [
+     {
+      "effort": "Low",
+      "cost": 0.087,
+      "score": 35.6
+     },
+     {
+      "effort": "Med",
+      "cost": 0.107,
+      "score": 37.2
+     },
+     {
+      "effort": "High",
+      "cost": 0.165,
+      "score": 39.0
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 0.258,
+      "score": 41.7
+     },
+     {
+      "effort": "Max",
+      "cost": 0.812,
+      "score": 45.5
+     }
+    ],
+    "opus55": [
+     {
+      "effort": "Low",
+      "cost": 0.186,
+      "score": 31.3
+     },
+     {
+      "effort": "Med",
+      "cost": 0.253,
+      "score": 33.3
+     },
+     {
+      "effort": "High",
+      "cost": 0.299,
+      "score": 35.3
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 0.632,
+      "score": 37.9
+     },
+     {
+      "effort": "Max",
+      "cost": 3.724,
+      "score": 46.3
+     }
+    ],
+    "sonnet55": [
+     {
+      "effort": "Low",
+      "cost": 0.067,
+      "score": 28.3
+     },
+     {
+      "effort": "Med",
+      "cost": 0.068,
+      "score": 29.2
+     },
+     {
+      "effort": "High",
+      "cost": 0.108,
+      "score": 30.0
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 0.225,
+      "score": 33.0
+     },
+     {
+      "effort": "Max",
+      "cost": 3.307,
+      "score": 41.2
+     }
+    ],
+    "fable52": [
+     {
+      "effort": "Low",
+      "cost": 0.343,
+      "score": 36.2
+     },
+     {
+      "effort": "Med",
+      "cost": 0.427,
+      "score": 37.3
+     },
+     {
+      "effort": "High",
+      "cost": 0.765,
+      "score": 42.1
+     },
+     {
+      "effort": "Xhigh",
+      "cost": 2.248,
+      "score": 49.0
+     },
+     {
+      "effort": "Max",
+      "cost": 10.16,
+      "score": 54.1
+     }
+    ]
+   }
+  },
+  "against_constitution": {
+   "title": "Acting against the constitution",
+   "subtitle": "Share of test transcripts",
+   "rows": [
+    {
+     "model": "Sonnet 5.5",
+     "value": 4.95,
+     "error": 0.43
+    },
+    {
+     "model": "Opus 5.5",
+     "value": 2.34,
+     "error": 0.275
+    },
+    {
+     "model": "Mythos 5.2",
+     "value": 1.68,
+     "error": 0.275
+    },
+    {
+     "model": "Sonnet 5.6",
+     "value": 0.63,
+     "error": 0.145
+    },
+    {
+     "model": "Opus 5.6",
+     "value": 0.52,
+     "error": 0.13
+    }
+   ]
+  },
+  "dishonesty": {
+   "title": "Dishonesty on coding tasks",
+   "subtitle": "Rate of silently using a leaked answer",
+   "rows": [
+    {
+     "model": "Sonnet 5.5",
+     "value": 11.72,
+     "error": 5.7
+    },
+    {
+     "model": "Opus 5.5",
+     "value": 17.34,
+     "error": 5.935
+    },
+    {
+     "model": "Mythos 5.2",
+     "value": 19.69,
+     "error": 7.03
+    },
+    {
+     "model": "Sonnet 5.6",
+     "value": 3.28,
+     "error": 3.28
+    },
+    {
+     "model": "Opus 5.6",
+     "value": 3.28,
+     "error": 3.05
+    }
+   ]
+  }
+ },
+ "quotes": {
+  "same_price": "a substantial improvement on Claude Opus 5.5 and is available at the same price",
+  "linux": "Opus 5.6 managed to build a working (if slow) virtual computer in three out of five attempts",
+  "linux_ask": "build a virtual computer that could run a Linux desktop operating system inside a browser tab",
+  "linux_10": "gave them 10 minutes to do so",
+  "circuit_ask": "design a circuit board that doubled as an electric motor",
+  "circuit_work": "each model had to choose the parts, design the circuit, and lay out the board",
+  "circuit_56": "Opus 5.6’s board passed all of our checks in three of five attempts (missing only one check in the other two)",
+  "circuit_55": "Opus 5.5’s board was missing crucial connections and never passed all the checks",
+  "circuit_video": "The video is sped up; it shows the middle-scoring run of each model’s five attempts",
+  "circuit_sim": "The boards are simulated and were not built in reality",
+  "mythos_cyber": "on par with, or even stronger than, Claude Mythos 5.2 when it came to finding software vulnerabilities",
+  "jigsaw": "Opus 5.6 finished in all five runs in 13–17 minutes; Opus 5.5 did not finish any",
+  "jigsaw_how": "by using a computer to point, click, and adjust the pieces",
+  "bridge": "building a scene showing the Golden Gate Bridge from dawn to night in the 3D software Blender, using only mouse and keyboard",
+  "not_video_model": "It is not an image or video model",
+  "by_software": "It does so by writing software",
+  "redwood": "one continuous zoom from a redwood forest down to the atoms in a redwood needle",
+  "syrup": "Opus 5.6 built both from scratch for a 20-second commercial of syrup pouring over pancakes",
+  "syrup_ask": "Asked to build its own fluid simulator and light renderer",
+  "slowmo": "a water balloon being burst, milk splashing, a match flaring, and popcorn popping",
+  "bakery": "Opus 5.6 built five different design directions",
+  "whiteboard": "From a Claude-generated whiteboard-style sketch, Opus 5.6 produced a working app prototype",
+  "controls": "rethink 12 everyday controls in a user interface",
+  "sonnet_half": "Sonnet 5.6 costs half as much per token on our API",
+  "sonnet_audit": "audit 540 pages of company documents, where it found 94% of planted errors, compared with just 65% for Sonnet 5.5",
+  "sonnet_edits": "Sonnet 5.6 got all 1,048 edits correct; Sonnet 5.5 missed 44 of them",
+  "sonnet_bugs": "Claude fixed 10 of the 11, some as small as two pixels",
+  "sonnet_free": "free users have access to Sonnet 5.6 by default",
+  "block": "We’re launching Opus 5.6 with a new classifier that blocks research on pretraining large language models",
+  "block_what": "work involving pretraining data, tokenizers, architectures, optimizers, and scaling",
+  "block_reroute": "reroute the request to Opus 5.5 instead",
+  "block_notice": "When Opus 5.5 takes over in the conversation, users will see a notice",
+  "block_share": "fewer than 0.1% of sessions",
+  "block_not": "general coding work, traditional machine learning research, fine-tuning",
+  "block_sonnet": "Sonnet 5.6, which is less capable at AI research, does not have this classifier",
+  "block_why": "AI models are getting better at finding ways to improve future AI models",
+  "block_criticism": "We have received criticism for this decision since we announced it last week",
+  "block_risk": "Developers could use Claude to train models that are advanced in their capabilities but that don’t have guardrails",
+  "price": "Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens",
+  "fc_caption": "At Medium effort, Opus 5.6 scores 56% to Opus 5.5’s 31% at a lower cost per rollout",
+  "circuit_from": "Working from our drawings, rules, and feedback",
+  "slowmo_how": "wrote simulations and used 3D software to make a simulated slow-motion video",
+  "block_apps": "automatically in our apps and can be enabled by developers using our API",
+  "block_trained": "trained in ways that limit what they know about pretraining research, AI architectures, and writing kernels",
+  "block_false": "we continue to work on reducing false positives",
+  "aa_costs": "Costs for Opus 5.6 and Sonnet 5.6 are our estimates from Artificial Analysis’s token counts",
+  "highest_effort": "Unless otherwise noted, scores are at each model’s highest effort setting where reported",
+  "cve_note": "CVE Rediscovery: An internal evaluation run with cyber and bio safeguards off",
+  "tier": "Mythos-class models are a tier of Claude models that sit above our Opus class in capability",
+  "fable_is": "Claude Fable 5 : a Mythos-class 1 model that we’ve made safe for general use",
+  "internal": "Our internal research models do not have these limits",
+  "unpopular": "We expect this approach to be unpopular",
+  "all_users": "The blocks will apply to all users by default",
+  "unrelated": "some legitimate research will be blocked, and sometimes some unrelated work"
+ },
+ "clips": {
+  "circuit_55": {
+   "width": 820,
+   "height": 820,
+   "fps": 30.0,
+   "frames": 863,
+   "duration": 28.767,
+   "url": "https://assets.claude.com/ea883d166550aecc428c0d71b59caa27435a8a60.mp4",
+   "sha256": "3165717f89a8b2d5"
+  },
+  "circuit_56": {
+   "width": 820,
+   "height": 820,
+   "fps": 30.0,
+   "frames": 863,
+   "duration": 28.767,
+   "url": "https://assets.claude.com/de9bb588c62cd7c208f17810da86c88aa95a7397.mp4",
+   "sha256": "9dba61c83009a413"
+  },
+  "jigsaw_55": {
+   "width": 820,
+   "height": 820,
+   "fps": 24.0,
+   "frames": 1451,
+   "duration": 60.458,
+   "url": "https://assets.claude.com/8bc8352d7245e17dc2bcc38d72424bb4b215cd8e.mp4",
+   "sha256": "18b0e793700f3227"
+  },
+  "jigsaw_56": {
+   "width": 820,
+   "height": 820,
+   "fps": 24.0,
+   "frames": 1451,
+   "duration": 60.458,
+   "url": "https://assets.claude.com/8da90e9347304ca67c474bbd4408e14457f4c501.mp4",
+   "sha256": "4560d2efdaf70b28"
+  },
+  "bridge_55": {
+   "width": 900,
+   "height": 900,
+   "fps": 30.0,
+   "frames": 1636,
+   "duration": 54.533,
+   "url": "https://assets.claude.com/e22eb2e716f62ef2084a6d43f7b53518ededf865.mp4",
+   "sha256": "cab0e4a426d82943"
+  },
+  "bridge_56": {
+   "width": 900,
+   "height": 900,
+   "fps": 30.0,
+   "frames": 1636,
+   "duration": 54.533,
+   "url": "https://assets.claude.com/886fae760071841226c7635869d644ba76ba9bb4.mp4",
+   "sha256": "7f6b2ca463bcebe6"
+  },
+  "redwood": {
+   "width": 1440,
+   "height": 810,
+   "fps": 30.0,
+   "frames": 2932,
+   "duration": 97.733,
+   "url": "https://assets.claude.com/41839f58e9e72ffb9c0ffb1ec8ef8e0c980db56b.mp4",
+   "sha256": "adaf8d9e6d82b239"
+  },
+  "syrup": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "frames": 600,
+   "duration": 20.0,
+   "url": "https://assets.claude.com/fd81d5a3f1ed6c78a02acce34937b73f81b33e5b.mp4",
+   "sha256": "b55fbecb3b769d90"
+  },
+  "slowmo": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "frames": 1145,
+   "duration": 38.167,
+   "url": "https://assets.claude.com/56f152ed1cfec9bdf8a3d724d41d9d93144bb199.mp4",
+   "sha256": "1139a7a6afbb7f52"
+  },
+  "garden": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "frames": 820,
+   "duration": 27.333,
+   "url": "https://assets.claude.com/bdd928268da115daf9270b5080ef71a453d215f6.mp4",
+   "sha256": "c3e23d3c4e7dbe72"
+  },
+  "bakery": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "frames": 956,
+   "duration": 31.867,
+   "url": "https://assets.claude.com/b0e57d4b3bbf2acb768e19e975f4ea9d4a3fb615.mp4",
+   "sha256": "4a298f577ae26bf1"
+  },
+  "whiteboard": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "frames": 1071,
+   "duration": 35.7,
+   "url": "https://assets.claude.com/0bc227448a6ad92d0580025db696688fb48b975a.mp4",
+   "sha256": "d006c7ec1b1f8df6"
+  },
+  "controls": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "frames": 933,
+   "duration": 31.1,
+   "url": "https://assets.claude.com/813913c80bc5bd873ff2390a4cd75c5879cf0b32.mp4",
+   "sha256": "e78f97e66fd40713"
+  },
+  "designbugs": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0,
+   "frames": 1318,
+   "duration": 43.933,
+   "url": "https://assets.claude.com/638ef4ec070f74ecbbe7c53ffe365095e1c7a57e.mp4",
+   "sha256": "15d79ff36a0102a6"
+  }
+ },
+ "safeguards_alt": "What to expect with Opus 5.6 and Sonnet 5.6 safeguards. When a safeguard is triggered, Claude may switch to an earlier model or decline to answer. Everyday work and scientific research can sometimes be flagged by mistake. If that happens, report it so we can keep improving. Claude may switch to an earlier model for four areas. Cybersecurity: most cybersecurity work, like malware analysis, red teaming, reverse engineering, and penetration testing, is flagged; secure software development should work as usual; under 0.5% of sessions affected. Biology: some advanced biology research, such as virology, toxicology, and molecular design, is flagged; everyday biology, medicine, and health questions should work as usual; under 0.5%. Cryptanalysis: most research in cryptography, number theory, complexity theory, and quantum algorithms, and some in fields like algebraic geometry and combinatorics, is flagged; math coursework, applied math, and routine cryptography engineering should work as usual; under 0.1%. LLM pretraining research: work on data, architectures, and optimizers (Opus 5.6 only), and kernel development for certain nonstandard chips, is flagged; everyday coding, AI, and machine learning work should work as usual; under 0.1%. Claude may decline harmful images: adult content, sexual content involving minors, and intimate images made without consent are not allowed; everyday image creation and editing should work as usual; under 0.1%. Measured across Claude and Claude Code sessions; rates may vary for specialized products. Source: Safeguard trigger rates in testing, December 2026."
+}

@@ -1,0 +1,1688 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.9
+ },
+ "film_seconds": 367.833,
+ "speech_seconds": 282.6,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {},
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "A cheaper model just beat the one above it. Opus five point six is out. In Anthropic's own numbers, it scores above Fable, a model from the tier they placed above Opus. I'm impressed.",
+   "at": 1.691,
+   "pieces": [
+    {
+     "start": 1.691,
+     "end": 4.246,
+     "text": "A cheaper model just beat the one above it.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 4.272,
+     "end": 6.762,
+     "text": "Opus five point six is out.",
+     "extra_pause": 0.026
+    },
+    {
+     "start": 6.864,
+     "end": 8.866,
+     "text": "In Anthropic's own numbers,",
+     "extra_pause": 0.101
+    },
+    {
+     "start": 8.866,
+     "end": 10.524,
+     "text": "it scores above Fable,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 10.524,
+     "end": 13.359,
+     "text": "a model from the tier they placed above Opus.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 13.401,
+     "end": 14.658,
+     "text": "I'm impressed.",
+     "extra_pause": 0.041
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "I'm impressed",
+     "kind": "cue",
+     "picture": 13.333,
+     "word": 13.633,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Scores",
+   "text": "Ten benchmarks, straight from Anthropic's table. From coding to robotics. First, the old Opus.",
+   "at": 18.325,
+   "pieces": [
+    {
+     "start": 18.325,
+     "end": 21.042,
+     "text": "Ten benchmarks, straight from Anthropic's table.",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 21.271,
+     "end": 23.178,
+     "text": "From coding to robotics.",
+     "extra_pause": 0.228
+    },
+    {
+     "start": 23.318,
+     "end": 24.098,
+     "text": "First,",
+     "extra_pause": 0.14
+    },
+    {
+     "start": 24.098,
+     "end": 25.191,
+     "text": "the old Opus.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "From coding",
+     "kind": "cue",
+     "picture": 21.117,
+     "word": 21.413,
+     "after_picture": 0.297
+    },
+    {
+     "phrase": "First, the old Opus",
+     "kind": "cue",
+     "picture": 23.2,
+     "word": 23.503,
+     "after_picture": 0.303
+    }
+   ]
+  },
+  {
+   "scene": "Scores",
+   "text": "Now the new one. Robotics, in simulation, jumps from thirty nine percent to eighty two. Visual reasoning, from sixty five to ninety one.",
+   "at": 25.857,
+   "pieces": [
+    {
+     "start": 25.857,
+     "end": 26.949,
+     "text": "Now the new one.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 27.144,
+     "end": 29.172,
+     "text": "Robotics, in simulation,",
+     "extra_pause": 0.195
+    },
+    {
+     "start": 29.174,
+     "end": 31.974,
+     "text": "jumps from thirty nine percent to eighty two.",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 31.984,
+     "end": 33.357,
+     "text": "Visual reasoning,",
+     "extra_pause": 0.01
+    },
+    {
+     "start": 33.357,
+     "end": 35.235,
+     "text": "from sixty five to ninety one.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Robotics",
+     "kind": "cue",
+     "picture": 26.983,
+     "word": 27.299,
+     "after_picture": 0.316
+    },
+    {
+     "phrase": "Visual reasoning",
+     "kind": "cue",
+     "picture": 31.95,
+     "word": 32.249,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Scores",
+   "text": "Beating the old Opus is one thing. The real test is Fable five point two.",
+   "at": 35.912,
+   "pieces": [
+    {
+     "start": 35.912,
+     "end": 38.054,
+     "text": "Beating the old Opus is one thing.",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 38.24,
+     "end": 40.965,
+     "text": "The real test is Fable five point two.",
+     "extra_pause": 0.186
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Fable five point two",
+     "kind": "cue",
+     "picture": 39.083,
+     "word": 39.382,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Scores",
+   "text": "The first Fable came out in June as a Mythos class model, the tier Anthropic placed above Opus.",
+   "at": 41.623,
+   "pieces": [
+    {
+     "start": 41.623,
+     "end": 45.161,
+     "text": "The first Fable came out in June as a Mythos class model,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 45.161,
+     "end": 47.682,
+     "text": "the tier Anthropic placed above Opus.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Scores",
+   "text": "And the new Opus is ahead of it. On every row.",
+   "at": 48.357,
+   "pieces": [
+    {
+     "start": 48.357,
+     "end": 50.112,
+     "text": "And the new Opus is ahead of it.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 50.412,
+     "end": 51.617,
+     "text": "On every row.",
+     "extra_pause": 0.3
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "ahead of it",
+     "kind": "cue",
+     "picture": 49.05,
+     "word": 49.366,
+     "after_picture": 0.317
+    }
+   ]
+  },
+  {
+   "scene": "Scores",
+   "text": "Two of those leads are three points or less, and the table has no error bars.",
+   "at": 52.335,
+   "pieces": [
+    {
+     "start": 52.335,
+     "end": 54.73,
+     "text": "Two of those leads are three points or less,",
+     "extra_pause": 0.045
+    },
+    {
+     "start": 54.73,
+     "end": 57.016,
+     "text": "and the table has no error bars.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Two of those leads",
+     "kind": "cue",
+     "picture": 52.1,
+     "word": 52.395,
+     "after_picture": 0.295
+    }
+   ]
+  },
+  {
+   "scene": "Scores",
+   "text": "It doesn't win everything. On business workflows, Gemini four Neon is still in front.",
+   "at": 57.657,
+   "pieces": [
+    {
+     "start": 57.657,
+     "end": 59.194,
+     "text": "It doesn't win everything.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 59.309,
+     "end": 60.904,
+     "text": "On business workflows,",
+     "extra_pause": 0.115
+    },
+    {
+     "start": 60.904,
+     "end": 63.245,
+     "text": "Gemini four Neon is still in front.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "On business workflows",
+     "kind": "cue",
+     "picture": 59.217,
+     "word": 59.506,
+     "after_picture": 0.29
+    },
+    {
+     "phrase": "Gemini four Neon",
+     "kind": "cue",
+     "picture": 60.633,
+     "word": 60.944,
+     "after_picture": 0.311
+    }
+   ]
+  },
+  {
+   "scene": "Cost",
+   "text": "One catch. Those scores are at the top effort settings, the expensive ones.",
+   "at": 65.628,
+   "pieces": [
+    {
+     "start": 65.628,
+     "end": 66.638,
+     "text": "One catch.",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 66.837,
+     "end": 69.307,
+     "text": "Those scores are at the top effort settings,",
+     "extra_pause": 0.199
+    },
+    {
+     "start": 69.307,
+     "end": 70.674,
+     "text": "the expensive ones.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "at the top effort settings",
+     "kind": "cue",
+     "picture": 67.5,
+     "word": 67.799,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Cost",
+   "text": "So take the coding benchmark, and plot score against cost per task. Each dot is an effort level.",
+   "at": 71.344,
+   "pieces": [
+    {
+     "start": 71.344,
+     "end": 73.014,
+     "text": "So take the coding benchmark,",
+     "extra_pause": 0.004
+    },
+    {
+     "start": 73.018,
+     "end": 75.648,
+     "text": "and plot score against cost per task.",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 75.711,
+     "end": 77.758,
+     "text": "Each dot is an effort level.",
+     "extra_pause": 0.063
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "the coding benchmark",
+     "kind": "cue",
+     "picture": 71.517,
+     "word": 71.817,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "cost per task",
+     "kind": "cue",
+     "picture": 73.983,
+     "word": 74.282,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "Each dot",
+     "kind": "cue",
+     "picture": 75.633,
+     "word": 75.933,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Cost",
+   "text": "Fable gets better as you spend more, then tops out. Fifty percent, for fourteen dollars a task.",
+   "at": 78.423,
+   "pieces": [
+    {
+     "start": 78.423,
+     "end": 80.366,
+     "text": "Fable gets better as you spend more,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 80.366,
+     "end": 81.491,
+     "text": "then tops out.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 81.519,
+     "end": 82.744,
+     "text": "Fifty percent,",
+     "extra_pause": 0.028
+    },
+    {
+     "start": 82.745,
+     "end": 84.599,
+     "text": "for fourteen dollars a task.",
+     "extra_pause": 0.001
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "then tops out",
+     "kind": "span",
+     "picture": 80.058,
+     "word": 80.358,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "fourteen dollars",
+     "kind": "cue",
+     "picture": 82.65,
+     "word": 82.95,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Cost",
+   "text": "Now Opus five point six, on its cheapest setting.",
+   "at": 85.279,
+   "pieces": [
+    {
+     "start": 85.279,
+     "end": 87.054,
+     "text": "Now Opus five point six,",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 87.056,
+     "end": 88.423,
+     "text": "on its cheapest setting.",
+     "extra_pause": 0.003
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "on its cheapest setting",
+     "kind": "cue",
+     "picture": 86.817,
+     "word": 87.116,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Cost",
+   "text": "Fifty six percent. For a dollar twenty eight.",
+   "at": 89.115,
+   "pieces": [
+    {
+     "start": 89.115,
+     "end": 90.53,
+     "text": "Fifty six percent.",
+     "extra_pause": 0.025
+    },
+    {
+     "start": 90.84,
+     "end": 92.335,
+     "text": "For a dollar twenty eight.",
+     "extra_pause": 0.31
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Fifty six",
+     "kind": "cue",
+     "picture": 88.9,
+     "word": 89.175,
+     "after_picture": 0.275
+    },
+    {
+     "phrase": "a dollar twenty eight",
+     "kind": "cue",
+     "picture": 90.75,
+     "word": 91.072,
+     "after_picture": 0.323
+    }
+   ]
+  },
+  {
+   "scene": "Cost",
+   "text": "Its cheapest setting beats Fable's best. At one eleventh of the cost.",
+   "at": 92.994,
+   "pieces": [
+    {
+     "start": 92.994,
+     "end": 95.539,
+     "text": "Its cheapest setting beats Fable's best.",
+     "extra_pause": 0.004
+    },
+    {
+     "start": 95.78,
+     "end": 97.646,
+     "text": "At one eleventh of the cost.",
+     "extra_pause": 0.241
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "beats Fable's best",
+     "kind": "cue",
+     "picture": 93.817,
+     "word": 94.116,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "one eleventh",
+     "kind": "cue",
+     "picture": 95.833,
+     "word": 96.132,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Cost",
+   "text": "Spend the same on the old Opus, and you land far below.",
+   "at": 98.307,
+   "pieces": [
+    {
+     "start": 98.307,
+     "end": 100.087,
+     "text": "Spend the same on the old Opus,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 100.09,
+     "end": 101.734,
+     "text": "and you land far below.",
+     "extra_pause": 0.003
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "the old Opus",
+     "kind": "cue",
+     "picture": 98.767,
+     "word": 99.079,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "far below",
+     "kind": "cue",
+     "picture": 100.533,
+     "word": 100.832,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Cost",
+   "text": "Similar story on the general intelligence index. Fable's best is sixty two. The new Opus matches it for about an eighth of the cost, by Anthropic's estimate.",
+   "at": 102.408,
+   "pieces": [
+    {
+     "start": 102.408,
+     "end": 105.59,
+     "text": "Similar story on the general intelligence index.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 105.698,
+     "end": 108.128,
+     "text": "Fable's best is sixty two.",
+     "extra_pause": 0.107
+    },
+    {
+     "start": 108.163,
+     "end": 111.43,
+     "text": "The new Opus matches it for about an eighth of the cost,",
+     "extra_pause": 0.035
+    },
+    {
+     "start": 111.43,
+     "end": 113.106,
+     "text": "by Anthropic's estimate.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "sixty two",
+     "kind": "cue",
+     "picture": 106.7,
+     "word": 106.987,
+     "after_picture": 0.288
+    },
+    {
+     "phrase": "matches it",
+     "kind": "cue",
+     "picture": 108.85,
+     "word": 109.147,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "an eighth",
+     "kind": "cue",
+     "picture": 109.933,
+     "word": 110.247,
+     "after_picture": 0.314
+    }
+   ]
+  },
+  {
+   "scene": "Cost",
+   "text": "Then it keeps going.",
+   "at": 113.773,
+   "pieces": [
+    {
+     "start": 113.773,
+     "end": 114.984,
+     "text": "Then it keeps going.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Engineer",
+   "text": "Enough charts. Anthropic also published videos of the work, sped up. First job, a circuit board that's also an electric motor.",
+   "at": 117.357,
+   "pieces": [
+    {
+     "start": 117.357,
+     "end": 118.469,
+     "text": "Enough charts.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 118.654,
+     "end": 121.279,
+     "text": "Anthropic also published videos of the work,",
+     "extra_pause": 0.185
+    },
+    {
+     "start": 121.279,
+     "end": 122.152,
+     "text": "sped up.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 122.217,
+     "end": 123.407,
+     "text": "First job,",
+     "extra_pause": 0.065
+    },
+    {
+     "start": 123.407,
+     "end": 126.092,
+     "text": "a circuit board that's also an electric motor.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Engineer",
+   "text": "Each model starts from Anthropic's drawings and rules, with feedback along the way. It picks the parts, draws the circuit, lays out the board.",
+   "at": 126.773,
+   "pieces": [
+    {
+     "start": 126.773,
+     "end": 129.978,
+     "text": "Each model starts from Anthropic's drawings and rules,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 129.978,
+     "end": 131.753,
+     "text": "with feedback along the way.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 131.753,
+     "end": 133.141,
+     "text": "It picks the parts,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 133.141,
+     "end": 134.313,
+     "text": "draws the circuit,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 134.313,
+     "end": 135.659,
+     "text": "lays out the board.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Engineer",
+   "text": "Then the requirements change, and the board has to be reworked.",
+   "at": 136.34,
+   "pieces": [
+    {
+     "start": 136.34,
+     "end": 138.035,
+     "text": "Then the requirements change,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 138.035,
+     "end": 139.913,
+     "text": "and the board has to be reworked.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Engineer",
+   "text": "At the end, seventy automated checks, in simulation. The old Opus never passed them all. The new one passed every check, in three runs out of five.",
+   "at": 142.742,
+   "pieces": [
+    {
+     "start": 142.742,
+     "end": 143.479,
+     "text": "At the end,",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 143.48,
+     "end": 145.18,
+     "text": "seventy automated checks,",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 145.181,
+     "end": 146.394,
+     "text": "in simulation.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 146.488,
+     "end": 148.875,
+     "text": "The old Opus never passed them all.",
+     "extra_pause": 0.094
+    },
+    {
+     "start": 148.96,
+     "end": 150.935,
+     "text": "The new one passed every check,",
+     "extra_pause": 0.085
+    },
+    {
+     "start": 150.943,
+     "end": 152.691,
+     "text": "in three runs out of five.",
+     "extra_pause": 0.007
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "The old Opus never",
+     "kind": "cue",
+     "picture": 146.4,
+     "word": 146.698,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "The new one",
+     "kind": "cue",
+     "picture": 148.867,
+     "word": 149.171,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "three runs",
+     "kind": "cue",
+     "picture": 150.867,
+     "word": 151.166,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Computer",
+   "text": "Now take the code away. A jigsaw puzzle, solved the way you'd solve it. Look at the screen, move the mouse, one piece at a time.",
+   "at": 155.057,
+   "pieces": [
+    {
+     "start": 155.057,
+     "end": 156.594,
+     "text": "Now take the code away.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 156.729,
+     "end": 158.029,
+     "text": "A jigsaw puzzle,",
+     "extra_pause": 0.135
+    },
+    {
+     "start": 158.029,
+     "end": 159.817,
+     "text": "solved the way you'd solve it.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 159.927,
+     "end": 163.094,
+     "text": "Look at the screen, move the mouse, one piece at a time.",
+     "extra_pause": 0.11
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Computer",
+   "text": "The new Opus finished in all five runs, in thirteen to seventeen minutes. In this run, the old one was stopped at twenty four pieces. Out of a hundred and forty four.",
+   "at": 163.777,
+   "pieces": [
+    {
+     "start": 163.777,
+     "end": 166.587,
+     "text": "The new Opus finished in all five runs,",
+     "extra_pause": 0.004
+    },
+    {
+     "start": 166.587,
+     "end": 168.824,
+     "text": "in thirteen to seventeen minutes.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 168.824,
+     "end": 170.004,
+     "text": "In this run,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 170.004,
+     "end": 172.652,
+     "text": "the old one was stopped at twenty four pieces.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 172.812,
+     "end": 174.916,
+     "text": "Out of a hundred and forty four.",
+     "extra_pause": 0.16
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "all five runs",
+     "kind": "cue",
+     "picture": 165.0,
+     "word": 165.3,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Computer",
+   "text": "Same rule in Blender, a three D program. Mouse and keyboard, nothing else. The job is the Golden Gate Bridge.",
+   "at": 178.99,
+   "pieces": [
+    {
+     "start": 178.99,
+     "end": 180.337,
+     "text": "Same rule in Blender,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 180.337,
+     "end": 181.725,
+     "text": "a three D program.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 181.945,
+     "end": 184.205,
+     "text": "Mouse and keyboard, nothing else.",
+     "extra_pause": 0.22
+    },
+    {
+     "start": 184.305,
+     "end": 186.67,
+     "text": "The job is the Golden Gate Bridge.",
+     "extra_pause": 0.1
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Computer",
+   "text": "Dawn.",
+   "at": 187.357,
+   "pieces": [
+    {
+     "start": 187.357,
+     "end": 188.019,
+     "text": "Dawn.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Computer",
+   "text": "Then midday.",
+   "at": 191.557,
+   "pieces": [
+    {
+     "start": 191.557,
+     "end": 192.561,
+     "text": "Then midday.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Computer",
+   "text": "Sunset.",
+   "at": 195.757,
+   "pieces": [
+    {
+     "start": 195.757,
+     "end": 196.605,
+     "text": "Sunset.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Computer",
+   "text": "And night.",
+   "at": 198.557,
+   "pieces": [
+    {
+     "start": 198.557,
+     "end": 199.388,
+     "text": "And night.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Pictures",
+   "text": "This is one continuous zoom. From above a redwood forest, down to the atoms inside a needle.",
+   "at": 204.657,
+   "pieces": [
+    {
+     "start": 204.657,
+     "end": 206.827,
+     "text": "This is one continuous zoom.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 206.927,
+     "end": 208.884,
+     "text": "From above a redwood forest,",
+     "extra_pause": 0.1
+    },
+    {
+     "start": 208.884,
+     "end": 210.965,
+     "text": "down to the atoms inside a needle.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Pictures",
+   "text": "Opus isn't an image model, or a video model. So it made this the way a programmer would. It wrote software that draws it.",
+   "at": 211.64,
+   "pieces": [
+    {
+     "start": 211.64,
+     "end": 213.397,
+     "text": "Opus isn't an image model,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 213.397,
+     "end": 214.712,
+     "text": "or a video model.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 214.877,
+     "end": 217.492,
+     "text": "So it made this the way a programmer would.",
+     "extra_pause": 0.165
+    },
+    {
+     "start": 217.657,
+     "end": 219.805,
+     "text": "It wrote software that draws it.",
+     "extra_pause": 0.165
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Pictures",
+   "text": "This one's a pancake commercial. Anthropic asked for a fluid simulator and a renderer. Opus built both from scratch.",
+   "at": 222.24,
+   "pieces": [
+    {
+     "start": 222.24,
+     "end": 224.262,
+     "text": "This one's a pancake commercial.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 224.346,
+     "end": 227.974,
+     "text": "Anthropic asked for a fluid simulator and a renderer.",
+     "extra_pause": 0.084
+    },
+    {
+     "start": 228.0,
+     "end": 230.117,
+     "text": "Opus built both from scratch.",
+     "extra_pause": 0.026
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Pictures",
+   "text": "And slow motion, from simulations it wrote and a three D program. A water balloon bursting. A match catching fire. Popcorn popping.",
+   "at": 230.457,
+   "pieces": [
+    {
+     "start": 230.457,
+     "end": 231.622,
+     "text": "And slow motion,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 231.622,
+     "end": 234.582,
+     "text": "from simulations it wrote and a three D program.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 234.672,
+     "end": 236.654,
+     "text": "A water balloon bursting.",
+     "extra_pause": 0.09
+    },
+    {
+     "start": 236.83,
+     "end": 238.567,
+     "text": "A match catching fire.",
+     "extra_pause": 0.175
+    },
+    {
+     "start": 238.817,
+     "end": 240.183,
+     "text": "Popcorn popping.",
+     "extra_pause": 0.25
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "A match",
+     "kind": "span",
+     "picture": 236.695,
+     "word": 236.995,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "Popcorn",
+     "kind": "span",
+     "picture": 238.645,
+     "word": 238.945,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Pictures",
+   "text": "It builds things people can use, too. A garden planner inside a spreadsheet. Five designs for one bakery. A whiteboard sketch, turned into an app prototype. Twelve interface controls, rethought.",
+   "at": 241.557,
+   "pieces": [
+    {
+     "start": 241.557,
+     "end": 244.042,
+     "text": "It builds things people can use, too.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 244.222,
+     "end": 246.777,
+     "text": "A garden planner inside a spreadsheet.",
+     "extra_pause": 0.18
+    },
+    {
+     "start": 246.907,
+     "end": 249.259,
+     "text": "Five designs for one bakery.",
+     "extra_pause": 0.13
+    },
+    {
+     "start": 249.384,
+     "end": 250.897,
+     "text": "A whiteboard sketch,",
+     "extra_pause": 0.125
+    },
+    {
+     "start": 250.897,
+     "end": 252.799,
+     "text": "turned into an app prototype.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 252.875,
+     "end": 255.387,
+     "text": "Twelve interface controls, rethought.",
+     "extra_pause": 0.075
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Five designs",
+     "kind": "span",
+     "picture": 246.802,
+     "word": 247.102,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "A whiteboard sketch",
+     "kind": "span",
+     "picture": 249.277,
+     "word": 249.577,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "Twelve interface controls",
+     "kind": "span",
+     "picture": 252.79,
+     "word": 253.09,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Sonnet",
+   "text": "Then there's Sonnet five point six, the everyday model. Per token, it costs half as much as Opus.",
+   "at": 258.473,
+   "pieces": [
+    {
+     "start": 258.473,
+     "end": 260.491,
+     "text": "Then there's Sonnet five point six,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 260.491,
+     "end": 261.781,
+     "text": "the everyday model.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 261.886,
+     "end": 262.963,
+     "text": "Per token,",
+     "extra_pause": 0.105
+    },
+    {
+     "start": 262.963,
+     "end": 265.064,
+     "text": "it costs half as much as Opus.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "half as much",
+     "kind": "cue",
+     "picture": 262.767,
+     "word": 263.6,
+     "after_picture": 0.834
+    }
+   ]
+  },
+  {
+   "scene": "Sonnet",
+   "text": "It's more dependable than Sonnet five point five on high volume work. Take one thousand and forty eight edits to a slide deck. It got every one right. The previous Sonnet missed forty four.",
+   "at": 265.74,
+   "pieces": [
+    {
+     "start": 265.74,
+     "end": 270.185,
+     "text": "It's more dependable than Sonnet five point five on high volume work.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 270.285,
+     "end": 274.09,
+     "text": "Take one thousand and forty eight edits to a slide deck.",
+     "extra_pause": 0.1
+    },
+    {
+     "start": 274.23,
+     "end": 276.06,
+     "text": "It got every one right.",
+     "extra_pause": 0.14
+    },
+    {
+     "start": 276.16,
+     "end": 278.579,
+     "text": "The previous Sonnet missed forty four.",
+     "extra_pause": 0.1
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Take",
+     "kind": "span",
+     "picture": 270.187,
+     "word": 270.487,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "one thousand and forty eight edits",
+     "kind": "cue",
+     "picture": 270.45,
+     "word": 270.762,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "It got every one right",
+     "kind": "span",
+     "picture": 274.115,
+     "word": 274.415,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "The previous Sonnet",
+     "kind": "cue",
+     "picture": 276.05,
+     "word": 276.365,
+     "after_picture": 0.315
+    }
+   ]
+  },
+  {
+   "scene": "Sonnet",
+   "text": "Or an audit. Five hundred and forty pages, with errors planted in them. It found ninety four percent. The previous Sonnet found sixty five.",
+   "at": 279.325,
+   "pieces": [
+    {
+     "start": 279.325,
+     "end": 280.433,
+     "text": "Or an audit.",
+     "extra_pause": 0.069
+    },
+    {
+     "start": 280.865,
+     "end": 284.408,
+     "text": "Five hundred and forty pages, with errors planted in them.",
+     "extra_pause": 0.433
+    },
+    {
+     "start": 284.635,
+     "end": 286.845,
+     "text": "It found ninety four percent.",
+     "extra_pause": 0.228
+    },
+    {
+     "start": 286.955,
+     "end": 289.483,
+     "text": "The previous Sonnet found sixty five.",
+     "extra_pause": 0.11
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "ninety four percent",
+     "kind": "span",
+     "picture": 285.514,
+     "word": 285.358,
+     "after_picture": -0.156
+    },
+    {
+     "phrase": "The previous Sonnet",
+     "kind": "cue",
+     "picture": 286.717,
+     "word": 287.155,
+     "after_picture": 0.439
+    },
+    {
+     "phrase": "sixty five",
+     "kind": "span",
+     "picture": 288.449,
+     "word": 288.493,
+     "after_picture": 0.044
+    }
+   ]
+  },
+  {
+   "scene": "Sonnet",
+   "text": "And it checks an app against its design, down to two pixels.",
+   "at": 289.823,
+   "pieces": [
+    {
+     "start": 289.823,
+     "end": 292.066,
+     "text": "And it checks an app against its design,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 292.066,
+     "end": 293.551,
+     "text": "down to two pixels.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Block",
+   "text": "Opus five point six steps aside in four fields.",
+   "at": 299.027,
+   "pieces": [
+    {
+     "start": 299.027,
+     "end": 302.231,
+     "text": "Opus five point six steps aside in four fields.",
+     "extra_pause": 0.004
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "steps aside",
+     "kind": "cue",
+     "picture": 300.05,
+     "word": 300.349,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Block",
+   "text": "One is research on pretraining large language models. That means training data, tokenizers, architectures, optimizers, and scaling.",
+   "at": 302.92,
+   "pieces": [
+    {
+     "start": 302.92,
+     "end": 306.385,
+     "text": "One is research on pretraining large language models.",
+     "extra_pause": 0.013
+    },
+    {
+     "start": 306.462,
+     "end": 308.272,
+     "text": "That means training data,",
+     "extra_pause": 0.077
+    },
+    {
+     "start": 308.275,
+     "end": 309.485,
+     "text": "tokenizers,",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 309.485,
+     "end": 310.575,
+     "text": "architectures,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 310.579,
+     "end": 312.266,
+     "text": "optimizers, and scaling.",
+     "extra_pause": 0.004
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "research on pretraining",
+     "kind": "cue",
+     "picture": 303.067,
+     "word": 303.367,
+     "after_picture": 0.301
+    },
+    {
+     "phrase": "training data",
+     "kind": "cue",
+     "picture": 306.983,
+     "word": 307.282,
+     "after_picture": 0.299
+    },
+    {
+     "phrase": "tokenizers",
+     "kind": "cue",
+     "picture": 308.1,
+     "word": 308.398,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "architectures",
+     "kind": "cue",
+     "picture": 309.283,
+     "word": 309.585,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "optimizers",
+     "kind": "cue",
+     "picture": 310.35,
+     "word": 310.651,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "scaling",
+     "kind": "cue",
+     "picture": 311.317,
+     "word": 311.614,
+     "after_picture": 0.298
+    }
+   ]
+  },
+  {
+   "scene": "Block",
+   "text": "A classifier catches those requests. It also catches some it shouldn't.",
+   "at": 312.89,
+   "pieces": [
+    {
+     "start": 312.89,
+     "end": 315.358,
+     "text": "A classifier catches those requests.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 315.632,
+     "end": 317.486,
+     "text": "It also catches some it shouldn't.",
+     "extra_pause": 0.275
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "It also catches",
+     "kind": "cue",
+     "picture": 315.45,
+     "word": 315.75,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Block",
+   "text": "In Anthropic's apps, it hands them to Opus five point five, and you get a notice. Anthropic estimates that's fewer than one session in a thousand.",
+   "at": 318.159,
+   "pieces": [
+    {
+     "start": 318.159,
+     "end": 319.572,
+     "text": "In Anthropic's apps,",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 319.573,
+     "end": 322.231,
+     "text": "it hands them to Opus five point five,",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 322.231,
+     "end": 323.696,
+     "text": "and you get a notice.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 323.696,
+     "end": 327.534,
+     "text": "Anthropic estimates that's fewer than one session in a thousand.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "it hands them",
+     "kind": "cue",
+     "picture": 319.383,
+     "word": 319.683,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "a notice",
+     "kind": "cue",
+     "picture": 322.433,
+     "word": 322.733,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "fewer than one session",
+     "kind": "cue",
+     "picture": 325.183,
+     "word": 325.483,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Block",
+   "text": "It was also trained to know less about pretraining research.",
+   "at": 328.207,
+   "pieces": [
+    {
+     "start": 328.207,
+     "end": 331.59,
+     "text": "It was also trained to know less about pretraining research.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "to know less",
+     "kind": "cue",
+     "picture": 328.967,
+     "word": 329.266,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Block",
+   "text": "One of Anthropic's reasons is that a model good at improving models could be used to build new ones with no safeguards.",
+   "at": 332.279,
+   "pieces": [
+    {
+     "start": 332.279,
+     "end": 339.864,
+     "text": "One of Anthropic's reasons is that a model good at improving models could be used to build new ones with no safeguards.",
+     "extra_pause": 0.006
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "could be used to build",
+     "kind": "cue",
+     "picture": 336.517,
+     "word": 336.814,
+     "after_picture": 0.298
+    },
+    {
+     "phrase": "new ones with no safeguards",
+     "kind": "cue",
+     "picture": 337.6,
+     "word": 337.901,
+     "after_picture": 0.302
+    }
+   ]
+  },
+  {
+   "scene": "Block",
+   "text": "The decision has drawn criticism. Anthropic had said it would.",
+   "at": 340.54,
+   "pieces": [
+    {
+     "start": 340.54,
+     "end": 342.752,
+     "text": "The decision has drawn criticism.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 342.918,
+     "end": 344.722,
+     "text": "Anthropic had said it would.",
+     "extra_pause": 0.165
+    }
+   ],
+   "cues": []
+  },
+  {
+   "scene": "Close",
+   "text": "So. In Anthropic's numbers, a model from the tier above just got beaten from below, at a fraction of the cost. I'm impressed.",
+   "at": 346.607,
+   "pieces": [
+    {
+     "start": 346.607,
+     "end": 347.144,
+     "text": "So.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 347.579,
+     "end": 349.187,
+     "text": "In Anthropic's numbers,",
+     "extra_pause": 0.435
+    },
+    {
+     "start": 349.187,
+     "end": 352.277,
+     "text": "a model from the tier above just got beaten from below,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 352.277,
+     "end": 353.912,
+     "text": "at a fraction of the cost.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 353.962,
+     "end": 355.187,
+     "text": "I'm impressed.",
+     "extra_pause": 0.05
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "beaten from below",
+     "kind": "cue",
+     "picture": 350.817,
+     "word": 351.114,
+     "after_picture": 0.297
+    },
+    {
+     "phrase": "a fraction of the cost",
+     "kind": "cue",
+     "picture": 352.1,
+     "word": 352.414,
+     "after_picture": 0.314
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "text": "Thanks for watching.",
+   "at": 357.073,
+   "pieces": [
+    {
+     "start": 357.073,
+     "end": 358.332,
+     "text": "Thanks for watching.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  }
+ ],
+ "video": {
+  "file": "media/Opus56_1080p60-narrated.mp4",
+  "seconds": 367.9,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.01,
+  "true_peak_db": -1.98
+ }
+}
