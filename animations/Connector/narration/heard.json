@@ -1,0 +1,307 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "Connector_1080p60-narrated.mp4",
+ "script_words": 264,
+ "heard_words": 260,
+ "differences": [
+  {
+   "script": "forty one",
+   "heard": "41",
+   "at": 76.2
+  },
+  {
+   "script": "thanks for watching",
+   "heard": "",
+   "at": 129.92
+  }
+ ],
+ "written_over_silence": [],
+ "word_median_offset": -0.016,
+ "word_95pct_spread": 0.105,
+ "word_max_spread": 0.329,
+ "cues": [
+  {
+   "phrase": "Connectors change",
+   "picture": 9.1,
+   "placed": 9.4,
+   "heard": 9.348
+  },
+  {
+   "phrase": "what's blocking",
+   "picture": 14.233,
+   "placed": 14.533,
+   "heard": 14.52
+  },
+  {
+   "phrase": "in Jira",
+   "picture": 17.967,
+   "placed": 18.259,
+   "heard": 18.18
+  },
+  {
+   "phrase": "only sees this window",
+   "picture": 19.733,
+   "placed": 20.039,
+   "heard": 20.04
+  },
+  {
+   "phrase": "Your tickets",
+   "picture": 23.85,
+   "placed": 24.131,
+   "heard": 24.118
+  },
+  {
+   "phrase": "nowhere to look",
+   "picture": 26.55,
+   "placed": 26.866,
+   "heard": 26.86
+  },
+  {
+   "phrase": "A connector",
+   "picture": 30.733,
+   "placed": 31.0,
+   "heard": 31.025
+  },
+  {
+   "phrase": "links Claude",
+   "picture": 32.9,
+   "placed": 33.21,
+   "heard": 33.22
+  },
+  {
+   "phrase": "run by Atlassian",
+   "picture": 35.283,
+   "placed": 35.585,
+   "heard": 35.56
+  },
+  {
+   "phrase": "company behind Jira",
+   "picture": 36.817,
+   "placed": 37.135,
+   "heard": 37.18
+  },
+  {
+   "phrase": "talk in MCP",
+   "picture": 40.183,
+   "placed": 40.483,
+   "heard": 40.36
+  },
+  {
+   "phrase": "you connect",
+   "picture": 50.467,
+   "placed": 50.76,
+   "heard": 50.775
+  },
+  {
+   "phrase": "Atlassian's own page",
+   "picture": 53.683,
+   "placed": 53.985,
+   "heard": 53.98
+  },
+  {
+   "phrase": "not on Claude's",
+   "picture": 55.387,
+   "placed": 55.697,
+   "heard": 55.63
+  },
+  {
+   "phrase": "not on Claude's",
+   "picture": 55.4,
+   "placed": 55.697,
+   "heard": 55.63
+  },
+  {
+   "phrase": "never sees your password",
+   "picture": 57.667,
+   "placed": 57.979,
+   "heard": 57.96
+  },
+  {
+   "phrase": "hands Claude a token",
+   "picture": 60.367,
+   "placed": 60.666,
+   "heard": 60.62
+  },
+  {
+   "phrase": "works for your account",
+   "picture": 63.867,
+   "placed": 64.183,
+   "heard": 64.16
+  },
+  {
+   "phrase": "only for what",
+   "picture": 65.583,
+   "placed": 65.896,
+   "heard": 65.88
+  },
+  {
+   "phrase": "the server brings",
+   "picture": 72.133,
+   "placed": 72.433,
+   "heard": 72.43
+  },
+  {
+   "phrase": "Atlassian's server lists",
+   "picture": 74.321,
+   "placed": 74.621,
+   "heard": 74.648
+  },
+  {
+   "phrase": "tools",
+   "picture": 76.47,
+   "placed": 76.771,
+   "heard": 76.64
+  },
+  {
+   "phrase": "Get an issue",
+   "picture": 78.017,
+   "placed": 78.283,
+   "heard": 78.278
+  },
+  {
+   "phrase": "Search issues",
+   "picture": 79.35,
+   "placed": 79.663,
+   "heard": 79.605
+  },
+  {
+   "phrase": "Create a page",
+   "picture": 80.967,
+   "placed": 81.27,
+   "heard": 81.215
+  },
+  {
+   "phrase": "Each one",
+   "picture": 82.5,
+   "placed": 82.815,
+   "heard": 82.792
+  },
+  {
+   "phrase": "ask again",
+   "picture": 88.417,
+   "placed": 88.725,
+   "heard": 88.66
+  },
+  {
+   "phrase": "picks a tool",
+   "picture": 90.117,
+   "placed": 90.412,
+   "heard": 90.4
+  },
+  {
+   "phrase": "fills in the blanks",
+   "picture": 91.783,
+   "placed": 92.087,
+   "heard": 92.04
+  },
+  {
+   "phrase": "ask you first",
+   "picture": 94.3,
+   "placed": 94.6,
+   "heard": 94.62
+  },
+  {
+   "phrase": "you say yes",
+   "picture": 96.167,
+   "placed": 96.466,
+   "heard": 96.437
+  },
+  {
+   "phrase": "runs the search",
+   "picture": 99.017,
+   "placed": 99.321,
+   "heard": 99.2
+  },
+  {
+   "phrase": "with your key",
+   "picture": 100.417,
+   "placed": 100.733,
+   "heard": 100.717
+  },
+  {
+   "phrase": "Three tickets",
+   "picture": 101.733,
+   "placed": 102.046,
+   "heard": 101.97
+  },
+  {
+   "phrase": "come back",
+   "picture": 102.5,
+   "placed": 102.808,
+   "heard": 102.7
+  },
+  {
+   "phrase": "reads them",
+   "picture": 105.533,
+   "placed": 105.842,
+   "heard": 105.84
+  },
+  {
+   "phrase": "and answers",
+   "picture": 106.233,
+   "placed": 106.542,
+   "heard": 106.543
+  },
+  {
+   "phrase": "same way",
+   "picture": 110.9,
+   "placed": 111.217,
+   "heard": 111.22
+  },
+  {
+   "phrase": "A server",
+   "picture": 112.117,
+   "placed": 112.432,
+   "heard": 112.43
+  },
+  {
+   "phrase": "a menu of tools",
+   "picture": 113.033,
+   "placed": 113.344,
+   "heard": 113.407
+  },
+  {
+   "phrase": "a key",
+   "picture": 114.333,
+   "placed": 114.645,
+   "heard": 114.64
+  },
+  {
+   "phrase": "Google Drive",
+   "picture": 115.783,
+   "placed": 116.04,
+   "heard": 115.97
+  },
+  {
+   "phrase": "Slack",
+   "picture": 117.267,
+   "placed": 117.588,
+   "heard": 117.417
+  },
+  {
+   "phrase": "Notion",
+   "picture": 118.4,
+   "placed": 118.718,
+   "heard": 118.372
+  },
+  {
+   "phrase": "unplug them",
+   "picture": 121.1,
+   "placed": 121.405,
+   "heard": 121.42
+  },
+  {
+   "phrase": "stays the same",
+   "picture": 123.7,
+   "placed": 124.017,
+   "heard": 124.02
+  },
+  {
+   "phrase": "what it can reach",
+   "picture": 126.367,
+   "placed": 126.666,
+   "heard": 126.66
+  }
+ ],
+ "text": "Claude knows a lot about the world. But on its own, it can't open your files, your calendar, or your tickets. Connectors change that. Say you ask Claude what's blocking your next release. The answer's sitting in JIRA. But Claude only sees this window, the conversation you're having. Your tickets aren't in it. So Claude has nowhere to look. A connector fixes that. It links Claude to a server, here one run by Atlassian, the company behind Jira. Claude and the server talk in MCP, an open standard for connecting AI to tools and data. Before Claude can use it, you connect in Claude's settings. You sign in on Atlassian's own page, not on Claude's. Claude never sees your password. Atlassian hands Claude a token instead. It's a key that works for your account, and only for what your account can see. With the key in place, the server brings its menu. Atlassian's server lists 41 tools. Get an issue. Search issues. Create a page. Each one is something Claude can now do. Now ask again. Claude picks a tool off the menu and fills in the blanks. It can ask you first. Here you say yes. Atlassian's server runs the search as you with your key. Three tickets come back as plain text. Claude reads them and answers. Most connectors work the same way. A server, a menu of tools, and a key. Google Drive, Slack, Notion. Plug in the ones you need and unplug them any time. Claude stays the same. What changes is what it can reach?"
+}

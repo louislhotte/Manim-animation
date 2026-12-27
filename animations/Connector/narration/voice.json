@@ -1,0 +1,374 @@
+{
+ "model": "mlx-community/Kokoro-82M-bf16",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "lead_in": 0.25,
+ "min_pause": {
+  ".": 0.6,
+  "!": 0.6,
+  "?": 0.6,
+  ":": 0.5
+ },
+ "words_a_second": 2.66,
+ "lines": {
+  "Claude knows a lot about the world. But on its own, it can't open your files, your calendar, or your tickets. Connectors change that.": {
+   "length": 9.083,
+   "words": [
+    0.0,
+    0.375,
+    0.7,
+    0.813,
+    1.112,
+    1.362,
+    1.45,
+    2.485,
+    2.623,
+    2.785,
+    2.985,
+    3.672,
+    3.81,
+    4.123,
+    4.46,
+    4.635,
+    5.235,
+    5.385,
+    6.073,
+    6.235,
+    6.423,
+    7.64,
+    8.253,
+    8.665
+   ]
+  },
+  "Say you ask Claude what's blocking your next release.": {
+   "length": 2.715,
+   "words": [
+    0.0,
+    0.15,
+    0.3,
+    0.613,
+    1.05,
+    1.275,
+    1.763,
+    1.875,
+    2.163
+   ]
+  },
+  "The answer's sitting in Jira. But Claude only sees this window, the conversation you're having.": {
+   "length": 6.186,
+   "words": [
+    0.0,
+    0.15,
+    0.8,
+    1.2,
+    1.363,
+    2.417,
+    2.592,
+    2.98,
+    3.305,
+    3.68,
+    3.905,
+    4.655,
+    4.755,
+    5.555,
+    5.68
+   ]
+  },
+  "Your tickets aren't in it. So Claude has nowhere to look.": {
+   "length": 3.725,
+   "words": [
+    0.0,
+    0.162,
+    0.662,
+    0.975,
+    1.138,
+    1.947,
+    2.147,
+    2.535,
+    2.735,
+    3.185,
+    3.31
+   ]
+  },
+  "A connector fixes that. It links Claude to a server, here one run by Atlassian, the company behind Jira.": {
+   "length": 7.583,
+   "words": [
+    0.0,
+    0.075,
+    0.587,
+    1.075,
+    2.035,
+    2.21,
+    2.547,
+    2.935,
+    3.035,
+    3.16,
+    4.047,
+    4.347,
+    4.585,
+    4.81,
+    5.022,
+    6.035,
+    6.135,
+    6.61,
+    7.097
+   ]
+  },
+  "Claude and the server talk in MCP, an open standard for connecting AI to tools and data.": {
+   "length": 6.781,
+   "words": [
+    0.0,
+    0.438,
+    0.537,
+    0.638,
+    1.062,
+    1.425,
+    1.587,
+    2.987,
+    3.175,
+    3.637,
+    4.2,
+    4.325,
+    4.85,
+    5.438,
+    5.6,
+    6.213,
+    6.375
+   ]
+  },
+  "Before Claude can use it, you connect, in Claude's settings. You sign in on Atlassian's own page, not on Claude's.": {
+   "length": 7.408,
+   "words": [
+    0.0,
+    0.375,
+    0.7,
+    0.85,
+    1.113,
+    1.4,
+    1.525,
+    2.0,
+    2.15,
+    2.525,
+    3.688,
+    3.875,
+    4.275,
+    4.475,
+    4.625,
+    5.35,
+    5.562,
+    6.337,
+    6.587,
+    6.775
+   ]
+  },
+  "Claude never sees your password. Atlassian hands Claude a token instead.": {
+   "length": 4.876,
+   "words": [
+    0.0,
+    0.363,
+    0.713,
+    1.013,
+    1.125,
+    2.37,
+    3.045,
+    3.47,
+    3.732,
+    3.795,
+    4.245
+   ]
+  },
+  "It's a key that works for your account, and only for what your account can see.": {
+   "length": 4.441,
+   "words": [
+    0.0,
+    0.187,
+    0.3,
+    0.675,
+    0.85,
+    1.15,
+    1.275,
+    1.425,
+    2.387,
+    2.562,
+    2.912,
+    3.075,
+    3.25,
+    3.4,
+    3.825,
+    4.05
+   ]
+  },
+  "With the key in place, the server brings its menu. Atlassian's server lists forty one tools.": {
+   "length": 6.478,
+   "words": [
+    0.0,
+    0.175,
+    0.325,
+    0.6,
+    0.75,
+    1.5,
+    1.65,
+    2.075,
+    2.4,
+    2.6,
+    3.688,
+    4.5,
+    4.925,
+    5.263,
+    5.6,
+    5.837
+   ]
+  },
+  "Get an issue. Search issues. Create a page. Each one is something Claude can now do.": {
+   "length": 6.676,
+   "words": [
+    0.0,
+    0.162,
+    0.25,
+    1.38,
+    1.755,
+    2.987,
+    3.312,
+    3.375,
+    4.532,
+    4.82,
+    4.97,
+    5.095,
+    5.433,
+    5.895,
+    6.07,
+    6.295
+   ]
+  },
+  "Now ask again. Claude picks a tool off the menu, and fills in the blanks.": {
+   "length": 4.749,
+   "words": [
+    0.0,
+    0.275,
+    0.6,
+    1.612,
+    1.95,
+    2.163,
+    2.263,
+    2.575,
+    2.763,
+    2.85,
+    3.45,
+    3.625,
+    4.012,
+    4.087,
+    4.175
+   ]
+  },
+  "It can ask you first. Here, you say yes.": {
+   "length": 2.973,
+   "words": [
+    0.0,
+    0.125,
+    0.25,
+    0.55,
+    0.713,
+    1.792,
+    2.105,
+    2.268,
+    2.48
+   ]
+  },
+  "Atlassian's server runs the search as you, with your key. Three tickets come back, as plain text.": {
+   "length": 6.495,
+   "words": [
+    0.0,
+    0.687,
+    1.138,
+    1.475,
+    1.613,
+    1.988,
+    2.175,
+    2.55,
+    2.712,
+    2.888,
+    3.863,
+    4.212,
+    4.625,
+    4.875,
+    5.387,
+    5.562,
+    5.925
+   ]
+  },
+  "Claude reads them, and answers.": {
+   "length": 1.893,
+   "words": [
+    0.0,
+    0.325,
+    0.65,
+    1.025,
+    1.163
+   ]
+  },
+  "Most connectors work the same way. A server, a menu of tools, and a key.": {
+   "length": 5.23,
+   "words": [
+    0.0,
+    0.3,
+    0.875,
+    1.125,
+    1.25,
+    1.55,
+    2.465,
+    2.615,
+    3.377,
+    3.49,
+    3.815,
+    3.978,
+    4.565,
+    4.677,
+    4.79
+   ]
+  },
+  "Google Drive. Slack. Notion. Plug in the ones you need, and unplug them any time.": {
+   "length": 6.781,
+   "words": [
+    0.0,
+    0.35,
+    1.547,
+    2.678,
+    3.89,
+    4.253,
+    4.328,
+    4.415,
+    4.665,
+    4.765,
+    5.24,
+    5.365,
+    5.853,
+    6.04,
+    6.265
+   ]
+  },
+  "Claude stays the same. What changes is what it can reach.": {
+   "length": 3.903,
+   "words": [
+    0.0,
+    0.35,
+    0.75,
+    0.888,
+    1.922,
+    2.185,
+    2.835,
+    2.985,
+    3.122,
+    3.21,
+    3.41
+   ]
+  },
+  "Thanks for watching.": {
+   "length": 1.105,
+   "words": [
+    0.0,
+    0.3,
+    0.425
+   ]
+  }
+ }
+}

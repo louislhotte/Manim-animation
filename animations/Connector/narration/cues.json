@@ -1,0 +1,497 @@
+{
+ "fps": 60,
+ "wps": 2.66,
+ "voiced": true,
+ "scenes": [
+  {
+   "scene": "Intro",
+   "length": 12.7333,
+   "lines": [
+    {
+     "t0": 1.5,
+     "text": "Claude knows a lot about the world. But on its own, it can't open your files, your calendar, or your tickets. Connectors change that.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Connectors change",
+       "word": 21,
+       "t": 9.1,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Alone",
+   "length": 16.9,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Say you ask Claude what's blocking your next release.",
+     "anchors": [
+      {
+       "kind": "span",
+       "phrase": "what's blocking",
+       "word": 4,
+       "t": 1.5,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 4.0667,
+     "text": "The answer's sitting in Jira. But Claude only sees this window, the conversation you're having.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "in Jira",
+       "word": 3,
+       "t": 5.2333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "only sees this window",
+       "word": 7,
+       "t": 7.0,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 11.1167,
+     "text": "Your tickets aren't in it. So Claude has nowhere to look.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Your tickets",
+       "word": 0,
+       "t": 11.1167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "nowhere to look",
+       "word": 8,
+       "t": 13.8167,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Bridge",
+   "length": 18.3667,
+   "lines": [
+    {
+     "t0": 1.1,
+     "text": "A connector fixes that. It links Claude to a server, here one run by Atlassian, the company behind Jira.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "A connector",
+       "word": 0,
+       "t": 1.1,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "links Claude",
+       "word": 5,
+       "t": 3.2667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "run by Atlassian",
+       "word": 12,
+       "t": 5.65,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "company behind Jira",
+       "word": 16,
+       "t": 7.1833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 9.5333,
+     "text": "Claude and the server talk in MCP, an open standard for connecting AI to tools and data.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "talk in MCP",
+       "word": 4,
+       "t": 10.55,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Signin",
+   "length": 21.5833,
+   "lines": [
+    {
+     "t0": 1.1,
+     "text": "Before Claude can use it, you connect, in Claude's settings. You sign in on Atlassian's own page, not on Claude's.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "you connect",
+       "word": 5,
+       "t": 2.4667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Atlassian's own page",
+       "word": 14,
+       "t": 5.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "not on Claude's",
+       "word": 17,
+       "t": 7.387,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "not on Claude's",
+       "word": 17,
+       "t": 7.4,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 9.3667,
+     "text": "Claude never sees your password. Atlassian hands Claude a token instead.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "never sees your password",
+       "word": 1,
+       "t": 9.6667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "hands Claude a token",
+       "word": 6,
+       "t": 12.3667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 15.0833,
+     "text": "It's a key that works for your account, and only for what your account can see.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "works for your account",
+       "word": 4,
+       "t": 15.8667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "only for what",
+       "word": 9,
+       "t": 17.5833,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Menu",
+   "length": 17.5167,
+   "lines": [
+    {
+     "t0": 1.1,
+     "text": "With the key in place, the server brings its menu. Atlassian's server lists forty one tools.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "the server brings",
+       "word": 5,
+       "t": 2.55,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "Atlassian's server lists",
+       "word": 10,
+       "t": 4.738,
+       "lead": 0.3
+      },
+      {
+       "kind": "span",
+       "phrase": "tools",
+       "word": 15,
+       "t": 6.887,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 8.4333,
+     "text": "Get an issue. Search issues. Create a page. Each one is something Claude can now do.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Get an issue",
+       "word": 0,
+       "t": 8.4333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Search issues",
+       "word": 3,
+       "t": 9.7667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Create a page",
+       "word": 5,
+       "t": 11.3833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Each one",
+       "word": 8,
+       "t": 12.9167,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Call",
+   "length": 22.1167,
+   "lines": [
+    {
+     "t0": 1.1,
+     "text": "Now ask again. Claude picks a tool off the menu, and fills in the blanks.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "ask again",
+       "word": 1,
+       "t": 1.3167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "picks a tool",
+       "word": 4,
+       "t": 3.0167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "fills in the blanks",
+       "word": 11,
+       "t": 4.6833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 7.0,
+     "text": "It can ask you first. Here, you say yes.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "ask you first",
+       "word": 2,
+       "t": 7.2,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "you say yes",
+       "word": 6,
+       "t": 9.0667,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 10.8333,
+     "text": "Atlassian's server runs the search as you, with your key. Three tickets come back, as plain text.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "runs the search",
+       "word": 2,
+       "t": 11.9167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "with your key",
+       "word": 7,
+       "t": 13.3167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Three tickets",
+       "word": 10,
+       "t": 14.6333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "come back",
+       "word": 12,
+       "t": 15.4,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 18.1667,
+     "text": "Claude reads them, and answers.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "reads them",
+       "word": 1,
+       "t": 18.4333,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "and answers",
+       "word": 3,
+       "t": 19.1333,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Many",
+   "length": 20.45,
+   "lines": [
+    {
+     "t0": 0.5,
+     "text": "Most connectors work the same way. A server, a menu of tools, and a key.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "same way",
+       "word": 4,
+       "t": 1.6833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "A server",
+       "word": 6,
+       "t": 2.9,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a menu of tools",
+       "word": 8,
+       "t": 3.8167,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "a key",
+       "word": 13,
+       "t": 5.1167,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 6.5667,
+     "text": "Google Drive. Slack. Notion. Plug in the ones you need, and unplug them any time.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "Google Drive",
+       "word": 0,
+       "t": 6.5667,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Slack",
+       "word": 2,
+       "t": 8.05,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "Notion",
+       "word": 3,
+       "t": 9.1833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "unplug them",
+       "word": 11,
+       "t": 11.8833,
+       "lead": 0.3
+      }
+     ]
+    },
+    {
+     "t0": 14.2,
+     "text": "Claude stays the same. What changes is what it can reach.",
+     "anchors": [
+      {
+       "kind": "cue",
+       "phrase": "stays the same",
+       "word": 1,
+       "t": 14.4833,
+       "lead": 0.3
+      },
+      {
+       "kind": "cue",
+       "phrase": "what it can reach",
+       "word": 7,
+       "t": 17.15,
+       "lead": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "length": 10.8667,
+   "lines": [
+    {
+     "t0": 0.0,
+     "text": "Thanks for watching.",
+     "anchors": []
+    }
+   ]
+  }
+ ]
+}

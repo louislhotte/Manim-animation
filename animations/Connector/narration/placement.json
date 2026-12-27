@@ -1,0 +1,849 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.82
+ },
+ "film_seconds": 140.533,
+ "speech_seconds": 99.6,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {},
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "Claude knows a lot about the world. But on its own, it can't open your files, your calendar, or your tickets. Connectors change that.",
+   "at": 1.692,
+   "pieces": [
+    {
+     "start": 1.692,
+     "end": 3.939,
+     "text": "Claude knows a lot about the world.",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 4.028,
+     "end": 5.338,
+     "text": "But on its own,",
+     "extra_pause": 0.089
+    },
+    {
+     "start": 5.339,
+     "end": 9.126,
+     "text": "it can't open your files, your calendar, or your tickets.",
+     "extra_pause": 0.001
+    },
+    {
+     "start": 9.16,
+     "end": 10.963,
+     "text": "Connectors change that.",
+     "extra_pause": 0.034
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Connectors change",
+     "kind": "cue",
+     "picture": 9.1,
+     "word": 9.4,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Alone",
+   "text": "Say you ask Claude what's blocking your next release.",
+   "at": 13.423,
+   "pieces": [
+    {
+     "start": 13.423,
+     "end": 16.319,
+     "text": "Say you ask Claude what's blocking your next release.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "what's blocking",
+     "kind": "span",
+     "picture": 14.233,
+     "word": 14.533,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Alone",
+   "text": "The answer's sitting in Jira. But Claude only sees this window, the conversation you're having.",
+   "at": 17.0,
+   "pieces": [
+    {
+     "start": 17.0,
+     "end": 19.222,
+     "text": "The answer's sitting in Jira.",
+     "extra_pause": 0.009
+    },
+    {
+     "start": 19.227,
+     "end": 21.617,
+     "text": "But Claude only sees this window,",
+     "extra_pause": 0.005
+    },
+    {
+     "start": 21.617,
+     "end": 23.365,
+     "text": "the conversation you're having.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "in Jira",
+     "kind": "cue",
+     "picture": 17.967,
+     "word": 18.259,
+     "after_picture": 0.293
+    },
+    {
+     "phrase": "only sees this window",
+     "kind": "cue",
+     "picture": 19.733,
+     "word": 20.039,
+     "after_picture": 0.306
+    }
+   ]
+  },
+  {
+   "scene": "Alone",
+   "text": "Your tickets aren't in it. So Claude has nowhere to look.",
+   "at": 24.071,
+   "pieces": [
+    {
+     "start": 24.071,
+     "end": 25.674,
+     "text": "Your tickets aren't in it.",
+     "extra_pause": 0.031
+    },
+    {
+     "start": 25.934,
+     "end": 27.976,
+     "text": "So Claude has nowhere to look.",
+     "extra_pause": 0.26
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Your tickets",
+     "kind": "cue",
+     "picture": 23.85,
+     "word": 24.131,
+     "after_picture": 0.281
+    },
+    {
+     "phrase": "nowhere to look",
+     "kind": "cue",
+     "picture": 26.55,
+     "word": 26.866,
+     "after_picture": 0.316
+    }
+   ]
+  },
+  {
+   "scene": "Bridge",
+   "text": "A connector fixes that. It links Claude to a server, here one run by Atlassian, the company behind Jira.",
+   "at": 30.94,
+   "pieces": [
+    {
+     "start": 30.94,
+     "end": 32.713,
+     "text": "A connector fixes that.",
+     "extra_pause": 0.017
+    },
+    {
+     "start": 32.848,
+     "end": 34.89,
+     "text": "It links Claude to a server,",
+     "extra_pause": 0.135
+    },
+    {
+     "start": 34.89,
+     "end": 36.98,
+     "text": "here one run by Atlassian,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 36.98,
+     "end": 38.704,
+     "text": "the company behind Jira.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "A connector",
+     "kind": "cue",
+     "picture": 30.733,
+     "word": 31.0,
+     "after_picture": 0.267
+    },
+    {
+     "phrase": "links Claude",
+     "kind": "cue",
+     "picture": 32.9,
+     "word": 33.21,
+     "after_picture": 0.31
+    },
+    {
+     "phrase": "run by Atlassian",
+     "kind": "cue",
+     "picture": 35.283,
+     "word": 35.585,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "company behind Jira",
+     "kind": "cue",
+     "picture": 36.817,
+     "word": 37.135,
+     "after_picture": 0.319
+    }
+   ]
+  },
+  {
+   "scene": "Bridge",
+   "text": "Claude and the server talk in MCP, an open standard for connecting AI to tools and data.",
+   "at": 39.36,
+   "pieces": [
+    {
+     "start": 39.36,
+     "end": 42.173,
+     "text": "Claude and the server talk in MCP,",
+     "extra_pause": 0.004
+    },
+    {
+     "start": 42.173,
+     "end": 46.322,
+     "text": "an open standard for connecting AI to tools and data.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "talk in MCP",
+     "kind": "cue",
+     "picture": 40.183,
+     "word": 40.483,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Signin",
+   "text": "Before Claude can use it, you connect, in Claude's settings. You sign in on Atlassian's own page, not on Claude's.",
+   "at": 49.297,
+   "pieces": [
+    {
+     "start": 49.297,
+     "end": 50.709,
+     "text": "Before Claude can use it,",
+     "extra_pause": 0.007
+    },
+    {
+     "start": 50.712,
+     "end": 52.795,
+     "text": "you connect, in Claude's settings.",
+     "extra_pause": 0.003
+    },
+    {
+     "start": 52.795,
+     "end": 55.6,
+     "text": "You sign in on Atlassian's own page,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 55.6,
+     "end": 56.887,
+     "text": "not on Claude's.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "you connect",
+     "kind": "cue",
+     "picture": 50.467,
+     "word": 50.76,
+     "after_picture": 0.293
+    },
+    {
+     "phrase": "Atlassian's own page",
+     "kind": "cue",
+     "picture": 53.683,
+     "word": 53.985,
+     "after_picture": 0.302
+    },
+    {
+     "phrase": "not on Claude's",
+     "kind": "span",
+     "picture": 55.387,
+     "word": 55.697,
+     "after_picture": 0.31
+    },
+    {
+     "phrase": "not on Claude's",
+     "kind": "cue",
+     "picture": 55.4,
+     "word": 55.697,
+     "after_picture": 0.297
+    }
+   ]
+  },
+  {
+   "scene": "Signin",
+   "text": "Claude never sees your password. Atlassian hands Claude a token instead.",
+   "at": 57.557,
+   "pieces": [
+    {
+     "start": 57.557,
+     "end": 59.677,
+     "text": "Claude never sees your password.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 59.801,
+     "end": 62.617,
+     "text": "Atlassian hands Claude a token instead.",
+     "extra_pause": 0.125
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "never sees your password",
+     "kind": "cue",
+     "picture": 57.667,
+     "word": 57.979,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "hands Claude a token",
+     "kind": "cue",
+     "picture": 60.367,
+     "word": 60.666,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Signin",
+   "text": "It's a key that works for your account, and only for what your account can see.",
+   "at": 63.273,
+   "pieces": [
+    {
+     "start": 63.273,
+     "end": 65.548,
+     "text": "It's a key that works for your account,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 65.548,
+     "end": 67.894,
+     "text": "and only for what your account can see.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "works for your account",
+     "kind": "cue",
+     "picture": 63.867,
+     "word": 64.183,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "only for what",
+     "kind": "cue",
+     "picture": 65.583,
+     "word": 65.896,
+     "after_picture": 0.312
+    }
+   ]
+  },
+  {
+   "scene": "Menu",
+   "text": "With the key in place, the server brings its menu. Atlassian's server lists forty one tools.",
+   "at": 70.873,
+   "pieces": [
+    {
+     "start": 70.873,
+     "end": 72.386,
+     "text": "With the key in place,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 72.386,
+     "end": 74.348,
+     "text": "the server brings its menu.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 74.348,
+     "end": 77.532,
+     "text": "Atlassian's server lists forty one tools.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "the server brings",
+     "kind": "cue",
+     "picture": 72.133,
+     "word": 72.433,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "Atlassian's server lists",
+     "kind": "span",
+     "picture": 74.321,
+     "word": 74.621,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "tools",
+     "kind": "span",
+     "picture": 76.47,
+     "word": 76.771,
+     "after_picture": 0.301
+    }
+   ]
+  },
+  {
+   "scene": "Menu",
+   "text": "Get an issue. Search issues. Create a page. Each one is something Claude can now do.",
+   "at": 78.223,
+   "pieces": [
+    {
+     "start": 78.223,
+     "end": 79.173,
+     "text": "Get an issue.",
+     "extra_pause": 0.016
+    },
+    {
+     "start": 79.553,
+     "end": 80.92,
+     "text": "Search issues.",
+     "extra_pause": 0.38
+    },
+    {
+     "start": 81.115,
+     "end": 82.465,
+     "text": "Create a page.",
+     "extra_pause": 0.195
+    },
+    {
+     "start": 82.66,
+     "end": 85.078,
+     "text": "Each one is something Claude can now do.",
+     "extra_pause": 0.195
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Get an issue",
+     "kind": "cue",
+     "picture": 78.017,
+     "word": 78.283,
+     "after_picture": 0.266
+    },
+    {
+     "phrase": "Search issues",
+     "kind": "cue",
+     "picture": 79.35,
+     "word": 79.663,
+     "after_picture": 0.313
+    },
+    {
+     "phrase": "Create a page",
+     "kind": "cue",
+     "picture": 80.967,
+     "word": 81.27,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "Each one",
+     "kind": "cue",
+     "picture": 82.5,
+     "word": 82.815,
+     "after_picture": 0.315
+    }
+   ]
+  },
+  {
+   "scene": "Call",
+   "text": "Now ask again. Claude picks a tool off the menu, and fills in the blanks.",
+   "at": 88.39,
+   "pieces": [
+    {
+     "start": 88.39,
+     "end": 89.76,
+     "text": "Now ask again.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 89.872,
+     "end": 91.905,
+     "text": "Claude picks a tool off the menu,",
+     "extra_pause": 0.112
+    },
+    {
+     "start": 91.905,
+     "end": 93.331,
+     "text": "and fills in the blanks.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "ask again",
+     "kind": "cue",
+     "picture": 88.417,
+     "word": 88.725,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "picks a tool",
+     "kind": "cue",
+     "picture": 90.117,
+     "word": 90.412,
+     "after_picture": 0.295
+    },
+    {
+     "phrase": "fills in the blanks",
+     "kind": "cue",
+     "picture": 91.783,
+     "word": 92.087,
+     "after_picture": 0.304
+    }
+   ]
+  },
+  {
+   "scene": "Call",
+   "text": "It can ask you first. Here, you say yes.",
+   "at": 94.291,
+   "pieces": [
+    {
+     "start": 94.291,
+     "end": 95.72,
+     "text": "It can ask you first.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 96.061,
+     "end": 97.454,
+     "text": "Here, you say yes.",
+     "extra_pause": 0.341
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "ask you first",
+     "kind": "cue",
+     "picture": 94.3,
+     "word": 94.6,
+     "after_picture": 0.3
+    },
+    {
+     "phrase": "you say yes",
+     "kind": "cue",
+     "picture": 96.167,
+     "word": 96.466,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Call",
+   "text": "Atlassian's server runs the search as you, with your key. Three tickets come back, as plain text.",
+   "at": 98.123,
+   "pieces": [
+    {
+     "start": 98.123,
+     "end": 100.728,
+     "text": "Atlassian's server runs the search as you,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 100.728,
+     "end": 101.781,
+     "text": "with your key.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 101.781,
+     "end": 103.556,
+     "text": "Three tickets come back,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 103.556,
+     "end": 104.798,
+     "text": "as plain text.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "runs the search",
+     "kind": "cue",
+     "picture": 99.017,
+     "word": 99.321,
+     "after_picture": 0.304
+    },
+    {
+     "phrase": "with your key",
+     "kind": "cue",
+     "picture": 100.417,
+     "word": 100.733,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "Three tickets",
+     "kind": "cue",
+     "picture": 101.733,
+     "word": 102.046,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "come back",
+     "kind": "cue",
+     "picture": 102.5,
+     "word": 102.808,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Call",
+   "text": "Claude reads them, and answers.",
+   "at": 105.457,
+   "pieces": [
+    {
+     "start": 105.457,
+     "end": 106.527,
+     "text": "Claude reads them,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 106.527,
+     "end": 107.53,
+     "text": "and answers.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "reads them",
+     "kind": "cue",
+     "picture": 105.533,
+     "word": 105.842,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "and answers",
+     "kind": "cue",
+     "picture": 106.233,
+     "word": 106.542,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Many",
+   "text": "Most connectors work the same way. A server, a menu of tools, and a key.",
+   "at": 109.907,
+   "pieces": [
+    {
+     "start": 109.907,
+     "end": 112.144,
+     "text": "Most connectors work the same way.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 112.209,
+     "end": 113.292,
+     "text": "A server,",
+     "extra_pause": 0.065
+    },
+    {
+     "start": 113.292,
+     "end": 115.317,
+     "text": "a menu of tools, and a key.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "same way",
+     "kind": "cue",
+     "picture": 110.9,
+     "word": 111.217,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "A server",
+     "kind": "cue",
+     "picture": 112.117,
+     "word": 112.432,
+     "after_picture": 0.315
+    },
+    {
+     "phrase": "a menu of tools",
+     "kind": "cue",
+     "picture": 113.033,
+     "word": 113.344,
+     "after_picture": 0.311
+    },
+    {
+     "phrase": "a key",
+     "kind": "cue",
+     "picture": 114.333,
+     "word": 114.645,
+     "after_picture": 0.311
+    }
+   ]
+  },
+  {
+   "scene": "Many",
+   "text": "Google Drive. Slack. Notion. Plug in the ones you need, and unplug them any time.",
+   "at": 115.98,
+   "pieces": [
+    {
+     "start": 115.98,
+     "end": 117.13,
+     "text": "Google Drive.",
+     "extra_pause": 0.006
+    },
+    {
+     "start": 117.44,
+     "end": 118.21,
+     "text": "Slack.",
+     "extra_pause": 0.31
+    },
+    {
+     "start": 118.665,
+     "end": 119.605,
+     "text": "Notion.",
+     "extra_pause": 0.455
+    },
+    {
+     "start": 119.755,
+     "end": 121.272,
+     "text": "Plug in the ones you need,",
+     "extra_pause": 0.15
+    },
+    {
+     "start": 121.272,
+     "end": 122.941,
+     "text": "and unplug them any time.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Google Drive",
+     "kind": "cue",
+     "picture": 115.783,
+     "word": 116.04,
+     "after_picture": 0.256
+    },
+    {
+     "phrase": "Slack",
+     "kind": "cue",
+     "picture": 117.267,
+     "word": 117.588,
+     "after_picture": 0.321
+    },
+    {
+     "phrase": "Notion",
+     "kind": "cue",
+     "picture": 118.4,
+     "word": 118.718,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "unplug them",
+     "kind": "cue",
+     "picture": 121.1,
+     "word": 121.405,
+     "after_picture": 0.305
+    }
+   ]
+  },
+  {
+   "scene": "Many",
+   "text": "Claude stays the same. What changes is what it can reach.",
+   "at": 123.607,
+   "pieces": [
+    {
+     "start": 123.607,
+     "end": 125.269,
+     "text": "Claude stays the same.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 125.418,
+     "end": 127.704,
+     "text": "What changes is what it can reach.",
+     "extra_pause": 0.149
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "stays the same",
+     "kind": "cue",
+     "picture": 123.7,
+     "word": 124.017,
+     "after_picture": 0.317
+    },
+    {
+     "phrase": "what it can reach",
+     "kind": "cue",
+     "picture": 126.367,
+     "word": 126.666,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "text": "Thanks for watching.",
+   "at": 129.857,
+   "pieces": [
+    {
+     "start": 129.857,
+     "end": 131.142,
+     "text": "Thanks for watching.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  }
+ ],
+ "video": {
+  "file": "media/Connector_1080p60-narrated.mp4",
+  "seconds": 140.6,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.0,
+  "true_peak_db": -1.97
+ }
+}
