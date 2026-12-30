@@ -5,10 +5,11 @@ from pathlib import Path
 
 import pygame
 from evolution import constants as c
+from evolution.ecology import REEFS
 from evolution.experiments import load_experiment, run_experiment
 from evolution.footage import FPS, SIZE, reef_frames
 from evolution.record import encode
-from evolution.settings import Settings, lifespan_trial
+from evolution.settings import lifespan_trial
 from evolution.simulation import World
 from evolution.viewer import SIZE as VIEW_SIZE
 from evolution.viewer import Viewer, watch
@@ -33,6 +34,11 @@ def parse(argv=None):
     )
     parser.add_argument("--out", type=Path, help="Directory for a headless run.")
     source = parser.add_mutually_exclusive_group()
+    source.add_argument(
+        "--reef",
+        choices=REEFS,
+        help="Use a measured environment from the predator and dominance experiments.",
+    )
     source.add_argument(
         "--lifespan-trial",
         action="store_true",
@@ -108,7 +114,11 @@ def parse(argv=None):
         if args.replay:
             base, duration, interval = load_experiment(args.replay)
         else:
-            base = lifespan_trial() if args.lifespan_trial else Settings()
+            base = (
+                lifespan_trial()
+                if args.lifespan_trial
+                else REEFS[args.reef or "baseline"]
+            )
             duration, interval = None, 5
         overrides = {
             k: v for k, v in vars(args).items() if k in vars(base) and v is not None
