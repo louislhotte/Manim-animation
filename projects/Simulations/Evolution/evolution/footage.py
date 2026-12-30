@@ -63,7 +63,7 @@ def food_web(surface, world):
 
 
 if __name__ == "__main__":
-    world = World(Settings(), breeding=False)
+    world = World(Settings(digestion=7), breeding=False)
     encode(
         Path("shots/02-food-web.mp4"),
         reef_frames(world, 18, overlay=food_web),

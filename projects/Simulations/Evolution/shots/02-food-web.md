@@ -10,7 +10,7 @@ reduce the probability of a successful strike.
 
 **Montage cue** · Start wide on the green schools. Hold until the catch counter
 changes and follow a red hunter back into the group. By 00:18, 74 animals remain
-after 14 catches. Reproduction is disabled to isolate the cost of predation.
+after 14 catches. Reproduction is disabled and each catch starts a seven-second digestion period.
 
 **Narration** · The fastest swimmer now has to pay for every chase. The little
 green grazers have another defence. Close neighbours make it harder for a

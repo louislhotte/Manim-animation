@@ -5,6 +5,7 @@ from math import floor, tau
 from random import Random
 
 from . import constants as c
+from .genetics import inherit
 from .physics import Body
 
 
@@ -13,18 +14,21 @@ class Settings:
     seed: int = 17
     founders: tuple[int, ...] = c.FOUNDERS
     algae_rate: float = c.ALGAE_RATE
-    mutation: float = 0.22
+    mutation: float = c.MUTATION_RATE
     thinking: bool = True
     schooling: bool = True
+    digestion: float = c.DIGEST_SECONDS
 
     def __post_init__(self):
+        if not 0.1 <= self.digestion <= 120:
+            raise ValueError("Digestion must be between 0.1 and 120 seconds")
         if len(self.founders) != len(c.NAMES) or any(
             type(n) is not int or n < 0 for n in self.founders
         ):
             raise ValueError("Provide one nonnegative count per species")
         if not 0 <= self.mutation <= 1 or not 0 <= self.algae_rate <= 100:
             raise ValueError("Mutation must be in [0,1] and algae in [0,100]")
-        if sum(self.founders) > 400:
+        if sum(self.founders) > c.MAX_POPULATION:
             raise ValueError("At most 400 founders")
 
 
@@ -44,6 +48,14 @@ class Fish(Body):
     neighbors: int = 0
     memory: complex | None = None
     recall_until: float = 0
+
+    ready_at: float = 0
+    parents: tuple[int, ...] = ()
+    changes: tuple[str, ...] = ()
+
+    @property
+    def fertile(self):
+        return self.age >= self.ready_at and self.reserve >= c.COURTSHIP_RESERVE
 
     @property
     def reserve(self):
@@ -105,6 +117,7 @@ class World:
         self.settings = settings
         self.breeding = breeding
         self.rng = Random(settings.seed)
+        self.genetics = Random(settings.seed ^ 5321)
         self.blooms = Random(settings.seed ^ 711)
         self.tick = 0
         self.next_uid = 1
@@ -168,6 +181,7 @@ class World:
             capacity=capacity,
             age=0,
             energy=0,
+            ready_at=c.MATURE_AT * size**0.7,
             lifespan=c.LIFESPAN * size**0.43 * self.rng.uniform(0.84, 1.16),
         )
         self.next_uid += 1
@@ -186,7 +200,9 @@ class World:
         social = g.social if self.settings.schooling else 0
         separation = alignment = cohesion = 0j
         fear = c.FEAR_DISTANCE * (0.8 + 0.5 * brain)
-        danger = prey = None
+        danger = prey = mate = None
+        courting = self.breeding and fish.fertile
+        mate_distance = c.SIGHT
         prey_distance = c.SIGHT
         fish.neighbors = 0
         for other in others:
@@ -196,6 +212,13 @@ class World:
             distance = abs(delta)
             if distance > c.SIGHT:
                 continue
+            if (
+                courting
+                and other.kind == fish.kind
+                and distance < mate_distance
+                and other.fertile
+            ):
+                mate, mate_distance = other, distance
             if other.kind == fish.kind and distance < c.SCHOOL_RADIUS:
                 alignment += rect(1, other.angle)
                 cohesion += delta
@@ -217,6 +240,9 @@ class World:
                 + 0.2 * group
             )
             effort, mode = 1, "Escaping"
+        elif mate is not None:
+            aim = unit(mate.pos - fish.pos)
+            effort, mode = 0.63, "Courting"
         elif prey and fish.reserve < c.HUNT_BELOW and fish.digestion <= 0:
             aim = unit(
                 prey.pos
@@ -268,7 +294,7 @@ class World:
                 fish.energy = min(
                     fish.capacity, fish.energy + c.PREY_YIELD * prey.capacity
                 )
-                fish.digestion = c.DIGEST_SECONDS
+                fish.digestion = self.settings.digestion
                 self.eaten[prey.kind] += 1
                 self.event(prey, "caught")
                 prey.energy = 0
@@ -286,6 +312,31 @@ class World:
                         fish.recall_until = fish.age + 25 * fish.genes.cognition**2
                     self.event(fish, "fed")
                     return
+
+    def pair(self, a, b):
+        if a is b or a.kind != b.kind or not a.fertile or not b.fertile:
+            return None
+        if abs(a.pos - b.pos) > c.PAIR_RANGE + 0.16 * (a.genes.length + b.genes.length):
+            return None
+        genes, changes = inherit(
+            a.genes, b.genes, self.settings.mutation, self.genetics
+        )
+        child = self.create(a.kind, genes, (a.pos + b.pos) / 2)
+        child.generation = max(a.generation, b.generation) + 1
+        child.parents = (a.uid, b.uid)
+        child.changes = changes
+        for parent in (a, b):
+            contribution = c.DONATION * parent.capacity
+            parent.energy -= contribution
+            child.energy += contribution * c.TRANSFER
+            parent.ready_at = (
+                parent.age
+                + c.RECOVERY * (parent.genes.length / c.REFERENCE_LENGTH) ** 0.7
+            )
+        child.energy = min(child.capacity, child.energy)
+        self.births[a.kind] += 1
+        self.event(child, "born")
+        return child
 
     def step(self):
         self.tick += 1
@@ -321,3 +372,13 @@ class World:
                 regions[key] = nearby(schools, key), nearby(blooms, key)
             self.eat(fish, *regions[key])
         self.fish = [fish for fish in self.fish if fish.energy > 0]
+        if self.breeding:
+            for fish in order:
+                if len(self.fish) >= c.MAX_POPULATION:
+                    break
+                if fish.fertile:
+                    for other in regions[cell(fish.pos)][0]:
+                        child = self.pair(fish, other)
+                        if child is not None:
+                            self.fish.append(child)
+                            break

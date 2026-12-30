@@ -64,8 +64,22 @@ FEAR_DISTANCE = 93
 SCHOOL_RADIUS = 74
 MAX_PREY_RATIO = 0.84
 STRIKE_RANGE = 0.42
-DIGEST_SECONDS = 7
+DIGEST_SECONDS = 13
 PREY_YIELD = 0.64
 FULL = 0.92
 HUNT_BELOW = 0.79
 CONFUSION = 0.24
+
+# A clutch is one young. Parents transfer energy, losing 10% in development.
+# Larger animals mature later and take longer to recover between births.
+MATURE_AT = 10
+COURTSHIP_RESERVE = 0.73
+DONATION = 0.34
+TRANSFER = 0.90
+RECOVERY = 11
+PAIR_RANGE = 34
+MUTATION_RATE = 0.22
+MUTATION_SIGMA = 0.08
+MIN_LENGTH = 16
+MAX_LENGTH = 116
+MAX_POPULATION = 400
