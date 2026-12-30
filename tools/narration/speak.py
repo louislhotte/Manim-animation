@@ -98,6 +98,7 @@ def main():
     default_out = film.media / "narration"
     args.out = args.out or default_out
     table = film.cfg.get("spoken", {})
+    seed = film.cfg.get("speech_seed")
 
     cues = json.loads((film.narr / "cues.json").read_text())
     texts = [ln["text"] for sc in cues["scenes"] for ln in sc["lines"]]
@@ -107,7 +108,10 @@ def main():
     pipeline, rows = None, []
     for n, text in enumerate(texts, 1):
         say = spoken(text, table)
-        key = hashlib.sha256(json.dumps([say, MODEL, args.voice, args.speed]).encode()).hexdigest()[:12]
+        settings = [say, MODEL, args.voice, args.speed]
+        if seed is not None:
+            settings.extend((seed, n))
+        key = hashlib.sha256(json.dumps(settings).encode()).hexdigest()[:12]
         path = takes / f"{n:02d}-{key}.wav"
         meta = path.with_suffix(".json")
         if not (path.exists() and meta.exists()):
@@ -123,6 +127,8 @@ def main():
                 # said with a peak of about 3 GB.
                 mx.set_cache_limit(256 * 1024**2)
                 pipeline = KokoroPipeline(lang_code="a", model=load_model(MODEL), repo_id=MODEL)
+            if seed is not None:
+                mx.random.seed(seed + n)
             pieces, tokens, offset = [], [], 0.0
             for result in pipeline(say, voice=args.voice, speed=args.speed):
                 pcm = np.asarray(result.audio, dtype=np.float32).reshape(-1)

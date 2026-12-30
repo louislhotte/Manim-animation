@@ -6,3 +6,4 @@ export PYGAME_HIDE_SUPPORT_PROMPT=1
 .venv/bin/python -m films.demo.tracks --workers "${WORKERS:-4}"
 .venv/bin/python -m films.demo "${SCENES[@]}"
 PYTHONPATH="../../../tools${PYTHONPATH:+:$PYTHONPATH}" "${MIX_PYTHON:-$HOME/.cache/manimx/venv/bin/python}" -m films.demo.sound
+.venv/bin/python -m films.demo.cover

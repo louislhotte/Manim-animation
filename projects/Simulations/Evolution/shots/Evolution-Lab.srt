@@ -51,7 +51,7 @@ Oracle can remember where
 it last found algae.
 
 13
-00:00:40,086 --> 00:00:43,716
+00:00:40,087 --> 00:00:43,716
 Memory guides the search.
 Intelligence costs energy.
 
@@ -75,7 +75,7 @@ Lance eats other fish,
 if they're small enough to swallow.
 
 18
-00:00:59,505 --> 00:01:01,510
+00:00:59,504 --> 00:01:01,509
 It aims ahead of moving prey.
 
 19
@@ -114,24 +114,24 @@ For each trait, the engine
 picks one parent's value.
 
 26
-00:01:33,157 --> 00:01:35,412
+00:01:33,156 --> 00:01:35,411
 Then there's a chance of mutation.
 
 27
-00:01:36,121 --> 00:01:38,281
+00:01:36,120 --> 00:01:38,280
 This youngster is slimmer and faster than
 
 28
-00:01:38,321 --> 00:01:41,076
+00:01:38,320 --> 00:01:41,075
 either parent. Will it leave descendants?
 
 29
-00:01:42,371 --> 00:01:46,101
+00:01:42,372 --> 00:01:46,102
 A single run can be replayed,
 right down to the last bite.
 
 30
-00:01:47,022 --> 00:01:50,652
+00:01:47,021 --> 00:01:50,651
 Change the random seed,
 and those first encounters change.
 
@@ -168,7 +168,7 @@ How long should a hunter
 wait between meals?
 
 38
-00:02:24,140 --> 00:02:27,620
+00:02:24,141 --> 00:02:27,621
 And here, only Shoal remain.
 No new mutations.
 
@@ -211,7 +211,7 @@ Each winner held the lead at every
 count for the last fifteen minutes.
 
 48
-00:02:57,069 --> 00:03:00,424
+00:02:57,079 --> 00:03:00,434
 Four different winners,
 under exactly the same rules.
 
@@ -286,6 +286,6 @@ The fast youngster caught five fish.
 It starved before it ever bred.
 
 65
-00:03:55,313 --> 00:03:59,218
+00:03:55,314 --> 00:03:59,219
 Winning a chase is one thing.
 Leaving descendants is another.

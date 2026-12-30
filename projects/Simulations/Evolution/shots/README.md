@@ -1,5 +1,7 @@
 # Evolution · Montage guide
 
+[Watch Evolution Lab](Evolution-Lab.mp4) · [Four-minute demo and 11 shot guides](tech-demo.md) · [Editing kit](../output/Evolution-Lab.zip)
+
 [Play the 82-second assembly](Evolution.mp4) · [Chapter two](chapter-two.md) · [Chapters one and two](Evolution-Full.mp4) · [Chapter three](chapter-three.md) · [Watch The Last Hunter](Evolution-III.mp4)
 
 The five silent H.264 clips share a 1920 × 1080 frame at 30 fps. The times

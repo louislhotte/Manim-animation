@@ -3,6 +3,13 @@
 A Python aquarium for testing how body shape, behaviour, food and breeding
 limits affect which fish leave descendants.
 
+[Watch Evolution Lab](shots/Evolution-Lab.mp4) · [Montage guide](shots/tech-demo.md) · [English captions](shots/Evolution-Lab.srt) · [Editing kit](output/Evolution-Lab.zip)
+
+The four-minute tech demo follows one fast hunter and pulls back to 64
+independent reefs. It compares survival, breeding and inheritance across
+three experiments. The montage guide includes each clip and the commands
+for regenerating the film.
+
 [Watch The Last Hunter](shots/Evolution-III.mp4) · [Predator experiments](results/predators.md) · [Chapter three montage guide](shots/chapter-three.md) · [Chapters one and two](shots/Evolution-Full.mp4)
 
 ## Replay the predator experiments
