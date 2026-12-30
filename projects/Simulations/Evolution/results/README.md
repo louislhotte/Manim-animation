@@ -1,5 +1,7 @@
 # Evolution Lab · Experiment results
 
+[Why the hunters disappear](predators.md) · [Watch The Last Hunter](../shots/Evolution-III.mp4)
+
 These are outcomes of a simulated food web. They describe the specified
 rules, seed ranges and time windows. They cannot establish an optimal
 lifespan for real animals.

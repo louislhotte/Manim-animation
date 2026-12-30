@@ -3,7 +3,22 @@
 A Python aquarium for testing how body shape, behaviour, food and breeding
 limits affect which fish leave descendants.
 
-[Watch the new experiments](shots/Evolution-II.mp4) · [Watch both chapters](shots/Evolution-Full.mp4) · [Montage guide](shots/chapter-two.md) · [Measurements](results/README.md)
+[Watch The Last Hunter](shots/Evolution-III.mp4) · [Predator experiments](results/predators.md) · [Chapter three montage guide](shots/chapter-three.md) · [Chapters one and two](shots/Evolution-Full.mp4)
+
+## Replay the predator experiments
+
+From this directory, open the lagoon that sustained hunters for 30 minutes
+or compare the four different winners in the same delta environment.
+The launcher accepts overrides such as `--digestion 14.7` or `--mutation 0`.
+
+```bash
+./render.sh --reef lagoon --seed 17
+./render.sh --reef delta --seed 7028
+```
+
+For the other delta majorities, use seeds 7004, 7003 and 7001. The
+[results](results/predators.md) give the time horizons and commands for
+repeating the experiments in batches.
 
 ## Play
 

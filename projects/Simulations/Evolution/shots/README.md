@@ -1,6 +1,6 @@
 # Evolution · Montage guide
 
-[Play the 82-second assembly](Evolution.mp4) · [Chapter two](chapter-two.md) · [Play both chapters](Evolution-Full.mp4)
+[Play the 82-second assembly](Evolution.mp4) · [Chapter two](chapter-two.md) · [Chapters one and two](Evolution-Full.mp4) · [Chapter three](chapter-three.md) · [Watch The Last Hunter](Evolution-III.mp4)
 
 The five silent H.264 clips share a 1920 × 1080 frame at 30 fps. The times
 below refer to the assembly. Each explanation uses time relative to its own

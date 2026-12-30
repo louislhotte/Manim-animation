@@ -25,6 +25,7 @@ COVE = Settings(
 )
 NURSERY = replace(COVE, founders=(0, 12, 0, 0, 120), algae_rate=32)
 NARROW = replace(NURSERY, lifespan_min=115, lifespan_max=163)
+LAGOON = replace(NARROW, mutation=0.005, variation=0.02, digestion=14.9)
 REEFS = {
     "baseline": Settings(),
     "shared": replace(INLET, habitats=False),
@@ -46,7 +47,9 @@ REEFS = {
     "nursery": NURSERY,
     "narrow": NARROW,
     "gradual": replace(NARROW, mutation=0.005),
-    "lagoon": replace(NARROW, mutation=0.005, variation=0.02, digestion=14.9),
+    "lagoon": LAGOON,
+    "lean": replace(LAGOON, algae_rate=26),
+    "rich": replace(LAGOON, algae_rate=38),
     "bank": Settings(
         founders=(0, 12, 16, 0, 140),
         algae_rate=46,
