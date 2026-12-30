@@ -1,0 +1,18 @@
+# Evolution · Montage guide
+
+[Play the 82-second assembly](Evolution.mp4)
+
+The five silent H.264 clips share a 1920 × 1080 frame at 30 fps. The times
+below refer to the assembly. Each explanation uses time relative to its own
+clip and includes a short third-person narration option.
+
+| In | Clip | Length | What to watch for |
+| --- | --- | --- | --- |
+| 00:00 | [Movement](01-movement.mp4) · [Explanation](01-movement.md) | 10 s | Equal effort sends five body shapes different distances. |
+| 00:10 | [Food web](02-food-web.mp4) · [Explanation](02-food-web.md) | 18 s | The first pursuit and the cost of a failed escape. |
+| 00:28 | [Inheritance](03-inheritance.mp4) · [Explanation](03-inheritance.md) | 12 s | At 00:34 a young Ember inherits and mutates three traits. |
+| 00:40 | [Experiment](04-experiment.mp4) · [Explanation](04-experiment.md) | 24 s | Two reefs diverge after one change to predator digestion. |
+| 01:04 | [Laboratory](05-laboratory.mp4) · [Explanation](05-laboratory.md) | 18 s | Inspect a descendant and set up a control with mutation disabled. |
+
+For a shorter cut, start with the two reefs at 00:52, then go back to the
+swim trial to explain why the fastest creature can disappear.

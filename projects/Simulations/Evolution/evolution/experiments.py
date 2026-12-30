@@ -21,7 +21,7 @@ COLUMNS = (
 )
 
 
-def _rows(world: World):
+def observations(world: World):
     groups = [[] for _ in c.NAMES]
     for fish in world.fish:
         groups[fish.kind].append(fish)
@@ -56,6 +56,20 @@ def run_experiment(
     if type(interval) is not int or interval < 1:
         raise ValueError("Sample interval must be a positive integer in seconds")
     world = World(settings)
+
+    def samples():
+        while True:
+            yield from observations(world)
+            if world.tick == end:
+                return
+            for _ in range(min(interval * c.HZ, end - world.tick)):
+                world.step()
+
+    save_series(output, settings, seconds, interval, samples())
+    return dict(zip(c.NAMES, world.population(), strict=True))
+
+
+def save_series(output, settings, seconds, interval, rows):
     output.mkdir(parents=True, exist_ok=True)
     metadata = {
         "format_version": FORMAT_VERSION,
@@ -70,19 +84,15 @@ def run_experiment(
     with (output / "population.csv").open("w", newline="", encoding="utf-8") as stream:
         writer = csv.writer(stream)
         writer.writerow(COLUMNS)
-        while True:
-            rows = list(_rows(world))
-            writer.writerows(rows)
-            if world.tick == end:
-                return {name: count for _, name, count, *_ in rows}
-            for _ in range(min(interval * c.HZ, end - world.tick)):
-                world.step()
+        writer.writerows(rows)
 
 
-def load_experiment(path: Path) -> tuple[Settings, int]:
+def load_experiment(path: Path) -> tuple[Settings, int, int]:
     """Read the inputs for a deterministic replay."""
     source = path / "settings.json" if path.is_dir() else path
     metadata = json.loads(source.read_text(encoding="utf-8"))
+    if not isinstance(metadata, dict):
+        raise ValueError("Invalid experiment file")
     if (
         metadata.get("format_version") != FORMAT_VERSION
         or metadata.get("ticks_per_second") != c.HZ
@@ -90,4 +100,7 @@ def load_experiment(path: Path) -> tuple[Settings, int]:
         raise ValueError("Incompatible experiment format or simulation tick rate")
     values = metadata["settings"]
     values["founders"] = tuple(values["founders"])
-    return Settings(**values), _duration(metadata["seconds"])
+    interval = metadata["interval"]
+    if type(interval) is not int or interval < 1:
+        raise ValueError("Invalid sample interval")
+    return Settings(**values), _duration(metadata["seconds"]), interval

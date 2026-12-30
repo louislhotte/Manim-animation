@@ -12,8 +12,8 @@ Hold until 00:10 to read the highlighted cells. The camera frames a selected
 birth at one third speed. Gold in the table marks a mutation.
 
 **Narration** · The offspring inherits each trait from one parent. This young
-grazer has a shorter body, a higher muscle score and slightly higher cognition. Only its descendants can show whether that trade
-pays off.
+grazer has a shorter body, a higher muscle score and slightly higher cognition.
+The experiment can now follow those traits across generations.
 
 **Recreate** · Run `.venv/bin/python -m evolution.family`. The camera selects
 a second-generation or later birth with at least two mutations away from

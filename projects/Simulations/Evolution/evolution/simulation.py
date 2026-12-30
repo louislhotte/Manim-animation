@@ -20,6 +20,10 @@ class Settings:
     digestion: float = c.DIGEST_SECONDS
 
     def __post_init__(self):
+        if type(self.seed) is not int or not -999999999 <= self.seed <= 999999999:
+            raise ValueError("Seed must be an integer with up to nine digits")
+        if type(self.thinking) is not bool or type(self.schooling) is not bool:
+            raise ValueError("Behaviour settings must be boolean")
         if not 0.1 <= self.digestion <= 120:
             raise ValueError("Digestion must be between 0.1 and 120 seconds")
         if len(self.founders) != len(c.NAMES) or any(
