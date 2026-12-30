@@ -1,0 +1,282 @@
+{
+  "scenes": [
+    {
+      "scene": "21-overture",
+      "seconds": 18,
+      "lines": [
+        {
+          "at": 2.4,
+          "text": "Introducing Evolution Lab."
+        },
+        {
+          "at": 5.06,
+          "text": "A hundred and seventy-six fish. Five species."
+        },
+        {
+          "at": 9.36,
+          "text": "Every one of them has to eat, stay alive, and find a mate."
+        },
+        {
+          "at": 14,
+          "text": "Run the same reef twice. Does the same species win?"
+        }
+      ]
+    },
+    {
+      "scene": "22-shallows",
+      "seconds": 18,
+      "lines": [
+        {
+          "at": 0.5,
+          "text": "These little green fish are Shoal."
+        },
+        {
+          "at": 3.14,
+          "text": "They graze on algae."
+        },
+        {
+          "at": 5.72,
+          "text": "Swimming close together makes it harder for a hunter to pick one off."
+        },
+        {
+          "at": 10.23,
+          "text": "Ember eats the same food."
+        },
+        {
+          "at": 12.69,
+          "text": "A narrow body can slip into the kelp, where a strike is more likely to miss."
+        }
+      ]
+    },
+    {
+      "scene": "23-blue-water",
+      "seconds": 19,
+      "lines": [
+        {
+          "at": 0.55,
+          "text": "Oracle can remember where it last found algae."
+        },
+        {
+          "at": 4.14,
+          "text": "Memory guides the search. Intelligence costs energy."
+        },
+        {
+          "at": 9.25,
+          "text": "Out in open water, Baleen filters plankton."
+        },
+        {
+          "at": 13.07,
+          "text": "It turns slowly, but that enormous body stores enough energy to coast between meals."
+        }
+      ]
+    },
+    {
+      "scene": "24-pursuit",
+      "seconds": 21,
+      "lines": [
+        {
+          "at": 0.46,
+          "text": "Lance eats other fish, if they're small enough to swallow."
+        },
+        {
+          "at": 4.61,
+          "text": "It aims ahead of moving prey."
+        },
+        {
+          "at": 8.49,
+          "text": "Here, a catch means at least thirteen seconds before hunting again."
+        },
+        {
+          "at": 13.05,
+          "text": "Larger tails produce more thrust. Deeper bodies add drag."
+        },
+        {
+          "at": 17.31,
+          "text": "Double the speed, and swimming costs four times as much."
+        }
+      ]
+    },
+    {
+      "scene": "25-offspring",
+      "seconds": 26,
+      "lines": [
+        {
+          "at": 0.47,
+          "text": "To breed, two adults of the same species have to meet."
+        },
+        {
+          "at": 4.65,
+          "text": "Both parents need at least seventy-three percent in reserve."
+        },
+        {
+          "at": 9.18,
+          "text": "Each gives up thirty-four percent of its capacity."
+        },
+        {
+          "at": 13.51,
+          "text": "For each trait, the engine picks one parent's value."
+        },
+        {
+          "at": 17.21,
+          "text": "Then there's a chance of mutation."
+        },
+        {
+          "at": 20.19,
+          "text": "This youngster is slimmer and faster than either parent. Will it leave descendants?"
+        }
+      ]
+    },
+    {
+      "scene": "26-parallel",
+      "seconds": 30,
+      "lines": [
+        {
+          "at": 0.45,
+          "text": "A single run can be replayed, right down to the last bite."
+        },
+        {
+          "at": 5.09,
+          "text": "Change the random seed, and those first encounters change."
+        },
+        {
+          "at": 9.86,
+          "text": "Here, the food supply rate, rules, and starting counts are fixed."
+        },
+        {
+          "at": 14.5,
+          "text": "Now run sixty-four reefs in parallel."
+        },
+        {
+          "at": 19.1,
+          "text": "Every picture is a separate simulation."
+        },
+        {
+          "at": 23.25,
+          "text": "The clock runs for one simulated hour."
+        }
+      ]
+    },
+    {
+      "scene": "27-controls",
+      "seconds": 22,
+      "lines": [
+        {
+          "at": 0.41,
+          "text": "Two more experiments isolate one change at a time."
+        },
+        {
+          "at": 4.04,
+          "text": "In each cove, twelve hunters face a hundred and forty grazers."
+        },
+        {
+          "at": 8.51,
+          "text": "How long should a hunter wait between meals?"
+        },
+        {
+          "at": 12.25,
+          "text": "And here, only Shoal remain. No new mutations."
+        },
+        {
+          "at": 16.36,
+          "text": "If the fish stop schooling, do different tails spread through the population?"
+        }
+      ]
+    },
+    {
+      "scene": "28-majority",
+      "seconds": 28,
+      "lines": [
+        {
+          "at": 0.46,
+          "text": "First, the sixty-four reefs."
+        },
+        {
+          "at": 3,
+          "text": "To win, a species needs more than half the fish at four straight counts."
+        },
+        {
+          "at": 8.03,
+          "text": "After an hour, Shoal leads in thirty-six reefs."
+        },
+        {
+          "at": 12.06,
+          "text": "Oracle takes fifteen. Ember, eight. And Baleen, five."
+        },
+        {
+          "at": 17.6,
+          "text": "Each winner held the lead at every count for the last fifteen minutes."
+        },
+        {
+          "at": 23.11,
+          "text": "Four different winners, under exactly the same rules."
+        }
+      ]
+    },
+    {
+      "scene": "29-hunters",
+      "seconds": 24,
+      "lines": [
+        {
+          "at": 0.46,
+          "text": "The hunters never won. Could a longer wait help?"
+        },
+        {
+          "at": 4.44,
+          "text": "At thirteen seconds, all twenty-four coves lost every fish in five minutes."
+        },
+        {
+          "at": 10.17,
+          "text": "At sixteen seconds, only grazers remained by fifteen minutes."
+        },
+        {
+          "at": 15.29,
+          "text": "In between, two coves still had breeding pairs of both species at fifteen minutes."
+        },
+        {
+          "at": 20.75,
+          "text": "By thirty minutes, neither did."
+        }
+      ]
+    },
+    {
+      "scene": "30-selection",
+      "seconds": 22,
+      "lines": [
+        {
+          "at": 0.41,
+          "text": "And the tails? Within each pair, both reefs started with the same forty-eight fish."
+        },
+        {
+          "at": 5.47,
+          "text": "Across sixty-four pairs, newborns in schools inherited slightly larger tails on average."
+        },
+        {
+          "at": 11.72,
+          "text": "Without schooling, the average shifted the other way."
+        },
+        {
+          "at": 16.18,
+          "text": "Evolution can happen even when all the variation is there at the start."
+        }
+      ]
+    },
+    {
+      "scene": "31-return",
+      "seconds": 12,
+      "lines": [
+        {
+          "at": 0.38,
+          "text": "The fast youngster caught five fish."
+        },
+        {
+          "at": 3.81,
+          "text": "It starved before it ever bred."
+        },
+        {
+          "at": 7.38,
+          "text": "Winning a chase is one thing. Leaving descendants is another."
+        }
+      ]
+    }
+  ]
+}

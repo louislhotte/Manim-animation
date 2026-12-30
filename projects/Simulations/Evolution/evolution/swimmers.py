@@ -122,6 +122,8 @@ class _Canvas:
     def __init__(self, size):
         self.size = size
         self.resolution = 2 if size <= 100 else 3 if size <= 164 else 5
+        if size > 320:
+            self.resolution = ceil(size / 50)
         self.image = Image.new("RGBA", (120 * self.resolution, 130 * self.resolution))
         self.ink = ImageDraw.Draw(self.image)
 
@@ -485,6 +487,7 @@ def draw_swimmer(
     phase: float,
     *,
     genes: c.Traits | None = None,
+    detailed: bool = False,
 ) -> None:
     """Draw the inherited silhouette at a screen-space heading and phase in radians."""
     if length <= 0:
@@ -503,6 +506,8 @@ def draw_swimmer(
     else:
         origin = complex(*center)
     size = next((s for s in (32, 48, 72, 96, 124, 192) if length <= s), 320)
+    if detailed and length > 320:
+        size = 640 if length <= 640 else 1088
     parts = _aquarium_parts if size <= 124 else _portrait_parts
     tail, left, right, body = parts(fish, size)
     heading += 0.044 * sin(phase)
