@@ -38,7 +38,7 @@ def nameplate(frame, kind, t, until, diet, *, right=False):
         if second > 0:
             fish(frame, 0, origin, 626, 57 * second, t, 0.04)
     else:
-        sprite = (plankton if kind == c.FILTER else rosette)(20)
+        sprite = (plankton if kind == c.FILTER else rosette)(20).copy()
         lay(frame, sprite, second, sprite.get_rect(center=(origin, 626)))
     word(
         frame,
@@ -145,7 +145,6 @@ class Reef(Camera):
             sprite = (plankton if resource == "plankton" else rosette)(
                 round(3.55 * tank.scale)
             )
-            sprite.set_alpha(255)
             frame.blit(sprite, sprite.get_rect(center=px))
         for uid in wakes:
             self.trail(uid, t)

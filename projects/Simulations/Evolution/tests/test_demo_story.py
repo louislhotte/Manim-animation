@@ -1,8 +1,10 @@
 import json
 from collections import Counter
 
+import pygame
 import pytest
 from evolution import constants as c
+from evolution.aquarium import plankton, rosette
 from evolution.ecology import REEFS
 from evolution.physics import top_speed
 from films.demo import ACTS, SCRIPT
@@ -12,6 +14,7 @@ from films.demo.controls import COVES, WAITS
 from films.demo.hunters import census
 from films.demo.inheritance import CHILD, PARENTS
 from films.demo.majority import victories
+from films.demo.reef import nameplate
 from films.demo.selection import Selection
 from films.demo.tracks import references
 from films.predators.encounters import Follow
@@ -98,3 +101,11 @@ def test_narration_covers_every_scene_in_order_and_fits_the_four_acts():
             assert previous < line["at"] < scene["seconds"]
             assert line["text"].strip()
             previous = line["at"]
+
+
+@pytest.mark.parametrize(("kind", "food"), [(0, rosette), (c.FILTER, plankton)])
+def test_fading_a_diet_label_keeps_the_reef_food_visible(kind, food):
+    frame = pygame.Surface((1920, 1080))
+    sprite = food(20)
+    nameplate(frame, kind, 3.35, 3.54, "Food")
+    assert sprite.get_alpha() == 255
