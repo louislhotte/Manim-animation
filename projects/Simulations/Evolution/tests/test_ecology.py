@@ -49,3 +49,29 @@ def test_cognition_has_a_cost_and_extends_food_memory():
     fish.age += 26
     world.decide(fish, [], [])
     assert fish.action != "Recalling"
+
+
+def test_nearest_prey_and_exact_digestion_time():
+    world = World(Settings(founders=(1, 1, 0, 0, 1), schooling=False))
+    far, hunter, near = world.fish
+    hunter.energy = 1
+    hunter.pos = 200 + 300j
+    far.pos = hunter.pos + 20
+    near.pos = hunter.pos + 5
+    world.eat(hunter, [far, near], [])
+    assert far.energy > 0 == near.energy
+    hunter.energy = 1
+    world.tick = 13 * c.HZ - 1
+    world.eat(hunter, [far], [])
+    assert far.energy > 0
+    world.tick += 1
+    world.eat(hunter, [far], [])
+    assert far.energy == 0
+
+
+def test_algae_do_not_lose_a_tick_to_rounding():
+    world = World(Settings(founders=(0,) * 5, algae_rate=1))
+    start = len(world.algae)
+    for _ in range(10 * c.HZ):
+        world.step()
+    assert len(world.algae) == start + 10

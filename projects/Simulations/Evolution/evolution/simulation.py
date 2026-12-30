@@ -1,7 +1,7 @@
 from cmath import rect
 from collections import Counter, defaultdict, deque
 from dataclasses import dataclass
-from math import floor, tau
+from math import ceil, floor, tau
 from random import Random
 
 from . import constants as c
@@ -41,7 +41,7 @@ class Fish(Body):
     capacity: float
     energy: float
     generation: int = 0
-    digestion: float = 0
+    hunt_from: int = 0
     action: str = "Cruising"
     heading: complex = 1
     effort: float = 0.5
@@ -128,7 +128,6 @@ class World:
         self.events = deque(maxlen=256)
         self.fish = []
         self.algae = {}
-        self.growth = 0
         self.beds = [self.point(self.blooms, 75) for _ in range(c.BEDS)]
         for _ in range(min(c.ALGAE_LIMIT, round(11 * settings.algae_rate))):
             self.grow()
@@ -243,7 +242,7 @@ class World:
         elif mate is not None:
             aim = unit(mate.pos - fish.pos)
             effort, mode = 0.63, "Courting"
-        elif prey and fish.reserve < c.HUNT_BELOW and fish.digestion <= 0:
+        elif prey and fish.reserve < c.HUNT_BELOW and self.tick >= fish.hunt_from:
             aim = unit(
                 prey.pos
                 + prey.velocity * min(0.75, prey_distance / 110) * brain
@@ -277,24 +276,28 @@ class World:
 
     def eat(self, fish, others, food):
         if fish.kind == c.HUNTER:
-            if fish.digestion > 0 or fish.reserve >= c.HUNT_BELOW:
+            if self.tick < fish.hunt_from or fish.reserve >= c.HUNT_BELOW:
                 return
-            for prey in others:
-                if prey.energy <= 0 or not fish.can_eat(prey):
+            prey = None
+            nearest = float("inf")
+            for candidate in others:
+                if candidate.energy <= 0 or not fish.can_eat(candidate):
                     continue
-                if (
-                    abs(prey.pos - fish.pos)
-                    > c.STRIKE_RANGE * fish.genes.length + 0.15 * prey.genes.length
-                ):
-                    continue
+                distance = abs(candidate.pos - fish.pos)
+                reach = (
+                    c.STRIKE_RANGE * fish.genes.length + 0.15 * candidate.genes.length
+                )
+                if distance <= reach and distance < nearest:
+                    prey, nearest = candidate, distance
+            if prey is not None:
                 crowd = prey.neighbors if self.settings.schooling else 0
                 if self.rng.random() * (1 + c.CONFUSION * crowd) > 1:
-                    fish.digestion = 1
+                    fish.hunt_from = self.tick + c.HZ
                     return
                 fish.energy = min(
                     fish.capacity, fish.energy + c.PREY_YIELD * prey.capacity
                 )
-                fish.digestion = self.settings.digestion
+                fish.hunt_from = self.tick + ceil(self.settings.digestion * c.HZ)
                 self.eaten[prey.kind] += 1
                 self.event(prey, "caught")
                 prey.energy = 0
@@ -340,11 +343,10 @@ class World:
 
     def step(self):
         self.tick += 1
-        self.growth += self.settings.algae_rate * c.DT
-        while self.growth >= 1:
-            if len(self.algae) < c.ALGAE_LIMIT:
-                self.grow()
-            self.growth -= 1
+        rate = self.settings.algae_rate
+        due = floor(self.tick * rate / c.HZ) - floor((self.tick - 1) * rate / c.HZ)
+        for _ in range(min(due, c.ALGAE_LIMIT - len(self.algae))):
+            self.grow()
         schools = index(self.fish, lambda f: f.pos)
         blooms = index(self.algae, lambda pos: pos)
         regions = {key: (nearby(schools, key), nearby(blooms, key)) for key in schools}
@@ -355,7 +357,6 @@ class World:
             fish.swim(fish.heading, fish.effort)
             fish.contain()
             fish.age += c.DT
-            fish.digestion -= c.DT
             fish.energy -= c.DT * fish.metabolism(self.settings.thinking)
             if fish.age >= fish.lifespan or fish.energy <= 0:
                 cause = self.aged if fish.age >= fish.lifespan else self.starved
