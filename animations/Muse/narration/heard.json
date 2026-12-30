@@ -1,0 +1,341 @@
+{
+ "recogniser": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+ "video": "Muse_1080p60-narrated.mp4",
+ "script_words": 302,
+ "heard_words": 297,
+ "differences": [
+  {
+   "script": "table's",
+   "heard": "tables",
+   "at": 12.22
+  },
+  {
+   "script": "accounts",
+   "heard": "account",
+   "at": 49.73
+  },
+  {
+   "script": "one point three",
+   "heard": "1 .3",
+   "at": 89.87
+  },
+  {
+   "script": "eighteen",
+   "heard": "18",
+   "at": 99.97
+  },
+  {
+   "script": "thirty two",
+   "heard": "32",
+   "at": 100.8
+  },
+  {
+   "script": "five",
+   "heard": "5",
+   "at": 108.58
+  },
+  {
+   "script": "five point six",
+   "heard": "5 .6",
+   "at": 111.1
+  },
+  {
+   "script": "three",
+   "heard": "3",
+   "at": 126.53
+  },
+  {
+   "script": "",
+   "heard": "the",
+   "at": 138.58
+  },
+  {
+   "script": "thanks for watching",
+   "heard": "",
+   "at": 146.3
+  }
+ ],
+ "written_over_silence": [],
+ "word_median_offset": -0.024,
+ "word_95pct_spread": 0.125,
+ "word_max_spread": 0.475,
+ "cues": [
+  {
+   "phrase": "Ask a plain chatbot",
+   "picture": 6.433,
+   "placed": 6.436,
+   "heard": 6.408
+  },
+  {
+   "phrase": "tells you how",
+   "picture": 9.017,
+   "placed": 9.473,
+   "heard": 9.48
+  },
+  {
+   "phrase": "Ask Muse",
+   "picture": 10.7,
+   "placed": 10.961,
+   "heard": 10.923
+  },
+  {
+   "phrase": "booked",
+   "picture": 12.383,
+   "placed": 12.848,
+   "heard": 12.7
+  },
+  {
+   "phrase": "You text it",
+   "picture": 18.967,
+   "placed": 19.184,
+   "heard": 19.185
+  },
+  {
+   "phrase": "in its app",
+   "picture": 20.617,
+   "placed": 20.959,
+   "heard": 20.982
+  },
+  {
+   "phrase": "WhatsApp",
+   "picture": 21.783,
+   "placed": 22.122,
+   "heard": 22.12
+  },
+  {
+   "phrase": "its own computer",
+   "picture": 23.8,
+   "placed": 24.313,
+   "heard": 24.34
+  },
+  {
+   "phrase": "A browser",
+   "picture": 27.2,
+   "placed": 27.491,
+   "heard": 27.502
+  },
+  {
+   "phrase": "a terminal",
+   "picture": 28.083,
+   "placed": 28.391,
+   "heard": 28.447
+  },
+  {
+   "phrase": "files",
+   "picture": 28.933,
+   "placed": 29.229,
+   "heard": 28.758
+  },
+  {
+   "phrase": "opens websites",
+   "picture": 30.433,
+   "placed": 30.837,
+   "heard": 30.84
+  },
+  {
+   "phrase": "fills in forms",
+   "picture": 32.15,
+   "placed": 32.387,
+   "heard": 32.327
+  },
+  {
+   "phrase": "pays",
+   "picture": 33.7,
+   "placed": 33.975,
+   "heard": 33.94
+  },
+  {
+   "phrase": "say yes",
+   "picture": 34.75,
+   "placed": 35.087,
+   "heard": 35.08
+  },
+  {
+   "phrase": "a tool it needs",
+   "picture": 36.3,
+   "placed": 36.612,
+   "heard": 36.64
+  },
+  {
+   "phrase": "writes one",
+   "picture": 38.167,
+   "placed": 38.5,
+   "heard": 38.5
+  },
+  {
+   "phrase": "Close the app",
+   "picture": 39.767,
+   "placed": 40.039,
+   "heard": 40.0
+  },
+  {
+   "phrase": "keeps working",
+   "picture": 41.0,
+   "placed": 41.226,
+   "heard": 41.24
+  },
+  {
+   "phrase": "comes back",
+   "picture": 42.277,
+   "placed": 42.899,
+   "heard": 42.92
+  },
+  {
+   "phrase": "needs your yes",
+   "picture": 43.6,
+   "placed": 43.774,
+   "heard": 43.8
+  },
+  {
+   "phrase": "your accounts",
+   "picture": 49.4,
+   "placed": 49.579,
+   "heard": 49.4
+  },
+  {
+   "phrase": "sounds risky",
+   "picture": 50.0,
+   "placed": 50.242,
+   "heard": 50.12
+  },
+  {
+   "phrase": "has a guard",
+   "picture": 51.9,
+   "placed": 52.369,
+   "heard": 52.22
+  },
+  {
+   "phrase": "Sentinel",
+   "picture": 54.983,
+   "placed": 55.192,
+   "heard": 55.045
+  },
+  {
+   "phrase": "walled off",
+   "picture": 56.9,
+   "placed": 57.167,
+   "heard": 57.205
+  },
+  {
+   "phrase": "nothing leaves",
+   "picture": 58.817,
+   "placed": 59.204,
+   "heard": 59.18
+  },
+  {
+   "phrase": "or asks you",
+   "picture": 60.917,
+   "placed": 62.029,
+   "heard": 61.942
+  },
+  {
+   "phrase": "never sees your passwords",
+   "picture": 65.383,
+   "placed": 65.692,
+   "heard": 65.46
+  },
+  {
+   "phrase": "stand-in key",
+   "picture": 69.333,
+   "placed": 69.569,
+   "heard": 69.6
+  },
+  {
+   "phrase": "Sentinel swaps",
+   "picture": 70.467,
+   "placed": 71.282,
+   "heard": 71.26
+  },
+  {
+   "phrase": "on the way out",
+   "picture": 73.15,
+   "placed": 73.307,
+   "heard": 73.24
+  },
+  {
+   "phrase": "Meta can",
+   "picture": 76.417,
+   "placed": 76.72,
+   "heard": 76.75
+  },
+  {
+   "phrase": "get into",
+   "picture": 77.35,
+   "placed": 77.658,
+   "heard": 77.58
+  },
+  {
+   "phrase": "by default",
+   "picture": 80.483,
+   "placed": 80.781,
+   "heard": 80.78
+  },
+  {
+   "phrase": "Muse Spark",
+   "picture": 88.683,
+   "placed": 88.883,
+   "heard": 88.84
+  },
+  {
+   "phrase": "On OSWorld",
+   "picture": 91.5,
+   "placed": 91.745,
+   "heard": 91.75
+  },
+  {
+   "phrase": "from eighteen",
+   "picture": 99.167,
+   "placed": 99.758,
+   "heard": 99.707
+  },
+  {
+   "phrase": "neck and neck",
+   "picture": 106.183,
+   "placed": 106.477,
+   "heard": 106.46
+  },
+  {
+   "phrase": "GPT five",
+   "picture": 109.983,
+   "placed": 110.289,
+   "heard": 110.26
+  },
+  {
+   "phrase": "newer versions",
+   "picture": 113.683,
+   "placed": 113.983,
+   "heard": 113.94
+  },
+  {
+   "phrase": "built for everyone",
+   "picture": 120.417,
+   "placed": 120.705,
+   "heard": 120.56
+  },
+  {
+   "phrase": "a free tier",
+   "picture": 122.433,
+   "placed": 122.73,
+   "heard": 122.76
+  },
+  {
+   "phrase": "team up",
+   "picture": 133.383,
+   "placed": 133.78,
+   "heard": 133.76
+  },
+  {
+   "phrase": "plan a trip",
+   "picture": 134.583,
+   "placed": 134.883,
+   "heard": 134.88
+  },
+  {
+   "phrase": "Muse does it",
+   "picture": 140.083,
+   "placed": 140.572,
+   "heard": 140.478
+  }
+ ],
+ "text": "Ask a plain chatbot to book you a table and it tells you how. Ask Muse and the tables booked. Muse is Meta's new personal agent. You text it like a friend, in its app or in WhatsApp. But it lives on its own computer, in Meta's cloud. A browser, a terminal, files. So it opens websites, fills in forms, and pays once you say yes. If a tool it needs doesn't exist, it writes one. Close the app and it keeps working. It comes back when it needs your yes. Giving an AI your account sounds risky. So Muse has a guard. A second agent, Sentinel on the same machine, walled off. Meta says nothing leaves unless Sentinel allows it or asks you. And Meta says Muse never sees your passwords. For your apps, it holds a stand-in key, and Sentinel swaps in the real one on the way out. One catch. Meta can still get into that computer to run the service, and by default, your chats help train its models. At launch, its brain was Muse Spark 1.3. On OSworld, a test of real computer work, the share of tasks it fully finished nearly doubled from 18 to 32 percent. On Meta's own scorecard in September, that put it neck and neck with Claude Opus 5 and ahead of GPT 5.6. Both have newer versions now. Meta calls it the first personal agent built for everyone. There's a free tier, and it's built into WhatsApp, which 3 billion people use in a growing list of countries. And since December, Muses can team up and plan a trip together while you get on with your day. A The chatbot tells you how. Muse does it and asks before it spends or sends."
+}

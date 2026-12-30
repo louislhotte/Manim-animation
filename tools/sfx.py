@@ -28,8 +28,13 @@ Law mix), the whole at ``lufs``, with no subtitle stream.
 
 Event kinds (each takes ``gain`` and ``pan``: -1 left, 1 right, or [from, to]):
 clack (tone), blow (weight), riser (dur), whoosh (f0, f1, dur, shape: swell | ebb |
-rush), tick (f), knock (pitch), paper, pop, confirm, crack, typing (dur, keys), counting
-(dur, steps), scatter (dur, n, spread, lo, hi).
+rush), tick (f), knock (pitch), paper, pop (pitch), tap (pitch), switch, jingle (n, dur), zip
+(dur, f0, f1), sub (weight), puff (dur), confirm, crack, typing (dur, keys), counting (dur,
+steps), scatter (dur, n, spread, lo, hi).
+
+``--no-voice``: a film with sound effects only. The bed is mastered on its own (a gentle top
+cut, a glue compressor, ``lufs``, a look-ahead limiter) and joined to the stitched film as
+``media/<Film>_1080p60-sound.mp4``.
 """
 
 from __future__ import annotations
@@ -165,7 +170,7 @@ def blow(weight=1.0):
 def crack():
     rough = breath(0.09, 1700, 800, 0.9, snap(5))
     rough *= 0.55 + 0.45 * np.sign(np.sin(TAU * 95 * np.arange(len(rough)) / RATE))
-    return layer(0.9 * rough, 0.8 * drop(0.4, 100, 46, 30, 11))
+    return 0.8 * layer(0.9 * rough, 0.8 * drop(0.4, 100, 46, 30, 11))
 
 
 def riser(seconds):
@@ -174,18 +179,67 @@ def riser(seconds):
                  0.9 * breath(seconds, 70, 190, 0.9, lambda p: p ** 2 * cut(p)))
 
 
-def pop():
-    """Something small appearing: a short rising blip on a soft knock."""
-    t = np.arange(n_of(0.07)) / RATE
-    f = 520 + 900 * (t / t[-1])
-    blip = np.sin(np.cumsum(TAU * f / RATE)) * np.exp(-t * 55) * np.minimum(1, t / 0.002)
-    return layer(0.5 * blip, 0.6 * knock(230))
+def pop(pitch=1.0):
+    """Something small appearing (a chat bubble): a short, round, rising blip on a soft knock."""
+    t = np.arange(n_of(0.06)) / RATE
+    f = (600 + 700 * (t / t[-1])) * pitch
+    blip = np.sin(np.cumsum(TAU * f / RATE)) * np.exp(-t * 60) * np.minimum(1, t / 0.0015)
+    return layer(0.45 * blip, 0.5 * knock(240 * pitch), 0.25 * tick(5200, 0.006))
+
+
+def tap(pitch=1.0):
+    """A fingertip on glass: a tiny click, the knock of the screen, a little body under it."""
+    return layer(0.7 * breath(0.004, 4200 * pitch, 3000 * pitch, 1.0, snap(5)),
+                 0.6 * drop(0.03, 1100 * pitch, 700 * pitch, 140, 150),
+                 0.38 * drop(0.055, 260 * pitch, 180 * pitch, 80, 85))
+
+
+def switch():
+    """A toggle: two taps, the second a little duller."""
+    return layer(tap(1.0), delayed(0.85 * tap(0.8), 0.05))
+
+
+def metal(f0, decay):
+    """One small metal object touching another: inharmonic partials that die in a breath."""
+    t = np.arange(n_of(0.25)) / RATE
+    out = np.zeros(len(t))
+    for r, a in zip((1, 1.59, 2.14, 2.76, 3.91), (1, 0.6, 0.5, 0.35, 0.25), strict=True):
+        f = f0 * r * (1 + rng.uniform(-0.01, 0.01))
+        out += a * np.sin(TAU * f * t + rng.random() * TAU) * np.exp(-t * decay * (1 + 0.4 * r))
+    out *= np.minimum(1, t / 0.0008)
+    return layer(0.25 * out, 0.5 * breath(0.006, 6000, 4000, 0.9, snap(5)))
+
+
+def jingle(n=6, dur=0.32):
+    """A few keys on a ring: small clinks, close together, none of them ringing on."""
+    out = np.zeros(n_of(dur + 0.3))
+    for _ in range(n):
+        s0 = int(rng.random() ** 1.3 * dur * RATE)
+        h = metal(rng.uniform(2300, 3600), rng.uniform(22, 38)) * rng.uniform(0.5, 1.0)
+        out[s0:s0 + len(h)] += h[: len(out) - s0]
+    return out
+
+
+def zipline(dur=0.35, f0=1400, f1=5200):
+    """A line being drawn: a narrow band of air that rises and thins out."""
+    return breath(dur, f0, f1, 1.8, lambda p: smooth(p / 0.12) * (1 - p) ** 1.3)
+
+
+def sub_hit(weight=1.0):
+    """Weight under a big moment: a deep sine that falls and dies slowly, and its thump."""
+    return layer(0.9 * weight * drop(1.5, 64, 36, 5, 2.8), 0.5 * weight * breath(0.12, 220, 90, 0.7, snap(5)))
+
+
+def puff(dur=0.3):
+    """Something arriving quietly: a soft breath of air."""
+    return breath(dur, 700, 1700, 0.9, swell)
 
 
 def confirm():
     """A yes: two ticks, the second brighter, and a breath out."""
-    return layer(0.8 * tick(3000, 0.014), delayed(tick(4700, 0.014), 0.1),
-                 delayed(0.35 * breath(0.3, 4200, 7000, 0.9, ebb), 0.1))
+    return layer(0.8 * tick(2600, 0.016), delayed(0.9 * tick(3800, 0.016), 0.1),
+                 0.4 * drop(0.08, 900, 640, 60, 45), delayed(0.35 * drop(0.08, 1250, 900, 60, 45), 0.1),
+                 delayed(0.2 * breath(0.3, 3000, 5000, 0.9, ebb), 0.1))
 
 
 # ---- the bed -------------------------------------------------------------------------- #
@@ -214,6 +268,17 @@ class Bed:
         self.send[0, idx] += s * left * room
         self.send[1, idx] += s * right * room
 
+    def air(self, level=0.004, t1=None):
+        """A room tone under the whole film: soft, dark, slowly breathing noise."""
+        n = self.n
+        t = np.arange(n) / RATE
+        for c in range(2):
+            x = np.random.default_rng(11 + c).standard_normal(n)
+            x = lfilter([0.02], [1, -0.98], x)  # dark
+            x = lfilter([1, -1], [1, -0.995], x)  # nothing below hearing
+            breathe = 0.75 + 0.25 * np.sin(TAU * (0.045 + 0.01 * c) * t + c)
+            self.pad[c] += x / (np.abs(x).max() + 1e-9) * level * breathe * smooth(t / 2.0)
+
     def chord(self, notes, t0, t1, level=0.02):
         """One chord, fading in over 2.4 s and out over the last 2.8 s, gently breathing."""
         s0, s1 = max(0, int(t0 * RATE)), min(self.n, int(t1 * RATE))
@@ -221,6 +286,12 @@ class Bed:
             return
         t = np.arange(s0, s1) / RATE
         fade = smooth((t - t0) / 2.4) * (1 - smooth((t - (t1 - 2.8)) / 2.8))
+        root = notes[0] - 12
+        if 440 * 2 ** ((root - 69) / 12) >= 38:  # the root an octave down, where speakers still reach
+            f = 440 * 2 ** ((root - 69) / 12)
+            v = np.sin(TAU * f * t) * level * 0.9 * fade
+            self.pad[0, s0:s1] += v * 0.7071
+            self.pad[1, s0:s1] += v * 0.7071
         for i, midi in enumerate(notes):
             for cents in (-6, 0, 5):
                 f = 440 * 2 ** ((midi + cents / 100 - 69) / 12)
@@ -254,7 +325,19 @@ def play_event(bed, e, at):
             bed.place(paper(0.1 + rng.random() * 0.08, 2000 + rng.random() * 1400), at + i * 0.05 + rng.random() * 0.1,
                       g * (0.6 + rng.random() * 0.5), pan, 0.2)
     elif kind == "pop":
-        bed.place(pop(), at, g, pan, 0.2)
+        bed.place(pop(e.get("pitch", 1.0)), at, g, pan, 0.2)
+    elif kind == "tap":
+        bed.place(tap(e.get("pitch", 1.0)), at, g, pan, 0.12)
+    elif kind == "switch":
+        bed.place(switch(), at, g, pan, 0.12)
+    elif kind == "jingle":
+        bed.place(jingle(int(e.get("n", 6)), e.get("dur", 0.32)), at, g, pan, 0.25)
+    elif kind == "zip":
+        bed.place(zipline(e.get("dur", 0.35), e.get("f0", 1400), e.get("f1", 5200)), at, g, pan, 0.25)
+    elif kind == "sub":
+        bed.place(sub_hit(e.get("weight", 1.0)), at, g, pan, 0.2)
+    elif kind == "puff":
+        bed.place(puff(e.get("dur", 0.3)), at, g, pan, 0.3)
     elif kind == "confirm":
         bed.place(confirm(), at, g, pan, 0.25)
     elif kind == "crack":
@@ -266,7 +349,7 @@ def play_event(bed, e, at):
     elif kind == "counting":
         steps, dur = int(e.get("steps", 30)), e["dur"]
         for k in range(1, steps + 1):
-            bed.place(tick(4200 + rng.random() * 1600, 0.008), at + dur * (1 - (1 - k / steps) ** (1 / 3)),
+            bed.place(tick(3600 + rng.random() * 1400, 0.008), at + dur * (1 - (1 - k / steps) ** (1 / 3)),
                       g * (0.7 + rng.random() * 0.6), pan, 0.05)
     elif kind == "scatter":
         lo, hi, spread = e.get("lo", 2800), e.get("hi", 5600), e.get("spread", 1.2)
@@ -321,6 +404,30 @@ def loudness(path):
     return float(json.loads(err[err.rindex("{"): err.rindex("}") + 1])["input_i"])
 
 
+def master(x, lufs=-16.0, ceiling=0.8):
+    """A film with no voice: a gentle top cut, a slow glue compressor, the loudness, and a
+    look-ahead limiter so the loudest moments are turned down, never clipped."""
+    from scipy.ndimage import maximum_filter1d, minimum_filter1d, uniform_filter1d
+    from scipy.signal import butter
+
+    b, a = butter(2, 15000 / (RATE / 2), "low")
+    x = lfilter(b, a, x, axis=1)
+    # glue: 1.6:1 above -20 dBFS of short-term level, eased over 80 ms (only the loudest moments)
+    rms = np.sqrt(uniform_filter1d((x ** 2).mean(axis=0), n_of(0.05)) + 1e-12)
+    thr = 10 ** (-20 / 20)
+    gain = np.where(rms > thr, (rms / thr) ** (1 / 1.6 - 1), 1.0)
+    x = x * uniform_filter1d(gain, n_of(0.08))
+    with tempfile.TemporaryDirectory() as tmp:
+        w = Path(tmp) / "m.wav"
+        save(w, np.clip(x, -1, 1))
+        x = x * 10 ** ((lufs - loudness(w)) / 20)
+    # look-ahead limiter: the gain falls 5 ms before a peak and comes back over 60 ms
+    peak = maximum_filter1d(np.abs(x).max(axis=0), n_of(0.01))
+    g = np.minimum(1.0, ceiling / (peak + 1e-12))
+    g = uniform_filter1d(minimum_filter1d(g, n_of(0.06)), n_of(0.01))
+    return np.clip(x * g, -ceiling, ceiling)
+
+
 def envelope(x, attack=0.08, release=0.4):
     """How loud ``x`` is, sample by sample (mono), with a follower's attack and release."""
     level = np.abs(x).max(axis=0)
@@ -341,6 +448,8 @@ def main():
     ap.add_argument("film", type=Path)
     ap.add_argument("--events", type=Path, help="where the scenes wrote their sounds (default media/sfx)")
     ap.add_argument("--res", default="1080p60")
+    ap.add_argument("--no-voice", action="store_true",
+                    help="a film with sound effects only: master the bed and join it to the stitched film")
     args = ap.parse_args()
     info = Film(args.film)
     cfg = json.loads((info.narr / "sound.json").read_text())
@@ -356,6 +465,7 @@ def main():
         total += length
     bed = Bed(total)
 
+    bed.air(cfg.get("air_level", 0.004))
     pads = cfg.get("pad", {})
     for sc in info.scenes:
         rec = json.loads((events_dir / f"{sc}.json").read_text())
@@ -368,7 +478,7 @@ def main():
         print(f"  {sc:10s} at {offsets[sc]:6.2f} s, {len(rec['events'])} sounds")
 
     voice_mp4 = info.media / f"{info.narrated(args.res)}.mp4"
-    voice = decode(voice_mp4) if voice_mp4.exists() else None
+    voice = decode(voice_mp4) if voice_mp4.exists() and not args.no_voice else None
 
     mix = bed.dry + bed.pad + room(bed.send + bed.pad * 0.5)
     # below hearing goes; the film starts on a cut (no fade in), and fades out at the end
@@ -379,8 +489,17 @@ def main():
     out_dir = info.media / "narration"
     out_dir.mkdir(parents=True, exist_ok=True)
     bed_wav = out_dir / "sfx.wav"
+    if args.no_voice:
+        mix = master(mix, cfg.get("lufs", -16))
     save(bed_wav, mix)
     print(f"{bed_wav} ({total:.2f} s)")
+    if args.no_voice:
+        film = info.video(args.res)
+        final = info.media / f"{info.stitched_name}_{args.res}-sound.mp4"
+        run(["ffmpeg", "-y", "-v", "error", "-i", film, "-i", bed_wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+             "-c:a", "aac", "-b:a", "256k", "-shortest", "-sn", final])
+        print(f"{final}: sound effects only, {loudness(bed_wav):.1f} LUFS")
+        return
 
     if voice is None:
         print(f"no narrated film yet ({voice_mp4.name}): the bed alone was written")

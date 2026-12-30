@@ -1,0 +1,833 @@
+{
+ "voice": {
+  "model": "mlx-community/Kokoro-82M-bf16",
+  "voice": "af_heart",
+  "speed": 0.8
+ },
+ "film_seconds": 151.567,
+ "speech_seconds": 121.2,
+ "settings": {
+  "lead_in": 0.25,
+  "card_start": {},
+  "pause_cost": 0.05,
+  "gap_cost": {
+   "start": 2.0,
+   ".": 1.0,
+   "!": 1.0,
+   "?": 1.0,
+   ":": 1.5,
+   ";": 1.5,
+   ",": 4.0
+  }
+ },
+ "lines": [
+  {
+   "scene": "Intro",
+   "text": "Ask a plain chatbot to book you a table, and it tells you how. Ask Muse, and the table's booked.",
+   "at": 6.376,
+   "pieces": [
+    {
+     "start": 6.376,
+     "end": 9.156,
+     "text": "Ask a plain chatbot to book you a table,",
+     "extra_pause": 0.152
+    },
+    {
+     "start": 9.156,
+     "end": 10.693,
+     "text": "and it tells you how.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 10.693,
+     "end": 13.476,
+     "text": "Ask Muse, and the table's booked.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Ask a plain chatbot",
+     "kind": "cue",
+     "picture": 6.433,
+     "word": 6.436,
+     "after_picture": 0.002
+    },
+    {
+     "phrase": "tells you how",
+     "kind": "cue",
+     "picture": 9.017,
+     "word": 9.473,
+     "after_picture": 0.457
+    },
+    {
+     "phrase": "Ask Muse",
+     "kind": "cue",
+     "picture": 10.7,
+     "word": 10.961,
+     "after_picture": 0.261
+    },
+    {
+     "phrase": "booked",
+     "kind": "cue",
+     "picture": 12.383,
+     "word": 12.848,
+     "after_picture": 0.465
+    }
+   ]
+  },
+  {
+   "scene": "Own",
+   "text": "Muse is Meta's new personal agent. You text it like a friend, in its app or in WhatsApp.",
+   "at": 15.849,
+   "pieces": [
+    {
+     "start": 15.849,
+     "end": 18.892,
+     "text": "Muse is Meta's new personal agent.",
+     "extra_pause": 0.009
+    },
+    {
+     "start": 18.954,
+     "end": 20.837,
+     "text": "You text it like a friend,",
+     "extra_pause": 0.063
+    },
+    {
+     "start": 20.837,
+     "end": 22.983,
+     "text": "in its app or in WhatsApp.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "You text it",
+     "kind": "cue",
+     "picture": 18.967,
+     "word": 19.184,
+     "after_picture": 0.218
+    },
+    {
+     "phrase": "in its app",
+     "kind": "cue",
+     "picture": 20.617,
+     "word": 20.959,
+     "after_picture": 0.343
+    },
+    {
+     "phrase": "WhatsApp",
+     "kind": "cue",
+     "picture": 21.783,
+     "word": 22.122,
+     "after_picture": 0.339
+    }
+   ]
+  },
+  {
+   "scene": "Own",
+   "text": "But it lives on its own computer, in Meta's cloud. A browser, a terminal, files.",
+   "at": 23.54,
+   "pieces": [
+    {
+     "start": 23.54,
+     "end": 25.548,
+     "text": "But it lives on its own computer,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 25.576,
+     "end": 27.098,
+     "text": "in Meta's cloud.",
+     "extra_pause": 0.028
+    },
+    {
+     "start": 27.211,
+     "end": 28.384,
+     "text": "A browser,",
+     "extra_pause": 0.113
+    },
+    {
+     "start": 28.384,
+     "end": 30.058,
+     "text": "a terminal, files.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "its own computer",
+     "kind": "cue",
+     "picture": 23.8,
+     "word": 24.313,
+     "after_picture": 0.513
+    },
+    {
+     "phrase": "A browser",
+     "kind": "cue",
+     "picture": 27.2,
+     "word": 27.491,
+     "after_picture": 0.291
+    },
+    {
+     "phrase": "a terminal",
+     "kind": "cue",
+     "picture": 28.083,
+     "word": 28.391,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "files",
+     "kind": "cue",
+     "picture": 28.933,
+     "word": 29.229,
+     "after_picture": 0.295
+    }
+   ]
+  },
+  {
+   "scene": "Own",
+   "text": "So it opens websites, fills in forms, and pays, once you say yes. If a tool it needs doesn't exist, it writes one.",
+   "at": 30.49,
+   "pieces": [
+    {
+     "start": 30.49,
+     "end": 32.285,
+     "text": "So it opens websites,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 32.31,
+     "end": 33.74,
+     "text": "fills in forms,",
+     "extra_pause": 0.025
+    },
+    {
+     "start": 33.74,
+     "end": 36.177,
+     "text": "and pays, once you say yes.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 36.177,
+     "end": 38.362,
+     "text": "If a tool it needs doesn't exist,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 38.362,
+     "end": 39.427,
+     "text": "it writes one.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "opens websites",
+     "kind": "cue",
+     "picture": 30.433,
+     "word": 30.837,
+     "after_picture": 0.404
+    },
+    {
+     "phrase": "fills in forms",
+     "kind": "cue",
+     "picture": 32.15,
+     "word": 32.387,
+     "after_picture": 0.237
+    },
+    {
+     "phrase": "pays",
+     "kind": "cue",
+     "picture": 33.7,
+     "word": 33.975,
+     "after_picture": 0.275
+    },
+    {
+     "phrase": "say yes",
+     "kind": "cue",
+     "picture": 34.75,
+     "word": 35.087,
+     "after_picture": 0.337
+    },
+    {
+     "phrase": "a tool it needs",
+     "kind": "cue",
+     "picture": 36.3,
+     "word": 36.612,
+     "after_picture": 0.312
+    },
+    {
+     "phrase": "writes one",
+     "kind": "cue",
+     "picture": 38.167,
+     "word": 38.5,
+     "after_picture": 0.333
+    }
+   ]
+  },
+  {
+   "scene": "Own",
+   "text": "Close the app, and it keeps working. It comes back when it needs your yes.",
+   "at": 39.979,
+   "pieces": [
+    {
+     "start": 39.979,
+     "end": 42.426,
+     "text": "Close the app, and it keeps working.",
+     "extra_pause": 0.022
+    },
+    {
+     "start": 42.561,
+     "end": 44.862,
+     "text": "It comes back when it needs your yes.",
+     "extra_pause": 0.135
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Close the app",
+     "kind": "cue",
+     "picture": 39.767,
+     "word": 40.039,
+     "after_picture": 0.272
+    },
+    {
+     "phrase": "keeps working",
+     "kind": "cue",
+     "picture": 41.0,
+     "word": 41.226,
+     "after_picture": 0.226
+    },
+    {
+     "phrase": "comes back",
+     "kind": "span",
+     "picture": 42.277,
+     "word": 42.899,
+     "after_picture": 0.622
+    },
+    {
+     "phrase": "needs your yes",
+     "kind": "cue",
+     "picture": 43.6,
+     "word": 43.774,
+     "after_picture": 0.174
+    }
+   ]
+  },
+  {
+   "scene": "Keys",
+   "text": "Giving an AI your accounts sounds risky. So Muse has a guard.",
+   "at": 48.594,
+   "pieces": [
+    {
+     "start": 48.594,
+     "end": 51.354,
+     "text": "Giving an AI your accounts sounds risky.",
+     "extra_pause": 0.104
+    },
+    {
+     "start": 51.494,
+     "end": 53.294,
+     "text": "So Muse has a guard.",
+     "extra_pause": 0.14
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "your accounts",
+     "kind": "cue",
+     "picture": 49.4,
+     "word": 49.579,
+     "after_picture": 0.179
+    },
+    {
+     "phrase": "sounds risky",
+     "kind": "cue",
+     "picture": 50.0,
+     "word": 50.242,
+     "after_picture": 0.242
+    },
+    {
+     "phrase": "has a guard",
+     "kind": "cue",
+     "picture": 51.9,
+     "word": 52.369,
+     "after_picture": 0.469
+    }
+   ]
+  },
+  {
+   "scene": "Keys",
+   "text": "A second agent, Sentinel, on the same machine, walled off. Meta says nothing leaves unless Sentinel allows it, or asks you.",
+   "at": 53.757,
+   "pieces": [
+    {
+     "start": 53.757,
+     "end": 55.059,
+     "text": "A second agent,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 55.059,
+     "end": 57.057,
+     "text": "Sentinel, on the same machine,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 57.057,
+     "end": 58.324,
+     "text": "walled off.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 58.324,
+     "end": 61.949,
+     "text": "Meta says nothing leaves unless Sentinel allows it,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 61.949,
+     "end": 63.176,
+     "text": "or asks you.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Sentinel",
+     "kind": "cue",
+     "picture": 54.983,
+     "word": 55.192,
+     "after_picture": 0.208
+    },
+    {
+     "phrase": "walled off",
+     "kind": "cue",
+     "picture": 56.9,
+     "word": 57.167,
+     "after_picture": 0.267
+    },
+    {
+     "phrase": "nothing leaves",
+     "kind": "cue",
+     "picture": 58.817,
+     "word": 59.204,
+     "after_picture": 0.387
+    },
+    {
+     "phrase": "or asks you",
+     "kind": "cue",
+     "picture": 60.917,
+     "word": 62.029,
+     "after_picture": 1.112
+    }
+   ]
+  },
+  {
+   "scene": "Keys",
+   "text": "And Meta says Muse never sees your passwords. For your apps, it holds a stand-in key, and Sentinel swaps in the real one on the way out.",
+   "at": 64.257,
+   "pieces": [
+    {
+     "start": 64.257,
+     "end": 67.709,
+     "text": "And Meta says Muse never sees your passwords.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 67.724,
+     "end": 68.942,
+     "text": "For your apps,",
+     "extra_pause": 0.015
+    },
+    {
+     "start": 68.942,
+     "end": 70.917,
+     "text": "it holds a stand-in key,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 70.917,
+     "end": 74.309,
+     "text": "and Sentinel swaps in the real one on the way out.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "never sees your passwords",
+     "kind": "cue",
+     "picture": 65.383,
+     "word": 65.692,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "stand-in key",
+     "kind": "cue",
+     "picture": 69.333,
+     "word": 69.569,
+     "after_picture": 0.236
+    },
+    {
+     "phrase": "Sentinel swaps",
+     "kind": "cue",
+     "picture": 70.467,
+     "word": 71.282,
+     "after_picture": 0.815
+    },
+    {
+     "phrase": "on the way out",
+     "kind": "cue",
+     "picture": 73.15,
+     "word": 73.307,
+     "after_picture": 0.157
+    }
+   ]
+  },
+  {
+   "scene": "Keys",
+   "text": "One catch. Meta can still get into that computer to run the service, and by default, your chats help train its models.",
+   "at": 75.19,
+   "pieces": [
+    {
+     "start": 75.19,
+     "end": 76.432,
+     "text": "One catch.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 76.477,
+     "end": 80.528,
+     "text": "Meta can still get into that computer to run the service,",
+     "extra_pause": 0.045
+    },
+    {
+     "start": 80.539,
+     "end": 81.816,
+     "text": "and by default,",
+     "extra_pause": 0.011
+    },
+    {
+     "start": 81.816,
+     "end": 84.157,
+     "text": "your chats help train its models.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Meta can",
+     "kind": "cue",
+     "picture": 76.417,
+     "word": 76.72,
+     "after_picture": 0.303
+    },
+    {
+     "phrase": "get into",
+     "kind": "cue",
+     "picture": 77.35,
+     "word": 77.658,
+     "after_picture": 0.308
+    },
+    {
+     "phrase": "by default",
+     "kind": "cue",
+     "picture": 80.483,
+     "word": 80.781,
+     "after_picture": 0.298
+    }
+   ]
+  },
+  {
+   "scene": "Good",
+   "text": "At launch, its brain was Muse Spark one point three. On OSWorld, a test of real computer work, the share of tasks it fully finished nearly doubled, from eighteen to thirty two percent.",
+   "at": 87.123,
+   "pieces": [
+    {
+     "start": 87.123,
+     "end": 87.998,
+     "text": "At launch,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 87.998,
+     "end": 91.406,
+     "text": "its brain was Muse Spark one point three.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 91.406,
+     "end": 93.236,
+     "text": "On OSWorld,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 93.236,
+     "end": 95.648,
+     "text": "a test of real computer work,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 95.648,
+     "end": 99.616,
+     "text": "the share of tasks it fully finished nearly doubled,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 99.616,
+     "end": 102.211,
+     "text": "from eighteen to thirty two percent.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Muse Spark",
+     "kind": "cue",
+     "picture": 88.683,
+     "word": 88.883,
+     "after_picture": 0.2
+    },
+    {
+     "phrase": "On OSWorld",
+     "kind": "cue",
+     "picture": 91.5,
+     "word": 91.745,
+     "after_picture": 0.246
+    },
+    {
+     "phrase": "fully finished",
+     "kind": "cue",
+     "picture": 96.717,
+     "word": 97.208,
+     "after_picture": 0.492
+    },
+    {
+     "phrase": "nearly doubled",
+     "kind": "cue",
+     "picture": 97.917,
+     "word": 98.283,
+     "after_picture": 0.367
+    },
+    {
+     "phrase": "from eighteen",
+     "kind": "cue",
+     "picture": 99.45,
+     "word": 99.758,
+     "after_picture": 0.308
+    }
+   ]
+  },
+  {
+   "scene": "Good",
+   "text": "On Meta's own scorecard in September, that put it neck and neck with Claude Opus five, and ahead of GPT five point six. Both have newer versions now.",
+   "at": 102.794,
+   "pieces": [
+    {
+     "start": 102.794,
+     "end": 105.804,
+     "text": "On Meta's own scorecard in September,",
+     "extra_pause": 0.004
+    },
+    {
+     "start": 105.806,
+     "end": 109.396,
+     "text": "that put it neck and neck with Claude Opus five,",
+     "extra_pause": 0.002
+    },
+    {
+     "start": 109.396,
+     "end": 112.884,
+     "text": "and ahead of GPT five point six.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 112.89,
+     "end": 115.5,
+     "text": "Both have newer versions now.",
+     "extra_pause": 0.006
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "neck and neck",
+     "kind": "cue",
+     "picture": 106.2,
+     "word": 106.493,
+     "after_picture": 0.294
+    },
+    {
+     "phrase": "GPT five",
+     "kind": "cue",
+     "picture": 110.0,
+     "word": 110.306,
+     "after_picture": 0.306
+    },
+    {
+     "phrase": "newer versions",
+     "kind": "cue",
+     "picture": 113.7,
+     "word": 113.999,
+     "after_picture": 0.3
+    }
+   ]
+  },
+  {
+   "scene": "Everyone",
+   "text": "Meta calls it the first personal agent built for everyone. There's a free tier, and it's built into WhatsApp, which three billion people use, in a growing list of countries.",
+   "at": 118.073,
+   "pieces": [
+    {
+     "start": 118.073,
+     "end": 122.256,
+     "text": "Meta calls it the first personal agent built for everyone.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 122.256,
+     "end": 123.986,
+     "text": "There's a free tier,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 123.986,
+     "end": 126.136,
+     "text": "and it's built into WhatsApp,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 126.136,
+     "end": 128.668,
+     "text": "which three billion people use,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 128.668,
+     "end": 130.702,
+     "text": "in a growing list of countries.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "built for everyone",
+     "kind": "cue",
+     "picture": 120.433,
+     "word": 120.721,
+     "after_picture": 0.288
+    },
+    {
+     "phrase": "a free tier",
+     "kind": "cue",
+     "picture": 122.45,
+     "word": 122.746,
+     "after_picture": 0.296
+    },
+    {
+     "phrase": "three billion",
+     "kind": "cue",
+     "picture": 125.75,
+     "word": 126.545,
+     "after_picture": 0.796
+    }
+   ]
+  },
+  {
+   "scene": "Everyone",
+   "text": "And since December, Muses can team up, and plan a trip together while you get on with your day.",
+   "at": 131.273,
+   "pieces": [
+    {
+     "start": 131.273,
+     "end": 132.776,
+     "text": "And since December,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 132.776,
+     "end": 134.628,
+     "text": "Muses can team up,",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 134.632,
+     "end": 137.854,
+     "text": "and plan a trip together while you get on with your day.",
+     "extra_pause": 0.004
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "team up",
+     "kind": "cue",
+     "picture": 133.4,
+     "word": 133.796,
+     "after_picture": 0.396
+    },
+    {
+     "phrase": "plan a trip",
+     "kind": "cue",
+     "picture": 134.6,
+     "word": 134.899,
+     "after_picture": 0.299
+    }
+   ]
+  },
+  {
+   "scene": "Everyone",
+   "text": "A chatbot tells you how. Muse does it, and asks before it spends or sends.",
+   "at": 138.423,
+   "pieces": [
+    {
+     "start": 138.423,
+     "end": 140.263,
+     "text": "A chatbot tells you how.",
+     "extra_pause": 0.0
+    },
+    {
+     "start": 140.393,
+     "end": 141.631,
+     "text": "Muse does it,",
+     "extra_pause": 0.13
+    },
+    {
+     "start": 141.631,
+     "end": 144.274,
+     "text": "and asks before it spends or sends.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": [
+    {
+     "phrase": "Muse does it",
+     "kind": "cue",
+     "picture": 140.1,
+     "word": 140.588,
+     "after_picture": 0.488
+    }
+   ]
+  },
+  {
+   "scene": "Outro",
+   "text": "Thanks for watching.",
+   "at": 146.257,
+   "pieces": [
+    {
+     "start": 146.257,
+     "end": 147.636,
+     "text": "Thanks for watching.",
+     "extra_pause": 0.0
+    }
+   ],
+   "cues": []
+  }
+ ],
+ "video": {
+  "file": "media/Muse_1080p60-narrated.mp4",
+  "seconds": 151.6,
+  "video_stream_unchanged": true,
+  "loudness_lufs": -16.03,
+  "true_peak_db": -2.0
+ }
+}
