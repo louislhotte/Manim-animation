@@ -36,3 +36,36 @@ SHAPE_GAIN = 80
 DRAG_EXPONENT = 0.37
 TURN_RATE = 4.1
 INERTIA = 0.28
+
+# Growth is distributed among persistent beds and scattered individual blooms.
+# A rate of zero starts a completely barren tank.
+ALGAE_RATE = 12.0
+ALGAE_LIMIT = 195
+BEDS = 19
+BED_CHANCE = 0.68
+BED_SPREAD = 49
+ENERGY_PER_BITE = 13
+FILTER_REACH = 0.54
+GRAZE_REACH = 0.33
+
+# Storage grows faster than resting cost. A giant can fast longer per unit of mass.
+# Active swimming costs roughly the square of speed, and large muscles need upkeep.
+CAPACITY = 94
+REST_COST = 0.86
+MUSCLE_COST = 0.65
+BRAIN_COST = 0.65
+SWIM_COST = 1.8
+LIFESPAN = 96
+
+# Perception is local. Hunters cannot swallow fish close to their own length.
+# Digestion and confusion in dense schools keep a hunter from vacuuming a shoal.
+SIGHT = 150
+FEAR_DISTANCE = 93
+SCHOOL_RADIUS = 74
+MAX_PREY_RATIO = 0.84
+STRIKE_RANGE = 0.42
+DIGEST_SECONDS = 7
+PREY_YIELD = 0.64
+FULL = 0.92
+HUNT_BELOW = 0.79
+CONFUSION = 0.24
