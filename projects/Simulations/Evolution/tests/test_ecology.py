@@ -3,7 +3,7 @@ from evolution.simulation import Settings, World
 
 
 def test_hunt_requires_contact_and_prevents_double_feeding():
-    world = World(Settings(founders=(1, 2, 1, 0, 0)))
+    world = World(Settings(founders=(1, 2, 1, 0, 0), habitats=False))
     prey, a, b, whale = world.fish
     a.energy = b.energy = 20
     world.eat(a, [prey], [])
@@ -52,7 +52,7 @@ def test_cognition_has_a_cost_and_extends_food_memory():
 
 
 def test_nearest_prey_and_exact_digestion_time():
-    world = World(Settings(founders=(1, 1, 0, 0, 1), schooling=False))
+    world = World(Settings(founders=(1, 1, 0, 0, 1), schooling=False, habitats=False))
     far, hunter, near = world.fish
     hunter.energy = 1
     hunter.pos = 200 + 300j
@@ -70,7 +70,7 @@ def test_nearest_prey_and_exact_digestion_time():
 
 
 def test_algae_do_not_lose_a_tick_to_rounding():
-    world = World(Settings(founders=(0,) * 5, algae_rate=1))
+    world = World(Settings(founders=(0,) * 5, algae_rate=1, habitats=False))
     start = len(world.algae)
     for _ in range(10 * c.HZ):
         world.step()

@@ -46,7 +46,7 @@ def test_recombination_without_mutation_and_bounded_mutation():
 
 
 def test_species_accounting_and_inheritance():
-    w = World(Settings(mutation=0))
+    w = World(Settings(mutation=0, variation=0))
     for _ in range(400):
         w.step()
     assert sum(w.births) > 0

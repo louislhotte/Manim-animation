@@ -5,9 +5,10 @@ from pathlib import Path
 from statistics import fmean
 
 from . import constants as c
-from .simulation import Settings, World
+from .settings import Settings
+from .simulation import World
 
-FORMAT_VERSION = 1
+FORMAT_VERSION = 2
 COLUMNS = (
     "seconds",
     "species",
@@ -18,6 +19,26 @@ COLUMNS = (
     "aged",
     "max_generation",
     *(f"mean_{field}" for field in c.Traits._fields),
+    "mean_lifespan_seconds",
+    "retired",
+)
+LINEAGE_COLUMNS = (
+    "uid",
+    "species",
+    "generation",
+    "parent_a",
+    "parent_b",
+    "born_tick",
+    "died_tick",
+    "cause",
+    "age_seconds",
+    "lifespan_seconds",
+    "broods",
+    "bites",
+    "retired_bites",
+    "subsidized_bites",
+    *c.Traits._fields,
+    "mutations",
 )
 
 
@@ -39,6 +60,8 @@ def observations(world: World):
                 round(fmean(fish.genes[i] for fish in members), 6) if members else None
                 for i in range(len(c.Traits._fields))
             ),
+            round(fmean(fish.lifespan for fish in members), 6) if members else None,
+            sum(fish.retired for fish in members),
         )
 
 
@@ -66,7 +89,35 @@ def run_experiment(
                 world.step()
 
     save_series(output, settings, seconds, interval, samples())
+    _save_lineage(output, world)
     return dict(zip(c.NAMES, world.population(), strict=True))
+
+
+def _save_lineage(output: Path, world: World):
+    """Founders enter at tick zero with a nonzero initial age."""
+    with (output / "lineage.csv").open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(LINEAGE_COLUMNS)
+        for fish in world.pedigree.values():
+            writer.writerow(
+                (
+                    fish.uid,
+                    c.NAMES[fish.kind],
+                    fish.generation,
+                    *(fish.parents or (None, None)),
+                    fish.born_at,
+                    fish.died_at,
+                    fish.cause,
+                    round(fish.age, 6),
+                    fish.lifespan,
+                    fish.broods,
+                    fish.bites,
+                    fish.retired_bites,
+                    fish.subsidized_bites,
+                    *fish.genes,
+                    ",".join(fish.changes),
+                )
+            )
 
 
 def save_series(output, settings, seconds, interval, rows):
@@ -93,6 +144,11 @@ def load_experiment(path: Path) -> tuple[Settings, int, int]:
     metadata = json.loads(source.read_text(encoding="utf-8"))
     if not isinstance(metadata, dict):
         raise ValueError("Invalid experiment file")
+    if metadata.get("format_version") == 1:
+        raise ValueError(
+            "Version 1 runs used different genetics and feeding rules. "
+            "Replay with Manim-animation revision fd0cba2 or start a fresh run."
+        )
     if (
         metadata.get("format_version") != FORMAT_VERSION
         or metadata.get("ticks_per_second") != c.HZ

@@ -8,12 +8,13 @@ from evolution import constants as c
 from evolution.experiments import load_experiment, run_experiment
 from evolution.footage import FPS, SIZE, reef_frames
 from evolution.record import encode
-from evolution.simulation import Settings, World
+from evolution.settings import Settings, lifespan_trial
+from evolution.simulation import World
 from evolution.viewer import SIZE as VIEW_SIZE
 from evolution.viewer import Viewer, watch
 
 
-def parse():
+def parse(argv=None):
     parser = argparse.ArgumentParser(description="Explore a seeded aquatic ecosystem.")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument(
@@ -31,7 +32,13 @@ def parse():
         help="Render a single frame of the viewer.",
     )
     parser.add_argument("--out", type=Path, help="Directory for a headless run.")
-    parser.add_argument(
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument(
+        "--lifespan-trial",
+        action="store_true",
+        help="Start matched short- and long-lived Shoal cohorts. Other flags override this preset.",
+    )
+    source.add_argument(
         "--replay",
         type=Path,
         help="Load settings and duration from a saved experiment.",
@@ -45,22 +52,64 @@ def parse():
         "--mutation", type=float, help="Probability per inherited trait, from 0 to 1."
     )
     parser.add_argument(
-        "--algae", type=float, dest="algae_rate", help="New algae per second."
+        "--algae",
+        type=float,
+        dest="algae_rate",
+        help="Total new food per second across the reef.",
     )
     parser.add_argument(
         "--digestion", type=float, help="Seconds between successful hunts."
     )
     parser.add_argument("--thinking", action=argparse.BooleanOptionalAction)
     parser.add_argument("--schooling", action=argparse.BooleanOptionalAction)
-    args = parser.parse_args()
+    parser.add_argument(
+        "--map-scale",
+        type=int,
+        choices=(1, 2, 3),
+        help="Multiply both reef dimensions.",
+    )
+    parser.add_argument(
+        "--habitats",
+        action=argparse.BooleanOptionalAction,
+        help="Split food into algae and plankton and give small fish kelp shelter.",
+    )
+    parser.add_argument(
+        "--variation",
+        type=float,
+        help="Founder body, fin and tail variation from 0 to 0.4.",
+    )
+    parser.add_argument(
+        "--brood-limit",
+        type=int,
+        help="Births allowed per parent. Zero removes the limit.",
+    )
+    parser.add_argument(
+        "--lifespan-min", type=int, help="Minimum age limit in seconds."
+    )
+    parser.add_argument(
+        "--lifespan-max", type=int, help="Maximum age limit in seconds."
+    )
+    parser.add_argument(
+        "--split-lifespan",
+        action=argparse.BooleanOptionalAction,
+        help="Split founders of each species between the two lifespan limits.",
+    )
+    parser.add_argument(
+        "--subsidy",
+        action=argparse.BooleanOptionalAction,
+        help="Let retired grazers and filter feeders eat without depleting food.",
+    )
+    args = parser.parse_args(argv)
     if args.out and not args.headless:
         parser.error("--out requires --headless")
     if args.founders is not None:
         args.founders = tuple(args.founders)
     try:
-        base, duration, interval = (
-            load_experiment(args.replay) if args.replay else (Settings(), None, 5)
-        )
+        if args.replay:
+            base, duration, interval = load_experiment(args.replay)
+        else:
+            base = lifespan_trial() if args.lifespan_trial else Settings()
+            duration, interval = None, 5
         overrides = {
             k: v for k, v in vars(args).items() if k in vars(base) and v is not None
         }
@@ -74,14 +123,17 @@ def parse():
     return args, settings, duration, interval
 
 
-def main():
-    args, settings, duration, interval = parse()
+def main(argv=None):
+    args, settings, duration, interval = parse(argv)
     if args.headless:
         seconds = duration if duration is not None else 300
         path = args.out or Path("output") / datetime.now().strftime(
             "reef-%Y%m%d-%H%M%S-%f"
         )
-        if (path / "settings.json").exists() or (path / "population.csv").exists():
+        if any(
+            (path / name).exists()
+            for name in ("settings.json", "population.csv", "lineage.csv")
+        ):
             raise SystemExit(
                 "This experiment already exists. Choose a fresh --out directory."
             )

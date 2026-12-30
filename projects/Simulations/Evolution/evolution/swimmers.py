@@ -1,302 +1,478 @@
-"""Articulated, top-down swimming forms."""
+"""Anatomical drawings assembled at the tail and pectoral joints."""
 
+from cmath import rect
+from dataclasses import dataclass
 from functools import lru_cache
-from math import cos, degrees, sin, tanh, tau
+from math import ceil, degrees, sin
 
 import pygame
 from PIL import Image, ImageDraw, ImageFilter
 
-_RESOLUTION = 3
-_FRAMES = 24
-_WIDTH = 120
-_HEIGHT = 96
+from . import constants as c
 
 
-@lru_cache(maxsize=256)
-def _curve(start, *segments):
-    points = [start]
-    for i in range(0, len(segments), 3):
-        (x0, y0), (x1, y1), (x2, y2), (x3, y3) = points[-1], *segments[i : i + 3]
-        for j in range(1, 13):
-            t = j / 12
-            u = 1 - t
-            points.append(
-                (
-                    u**3 * x0 + 3 * u * u * t * x1 + 3 * u * t * t * x2 + t**3 * x3,
-                    u**3 * y0 + 3 * u * u * t * y1 + 3 * u * t * t * y2 + t**3 * y3,
-                )
-            )
-    return tuple(points)
+@dataclass(frozen=True, slots=True)
+class _Palette:
+    rim: str
+    flank: str
+    back: str
+    stripe: str
+    light: str
+    fin: str
 
 
-class _Painter:
-    def __init__(self, kind, phase):
-        self.image = Image.new("RGBA", (_WIDTH * _RESOLUTION, _HEIGHT * _RESOLUTION))
+_PALETTES = (
+    _Palette("#37bbaa", "#90f9c5", "#30d8a4", "#07877e", "#d0ffda", "#23beaadf"),
+    _Palette("#ee4a58", "#ffa07a", "#f85855", "#ad2842", "#ffda99", "#e84454ee"),
+    _Palette("#2f74ce", "#7ad0ff", "#328ce8", "#2361b1", "#c5f8ff", "#327dd5f0"),
+    _Palette("#9866e4", "#dfb7ff", "#ae75fe", "#7243bb", "#ffdbff", "#9d64eae8"),
+    _Palette("#d36e28", "#ffdb78", "#ffa52e", "#9d4226", "#fff4b1", "#f3882be0"),
+)
+
+
+@dataclass(frozen=True, slots=True)
+class _Anatomy:
+    kind: int
+    streamline: float
+    depth: float
+    fins: float
+    tail: float
+
+    @property
+    def palette(self):
+        return _PALETTES[self.kind]
+
+    @property
+    def joint(self):
+        return (10, 10, 11, 24, 13)[self.kind] + 21 * self.tail
+
+    @property
+    def shoulder(self):
+        return (64, 66, 72, 76, 62)[self.kind] + 7 * self.streamline - 5 * self.depth
+
+    @property
+    def breadth(self):
+        build = (1, 0.95, 1.07, 0.81, 1.14)[self.kind]
+        return (6.4 + 22 * self.depth) * build * (1.13 - 0.26 * self.streamline)
+
+    def radius(self, x):
+        """Half breadth at a station along the spine, from tail socket to nose."""
+        if x < self.shoulder:
+            u = max(0, (x - self.joint) / (self.shoulder - self.joint))
+            taper = 1.25 + 1.85 * self.streamline + 0.65 * (1 - self.depth)
+            stern = 1.5 + 2.3 * self.depth
+            return stern + (self.breadth - stern) * u**taper * (1 + taper * (1 - u))
+        u = (x - self.shoulder) / (100 - self.shoulder)
+        bluntness = (2, 1.45, 2.65, 1.85, 2.25)[self.kind] - 0.42 * self.streamline
+        return self.breadth * max(0, 1 - u**bluntness) ** (
+            0.42 + 0.46 * self.streamline
+        )
+
+    def station(self, along, across):
+        x = self.joint + (100 - self.joint) * along
+        return x, across * self.radius(x)
+
+
+_STEPS = tuple((i / 16, 1 - i / 16) for i in range(17))
+
+
+def _curve(start, a, b, end):
+    return [
+        (
+            u**3 * start[0]
+            + 3 * u * u * t * a[0]
+            + 3 * u * t * t * b[0]
+            + t**3 * end[0],
+            u**3 * start[1]
+            + 3 * u * u * t * a[1]
+            + 3 * u * t * t * b[1]
+            + t**3 * end[1],
+        )
+        for t, u in _STEPS
+    ]
+
+
+def _mirror(points):
+    return [(x, -y) for x, y in reversed(points)]
+
+
+@dataclass(slots=True)
+class _Part:
+    image: pygame.Surface
+    pivot: complex
+    offset: complex
+
+    def reflect(self):
+        return _Part(
+            pygame.transform.flip(self.image, False, True),
+            self.pivot.conjugate(),
+            self.offset.conjugate(),
+        )
+
+    def draw(self, surface, origin, axis, heading, scale, flex=0, spread=1):
+        center = origin + axis * (self.pivot + self.offset * rect(spread, flex))
+        layer = pygame.transform.rotozoom(
+            self.image, -degrees(heading + flex), scale * spread
+        )
+        bounds = layer.get_rect(center=(round(center.real), round(center.imag)))
+        surface.blit(layer, bounds, special_flags=pygame.BLEND_PREMULTIPLIED)
+
+
+class _Canvas:
+    def __init__(self, size):
+        self.size = size
+        self.resolution = 2 if size <= 100 else 3 if size <= 164 else 5
+        self.image = Image.new("RGBA", (120 * self.resolution, 130 * self.resolution))
         self.ink = ImageDraw.Draw(self.image)
-        self.spine = []
-        self.flap = 0.9 + 0.13 * cos(phase)
-        for x in range(105):
-            u = (100 - x) / 100
-            amplitude = (13, 14, 9, 8, 11)[kind]
-            wave = phase - 4.5 * u
-            bend = amplitude * u**2 * sin(wave)
-            slope = amplitude * (4.5 * u**2 * cos(wave) - 2 * u * sin(wave)) / 100
-            self.spine.append((bend, 0.4 * tanh(slope / 0.4)))
 
     def point(self, x, y):
-        bend, slope = self.spine[round(x)]
-        return (
-            (10 + x - y * slope) * _RESOLUTION,
-            (_HEIGHT / 2 + bend + y) * _RESOLUTION,
-        )
+        return (10 + x) * self.resolution, (65 + y) * self.resolution
 
-    def shape(self, path, color, side=1):
-        self.ink.polygon([self.point(x, side * y) for x, y in path], color)
+    def shape(self, path, color):
+        self.ink.polygon([self.point(x, y) for x, y in path], color)
 
-    def stroke(self, path, color, width, side=1):
+    def stroke(self, path, color, width=1):
         self.ink.line(
-            [self.point(x, side * y) for x, y in path],
+            [self.point(x, y) for x, y in path],
             color,
-            round(width * _RESOLUTION),
+            max(1, round(width * self.resolution)),
+            joint="curve",
         )
 
-    def spot(self, x, y, radius, color):
+    def spot(self, x, y, r, color):
         x, y = self.point(x, y)
-        r = _RESOLUTION * radius
+        r *= self.resolution
         self.ink.ellipse((x - r, y - r, x + r, y + r), color)
 
-    def eyes(self, x, y, r, rim):
-        for side in (-1, 1):
-            self.spot(x, y * side, r * 1.28, rim)
-            self.spot(x, y * side, r, "#092239")
-            self.spot(x + 0.28 * r, y * side - 0.28 * r, r * 0.34, "#ffffff")
-
-    def body(self, contour, colors):
-        for width, color in zip((1, 0.93, 0.78, 0.54, 0.24), colors, strict=False):
-            upper = [(x, -y * width) for x, y in contour]
-            lower = [(x, y * width) for x, y in reversed(contour)]
-            self.shape(upper + lower, color)
-
-    def fin(self, contour, color, edge, hinge):
-        path = [(x, hinge + (y - hinge) * self.flap) for x, y in contour]
-        for side in (-1, 1):
-            self.shape(path, color, side)
-            self.stroke(path[:13], edge, 1.3, side)
-
-    def fork(self, contour, color, edge):
-        for side in (-1, 1):
-            self.shape(contour, color, side)
-            self.stroke(contour[:13], edge, 1.6, side)
-
-    def surface(self):
-        shadow = Image.new("RGBA", self.image.size, (1, 13, 30))
+    def part(self, pivot):
+        margin = 6 * self.resolution
+        x0, y0, x1, y1 = self.image.getbbox()
+        layer = self.image.crop((x0 - margin, y0 - margin, x1 + margin, y1 + margin))
+        shadow = Image.new("RGBA", layer.size, (1, 13, 30))
         shadow.putalpha(
-            self.image.getchannel("A")
-            .filter(ImageFilter.GaussianBlur(2.5 * _RESOLUTION))
-            .point(lambda a: a * 0.50)
+            layer.getchannel("A")
+            .filter(ImageFilter.GaussianBlur(1.7 * self.resolution))
+            .point(lambda a: a * 0.38)
         )
-        result = Image.new("RGBA", self.image.size)
-        result.paste(shadow, (0, 3 * _RESOLUTION))
-        result.alpha_composite(self.image)
-        return pygame.image.frombytes(
-            result.tobytes("raw", "BGRA"), result.size, "BGRA"
-        ).premul_alpha()
+        image = Image.new("RGBA", layer.size)
+        image.paste(shadow, (0, 2 * self.resolution))
+        image.alpha_composite(layer)
+        raw = pygame.image.frombytes(image.tobytes("raw", "BGRA"), image.size, "BGRA")
+        scale = self.size / (100 * self.resolution)
+        dims = round(image.width * scale), round(image.height * scale)
+        sprite = pygame.transform.smoothscale(raw.premul_alpha(), dims)
+        center = complex(x0 + x1, y0 + y1) / (2 * self.resolution) - complex(10, 65)
+        return _Part(sprite, pivot - 50, center - pivot)
 
 
-def _shoal(p):
-    p.fork(
-        _curve((28, 1), (17, 8), (9, 17), (0, 17), (4, 12), (9, 9), (10, -1)),
-        "#40e6b4db",
-        "#c3ffdc",
+def _tail(fish, size):
+    p = _Canvas(size)
+    colors = fish.palette
+    t = fish.tail
+    root = fish.joint
+    span = (
+        5.6
+        + (32, 34, 33, 24, 32)[fish.kind] * t ** (1.47, 1.52, 1, 1.78, 0.92)[fish.kind]
     )
-    p.fin(
-        _curve((71, 8), (69, 17), (58, 23), (46, 22), (54, 18), (53, 12), (52, 7)),
-        "#29bdafca",
-        "#8effd2",
-        12,
+    reach = (0.45, 0.47, 0.45, 0.7, 0.33)[fish.kind] * root * (1 - t)
+    fork = (0.65, 0.71, 0.55, 0.4, 0.30)[fish.kind] * root * t
+    if fish.kind == 3:
+        fork += 0.46 * root
+    origin = (root + 2.5, 0)
+    tip = (reach, span)
+    leading = _curve(
+        origin,
+        (root * 0.76, span * 0.42),
+        (reach + root * (0.3 - 0.1 * t), span * (1.16 - 0.35 * t)),
+        tip,
     )
-    p.body(
-        _curve((13, 2), (39, 3), (49, 16), (72, 16), (88, 16), (99, 7), (100, 0)),
-        ("#249f94", "#abffcb", "#61efb3", "#3edcac", "#6cfec6"),
+    scoop = (0.21, 0.29, -0.09, 0.3, -0.14)[fish.kind]
+    trailing = _curve(
+        tip,
+        (0.1 * root * t + scoop * root * t, span * (0.98 - 0.48 * t)),
+        (fork * (0.84 + scoop), span * (0.64 - 0.58 * t)),
+        (fork, 0),
     )
-    for x, y in ((35, 6), (50, 11), (65, 14)):
-        p.shape(
-            _curve(
-                (x, -y),
-                (x - 9, -1),
-                (x - 5, y * 0.5),
-                (x, y),
-                (x - 1, y * 0.5),
-                (x - 2, -3),
-                (x + 6, -y),
-            ),
-            "#138b83",
-        )
-    p.stroke(_curve((24, 0), (43, -1), (66, -4), (86, -2)), "#e2ffcf", 2.3)
-    p.eyes(85, 8, 3.6, "#d4ffdd")
-
-
-def _lance(p):
-    p.fork(
-        _curve((23, 1), (16, 5), (7, 21), (0, 22), (3, 12), (9, 6), (9, -1)),
-        "#d94a59",
-        "#ffae85",
-    )
-    p.fin(
-        _curve((76, 8), (69, 22), (57, 26), (46, 30), (55, 22), (53, 13), (55, 8)),
-        "#e34c53",
-        "#ffb48e",
-        10,
-    )
-    p.fin(
-        _curve((39, 4), (35, 10), (32, 12), (27, 13), (30, 9), (31, 7), (30, 4)),
-        "#e85e57",
-        "#ff995e",
-        5,
-    )
-    p.body(
-        _curve((12, 1.5), (28, 3), (50, 13), (69, 13), (86, 13), (96, 4), (100, 0)),
-        ("#f75668", "#ffd2a8", "#ff786b", "#fa5656", "#ff8e69"),
-    )
+    if fish.kind == 4:
+        trailing = [
+            (x + root * t * 0.045 * sin(i * 0.88) ** 2, y)
+            for i, (x, y) in enumerate(trailing)
+        ]
+    arc = leading + trailing
+    p.shape(arc + _mirror(arc), colors.fin)
+    mask = p.image.getchannel("A")
     for side in (-1, 1):
-        for x in (70, 74, 78):
-            p.stroke(
-                _curve((x, 4), (x - 1, 6), (x - 1, 8), (x + 1, 10)),
-                "#ab374e",
-                1.2,
-                side,
+        if fish.kind in (0, 3, 4):
+            for i in (3, 7, 11, 14):
+                x, y = trailing[i]
+                p.stroke(
+                    _curve(
+                        (root, 0),
+                        (0.7 * root, side * 0.32 * y),
+                        (0.35 * root + x * 0.55, side * 0.84 * y),
+                        (x, side * y),
+                    ),
+                    colors.flank,
+                    0.7 + 0.45 * t,
+                )
+        if fish.kind == 2:
+            for i in (5, 8, 11):
+                x, y = leading[i]
+                p.spot(x, side * y * 0.80, 0.4 + 0.75 * t, colors.light)
+        if fish.kind == 1:
+            p.shape(
+                [(x, side * y) for x, y in leading[10:] + trailing[:4]], colors.stripe
             )
-    p.shape(
-        _curve((67, 1), (63, -3), (53, -7), (40, -7), (48, -5), (46, 1), (48, 2)),
-        "#bf334d",
-    )
-    p.stroke(_curve((40, -7), (50, -6), (62, -3), (67, 0)), "#ffca81", 1.2)
-    p.stroke(_curve((69, 0), (80, -1), (89, -2), (98, 0)), "#ffcb98", 1.5)
-    p.eyes(86, 6.7, 2.35, "#ffcb98")
-
-
-def _baleen(p):
-    p.fork(
-        _curve((24, 0), (20, 10), (9, 21), (0, 22), (6, 11), (2, 5), (8, -1)),
-        "#3577ca",
-        "#88dfff",
-    )
-    p.fin(
-        _curve((76, 9), (70, 25), (50, 32), (43, 30), (50, 24), (52, 17), (51, 10)),
-        "#3385da",
-        "#94ddff",
-        13,
-    )
-    p.body(
-        _curve((12, 2), (38, 4.5), (48, 18), (78, 18), (93, 18), (100, 13), (100, 0)),
-        ("#246abe", "#b1f5ff", "#61bdff", "#439eee", "#358edf"),
-    )
+            p.stroke([(x, side * y * 0.75) for x, y in leading[:12]], colors.rim, 1.6)
+        p.stroke([(x, y * side) for x, y in trailing[:13]], colors.flank, 1.35)
+    p.image.putalpha(mask)
     for side in (-1, 1):
-        p.stroke(_curve((24, 2), (49, 7), (55, 17), (80, 14)), "#368dda", 1, side)
-        p.stroke(_curve((82, 16), (93, 15), (99, 9), (99, 0)), "#2d79c7", 1, side)
-        for x, y, radius in (
-            (30, 2, 0.8),
-            (39, 4, 1),
-            (47, 6, 1.2),
-            (54, 8, 1.4),
-            (62, 10, 1.65),
-            (68, 11, 1.5),
-            (74, 12, 1.2),
-            (81, 11, 1.4),
-            (88, 9, 1.1),
-            (51, 3, 1),
-            (58, 4, 1.3),
-            (65, 5, 1.1),
-            (72, 6, 1.5),
-            (79, 6, 1),
-            (86, 4, 0.9),
-        ):
-            p.spot(x, y * side, radius, "#c2faff")
-    p.stroke(_curve((17, 0), (35, -1), (51, -2), (75, 0)), "#80d9ff", 1.5)
-    p.eyes(86, 13.4, 1.9, "#cdfaff")
+        p.stroke([(x, y * side) for x, y in leading], colors.light, 1.3)
+    if fish.kind == 3:
+        p.stroke(((0, 0), (root, 0)), colors.rim, 2.4)
+        p.stroke(((0, 0), (root, 0)), colors.light, 0.85)
+        p.spot(0.2, 0, 1.35, colors.light)
+    return p.part(complex(root, 0))
 
 
-def _oracle(p):
-    tail = _curve((0, 0), (28, 1), (40, 0), (64, 0))
-    p.stroke(tail, "#ac83f6", 2.8)
-    p.stroke(tail, "#ffdaff", 1)
-    p.spot(1, 0, 1.8, "#fcd8ff")
-    for color, scale in (("#9e6de9", 1), ("#d5a4ff", 0.89), ("#8755d3", 0.68)):
-        wing = _curve(
-            (96, 3), (88, 17), (77, 29), (54, 39), (57, 21), (46, 11), (43, 0)
+def _pectoral(fish, size):
+    p = _Canvas(size)
+    f = fish.fins
+    colors = fish.palette
+    start_x = (74, 76, 78, 93, 79)[fish.kind]
+    start = (start_x, fish.radius(start_x) * 0.54)
+    stop_x = max(fish.joint + 1, 60 - (12, 6, 8, 16, 20)[fish.kind] * f)
+    stop = (stop_x, fish.radius(stop_x) * 0.35)
+    span = (fish.breadth + 4) * (1 - f) + (45, 49, 45, 54, 46)[fish.kind] * f
+    sweep = (37, 45, 37, 40, 50)[fish.kind]
+    tip_x = start_x - 8 - sweep * f
+    tip = (tip_x, span)
+    if fish.kind == 1:
+        leading = _curve(
+            start, (start_x - 4, span * 0.7), (tip_x + 12, span * 0.84), tip
         )
-        p.fin([(x, y * scale) for x, y in wing], color, "#f6d2fd", 4)
-    for side in (-1, 1):
-        for x, y, r in ((64, 23, 1.3), (68, 19, 1.6), (73, 15, 2.2), (78, 12, 1.4)):
-            p.spot(x, side * y * p.flap, r, "#f9caff")
-    p.body(
-        _curve((33, 1), (54, 3), (57, 12), (81, 12), (91, 12), (98, 4), (100, 0)),
-        ("#9569db", "#8457c9", "#bd88fa", "#d8b8ff", "#e7d4ff"),
-    )
-    p.shape(((53, 0), (74, -5), (84, 0), (74, 5)), "#7343bd")
-    p.shape(((66, 0), (75, -2), (81, 0), (75, 2)), "#ffd3ff")
-    p.eyes(88, 6, 2.8, "#f4d0ff")
+        trailing = _curve(
+            tip, (tip_x + 6 + 24 * f, span * 0.52), (stop_x + 1, span * 0.44), stop
+        )
+    elif fish.kind == 2:
+        leading = _curve(
+            start, (start_x - 5, span * 0.87), (tip_x + 3, span * 1.14), tip
+        )
+        trailing = _curve(tip, (tip_x - 6, span * 0.91), (stop_x - 6, span * 0.5), stop)
+    elif fish.kind == 3:
+        leading = _curve(
+            start, (start_x - 1, span * 0.5), (tip_x + 12 + 10 * f, span * 0.78), tip
+        )
+        trailing = _curve(tip, (tip_x + 5, span * 0.65), (stop_x, span * 0.15), stop)
+    elif fish.kind == 4:
+        leading = _curve(
+            start, (start_x - 2, span * 0.96), (tip_x + 7 + 14 * f, span * 1.22), tip
+        )
+        trailing = _curve(
+            tip, (tip_x + 8 + 13 * f, span * 0.87), (stop_x - 19 * f, span * 0.53), stop
+        )
+    else:
+        leading = _curve(
+            start, (start_x - 4, span * 0.85), (tip_x + 6 + 9 * f, span * 0.98), tip
+        )
+        trailing = _curve(
+            tip, (tip_x + 8 + 15 * f, span * 0.65), (stop_x - 1, span * 0.38), stop
+        )
+    p.shape(leading + trailing, colors.fin)
+    mask = p.image.getchannel("A")
+    origin = (start_x - 6, start[1] * 0.8)
+    if fish.kind in (0, 4):
+        for i in (2, 5, 8, 11):
+            x, y = trailing[i]
+            p.stroke(
+                _curve(origin, (start_x - 8, y * 0.7), (x + 5, y * 0.92), (x, y)),
+                colors.flank,
+                0.85,
+            )
+    if fish.kind == 1:
+        p.shape(leading[10:] + trailing[:4], colors.stripe)
+        p.stroke([(x, y * 0.78) for x, y in leading], colors.rim, 1.45)
+    if fish.kind == 2:
+        for i in (6, 8, 10, 12):
+            x, y = leading[i]
+            p.spot(x, y * 0.88, 0.45 + f * 0.65, colors.light)
+    if fish.kind == 3:
+        interior = [(x, y * 0.66) for x, y in leading]
+        p.shape(interior + trailing[7:], colors.stripe)
+        p.stroke(interior, colors.flank, 1)
+        for i in (4, 6, 9, 12):
+            x, y = leading[i]
+            p.spot(
+                x, y * 0.82, 0.45 + f * (0.85 if i in (4, 12) else 1.4), colors.light
+            )
+    if fish.kind == 4:
+        p.stroke([(x, y * 0.8) for x, y in leading], colors.stripe, 1.65)
+    p.image.putalpha(mask)
+    p.stroke(leading, colors.light, 1.3)
+    return p.part(complex(start_x - 6, start[1] * 0.85))
 
 
-def _ember(p):
-    p.shape(((3, -6), (27, -2), (27, 2), (3, 6)), "#e69439")
-    p.fork(
-        _curve((32, 3), (18, 8), (11, 17), (5, 19), (1, 13), (0, 6), (0, -1)),
-        "#ff9f3cdb",
-        "#ffe394",
-    )
-    for y in (-10, -5, 0, 5, 10):
-        p.stroke(((25, 0), (2, y)), "#ffcc66", 1)
-    p.fin(
-        _curve((74, 13), (66, 33), (40, 33), (22, 24), (41, 22), (24, 9), (37, 7)),
-        "#e97f2acf",
-        "#ffe393",
-        14,
-    )
-    p.body(
-        _curve((17, 4), (39, 5), (39, 22), (64, 22), (86, 22), (99, 8), (100, 0)),
-        ("#ca612c", "#fff2a1", "#ffc36a", "#ffac32", "#ffca54"),
-    )
-    for x, y in ((33, 9), (55, 19), (76, 19)):
+def _stripes(p, fish):
+    color = fish.palette
+    for x in (0.25, 0.48, 0.72):
         p.shape(
             _curve(
-                (x, -y),
-                (x - 12, -6),
-                (x - 10, 9),
-                (x, y),
-                (x - 4, 5),
-                (x, -9),
-                (x + 7, -y),
+                fish.station(x, -0.84),
+                fish.station(x - 0.16, -0.28),
+                fish.station(x - 0.14, 0.39),
+                fish.station(x, 0.86),
+            )
+            + _curve(
+                fish.station(x, 0.86),
+                fish.station(x - 0.04, 0.32),
+                fish.station(x + 0.03, -0.35),
+                fish.station(x + 0.085, -0.84),
             ),
-            "#9a482d",
+            color.stripe,
         )
-        p.stroke(_curve((x + 2, -y), (x - 8, -6), (x - 8, 9), (x, y)), "#fff49f", 2.6)
-    p.spot(61, -6, 3, "#fff5b0")
-    p.eyes(87, 9, 3.25, "#ffefaf")
+        if fish.kind == 4:
+            p.stroke(
+                _curve(
+                    fish.station(x + 0.03, -0.83),
+                    fish.station(x - 0.1, -0.28),
+                    fish.station(x - 0.09, 0.4),
+                    fish.station(x, 0.84),
+                ),
+                color.light,
+                1.7,
+            )
+    if fish.kind == 0:
+        p.stroke(
+            _curve(
+                fish.station(0.05, 0),
+                fish.station(0.28, -0.04),
+                fish.station(0.65, -0.3),
+                fish.station(0.85, -0.13),
+            ),
+            color.light,
+            1.85,
+        )
+    else:
+        p.spot(*fish.station(0.54, -0.22), 1.8 + 1.6 * fish.depth, color.light)
 
 
-@lru_cache(maxsize=120)
-def _pose(kind, frame):
-    painter = _Painter(kind, frame * tau / _FRAMES)
-    (_shoal, _lance, _baleen, _oracle, _ember)[kind](painter)
-    return painter.surface()
-
-
-@lru_cache(maxsize=320)
-def _mip(kind, frame, size):
-    pose = _pose(kind, frame)
-    if size > 128:
-        return pose
-    return pygame.transform.smoothscale(
-        pose, (round(_WIDTH * size / 100), round(_HEIGHT * size / 80))
+def _shark(p, fish):
+    color = fish.palette
+    for side in (-1, 1):
+        for x in (0.64, 0.69, 0.74):
+            p.stroke(
+                _curve(
+                    fish.station(x, 0.28 * side),
+                    fish.station(x - 0.015, 0.45 * side),
+                    fish.station(x - 0.015, 0.65 * side),
+                    fish.station(x + 0.015, 0.8 * side),
+                ),
+                color.stripe,
+                1.2,
+            )
+    blade = _curve(
+        fish.station(0.61, 0.1),
+        fish.station(0.55, -0.25),
+        fish.station(0.43, -0.54),
+        fish.station(0.27, -0.67),
     )
+    p.shape(
+        blade
+        + _curve(
+            blade[-1],
+            fish.station(0.4, -0.33),
+            fish.station(0.37, 0.2),
+            fish.station(0.4, 0.21),
+        ),
+        color.stripe,
+    )
+    p.stroke(blade, color.light, 1.1)
+    p.stroke((fish.station(0.65, -0.1), fish.station(0.96, 0)), color.light, 1.3)
 
 
-@lru_cache(maxsize=512)
-def _sprite(kind, frame, trim, size):
-    width = round(_WIDTH * size / 100)
-    height = round(_HEIGHT * size / 100 * (1.24 - 0.06 * trim))
-    return pygame.transform.smoothscale(_mip(kind, frame, size), (width, height))
+def _spots(p, fish):
+    colors = fish.palette
+    for side in (-1, 1):
+        for i in range(11):
+            x = 0.15 + i * 0.067
+            r = min(1.88, (0.045 + 0.018 * (i % 3)) * fish.station(x, 1)[1])
+            p.spot(*fish.station(x, 0.63 * side), r, colors.light)
+            if i >= 3:
+                p.spot(*fish.station(x - 0.033, 0.31 * side), r * 0.81, colors.light)
+        p.stroke(
+            [fish.station(0.8 + i * 0.012, side * 0.88) for i in range(17)],
+            colors.stripe,
+            0.94,
+        )
+    p.stroke([fish.station(0.04, 0), fish.station(0.66, 0)], colors.flank, 1.6)
+
+
+def _ray(p, fish):
+    for start, rad, color in (
+        (0.05, 0.51, fish.palette.stripe),
+        (0.34, 0.21, fish.palette.light),
+    ):
+        p.shape(
+            [
+                fish.station(start, 0),
+                fish.station(0.57, -rad),
+                fish.station(0.75, 0),
+                fish.station(0.57, rad),
+            ],
+            color,
+        )
+
+
+def _torso(fish, size):
+    p = _Canvas(size)
+    colors = fish.palette
+    if fish.kind == 1:
+        x, r = fish.station(0.28, 1)
+        reach = 3 + 9 * fish.fins
+        blade = _curve(
+            (x + 3, 0.6 * r),
+            (x + 2, r + 2),
+            (x - reach * 0.6, r + reach * 0.86),
+            (x - reach, r + reach),
+        )
+        blade += _curve(
+            blade[-1],
+            (x - reach * 0.6, r + reach * 0.55),
+            (x - 4, r * 0.56),
+            (x - 5, 0),
+        )
+        for side in (-1, 1):
+            p.shape([(a, side * b) for a, b in blade], colors.fin)
+            p.stroke([(a, side * b) for a, b in blade[:17]], colors.light, 0.9)
+    p.spot(fish.joint, 0, fish.radius(fish.joint), colors.rim)
+    outline = [fish.station(i / 72, 1) for i in range(73)]
+    for width, color in (
+        (1, colors.rim),
+        (0.94, colors.light),
+        (0.83, colors.flank),
+        (0.58, colors.back),
+        (0.25, c.COLORS[fish.kind]),
+    ):
+        band = [(x, width * y) for x, y in outline]
+        p.shape(band + _mirror(band), color)
+    (_stripes, _shark, _spots, _ray, _stripes)[fish.kind](p, fish)
+    eye = (0.83, 0.84, 0.86, 0.82, 0.84)[fish.kind]
+    x, y = fish.station(eye, 0.63)
+    r = min((3.45, 2.4, 2.2, 2.9, 3.3)[fish.kind], 0.47 * y)
+    for side in (-1, 1):
+        p.spot(x, side * y, 1.27 * r, colors.light)
+        p.spot(x, side * y, r, "#092239")
+        p.spot(x + 0.28 * r, side * y - 0.28 * r, 0.34 * r, "#ffffff")
+    return p.part(complex(50, 0))
+
+
+def _assemble(fish, size):
+    fin = _pectoral(fish, size)
+    return _tail(fish, size), fin, fin.reflect(), _torso(fish, size)
+
+
+_aquarium_parts = lru_cache(maxsize=512)(_assemble)
+_portrait_parts = lru_cache(maxsize=72)(_assemble)
 
 
 def draw_swimmer(
@@ -307,15 +483,42 @@ def draw_swimmer(
     length: float,
     streamlining: float,
     phase: float,
+    *,
+    genes: c.Traits | None = None,
 ) -> None:
-    """Draw a swimmer at a screen-space heading and tail phase in radians."""
+    """Draw the inherited silhouette at a screen-space heading and phase in radians."""
     if length <= 0:
         return
-    frame = round(phase * _FRAMES / tau) % _FRAMES
-    trim = round(max(0, min(1, streamlining)) * 8)
-    size = 32 if length <= 32 else 64 if length <= 64 else 128 if length <= 128 else 256
-    image = pygame.transform.rotozoom(
-        _sprite(kind, frame, trim, size), -degrees(heading), length / size
-    )
-    bounds = image.get_rect(center=(round(center[0]), round(center[1])))
-    surface.blit(image, bounds, special_flags=pygame.BLEND_PREMULTIPLIED)
+    if genes is None:
+        genes = c.ARCHETYPES[kind]
+    fish = _Anatomy(kind, streamlining, genes.depth, genes.fins, genes.tail)
+    target = surface
+    magnification = 3 if length < 16 else 2 if length < 30 else 1
+    if magnification > 1:
+        diameter = 2 * ceil(0.8 * length)
+        side = diameter * magnification
+        target = pygame.Surface((side, side), pygame.SRCALPHA)
+        origin = complex(side / 2, side / 2)
+        length *= magnification
+    else:
+        origin = complex(*center)
+    size = next((s for s in (32, 48, 72, 96, 124, 192) if length <= s), 320)
+    parts = _aquarium_parts if size <= 124 else _portrait_parts
+    tail, left, right, body = parts(fish, size)
+    heading += 0.044 * sin(phase)
+    axis = rect(length / 100, heading)
+    scale = length / size
+    wag = (0.48 - 0.24 * fish.tail) * sin(phase - 1.6)
+    flap = (0.07 + 0.1 * fish.fins) * sin(phase - 0.45)
+    spread = 1 + 0.068 * sin(phase + 0.4)
+    tail.draw(target, origin, axis, heading, scale, wag)
+    left.draw(target, origin, axis, heading, scale, flap, spread)
+    right.draw(target, origin, axis, heading, scale, -flap, spread)
+    body.draw(target, origin, axis, heading, scale)
+    if magnification > 1:
+        layer = pygame.transform.smoothscale(target, (diameter, diameter))
+        surface.blit(
+            layer,
+            layer.get_rect(center=(round(center[0]), round(center[1]))),
+            special_flags=pygame.BLEND_PREMULTIPLIED,
+        )

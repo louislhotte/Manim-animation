@@ -5,35 +5,9 @@ from math import ceil, floor, tau
 from random import Random
 
 from . import constants as c
-from .genetics import inherit
+from .genetics import founders, inherit
 from .physics import Body
-
-
-@dataclass(frozen=True)
-class Settings:
-    seed: int = 17
-    founders: tuple[int, ...] = c.FOUNDERS
-    algae_rate: float = c.ALGAE_RATE
-    mutation: float = c.MUTATION_RATE
-    thinking: bool = True
-    schooling: bool = True
-    digestion: float = c.DIGEST_SECONDS
-
-    def __post_init__(self):
-        if type(self.seed) is not int or not -999999999 <= self.seed <= 999999999:
-            raise ValueError("Seed must be an integer with up to nine digits")
-        if type(self.thinking) is not bool or type(self.schooling) is not bool:
-            raise ValueError("Behaviour settings must be boolean")
-        if not 0.1 <= self.digestion <= 120:
-            raise ValueError("Digestion must be between 0.1 and 120 seconds")
-        if len(self.founders) != len(c.NAMES) or any(
-            type(n) is not int or n < 0 for n in self.founders
-        ):
-            raise ValueError("Provide one nonnegative count per species")
-        if not 0 <= self.mutation <= 1 or not 0 <= self.algae_rate <= 100:
-            raise ValueError("Mutation must be in [0,1] and algae in [0,100]")
-        if sum(self.founders) > c.MAX_POPULATION:
-            raise ValueError("At most 400 founders")
+from .settings import Settings
 
 
 @dataclass(slots=True, kw_only=True)
@@ -44,6 +18,14 @@ class Fish(Body):
     lifespan: float
     capacity: float
     energy: float
+    born_at: int = 0
+    died_at: int | None = None
+    cause: str = ""
+    brood_limit: int = 0
+    broods: int = 0
+    bites: int = 0
+    retired_bites: int = 0
+    subsidized_bites: int = 0
     generation: int = 0
     hunt_from: int = 0
     action: str = "Cruising"
@@ -58,8 +40,16 @@ class Fish(Body):
     changes: tuple[str, ...] = ()
 
     @property
+    def retired(self):
+        return 0 < self.brood_limit <= self.broods
+
+    @property
     def fertile(self):
-        return self.age >= self.ready_at and self.reserve >= c.COURTSHIP_RESERVE
+        return (
+            not self.retired
+            and self.age >= self.ready_at
+            and self.reserve >= c.COURTSHIP_RESERVE
+        )
 
     @property
     def reserve(self):
@@ -78,6 +68,7 @@ class Fish(Body):
         rest = c.REST_COST + c.MUSCLE_COST * g.muscle**2
         brain = c.BRAIN_COST * g.cognition**2 if thinking else 0
         motion = c.SWIM_COST * (self.speed / 80) ** 2
+        motion *= 1 + c.TAIL_COST * (g.tail - 0.5)
         return (rest + brain + motion) * size**0.34
 
 
@@ -105,12 +96,12 @@ def index(items, position):
     return bins
 
 
-def nearby(bins, key):
+def nearby(bins, key, reach=1):
     x, y = key
     return [
         item
-        for i in range(x - 1, x + 2)
-        for j in range(y - 1, y + 2)
+        for i in range(x - reach, x + reach + 1)
+        for j in range(y - reach, y + reach + 1)
         for item in bins.get((i, j), ())
     ]
 
@@ -121,6 +112,10 @@ class World:
         self.settings = settings
         self.breeding = breeding
         self.rng = Random(settings.seed)
+        founder_rng = Random(settings.seed ^ 439)
+        self.width = settings.width
+        self.height = settings.height
+        self.habitat_rng = Random(settings.seed ^ 9227)
         self.genetics = Random(settings.seed ^ 5321)
         self.blooms = Random(settings.seed ^ 711)
         self.tick = 0
@@ -131,33 +126,61 @@ class World:
         self.eaten = [0] * len(c.NAMES)
         self.events = deque(maxlen=256)
         self.fish = []
+        self.pedigree = {}
+        self.capacity_ticks = 0
         self.algae = {}
-        self.beds = [self.point(self.blooms, 75) for _ in range(c.BEDS)]
-        for _ in range(min(c.ALGAE_LIMIT, round(11 * settings.algae_rate))):
-            self.grow()
-        for kind, count in enumerate(settings.founders):
-            for i in range(count):
+        self.plankton = {}
+        self.expiry = deque()
+        self.beds = [
+            self.point(self.blooms, 75) for _ in range(c.BEDS * settings.map_scale**2)
+        ]
+        supply = round(c.FOOD_RESERVE_SECONDS * settings.algae_rate)
+        for i in range(supply):
+            self.grow(round((i - supply) * c.HZ / settings.algae_rate))
+        for kind in range(len(c.NAMES)):
+            for i, genes in enumerate(founders(kind, settings, founder_rng)):
                 pos = self.point(self.rng)
                 if kind == 0:
                     if i % 7 == 0:
                         center = self.point(self.rng, 125)
                         angle = self.rng.random() * tau
                     pos = center + rect(self.rng.uniform(24, 94), tau * i / 7)
-                fish = self.create(kind, c.ARCHETYPES[kind], pos)
+                fish = self.create(kind, genes, pos)
                 if kind == 0:
                     fish.angle = angle + self.rng.uniform(-0.42, 0.42)
-                fish.age = self.rng.uniform(0.09, 0.50) * fish.lifespan
+                fish.age = self.rng.uniform(0.25, 1) * min(
+                    26, settings.lifespan_min * 0.8
+                )
                 fish.energy = fish.capacity * self.rng.uniform(0.46, 0.84)
                 self.fish.append(fish)
 
-    @staticmethod
-    def point(rng, border=60):
-        return complex(
-            rng.uniform(border, c.WIDTH - border),
-            rng.uniform(border, c.HEIGHT - border),
+    @property
+    def food_count(self):
+        return len(self.algae) + len(self.plankton)
+
+    def filter_feeds(self, fish):
+        return self.settings.habitats and fish.kind == c.FILTER
+
+    def fits_kelp(self, fish, pos):
+        west = pos.real / (self.width * c.SHALLOWS)
+        gap = c.KELP_GAP + west * (c.REEF_EDGE_GAP - c.KELP_GAP)
+        return fish.genes.length * (0.6 + 0.8 * fish.genes.depth) <= gap
+
+    def can_reach(self, fish, pos):
+        return (
+            not self.settings.habitats
+            or fish.kind == c.FILTER
+            or pos.real >= self.width * c.SHALLOWS
+            or self.fits_kelp(fish, pos)
         )
 
-    def grow(self):
+    def point(self, rng, border=60):
+        return complex(
+            rng.uniform(border, self.width - border),
+            rng.uniform(border, self.height - border),
+        )
+
+    def grow(self, born_at=None):
         rng = self.blooms
         pos = self.point(rng, 30)
         if rng.random() < c.BED_CHANCE:
@@ -165,15 +188,22 @@ class World:
                 rng.gauss(0, c.BED_SPREAD), rng.gauss(0, c.BED_SPREAD)
             )
             if (
-                25 < candidate.real < c.WIDTH - 25
-                and 25 < candidate.imag < c.HEIGHT - 25
+                25 < candidate.real < self.width - 25
+                and 25 < candidate.imag < self.height - 25
             ):
                 pos = candidate
-        self.algae[pos] = self.tick
+        fraction = (
+            c.PLANKTON_WEST
+            + (c.PLANKTON_EAST - c.PLANKTON_WEST) * pos.real / self.width
+        )
+        pelagic = self.settings.habitats and self.habitat_rng.random() < fraction
+        resource = self.plankton if pelagic else self.algae
+        resource[pos] = self.tick if born_at is None else born_at
+        self.expiry.append((resource[pos] + c.FOOD_LIFETIME * c.HZ, pos))
 
     def create(self, kind, genes, pos):
         size = genes.length / c.REFERENCE_LENGTH
-        capacity = c.CAPACITY * size**0.82
+        capacity = c.CAPACITY * size**0.82 * (1 + c.DEPTH_STORAGE * (genes.depth - 0.5))
         fish = Fish(
             genes,
             pos,
@@ -185,13 +215,28 @@ class World:
             age=0,
             energy=0,
             ready_at=c.MATURE_AT * size**0.7,
-            lifespan=c.LIFESPAN * size**0.43 * self.rng.uniform(0.84, 1.16),
+            lifespan=self.settings.lifespan(genes),
+            brood_limit=self.settings.brood_limit,
+            born_at=self.tick,
         )
+        self.pedigree[fish.uid] = fish
         self.next_uid += 1
         return fish
 
     def event(self, fish, action):
         self.events.append(Event(self.tick, fish.pos, action, fish.kind, fish.uid))
+
+    def die(self, fish, cause):
+        fish.died_at = self.tick
+        fish.cause = cause
+        fish.energy = 0
+        self.event(fish, cause)
+        if cause == "caught":
+            self.eaten[fish.kind] += 1
+        elif cause == "aged":
+            self.aged[fish.kind] += 1
+        else:
+            self.starved[fish.kind] += 1
 
     def population(self):
         counts = Counter(f.kind for f in self.fish)
@@ -205,15 +250,15 @@ class World:
         fear = c.FEAR_DISTANCE * (0.8 + 0.5 * brain)
         danger = prey = mate = None
         courting = self.breeding and fish.fertile
-        mate_distance = c.SIGHT
-        prey_distance = c.SIGHT
+        sight = c.HUNTER_SIGHT if fish.kind == c.HUNTER else c.SIGHT
+        mate_distance = prey_distance = sight
         fish.neighbors = 0
         for other in others:
             if other is fish or other.energy <= 0:
                 continue
             delta = other.pos - fish.pos
             distance = abs(delta)
-            if distance > c.SIGHT:
+            if distance > sight:
                 continue
             if (
                 courting
@@ -258,7 +303,7 @@ class World:
             best = None
             for pos in food:
                 d = abs(fish.pos - pos)
-                if d < distance:
+                if d < distance and self.can_reach(fish, pos):
                     best, distance = pos, d
             if best is not None:
                 aim = unit(best - fish.pos) + 0.26 * group
@@ -272,8 +317,8 @@ class World:
         margin = 32 + g.length * 0.63
         x, y = fish.pos.real, fish.pos.imag
         edge = complex(
-            max(0, margin - x) - max(0, x + margin - c.WIDTH),
-            max(0, margin - y) - max(0, y + margin - c.HEIGHT),
+            max(0, margin - x) - max(0, x + margin - self.width),
+            max(0, margin - y) - max(0, y + margin - self.height),
         )
         fish.heading = aim + 1.6 * separation + 2.4 * edge / margin
         fish.effort, fish.action = effort, mode
@@ -295,24 +340,41 @@ class World:
                     prey, nearest = candidate, distance
             if prey is not None:
                 crowd = prey.neighbors if self.settings.schooling else 0
-                if self.rng.random() * (1 + c.CONFUSION * crowd) > 1:
+                cover = (
+                    self.settings.habitats
+                    and prey.pos.real < self.width * c.SHALLOWS
+                    and self.fits_kelp(prey, prey.pos)
+                )
+                difficulty = (
+                    1 + c.CONFUSION * crowd + (c.SHELTER_CONFUSION if cover else 0)
+                )
+                if self.rng.random() * difficulty > 1:
                     fish.hunt_from = self.tick + c.HZ
                     return
                 fish.energy = min(
                     fish.capacity, fish.energy + c.PREY_YIELD * prey.capacity
                 )
                 fish.hunt_from = self.tick + ceil(self.settings.digestion * c.HZ)
-                self.eaten[prey.kind] += 1
-                self.event(prey, "caught")
-                prey.energy = 0
+                self.die(prey, "caught")
                 return
         elif fish.reserve < c.FULL:
             reach = (
                 c.FILTER_REACH if fish.kind == c.FILTER else c.GRAZE_REACH
             ) * fish.genes.length + 4
+            resource = self.plankton if self.filter_feeds(fish) else self.algae
             for pos in food:
-                if abs(pos - fish.pos) <= reach and pos in self.algae:
-                    del self.algae[pos]
+                if (
+                    abs(pos - fish.pos) <= reach
+                    and pos in resource
+                    and self.can_reach(fish, pos)
+                ):
+                    fish.bites += 1
+                    if fish.retired:
+                        fish.retired_bites += 1
+                    if self.settings.subsidy and fish.retired:
+                        fish.subsidized_bites += 1
+                    else:
+                        del resource[pos]
                     fish.energy = min(fish.capacity, fish.energy + c.ENERGY_PER_BITE)
                     if self.settings.thinking:
                         fish.memory = pos
@@ -335,6 +397,7 @@ class World:
         for parent in (a, b):
             contribution = c.DONATION * parent.capacity
             parent.energy -= contribution
+            parent.broods += 1
             child.energy += contribution * c.TRANSFER
             parent.ready_at = (
                 parent.age
@@ -349,24 +412,42 @@ class World:
         self.tick += 1
         rate = self.settings.algae_rate
         due = floor(self.tick * rate / c.HZ) - floor((self.tick - 1) * rate / c.HZ)
-        for _ in range(min(due, c.ALGAE_LIMIT - len(self.algae))):
+        while self.expiry and self.expiry[0][0] <= self.tick:
+            _, pos = self.expiry.popleft()
+            self.algae.pop(pos, None)
+            self.plankton.pop(pos, None)
+        for _ in range(due):
             self.grow()
         schools = index(self.fish, lambda f: f.pos)
         blooms = index(self.algae, lambda pos: pos)
-        regions = {key: (nearby(schools, key), nearby(blooms, key)) for key in schools}
+        plankton = index(self.plankton, lambda pos: pos)
+        regions = {
+            key: (
+                nearby(schools, key),
+                nearby(blooms, key),
+                nearby(plankton, key) if plankton else (),
+            )
+            for key in schools
+        }
         for fish in self.fish:
             if (self.tick + fish.uid) % 2 == 0 or self.tick == 1:
-                self.decide(fish, *regions[cell(fish.pos)])
+                others, greens, drifting = regions[cell(fish.pos)]
+                if fish.kind == c.HUNTER:
+                    others = nearby(
+                        schools, cell(fish.pos), ceil(c.HUNTER_SIGHT / c.SIGHT)
+                    )
+                self.decide(
+                    fish, others, drifting if self.filter_feeds(fish) else greens
+                )
         for fish in self.fish:
             fish.swim(fish.heading, fish.effort)
-            fish.contain()
+            fish.contain(self.width, self.height)
             fish.age += c.DT
             fish.energy -= c.DT * fish.metabolism(self.settings.thinking)
-            if fish.age >= fish.lifespan or fish.energy <= 0:
-                cause = self.aged if fish.age >= fish.lifespan else self.starved
-                cause[fish.kind] += 1
-                self.event(fish, "aged" if cause is self.aged else "starved")
-                fish.energy = 0
+            if fish.age >= fish.lifespan - 1e-8:
+                self.die(fish, "aged")
+            elif fish.energy <= 0:
+                self.die(fish, "starved")
         order = self.fish.copy()
         self.rng.shuffle(order)
         for fish in order:
@@ -374,12 +455,18 @@ class World:
                 continue
             key = cell(fish.pos)
             if key not in regions:
-                regions[key] = nearby(schools, key), nearby(blooms, key)
-            self.eat(fish, *regions[key])
+                regions[key] = (
+                    nearby(schools, key),
+                    nearby(blooms, key),
+                    nearby(plankton, key),
+                )
+            others, greens, drifting = regions[key]
+            self.eat(fish, others, drifting if self.filter_feeds(fish) else greens)
         self.fish = [fish for fish in self.fish if fish.energy > 0]
         if self.breeding:
             for fish in order:
                 if len(self.fish) >= c.MAX_POPULATION:
+                    self.capacity_ticks += 1
                     break
                 if fish.fertile:
                     for other in regions[cell(fish.pos)][0]:
