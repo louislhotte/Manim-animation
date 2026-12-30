@@ -1,5 +1,9 @@
 # Evolution · Montage guide
 
+[Revised four-minute cut](recut/Evolution-Lab-readthrough.mp4) · [Voiceover table](recut/voiceover.md) · [Shot-by-shot direction and eight clips](recut/direction.md) · [Revised editing kit](../output/Evolution-Lab-recut.zip)
+
+The revised cut shows the new narration as captions below the picture. The audio contains underwater ambience and effects. The original narrated film remains available below.
+
 [Watch Evolution Lab](Evolution-Lab.mp4) · [Four-minute demo and 11 shot guides](tech-demo.md) · [Editing kit](../output/Evolution-Lab.zip)
 
 [Play the 82-second assembly](Evolution.mp4) · [Chapter two](chapter-two.md) · [Chapters one and two](Evolution-Full.mp4) · [Chapter three](chapter-three.md) · [Watch The Last Hunter](Evolution-III.mp4)

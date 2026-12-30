@@ -3,6 +3,10 @@
 A Python aquarium for testing how body shape, behaviour, food and breeding
 limits affect which fish leave descendants.
 
+[Revised four-minute cut](shots/recut/Evolution-Lab-readthrough.mp4) · [Voiceover table](shots/recut/voiceover.md) · [Shot-by-shot direction and eight clips](shots/recut/direction.md) · [Revised editing kit](output/Evolution-Lab-recut.zip)
+
+The revised cut shows the new narration as captions below the picture. The audio contains underwater ambience and effects. The original narrated film remains available below.
+
 [Watch Evolution Lab](shots/Evolution-Lab.mp4) · [Montage guide](shots/tech-demo.md) · [English captions](shots/Evolution-Lab.srt) · [Editing kit](output/Evolution-Lab.zip)
 
 The four-minute tech demo follows one fast hunter and pulls back to 64
