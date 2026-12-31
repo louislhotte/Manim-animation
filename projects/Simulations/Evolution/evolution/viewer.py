@@ -6,18 +6,20 @@ from time import monotonic
 
 import pygame
 
+from . import cohorts
 from . import constants as c
 from .aquarium import Aquarium
 from .charts import plot
 from .dialog import Dialog
 from .experiments import observations, save_series
 from .graphics import DARK, DIM, MINT, PANEL, RULE, WHITE, label
+from .lineage import CLOSE, GOLD, TRAITS, Gallery, draw_portrait, trait_value
+from .map_controls import REEF, Navigation
 from .physics import top_speed
 from .simulation import Settings, World
 from .swimmers import draw_swimmer
 
 SIZE = (1600, 900)
-REEF = pygame.Rect(28, 98, 1184, 666)
 PANE = pygame.Rect(1232, 98, 340, 774)
 SPEEDS = (0.5, 1, 2, 5, 10, 25)
 HOVER = "#244651"
@@ -31,7 +33,9 @@ ACTIONS = {
 }
 RATES = [pygame.Rect(508 + 75 * i, 804, 71, 46) for i in range(len(SPEEDS))]
 ROWS = [pygame.Rect(1246, 352 + 65 * i, 312, 64) for i in range(len(c.NAMES))]
-BACK = pygame.Rect(1248, 114, 307, 45)
+BACK = pygame.Rect(1248, 114, 162, 41)
+FOLLOW = pygame.Rect(1419, 114, 136, 41)
+COMPARE = pygame.Rect(1251, 807, 302, 45)
 
 
 def button(surface, box, title, mouse, active=False):
@@ -59,7 +63,8 @@ def logo(surface):
 
 class Viewer:
     def __init__(self, settings, seconds=None):
-        self.reef = Aquarium(REEF.size)
+        self.reef = Aquarium(REEF.size, settings.map_scale)
+        self.navigation = Navigation(self.reef)
         self.dialog = None
         self.energy = False
         self.speed = 1
@@ -72,6 +77,10 @@ class Viewer:
         self.world = World(settings)
         self.duration = seconds
         self.reef.before.clear()
+        self.navigation.reset(settings.map_scale)
+        self.gallery = None
+        self.can_compare_ages = settings.split_lifespan and settings.mutation == 0
+        self.compare_ages = self.can_compare_ages
         self.paused = seconds == 0
         self.instant = 0
         self.selected = None
@@ -89,8 +98,9 @@ class Viewer:
             if self.world.tick % c.HZ == 0:
                 self.history.append((self.world.tick // c.HZ, self.world.population()))
                 self.rows.extend(observations(self.world))
-        if self.selected and not any(f.uid == self.selected for f in self.world.fish):
+        if self.selected and self.world.pedigree[self.selected].died_at is not None:
             self.tell(f"Swimmer {self.selected} died")
+            self.navigation.follow = False
             self.selected = None
 
     def tell(self, message):
@@ -135,24 +145,69 @@ class Viewer:
             if box.collidepoint(pos):
                 self.speed = speed
                 return
+        if self.can_compare_ages and cohorts.TOGGLE.collidepoint(pos):
+            self.compare_ages = not self.compare_ages
+            self.selected = self.focus = None
+            self.navigation.follow = False
+            return
+        if self.navigation.control(pos):
+            return
         if REEF.collidepoint(pos):
-            mouse = complex(pos[0] - REEF.x, pos[1] - REEF.y) / self.reef.scale
-            fish = min(self.world.fish, key=lambda f: abs(mouse - f.pos), default=None)
+            self.navigation.follow = False
+            mouse = self.reef.camera.world((pos[0] - REEF.x, pos[1] - REEF.y))
+
+            def distance(fish):
+                return abs(mouse - self.reef.pose(fish, self.fraction)[0])
+
+            fish = min(self.world.fish, key=distance, default=None)
             self.selected = (
                 fish.uid
-                if fish and abs(mouse - fish.pos) < max(18, fish.genes.length * 0.6)
+                if fish
+                and distance(fish) < max(12 / self.reef.scale, fish.genes.length * 0.62)
                 else None
             )
             self.focus = None
         elif self.selected:
             if BACK.collidepoint(pos):
                 self.selected = None
+                self.navigation.follow = False
+            elif FOLLOW.collidepoint(pos):
+                self.follow()
+            elif (
+                COMPARE.collidepoint(pos) and self.world.pedigree[self.selected].parents
+            ):
+                self.gallery = Gallery(self.world, self.selected, None)
+        elif self.compare_ages:
+            return
+        elif (
+            self.focus is not None
+            and COMPARE.collidepoint(pos)
+            and self.world.population()[self.focus]
+        ):
+            self.gallery = Gallery(self.world, None, self.focus)
         else:
             for i, box in enumerate(ROWS):
                 if box.collidepoint(pos):
                     self.focus = None if self.focus == i else i
 
+    @property
+    def fraction(self):
+        return 1 + self.instant - self.world.tick
+
+    def follow(self):
+        if self.selected:
+            if self.navigation.follow:
+                self.navigation.follow = False
+            else:
+                self.navigation.track(self.world.pedigree[self.selected], self.fraction)
+
     def handle(self, event):
+        if self.gallery:
+            if (event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE) or (
+                event.type == pygame.MOUSEBUTTONDOWN and CLOSE.collidepoint(event.pos)
+            ):
+                self.gallery = None
+            return
         if self.dialog is not None:
             result = self.dialog.handle(event)
             if result is not None:
@@ -160,9 +215,27 @@ class Viewer:
                 if isinstance(result, Settings):
                     self.reset(result)
             return
-        if event.type == pygame.KEYDOWN:
+        released = (
+            self.navigation.drag is not None and event.type == pygame.MOUSEBUTTONUP
+        )
+        if self.navigation.handle(event):
+            return
+        if released and REEF.collidepoint(event.pos):
+            self.click(event.pos)
+        elif event.type == pygame.KEYDOWN:
             if event.key == pygame.K_ESCAPE:
                 self.selected = self.focus = None
+                self.navigation.follow = False
+            elif event.key == pygame.K_c and self.can_compare_ages:
+                self.click(cohorts.TOGGLE.center)
+            elif event.key == pygame.K_f:
+                self.follow()
+            elif event.key in (pygame.K_EQUALS, pygame.K_PLUS, pygame.K_KP_PLUS):
+                self.navigation.zoom(1)
+            elif event.key in (pygame.K_MINUS, pygame.K_KP_MINUS):
+                self.navigation.zoom(-1)
+            elif event.key == pygame.K_0:
+                self.navigation.reset(self.world.settings.map_scale)
             keys = {
                 pygame.K_n: "new",
                 pygame.K_r: "restart",
@@ -180,8 +253,20 @@ class Viewer:
         world = self.world
         pygame.draw.line(surface, RULE, (324, 27), (324, 67))
         label(surface, f"Seed {world.settings.seed}", 354, 47, 20, DIM, mono=True)
-        if REEF.collidepoint(mouse):
-            label(surface, "Click a swimmer to inspect", 579, 47, 17, DIM)
+        if self.can_compare_ages:
+            button(
+                surface,
+                cohorts.TOGGLE,
+                "Show species" if self.compare_ages else "Show age limits",
+                mouse,
+            )
+        elif REEF.collidepoint(mouse):
+            tip = (
+                "Drag to pan  /  0 to reset"
+                if self.reef.camera.zoom > 1
+                else "Scroll to zoom  /  Click a fish"
+            )
+            label(surface, tip, 568, 47, 16, DIM)
         elif any(rect.collidepoint(mouse) for rect in ROWS) and not self.selected:
             label(surface, "Click to highlight a species", 579, 47, 17, DIM)
         minutes, seconds = divmod(round(self.instant) / c.HZ, 60)
@@ -269,10 +354,44 @@ class Viewer:
                 anchor="midright",
             )
         pygame.draw.line(surface, RULE, (1256, 695), (1548, 695))
+        if self.focus is not None:
+            members = [f for f in w.fish if f.kind == self.focus]
+            label(
+                surface,
+                c.NAMES[self.focus],
+                1257,
+                731,
+                21,
+                c.COLORS[self.focus],
+                bold=True,
+            )
+            label(
+                surface,
+                f"{w.births[self.focus]} births",
+                1546,
+                731,
+                17,
+                DIM,
+                anchor="midright",
+            )
+            if members:
+                ages = [f.lifespan for f in members]
+                label(
+                    surface,
+                    f"Lifespan range   {min(ages)}–{max(ages)} s",
+                    1257,
+                    771,
+                    17,
+                    WHITE,
+                )
+                button(surface, COMPARE, "Compare shapes", mouse, True)
+            else:
+                label(surface, "Extinct in this run", 1257, 771, 17, DIM)
+            return
         metrics = (
             ("Births", sum(w.births)),
             ("Caught", sum(w.eaten)),
-            ("Algae", len(w.algae)),
+            ("Food", w.food_count),
             ("Max generation", max((f.generation for f in w.fish), default=0)),
         )
         for i, (name, value) in enumerate(metrics):
@@ -281,87 +400,116 @@ class Viewer:
             label(surface, value, x, y + 29, 22, WHITE, mono=True, bold=True)
 
     def inspector(self, surface, mouse):
-        fish = next(f for f in self.world.fish if f.uid == self.selected)
-        button(surface, BACK, "<   Population", mouse)
-        draw_swimmer(
+        fish = self.world.pedigree[self.selected]
+        button(
             surface,
-            fish.kind,
-            (1400, 240),
-            -0.18,
-            160,
-            fish.genes.streamline,
-            fish.stroke,
+            BACK,
+            "<  Age limits" if self.compare_ages else "<  Population",
+            mouse,
         )
+        button(
+            surface,
+            FOLLOW,
+            "Following" if self.navigation.follow else "Follow",
+            mouse,
+            self.navigation.follow,
+        )
+        draw_portrait(surface, fish, 1400, 245, 135, fish.stroke)
         label(
             surface,
             f"{c.NAMES[fish.kind]}  #{fish.uid}",
             1402,
-            322,
-            25,
+            337,
+            24,
             c.COLORS[fish.kind],
             bold=True,
             anchor="center",
         )
-        label(surface, fish.action, 1402, 355, 19, DIM, anchor="center")
-        tracking = (
-            ("Energy", f"{fish.reserve:.0%}"),
-            ("Age", f"{fish.age:.1f} s"),
-            ("Generation", str(fish.generation)),
-            ("Parents", " + ".join(map(str, fish.parents)) or "Founder"),
-            ("Top speed", f"{top_speed(fish.genes):.1f}"),
+        action = "Retired" if fish.retired else fish.action
+        label(
+            surface,
+            f"{action}    /    Gen {fish.generation}",
+            1402,
+            368,
+            17,
+            DIM,
+            anchor="center",
         )
-        for i, (name, value) in enumerate(tracking):
-            label(surface, name, 1257, 407 + i * 34, 17, DIM)
-            label(
-                surface,
-                value,
-                1548,
-                407 + i * 34,
-                17,
-                WHITE,
-                mono=True,
-                anchor="midright",
-            )
-        pygame.draw.line(surface, RULE, (1257, 579), (1548, 579))
-        label(surface, "Traits", 1257, 613, 21, WHITE, bold=True)
+        total = fish.brood_limit or "∞"
+        label(
+            surface, f"Age  {int(fish.age)} / {fish.lifespan} s", 1252, 408, 16, WHITE
+        )
+        label(
+            surface,
+            f"Broods  {fish.broods} / {total}",
+            1550,
+            408,
+            16,
+            WHITE,
+            anchor="midright",
+        )
+        label(surface, f"Energy  {fish.reserve:.0%}", 1252, 437, 16, WHITE)
+        label(
+            surface,
+            f"Speed  {top_speed(fish.genes):.1f}",
+            1550,
+            437,
+            16,
+            WHITE,
+            anchor="midright",
+        )
+        pygame.draw.line(surface, RULE, (1252, 462), (1550, 462))
+        label(surface, "Traits", 1252, 489, 19, WHITE, bold=True)
         if fish.changes:
-            label(
-                surface, "Gold = mutation", 1548, 613, 15, "#ffca72", anchor="midright"
-            )
-        for i, (field, value) in enumerate(fish.genes._asdict().items()):
-            color = "#ffca72" if field in fish.changes else MINT
-            y = 659 + 42 * i
-            label(surface, field.capitalize(), 1257, y, 17, DIM)
-            ratio = value / c.MAX_LENGTH if not i else value
-            pygame.draw.rect(surface, RULE, (1360, y - 3, 99, 6), border_radius=3)
+            label(surface, "Gold = mutation", 1550, 489, 15, GOLD, anchor="midright")
+        for i, (name, field) in enumerate(TRAITS.items()):
+            value = getattr(fish.genes, name)
+            color = GOLD if name in fish.changes else MINT
+            y = 525 + 30 * i
+            label(surface, field, 1252, y, 16, DIM)
+            ratio = value / c.MAX_LENGTH if name == "length" else value
+            pygame.draw.rect(surface, RULE, (1370, y - 3, 93, 6), border_radius=3)
             pygame.draw.rect(
-                surface, color, (1360, y - 3, round(99 * ratio), 6), border_radius=3
+                surface, color, (1370, y - 3, round(93 * ratio), 6), border_radius=3
             )
             label(
                 surface,
-                f"{value:.2f}",
-                1547,
+                trait_value(fish, name),
+                1550,
                 y,
-                17,
+                16,
                 color,
                 mono=True,
                 anchor="midright",
             )
+        if fish.parents:
+            button(surface, COMPARE, "Compare parents", mouse, True)
+        else:
+            label(surface, "Founding generation", 1400, 829, 17, DIM, anchor="center")
 
     def draw(self, surface, mouse=(-1, -1)):
         surface.fill(DARK)
         self.controls(surface, mouse)
+        if self.selected and self.navigation.follow:
+            self.navigation.track(self.world.pedigree[self.selected], self.fraction)
         self.reef.draw(
             surface.subsurface(REEF),
             self.world,
-            self.instant - self.world.tick + 1,
+            self.fraction,
             self.selected,
             self.energy,
             self.focus,
         )
+        if self.compare_ages and not self.selected:
+            cohorts.markers(
+                surface.subsurface(REEF), self.reef, self.world, self.fraction
+            )
+        self.navigation.draw(surface, self.world, mouse)
         pygame.draw.rect(surface, PANEL, PANE, border_radius=18)
         if self.selected:
             self.inspector(surface, mouse)
+        elif self.compare_ages:
+            cohorts.draw(surface, self.world)
         else:
             self.population(surface, mouse)
         if monotonic() < self.notice_until or not self.world.fish:
@@ -374,6 +522,8 @@ class Viewer:
             label(surface, message, 620, 705, 18, MINT, anchor="center")
         if self.dialog:
             self.dialog.draw(surface, mouse)
+        if self.gallery:
+            self.gallery.draw(surface, mouse)
 
 
 def watch(settings, seconds=None):
@@ -397,10 +547,16 @@ def watch(settings, seconds=None):
             if event.type == pygame.QUIT:
                 running = False
                 break
-            if event.type == pygame.MOUSEBUTTONDOWN:
+            if event.type == pygame.MOUSEWHEEL:
+                event.pos = tuple(mouse)
+            if event.type in (
+                pygame.MOUSEBUTTONDOWN,
+                pygame.MOUSEBUTTONUP,
+                pygame.MOUSEMOTION,
+            ):
                 event.pos = tuple((pygame.Vector2(event.pos) - bounds.topleft) * factor)
             app.handle(event)
-        if not app.paused and not app.dialog:
+        if not app.paused and not app.dialog and not app.gallery:
             app.advance_to(app.instant + elapsed * c.HZ * app.speed)
         app.draw(canvas, tuple(mouse))
         screen.fill(DARK)

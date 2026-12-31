@@ -5,6 +5,7 @@ from math import cos, sin
 import pygame
 
 from . import constants as c
+from .camera import Camera
 from .graphics import MINT, WHITE
 from .swimmers import draw_swimmer
 from .water import Water
@@ -32,10 +33,27 @@ def rosette(radius):
     return surface
 
 
+@lru_cache(maxsize=32)
+def plankton(radius):
+    r = max(2, radius)
+    surface = pygame.Surface((8 * r, 8 * r), pygame.SRCALPHA)
+    center = (4 * r, 4 * r)
+    for k in range(4 * r, r, -1):
+        pygame.draw.circle(
+            surface, (65, 190, 255, round(56 * (1 - k / (4 * r)) ** 2)), center, k
+        )
+    pygame.draw.circle(surface, "#47bdde", center, r)
+    pygame.draw.circle(surface, "#dcffff", center, max(1, r * 0.48))
+    pygame.draw.circle(
+        surface, "#a4efff", (round(5.3 * r), round(2.85 * r)), max(1, r * 0.35)
+    )
+    return surface
+
+
 class Aquarium:
-    def __init__(self, size):
+    def __init__(self, size, map_scale=c.MAP_SCALE):
         self.size = size
-        self.scale = size[0] / c.WIDTH
+        self.camera = Camera(size, map_scale)
         self.water = Water(size)
         self.before = {}
 
@@ -43,22 +61,46 @@ class Aquarium:
         self.before = {f.uid: (f.pos, f.angle, f.stroke) for f in world.fish}
         world.step()
 
+    @property
+    def scale(self):
+        return self.camera.scale
+
     def screen(self, pos):
-        return round(pos.real * self.scale), round(pos.imag * self.scale)
+        return self.camera.screen(pos)
+
+    def pose(self, fish, fraction):
+        pos, angle, stroke = self.before.get(
+            fish.uid, (fish.pos, fish.angle, fish.stroke)
+        )
+        return (
+            pos + (fish.pos - pos) * fraction,
+            angle + phase(rect(1, fish.angle - angle)) * fraction,
+            stroke + (fish.stroke - stroke) * fraction,
+        )
+
+    def draw_food(self, surface, world, fraction):
+        scale = self.scale
+        for items, sprite in ((world.algae, rosette), (world.plankton, plankton)):
+            for pos, tick in items.items():
+                if self.camera.zoom > 1 and not self.camera.visible(pos, 12):
+                    continue
+                growth = (
+                    min(1, (world.tick - tick + fraction) * 0.28) if tick > 0 else 1
+                )
+                r = round(scale * (3.45 + 0.85 * sin(pos.real)) * growth)
+                leaf = sprite(r)
+                surface.blit(leaf, leaf.get_rect(center=self.screen(pos)))
 
     def draw(self, surface, world, fraction=1, selected=None, energy=False, focus=None):
         time = max(0, world.tick - 1 + fraction) / c.HZ
-        self.water.draw(surface, time)
-        for pos, tick in world.algae.items():
-            factor = 1 if not tick else min(1, (world.tick - tick + fraction) * 0.28)
-            r = round(self.scale * (3.45 + 0.85 * sin(pos.real)) * factor)
-            leaf = rosette(r)
-            surface.blit(leaf, leaf.get_rect(center=self.screen(pos)))
+        self.camera.map_scale = world.settings.map_scale
+        self.water.draw(surface, time, window=self.camera.window)
+        self.draw_food(surface, world, fraction)
         for event in reversed(world.events):
             age = time - event.tick / c.HZ
             if age > 1:
                 break
-            if age < 0:
+            if age < 0 or not self.camera.visible(event.pos, 50):
                 continue
             color = {"caught": c.COLORS[c.HUNTER], "born": WHITE, "fed": "#ceff84"}.get(
                 event.action, "#9cb6cf"
@@ -80,10 +122,9 @@ class Aquarium:
                 )
                 surface.blit(ring, ring.get_rect(center=self.screen(event.pos)))
         for f in world.fish:
-            pos, angle, stroke = self.before.get(f.uid, (f.pos, f.angle, f.stroke))
-            pos += (f.pos - pos) * fraction
-            angle += phase(rect(1, f.angle - angle)) * fraction
-            stroke += (f.stroke - stroke) * fraction
+            pos, angle, stroke = self.pose(f, fraction)
+            if self.camera.zoom > 1 and not self.camera.visible(pos, f.genes.length):
+                continue
             length = f.genes.length * self.scale
             x, y = self.screen(pos)
             if selected == f.uid or focus == f.kind:
@@ -91,19 +132,26 @@ class Aquarium:
                     surface,
                     WHITE if selected == f.uid else c.COLORS[f.kind],
                     (x, y),
-                    round(length * 0.63 + 4),
+                    round(length * 0.71 + 4),
                     1,
                 )
             draw_swimmer(
-                surface, f.kind, (x, y), angle, length, f.genes.streamline, stroke
+                surface,
+                f.kind,
+                (x, y),
+                angle,
+                length,
+                f.genes.streamline,
+                stroke,
+                genes=f.genes,
             )
             if energy or selected == f.uid:
-                width = round(24 * self.scale)
+                width = max(18, min(96, round(24 * self.scale)))
                 track = pygame.Rect(
                     x - width // 2,
-                    y + length * 0.52 + 6,
+                    y + length * 0.64 + 6,
                     width,
-                    max(3, round(3 * self.scale)),
+                    max(3, min(8, round(3 * self.scale))),
                 )
                 pygame.draw.rect(surface, "#11242e", track, border_radius=2)
                 track.width = round(width * f.reserve)

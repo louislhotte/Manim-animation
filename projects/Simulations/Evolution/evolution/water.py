@@ -1,4 +1,5 @@
-from math import cos, pi, sin, tau
+from functools import lru_cache
+from math import ceil, cos, pi, sin, tau
 from random import Random
 
 import numpy as np
@@ -30,11 +31,26 @@ def _seabed(rng):
     )
     beams += 0.5 * np.exp(-3 * v) * np.sin(projection / 4.8 + np.sin(projection / 8.6))
 
-    exposure = (1 - 0.57 * shadow) * (light + 0.068 * depth + beams * 0.15)
-    grain = rng.standard_normal((height, width), dtype=np.float32) * 1.25
+    shelf = u + depth * 0.029 + 0.027 * np.sin(15 * v + 3 * u)
+    shallows = 0.5 - 0.5 * np.tanh((shelf - 0.32) * 14)
+    trench = 0.5 + 0.5 * np.tanh((shelf - 0.68) * 14)
+    sand = np.sin(0.41 * x + 5.2 * noise(18, 12) + 2.3 * np.sin(0.09 * y))
+    ripples = shallows * np.maximum(sand, 0) ** 3 * np.clip(depth + 0.7, 0, 1)
+    exposure = (1 - 0.53 * shadow) * (light + 0.09 * depth + beams * 0.15)
+    grain = rng.standard_normal((height, width), dtype=np.float32) * 1.35
     rgb = [
-        base - shade * shadow + gain * exposure + grain
-        for base, shade, gain in ((7, 3, 10), (40, 14, 58), (55, 19, 57))
+        base
+        - shade * shadow
+        + warm * shallows
+        + deep * trench
+        + gain * exposure
+        + grain
+        + 5 * ripples
+        for base, shade, gain, warm, deep in (
+            (6, 3, 9, 15, 2),
+            (47, 21, 51, 22, -19),
+            (62, 18, 55, -4, -4),
+        )
     ]
     return Image.fromarray(np.uint8(np.clip(np.stack(rgb, axis=-1), 0, 255)))
 
@@ -90,7 +106,8 @@ def _fan(draw, rand, x, y, heading, scale):
                     length * rand.uniform(0.64, 0.96),
                 )
 
-    fork(x, y, heading, 6, scale * 0.27)
+    level = 6 if scale >= 75 else 4 if scale >= 37 else 3
+    fork(x, y, heading, level, scale * (0.27 if level == 6 else 0.34))
 
 
 def _kelp(draw, rand, x, y, heading, scale):
@@ -113,6 +130,43 @@ def _kelp(draw, rand, x, y, heading, scale):
         draw.polygon(left + right[::-1], (5, 37 + light, 47 + light // 2))
         draw.polygon(center + right[::-1], (11, 51 + light, 56 + light // 2))
         draw.line(center, (83, 153, 135, 74), 1)
+
+
+def _colony(draw, rand, x, y, radius):
+    colors = rand.choice(
+        [
+            ((58, 31, 56), (118, 62, 68), (190, 122, 91)),
+            ((21, 35, 57), (68, 81, 102), (119, 142, 145)),
+            ((39, 43, 42), (105, 85, 60), (191, 157, 91)),
+        ]
+    )
+    for _ in range(13):
+        px = x + rand.gauss(0, radius)
+        py = y + rand.gauss(0, radius * 0.5)
+        r = rand.uniform(0.22, 0.59) * radius
+        draw.circle((px, py), r, colors[0])
+        draw.circle((px, py - r * 0.35), r * 0.93, colors[1])
+        draw.circle((px, py - r * 0.59), r * 0.78, colors[2])
+        draw.circle((px, py - r * 0.63), r * 0.51, colors[0])
+
+
+def _outcrop(draw, rand, x, y, length, angle):
+    for i in range(42):
+        span = length * rand.gauss(0, 0.46)
+        spread = length * rand.gauss(0, 0.17)
+        sx = x + span * cos(angle) - spread * sin(angle)
+        sy = y + spread * cos(angle) + span * sin(angle)
+        radius = rand.uniform(0.07, 0.26) * length
+        if i < 29:
+            _rock(draw, rand, sx, sy, radius * (0.18 if i < 21 else 1))
+            continue
+        _rock(draw, rand, sx, sy, radius * 0.65)
+        if i < 38:
+            _kelp(draw, rand, sx, sy, rand.uniform(-pi, 0), radius * 1.7)
+        elif i < 40:
+            _fan(draw, rand, sx, sy, rand.uniform(-pi, 0), radius * 2.1)
+        else:
+            _colony(draw, rand, sx, sy, radius * 0.55)
 
 
 def _reef(seabed):
@@ -149,26 +203,52 @@ def _reef(seabed):
     _fan(draw, rand, 246, 1341, -0.75, 181)
     _fan(draw, rand, 2413, 76, 2.4, 125)
     _fan(draw, rand, 97, 88, 0.34, 87)
+    for x, y, length, angle in (
+        (224, 479, 104, 0.5),
+        (357, 563, 60, 0.74),
+        (582, 259, 141, -0.75),
+        (697, 123, 80, -0.8),
+        (537, 1028, 151, -0.46),
+        (753, 959, 79, -0.4),
+        (1115, 556, 122, 0.82),
+        (986, 447, 66, 0.82),
+        (1182, 1358, 126, -0.12),
+        (1640, 205, 71, -0.31),
+        (1619, 955, 102, -1.12),
+        (2043, 672, 57, -1.32),
+        (2158, 1196, 43, 0.52),
+    ):
+        _outcrop(draw, rand, x, y, length, angle)
+    for _ in range(28):
+        x = rand.uniform(0, 260)
+        y = rand.choice((25, 1390)) + rand.gauss(0, 50)
+        size = rand.uniform(6, 18)
+        _rock(draw, rand, x, y, size * 1.5)
+        _colony(draw, rand, x, y, size)
     return reef
 
 
 class _Caustics:
-    def __init__(self, size, rng):
-        self.ripples = pygame.Surface((320, 180))
+    def __init__(self, size):
+        self.ripples = pygame.Surface((321, 181))
         self.overlay = pygame.Surface(size)
+        self.window = None
 
-        def warp(columns, rows):
-            samples = rng.standard_normal((rows, columns), dtype=np.float32)
-            return np.asarray(Image.fromarray(samples).resize(self.ripples.get_size()))
-
-        y, x = np.mgrid[:180, :320].astype(np.float32)
-        self.wave_x = x / 6.5 + warp(11, 6) + 0.19 * warp(27, 16)
-        self.wave_y = y / 4.5 + warp(12, 7) + 0.22 * warp(32, 18)
+    def _project(self, window):
+        left, top, width, height = window
+        x = left + width * np.linspace(0, 1, 321, dtype=np.float32)
+        y = top + height * np.linspace(0, 1, 181, dtype=np.float32)[:, None]
+        warp = np.sin(31 * x + 12 * y) + 0.36 * np.sin(44 * y - 59 * x)
+        self.wave_x = 70 * x + warp + 1.1 * np.cos(26 * y - 11 * x)
+        self.wave_y = 63 * y + np.sin(24 * x - 13 * y) + 0.55 * np.sin(49 * x + 24 * y)
         self.wave_cross = 0.7 * self.wave_x - 0.9 * self.wave_y
-        light = np.exp(-3.3 * (x / 320 + y / 600 - 0.45) ** 2 - y / 110)
-        self.intensity = (1.4 + 8 * light) * np.clip(0.52 + 0.45 * warp(14, 9), 0, 1)
+        light = np.exp(-2.6 * (x + 0.3 * y - 0.28) ** 2 - 1.28 * y)
+        self.intensity = (1.3 + 7.5 * light) * np.clip(0.65 + 0.31 * warp, 0, 1)
+        self.window = window
 
-    def draw(self, surface, seconds):
+    def draw(self, surface, seconds, window):
+        if self.window != window:
+            self._project(window)
         lines = np.sin(self.wave_x + 0.12 * seconds) + np.sin(
             self.wave_y - 0.15 * seconds
         )
@@ -182,37 +262,85 @@ class _Caustics:
         surface.blit(self.overlay, (0, 0), special_flags=pygame.BLEND_RGB_ADD)
 
 
+@lru_cache(maxsize=128)
+def _mote(radius, opacity):
+    sprite = pygame.Surface((radius * 2 + 1,) * 2, pygame.SRCALPHA)
+    for r in range(radius, 0, -1):
+        alpha = int(opacity * (1 - (r - 1) / radius))
+        pygame.draw.circle(sprite, (149, 222, 209, alpha), (radius, radius), r)
+    return sprite
+
+
+def _projection(origin, extent, source, target):
+    """Cover subpixel camera bounds and account for smoothscale's final sample."""
+    start = int(origin * source)
+    stop = min(source, ceil((origin + extent) * source))
+    ratio = target / (extent * source)
+    samples = stop - start
+    if round(samples * ratio) > samples + 1:
+        if stop == source:
+            start = max(0, start - 1)
+        else:
+            stop += 1
+    offset = round((origin * source - start) * ratio)
+    return start, stop - start, max(target + offset, round(samples * ratio)), offset
+
+
+@lru_cache(maxsize=1)
+def _atlas():
+    image = _reef(_seabed(np.random.default_rng(108)))
+    return pygame.image.frombytes(image.tobytes(), image.size, "RGB").convert(32)
+
+
 class Water:
     def __init__(self, size: tuple[int, int]):
-        rng = np.random.default_rng(108)
-        image = _reef(_seabed(rng)).resize(size, Image.Resampling.LANCZOS)
-        self.background = pygame.image.frombytes(image.tobytes(), size, "RGB")
-        self.caustics = _Caustics(size, rng)
-        self.silt = []
+        self.atlas = _atlas()
+        self.background = pygame.Surface(size)
+        self.window = None
+        self.caustics = _Caustics(size)
         rand = Random(310)
-        for _ in range(225):
+        self.silt = []
+        for _ in range(388):
             radius = rand.choice((1, 1, 1, 1.7, 2.5, 4))
-            extent = max(1, round(radius * size[0] / 1280))
-            sprite = pygame.Surface((extent * 2 + 1,) * 2, pygame.SRCALPHA)
-            opacity = rand.randint(32, 108) / radius
-            for r in range(extent, 0, -1):
-                alpha = int(opacity * (1 - (r - 1) / extent))
-                pygame.draw.circle(sprite, (149, 222, 209, alpha), (extent, extent), r)
+            opacity = round(rand.choice((32, 54, 72, 96)) / radius)
             self.silt.append(
-                (sprite, rand.random(), rand.random(), rand.uniform(0.6, 2.5))
+                (radius, opacity, rand.random(), rand.random(), rand.uniform(0.6, 2.5))
             )
 
-    def draw(self, surface: pygame.Surface, seconds: float):
-        width, height = self.background.get_size()
+    def _project(self, window):
+        left, top, width, height = window
+        x, w, sx, dx = _projection(
+            left, width, self.atlas.get_width(), self.background.get_width()
+        )
+        y, h, sy, dy = _projection(
+            top, height, self.atlas.get_height(), self.background.get_height()
+        )
+        crop = self.atlas.subsurface((x, y, w, h))
+        scaled = pygame.transform.smoothscale(crop, (sx, sy))
+        self.background.blit(scaled, (-dx, -dy))
+        self.window = window
+
+    def draw(self, surface: pygame.Surface, seconds: float, *, window=None):
+        """Draw a normalized (left, top, width, height) view of the world."""
+        window = (0, 0, 1, 1) if window is None else tuple(window)
+        if self.window != window:
+            self._project(window)
         surface.blit(self.background, (0, 0))
-        self.caustics.draw(surface, seconds)
-        for sprite, u, v, speed in self.silt:
-            x = width * (
-                (u + 0.002 * speed * seconds + 0.006 * sin(v * tau + seconds * 0.39))
-                % 1
-            )
-            y = height * (
-                (v - 0.003 * speed * seconds + 0.007 * sin(u * tau + seconds * 0.51))
-                % 1
-            )
-            surface.blit(sprite, (round(x), round(y)))
+        self.caustics.draw(surface, seconds, window)
+        left, top, width, height = window
+        sx = self.background.get_width() / width
+        sy = self.background.get_height() / height
+        for radius, opacity, u, v, speed in self.silt:
+            x = (
+                u + 0.002 * speed * seconds + 0.006 * sin(v * tau + seconds * 0.39)
+            ) % 1
+            y = (
+                v - 0.003 * speed * seconds + 0.007 * sin(u * tau + seconds * 0.51)
+            ) % 1
+            if (
+                left - 0.005 < x < left + width + 0.005
+                and top - 0.005 < y < top + height + 0.005
+            ):
+                r = max(1, round(radius * sx / 1536))
+                pos = round((x - left) * sx) - r, round((y - top) * sy) - r
+                surface.blit(_mote(r, opacity), pos)

@@ -1,0 +1,291 @@
+1
+00:00:02,309 --> 00:00:04,364
+Introducing Evolution Lab.
+
+2
+00:00:04,985 --> 00:00:08,465
+A hundred and seventy-six fish.
+Five species.
+
+3
+00:00:09,276 --> 00:00:13,031
+Every one of them has to eat,
+stay alive, and find a mate.
+
+4
+00:00:13,948 --> 00:00:17,228
+Run the same reef twice.
+Does the same species win?
+
+5
+00:00:18,427 --> 00:00:20,457
+These little green fish are Shoal.
+
+6
+00:00:21,070 --> 00:00:22,600
+They graze on algae.
+
+7
+00:00:23,698 --> 00:00:25,421
+Swimming close together makes it
+
+8
+00:00:25,461 --> 00:00:27,703
+harder for a hunter to pick one off.
+
+9
+00:00:28,152 --> 00:00:29,907
+Ember eats the same food.
+
+10
+00:00:30,612 --> 00:00:32,772
+A narrow body can slip into the kelp,
+
+11
+00:00:32,812 --> 00:00:35,167
+where a strike is more likely to miss.
+
+12
+00:00:36,462 --> 00:00:39,392
+Oracle can remember where
+it last found algae.
+
+13
+00:00:40,087 --> 00:00:43,716
+Memory guides the search.
+Intelligence costs energy.
+
+14
+00:00:45,184 --> 00:00:48,364
+Out in open water,
+Baleen filters plankton.
+
+15
+00:00:48,965 --> 00:00:51,625
+It turns slowly, but that enormous body
+
+16
+00:00:51,665 --> 00:00:54,595
+stores enough energy to
+coast between meals.
+
+17
+00:00:55,405 --> 00:00:58,735
+Lance eats other fish,
+if they're small enough to swallow.
+
+18
+00:00:59,504 --> 00:01:01,509
+It aims ahead of moving prey.
+
+19
+00:01:03,427 --> 00:01:07,382
+Here, a catch means at least thirteen
+seconds before hunting again.
+
+20
+00:01:07,994 --> 00:01:12,124
+Larger tails produce more thrust.
+Deeper bodies add drag.
+
+21
+00:01:12,205 --> 00:01:15,760
+Double the speed, and swimming
+costs four times as much.
+
+22
+00:01:16,390 --> 00:01:19,695
+To breed, two adults of the
+same species have to meet.
+
+23
+00:01:20,533 --> 00:01:24,088
+Both parents need at least
+seventy-three percent in reserve.
+
+24
+00:01:25,103 --> 00:01:28,233
+Each gives up thirty-four
+percent of its capacity.
+
+25
+00:01:29,435 --> 00:01:32,740
+For each trait, the engine
+picks one parent's value.
+
+26
+00:01:33,156 --> 00:01:35,411
+Then there's a chance of mutation.
+
+27
+00:01:36,120 --> 00:01:38,280
+This youngster is slimmer and faster than
+
+28
+00:01:38,320 --> 00:01:41,075
+either parent. Will it leave descendants?
+
+29
+00:01:42,372 --> 00:01:46,102
+A single run can be replayed,
+right down to the last bite.
+
+30
+00:01:47,021 --> 00:01:50,651
+Change the random seed,
+and those first encounters change.
+
+31
+00:01:51,801 --> 00:01:56,106
+Here, the food supply rate, rules,
+and starting counts are fixed.
+
+32
+00:01:56,457 --> 00:01:58,962
+Now run sixty-four reefs in parallel.
+
+33
+00:02:01,021 --> 00:02:03,826
+Every picture is a separate simulation.
+
+34
+00:02:05,156 --> 00:02:07,686
+The clock runs for one simulated hour.
+
+35
+00:02:12,332 --> 00:02:15,712
+Two more experiments isolate
+one change at a time.
+
+36
+00:02:15,958 --> 00:02:19,913
+In each cove, twelve hunters face
+a hundred and forty grazers.
+
+37
+00:02:20,435 --> 00:02:23,065
+How long should a hunter
+wait between meals?
+
+38
+00:02:24,141 --> 00:02:27,621
+And here, only Shoal remain.
+No new mutations.
+
+39
+00:02:28,257 --> 00:02:30,392
+If the fish stop schooling, do different
+
+40
+00:02:30,432 --> 00:02:32,812
+tails spread through the population?
+
+41
+00:02:34,426 --> 00:02:36,431
+First, the sixty-four reefs.
+
+42
+00:02:36,920 --> 00:02:38,968
+To win, a species needs more than half
+
+43
+00:02:39,008 --> 00:02:41,125
+the fish at four straight counts.
+
+44
+00:02:41,950 --> 00:02:45,080
+After an hour,
+Shoal leads in thirty-six reefs.
+
+45
+00:02:45,973 --> 00:02:49,828
+Oracle takes fifteen. Ember,
+eight. And Baleen, five.
+
+46
+00:02:51,506 --> 00:02:53,191
+Each winner held the lead at every
+
+47
+00:02:53,231 --> 00:02:55,436
+count for the last fifteen minutes.
+
+48
+00:02:57,079 --> 00:03:00,434
+Four different winners,
+under exactly the same rules.
+
+49
+00:03:02,348 --> 00:03:05,553
+The hunters never won.
+Could a longer wait help?
+
+50
+00:03:06,337 --> 00:03:08,472
+At thirteen seconds, all twenty-four
+
+51
+00:03:08,512 --> 00:03:11,367
+coves lost every fish in five minutes.
+
+52
+00:03:12,074 --> 00:03:16,254
+At sixteen seconds, only grazers
+remained by fifteen minutes.
+
+53
+00:03:17,218 --> 00:03:19,603
+In between, two coves still had breeding
+
+54
+00:03:19,643 --> 00:03:22,448
+pairs of both species at fifteen minutes.
+
+55
+00:03:22,631 --> 00:03:24,861
+By thirty minutes, neither did.
+
+56
+00:03:26,303 --> 00:03:28,388
+And the tails? Within each pair,
+
+57
+00:03:28,428 --> 00:03:31,333
+both reefs started with
+the same forty-eight fish.
+
+58
+00:03:31,386 --> 00:03:34,359
+Across sixty-four pairs,
+newborns in schools
+
+59
+00:03:34,399 --> 00:03:37,291
+inherited slightly
+larger tails on average.
+
+60
+00:03:37,622 --> 00:03:40,802
+Without schooling,
+the average shifted the other way.
+
+61
+00:03:42,086 --> 00:03:44,209
+Evolution can happen even when all
+
+62
+00:03:44,249 --> 00:03:46,516
+the variation is there at the start.
+
+63
+00:03:48,284 --> 00:03:50,614
+The fast youngster caught five fish.
+
+64
+00:03:51,709 --> 00:03:53,864
+It starved before it ever bred.
+
+65
+00:03:55,314 --> 00:03:59,219
+Winning a chase is one thing.
+Leaving descendants is another.

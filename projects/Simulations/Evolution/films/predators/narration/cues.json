@@ -1,0 +1,1255 @@
+{
+  "scenes": [
+    {
+      "scene": "14-strike",
+      "seconds": 21,
+      "lines": [
+        {
+          "at": 0.9,
+          "text": "Watch the red hunter."
+        },
+        {
+          "at": 5.2,
+          "text": "That's its sixth catch."
+        },
+        {
+          "at": 8,
+          "text": "One small fish fills just over a third of its energy reserves."
+        },
+        {
+          "at": 13.1,
+          "text": "Digestion takes thirteen seconds."
+        },
+        {
+          "at": 16.8,
+          "text": "The hunter starves in less than ten."
+        }
+      ],
+      "effects": [
+        {
+          "at": 0.02,
+          "kind": "riser",
+          "dur": 0.57,
+          "gain": 0.14
+        },
+        {
+          "at": 2.35,
+          "kind": "whoosh",
+          "f0": 120,
+          "f1": 870,
+          "dur": 2.19,
+          "pan": [
+            -0.66,
+            0.24
+          ],
+          "gain": 0.36,
+          "shape": "rush"
+        },
+        {
+          "at": 4.49,
+          "kind": "blow",
+          "weight": 1.6,
+          "gain": 0.44
+        },
+        {
+          "at": 4.55,
+          "kind": "scatter",
+          "n": 29,
+          "dur": 0.55,
+          "lo": 610,
+          "hi": 3220,
+          "gain": 0.09
+        },
+        {
+          "at": 6.38,
+          "kind": "pop",
+          "pitch": 0.71,
+          "gain": 0.19
+        },
+        {
+          "at": 8.1,
+          "kind": "whoosh",
+          "f0": 440,
+          "f1": 110,
+          "dur": 4.2,
+          "pan": [
+            0.65,
+            -0.42
+          ],
+          "gain": 0.16
+        },
+        {
+          "at": 10.4,
+          "kind": "knock",
+          "pitch": 95,
+          "gain": 0.2
+        },
+        {
+          "at": 11.38,
+          "kind": "knock",
+          "pitch": 95,
+          "gain": 0.2
+        },
+        {
+          "at": 12.25,
+          "kind": "knock",
+          "pitch": 95,
+          "gain": 0.2
+        },
+        {
+          "at": 13,
+          "kind": "knock",
+          "pitch": 95,
+          "gain": 0.2
+        },
+        {
+          "at": 13.7,
+          "kind": "knock",
+          "pitch": 95,
+          "gain": 0.2
+        },
+        {
+          "at": 14.33,
+          "kind": "knock",
+          "pitch": 95,
+          "gain": 0.2
+        },
+        {
+          "at": 14.9,
+          "kind": "knock",
+          "pitch": 95,
+          "gain": 0.2
+        },
+        {
+          "at": 15.43,
+          "kind": "knock",
+          "pitch": 95,
+          "gain": 0.2
+        },
+        {
+          "at": 15.89,
+          "kind": "knock",
+          "pitch": 95,
+          "gain": 0.2
+        },
+        {
+          "at": 16.39,
+          "kind": "sub",
+          "weight": 1.1,
+          "gain": 0.39
+        },
+        {
+          "at": 16.42,
+          "kind": "scatter",
+          "lo": 530,
+          "hi": 1650,
+          "n": 53,
+          "dur": 1.2,
+          "gain": 0.048
+        },
+        {
+          "at": 17.36,
+          "kind": "whoosh",
+          "f0": 112,
+          "f1": 594,
+          "dur": 3.46,
+          "gain": 0.18
+        }
+      ]
+    },
+    {
+      "scene": "15-missing",
+      "seconds": 28,
+      "lines": [
+        {
+          "at": 0.65,
+          "text": "Each of these hunters stands for a whole reef."
+        },
+        {
+          "at": 4.65,
+          "text": "Thirty-two simulations. Every reef loses its predators in under four minutes."
+        },
+        {
+          "at": 11.15,
+          "text": "Hungry hunters almost always see prey when ready to strike."
+        },
+        {
+          "at": 15.12,
+          "text": "Even before breeding, meals cover just ninety-two percent of what they burn."
+        },
+        {
+          "at": 22.2,
+          "text": "And to breed, two hunters need energy to spare at the same time."
+        }
+      ],
+      "effects": [
+        {
+          "at": 0.08,
+          "kind": "whoosh",
+          "f0": 96,
+          "f1": 720,
+          "dur": 1.8,
+          "gain": 0.24
+        },
+        {
+          "at": 5.33,
+          "kind": "counting",
+          "steps": 32,
+          "dur": 3.82,
+          "gain": 0.064
+        },
+        {
+          "at": 9.27,
+          "kind": "sub",
+          "weight": 0.65,
+          "gain": 0.23
+        },
+        {
+          "at": 10.72,
+          "kind": "whoosh",
+          "f0": 770,
+          "f1": 120,
+          "dur": 1.55,
+          "pan": [
+            -0.52,
+            0.4
+          ],
+          "gain": 0.3
+        },
+        {
+          "at": 14.32,
+          "kind": "pop",
+          "pitch": 0.75,
+          "gain": 0.12
+        },
+        {
+          "at": 14.73,
+          "kind": "riser",
+          "dur": 4.18,
+          "gain": 0.095
+        },
+        {
+          "at": 18.94,
+          "kind": "knock",
+          "pitch": 140,
+          "gain": 0.22
+        },
+        {
+          "at": 21.76,
+          "kind": "whoosh",
+          "f0": 168,
+          "f1": 850,
+          "dur": 1.3,
+          "gain": 0.22
+        },
+        {
+          "at": 26.39,
+          "kind": "pop",
+          "pitch": 1.25,
+          "gain": 0.34
+        },
+        {
+          "at": 26.42,
+          "kind": "scatter",
+          "lo": 780,
+          "hi": 3760,
+          "dur": 0.53,
+          "n": 21,
+          "gain": 0.065
+        }
+      ]
+    },
+    {
+      "scene": "16-cove",
+      "seconds": 28,
+      "lines": [
+        {
+          "at": 0.77,
+          "text": "Now take a much smaller reef, with just two species."
+        },
+        {
+          "at": 4.72,
+          "text": "Twelve hunters. A hundred and forty grazers."
+        },
+        {
+          "at": 8.5,
+          "text": "Let the hunters feed every thirteen seconds."
+        },
+        {
+          "at": 12.36,
+          "text": "And there goes the last grazer."
+        },
+        {
+          "at": 15.5,
+          "text": "Within five minutes, all twenty-four reefs are empty."
+        },
+        {
+          "at": 20.36,
+          "text": "With a sixteen-second wait, only grazers remain at fifteen minutes."
+        }
+      ],
+      "effects": [
+        {
+          "at": 0.04,
+          "kind": "whoosh",
+          "f0": 130,
+          "f1": 720,
+          "dur": 1.56,
+          "gain": 0.25,
+          "pan": [
+            -0.42,
+            0.42
+          ]
+        },
+        {
+          "at": 4.65,
+          "kind": "pop",
+          "pitch": 0.78,
+          "gain": 0.23
+        },
+        {
+          "at": 5.96,
+          "kind": "pop",
+          "pitch": 1.23,
+          "gain": 0.23
+        },
+        {
+          "at": 7.46,
+          "kind": "whoosh",
+          "f0": 130,
+          "f1": 720,
+          "dur": 1.27,
+          "gain": 0.25,
+          "pan": [
+            -0.42,
+            0.42
+          ]
+        },
+        {
+          "at": 10.49,
+          "kind": "whoosh",
+          "f0": 130,
+          "f1": 720,
+          "dur": 1.31,
+          "gain": 0.31,
+          "pan": [
+            0.34,
+            -0.6
+          ]
+        },
+        {
+          "at": 11.62,
+          "kind": "blow",
+          "weight": 1.2,
+          "gain": 0.43
+        },
+        {
+          "at": 11.66,
+          "kind": "scatter",
+          "n": 23,
+          "dur": 0.5,
+          "lo": 620,
+          "hi": 2800,
+          "gain": 0.063
+        },
+        {
+          "at": 16.9,
+          "kind": "blow",
+          "weight": 0.86,
+          "gain": 0.27
+        },
+        {
+          "at": 17.02,
+          "kind": "scatter",
+          "n": 23,
+          "dur": 0.5,
+          "lo": 620,
+          "hi": 2800,
+          "gain": 0.063
+        },
+        {
+          "at": 19.32,
+          "kind": "whoosh",
+          "f0": 820,
+          "f1": 107,
+          "dur": 1.26,
+          "gain": 0.32,
+          "pan": [
+            -0.7,
+            0.67
+          ]
+        },
+        {
+          "at": 23.49,
+          "kind": "pop",
+          "pitch": 0.47,
+          "gain": 0.23
+        },
+        {
+          "at": 24.2,
+          "kind": "whoosh",
+          "f0": 130,
+          "f1": 720,
+          "dur": 2.52,
+          "gain": 0.23,
+          "pan": [
+            -0.42,
+            0.42
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "17-family",
+      "seconds": 31,
+      "lines": [
+        {
+          "at": 0.7,
+          "text": "Between those extremes, there's a narrow window."
+        },
+        {
+          "at": 4.04,
+          "text": "Fourteen point seven seconds."
+        },
+        {
+          "at": 6.51,
+          "text": "Follow this newborn. It lives long enough to breed."
+        },
+        {
+          "at": 10.69,
+          "text": "So does its offspring."
+        },
+        {
+          "at": 13.58,
+          "text": "That's thirty-six generations in one family tree."
+        },
+        {
+          "at": 17.73,
+          "text": "After fifteen minutes, just two of twenty-four reefs still have both species breeding."
+        },
+        {
+          "at": 24.43,
+          "text": "And by minute thirty, even those two have lost their hunters."
+        }
+      ],
+      "effects": [
+        {
+          "at": 0.03,
+          "kind": "whoosh",
+          "f0": 130,
+          "f1": 720,
+          "dur": 2.4,
+          "gain": 0.22,
+          "pan": [
+            -0.42,
+            0.42
+          ]
+        },
+        {
+          "at": 3.9,
+          "kind": "whoosh",
+          "f0": 130,
+          "f1": 720,
+          "dur": 1.65,
+          "gain": 0.25,
+          "pan": [
+            -0.42,
+            0.42
+          ]
+        },
+        {
+          "at": 5.93,
+          "kind": "pop",
+          "pitch": 0.85,
+          "gain": 0.31
+        },
+        {
+          "at": 5.93,
+          "kind": "scatter",
+          "n": 23,
+          "dur": 0.5,
+          "lo": 620,
+          "hi": 2800,
+          "gain": 0.063
+        },
+        {
+          "at": 9.82,
+          "kind": "pop",
+          "pitch": 0.99,
+          "gain": 0.31
+        },
+        {
+          "at": 9.82,
+          "kind": "scatter",
+          "n": 23,
+          "dur": 0.5,
+          "lo": 620,
+          "hi": 2800,
+          "gain": 0.063
+        },
+        {
+          "at": 12.33,
+          "kind": "pop",
+          "pitch": 1.13,
+          "gain": 0.31
+        },
+        {
+          "at": 12.33,
+          "kind": "scatter",
+          "n": 23,
+          "dur": 0.5,
+          "lo": 620,
+          "hi": 2800,
+          "gain": 0.063
+        },
+        {
+          "at": 14.55,
+          "kind": "pop",
+          "pitch": 1.27,
+          "gain": 0.31
+        },
+        {
+          "at": 14.55,
+          "kind": "scatter",
+          "n": 23,
+          "dur": 0.5,
+          "lo": 620,
+          "hi": 2800,
+          "gain": 0.063
+        },
+        {
+          "at": 16.75,
+          "kind": "whoosh",
+          "f0": 130,
+          "f1": 720,
+          "dur": 1.56,
+          "gain": 0.29,
+          "pan": [
+            -0.42,
+            0.42
+          ]
+        },
+        {
+          "at": 17.6,
+          "kind": "counting",
+          "steps": 24,
+          "dur": 2.92,
+          "gain": 0.051
+        },
+        {
+          "at": 20.53,
+          "kind": "blow",
+          "weight": 0.61,
+          "gain": 0.21
+        },
+        {
+          "at": 23.33,
+          "kind": "whoosh",
+          "f0": 810,
+          "f1": 116,
+          "dur": 1.04,
+          "gain": 0.25,
+          "pan": [
+            0.5,
+            -0.51
+          ]
+        },
+        {
+          "at": 27.91,
+          "kind": "sub",
+          "weight": 0.75,
+          "gain": 0.29
+        },
+        {
+          "at": 27.96,
+          "kind": "scatter",
+          "n": 23,
+          "dur": 1,
+          "lo": 620,
+          "hi": 2800,
+          "gain": 0.063
+        }
+      ]
+    },
+    {
+      "scene": "18-inlet",
+      "seconds": 32,
+      "lines": [
+        {
+          "at": 0.58,
+          "text": "Back to all five species. Does the same fish always win?"
+        },
+        {
+          "at": 5.71,
+          "text": "With one shared food source, blue giants dominate every trial."
+        },
+        {
+          "at": 10.86,
+          "text": "Split the food between algae and plankton, add kelp, and let an hour pass."
+        },
+        {
+          "at": 16.21,
+          "text": "Seventeen reefs have a green majority."
+        },
+        {
+          "at": 20.77,
+          "text": "Fourteen go to the giants."
+        },
+        {
+          "at": 24.31,
+          "text": "And once, the purple navigators take over."
+        },
+        {
+          "at": 27.97,
+          "text": "Same rules. Same starting numbers. Different encounters."
+        }
+      ],
+      "effects": [
+        {
+          "at": 0.02,
+          "kind": "whoosh",
+          "f0": 77,
+          "f1": 510,
+          "dur": 1.46,
+          "gain": 0.28,
+          "pan": [
+            -0.7,
+            0.31
+          ]
+        },
+        {
+          "at": 5.28,
+          "kind": "sub",
+          "weight": 1.34,
+          "gain": 0.26
+        },
+        {
+          "at": 6.7,
+          "kind": "whoosh",
+          "f0": 202,
+          "f1": 72,
+          "dur": 2.2,
+          "gain": 0.33,
+          "pan": [
+            0.22,
+            -0.63
+          ]
+        },
+        {
+          "at": 10.6,
+          "kind": "whoosh",
+          "f0": 113,
+          "f1": 670,
+          "dur": 0.78,
+          "gain": 0.22,
+          "pan": -0.65
+        },
+        {
+          "at": 11.07,
+          "kind": "whoosh",
+          "f0": 113,
+          "f1": 670,
+          "dur": 0.78,
+          "gain": 0.22,
+          "pan": 0
+        },
+        {
+          "at": 11.54,
+          "kind": "whoosh",
+          "f0": 113,
+          "f1": 670,
+          "dur": 0.78,
+          "gain": 0.22,
+          "pan": 0.65
+        },
+        {
+          "at": 16.2,
+          "kind": "pop",
+          "pitch": 1.2,
+          "gain": 0.27,
+          "pan": -0.63
+        },
+        {
+          "at": 20.8,
+          "kind": "pop",
+          "pitch": 0.64,
+          "gain": 0.27,
+          "pan": 0
+        },
+        {
+          "at": 24.4,
+          "kind": "pop",
+          "pitch": 1.6,
+          "gain": 0.27,
+          "pan": 0.63
+        },
+        {
+          "at": 26.99,
+          "kind": "scatter",
+          "dur": 1.05,
+          "n": 20,
+          "gain": 0.041,
+          "lo": 640,
+          "hi": 3800
+        }
+      ]
+    },
+    {
+      "scene": "18b-delta",
+      "seconds": 16,
+      "lines": [
+        {
+          "at": 0.68,
+          "text": "Now change just the wait between meals, from ten seconds to twelve."
+        },
+        {
+          "at": 5.2,
+          "text": "An hour later, four different species have won majorities across the same thirty-two seeds."
+        },
+        {
+          "at": 11.44,
+          "text": "The golden grazers take over three reefs of their own."
+        }
+      ],
+      "effects": [
+        {
+          "at": 0.06,
+          "kind": "sub",
+          "weight": 0.75,
+          "gain": 0.28
+        },
+        {
+          "at": 3.63,
+          "kind": "whoosh",
+          "f0": 120,
+          "f1": 621,
+          "dur": 1.55,
+          "pan": [
+            -0.45,
+            0.47
+          ],
+          "gain": 0.23
+        },
+        {
+          "at": 6.29,
+          "kind": "pop",
+          "pitch": 0.75,
+          "pan": -0.53,
+          "gain": 0.15
+        },
+        {
+          "at": 6.6,
+          "kind": "pop",
+          "pitch": 0.96,
+          "pan": 0.53,
+          "gain": 0.15
+        },
+        {
+          "at": 6.91,
+          "kind": "pop",
+          "pitch": 1.17,
+          "pan": -0.53,
+          "gain": 0.15
+        },
+        {
+          "at": 7.22,
+          "kind": "pop",
+          "pitch": 1.38,
+          "pan": 0.53,
+          "gain": 0.15
+        },
+        {
+          "at": 10.42,
+          "kind": "whoosh",
+          "f0": 92,
+          "f1": 560,
+          "dur": 2.21,
+          "pan": [
+            0.72,
+            0.02
+          ],
+          "gain": 0.29
+        },
+        {
+          "at": 13.22,
+          "kind": "scatter",
+          "n": 17,
+          "dur": 0.79,
+          "gain": 0.052,
+          "lo": 750,
+          "hi": 3000
+        }
+      ]
+    },
+    {
+      "scene": "19-lagoon",
+      "seconds": 30,
+      "lines": [
+        {
+          "at": 0.29,
+          "text": "Could hunters last half an hour without help?"
+        },
+        {
+          "at": 3.02,
+          "text": "In this lagoon, lifespans vary less. Mutations are rarer. Digestion takes nearly fifteen seconds."
+        },
+        {
+          "at": 10.36,
+          "text": "This newborn belongs to generation sixty-one."
+        },
+        {
+          "at": 13.58,
+          "text": "At thirty minutes, four hunters still share the water with two hundred and five grazers."
+        },
+        {
+          "at": 19.57,
+          "text": "Could it happen again?"
+        },
+        {
+          "at": 21.72,
+          "text": "In thirty-two fresh runs, eight still have both species breeding at fifteen minutes."
+        },
+        {
+          "at": 26.92,
+          "text": "By thirty, every hunter is gone."
+        }
+      ],
+      "effects": [
+        {
+          "at": 0.12,
+          "kind": "whoosh",
+          "f0": 130,
+          "f1": 720,
+          "dur": 1.3,
+          "gain": 0.23,
+          "pan": [
+            -0.42,
+            0.42
+          ]
+        },
+        {
+          "at": 5.5,
+          "kind": "whoosh",
+          "f0": 560,
+          "f1": 85,
+          "dur": 2,
+          "gain": 0.14,
+          "pan": [
+            0.65,
+            -0.46
+          ]
+        },
+        {
+          "at": 9.28,
+          "kind": "pop",
+          "pitch": 1.1,
+          "gain": 0.38
+        },
+        {
+          "at": 9.32,
+          "kind": "scatter",
+          "n": 23,
+          "dur": 0.5,
+          "lo": 620,
+          "hi": 2800,
+          "gain": 0.063
+        },
+        {
+          "at": 12.59,
+          "kind": "whoosh",
+          "f0": 130,
+          "f1": 720,
+          "dur": 1.1,
+          "gain": 0.26,
+          "pan": [
+            -0.42,
+            0.42
+          ]
+        },
+        {
+          "at": 14.55,
+          "kind": "blow",
+          "weight": 0.62,
+          "gain": 0.18
+        },
+        {
+          "at": 15.6,
+          "kind": "pop",
+          "pitch": 0.57,
+          "gain": 0.23
+        },
+        {
+          "at": 17.3,
+          "kind": "pop",
+          "pitch": 0.92,
+          "gain": 0.23
+        },
+        {
+          "at": 19.02,
+          "kind": "whoosh",
+          "f0": 130,
+          "f1": 720,
+          "dur": 1.63,
+          "gain": 0.19,
+          "pan": [
+            -0.42,
+            0.42
+          ]
+        },
+        {
+          "at": 21.1,
+          "kind": "counting",
+          "steps": 14,
+          "dur": 2.76,
+          "gain": 0.057
+        },
+        {
+          "at": 24.2,
+          "kind": "pop",
+          "pitch": 0.95,
+          "gain": 0.23
+        },
+        {
+          "at": 25.47,
+          "kind": "whoosh",
+          "f0": 490,
+          "f1": 92,
+          "dur": 1.9,
+          "gain": 0.18,
+          "pan": [
+            0.42,
+            -0.45
+          ]
+        },
+        {
+          "at": 27.55,
+          "kind": "sub",
+          "weight": 0.82,
+          "gain": 0.32
+        }
+      ]
+    },
+    {
+      "scene": "19b-supply",
+      "seconds": 21,
+      "lines": [
+        {
+          "at": 0.48,
+          "text": "Would more algae save the hunters?"
+        },
+        {
+          "at": 3.37,
+          "text": "The same thirty-two lagoons get three different food supplies."
+        },
+        {
+          "at": 7.32,
+          "text": "Each light marks a reef where both species still breed."
+        },
+        {
+          "at": 11.49,
+          "text": "At fifteen minutes, the two richest groups are tied."
+        },
+        {
+          "at": 16.48,
+          "text": "By half an hour, every light has gone out."
+        }
+      ],
+      "effects": [
+        {
+          "at": 0.03,
+          "kind": "whoosh",
+          "f0": 145,
+          "f1": 820,
+          "dur": 1.55,
+          "gain": 0.21,
+          "pan": [
+            -0.6,
+            0.42
+          ]
+        },
+        {
+          "at": 1.5,
+          "kind": "pop",
+          "pitch": 0.9,
+          "gain": 0.21
+        },
+        {
+          "at": 3.167,
+          "kind": "pop",
+          "pitch": 1.11,
+          "gain": 0.21
+        },
+        {
+          "at": 4.333,
+          "kind": "pop",
+          "pitch": 1.32,
+          "gain": 0.21
+        },
+        {
+          "at": 3.92,
+          "kind": "whoosh",
+          "f0": 740,
+          "f1": 99,
+          "dur": 1.4,
+          "gain": 0.25,
+          "pan": [
+            0.55,
+            -0.4
+          ]
+        },
+        {
+          "at": 4.54,
+          "kind": "counting",
+          "steps": 32,
+          "dur": 1.79,
+          "gain": 0.071
+        },
+        {
+          "at": 4.54,
+          "kind": "pop",
+          "pitch": 0.57,
+          "gain": 0.25
+        },
+        {
+          "at": 4.86,
+          "kind": "pop",
+          "pitch": 0.7799999999999999,
+          "gain": 0.25
+        },
+        {
+          "at": 5.18,
+          "kind": "pop",
+          "pitch": 0.99,
+          "gain": 0.25
+        },
+        {
+          "at": 8.38,
+          "kind": "knock",
+          "gain": 0.18,
+          "pitch": 156
+        },
+        {
+          "at": 10.91,
+          "kind": "whoosh",
+          "f0": 545,
+          "f1": 111,
+          "dur": 0.8,
+          "gain": 0.22
+        },
+        {
+          "at": 11.04,
+          "kind": "knock",
+          "gain": 0.21,
+          "pitch": 109
+        },
+        {
+          "at": 14.77,
+          "kind": "whoosh",
+          "f0": 475,
+          "f1": 63,
+          "dur": 1.57,
+          "gain": 0.18,
+          "pan": [
+            -0.4,
+            0.42
+          ]
+        },
+        {
+          "at": 16.15,
+          "kind": "sub",
+          "weight": 0.79,
+          "gain": 0.29
+        },
+        {
+          "at": 19.1,
+          "kind": "scatter",
+          "n": 21,
+          "dur": 1.2,
+          "lo": 430,
+          "hi": 1360,
+          "gain": 0.045
+        }
+      ]
+    },
+    {
+      "scene": "20-last-hunts",
+      "seconds": 33,
+      "lines": [
+        {
+          "at": 0.66,
+          "text": "Two last hunts show how a species can disappear."
+        },
+        {
+          "at": 4.39,
+          "text": "On a reef with less algae, this hunter catches the very last grazer."
+        },
+        {
+          "at": 9.56,
+          "text": "Thirty-five seconds later, it starves. The reef is empty."
+        },
+        {
+          "at": 14.63,
+          "text": "In the lagoon, the last hunter catches another meal."
+        },
+        {
+          "at": 19.22,
+          "text": "Two seconds later, it dies of old age."
+        },
+        {
+          "at": 22.81,
+          "text": "There are still hundreds of grazers."
+        },
+        {
+          "at": 26.03,
+          "text": "But for almost two minutes, there hasn't been a single mate."
+        }
+      ],
+      "effects": [
+        {
+          "at": 0.02,
+          "kind": "whoosh",
+          "f0": 130,
+          "f1": 720,
+          "dur": 1.45,
+          "gain": 0.17,
+          "pan": [
+            -0.42,
+            0.42
+          ]
+        },
+        {
+          "at": 4.66,
+          "kind": "whoosh",
+          "f0": 116,
+          "f1": 850,
+          "dur": 1.42,
+          "gain": 0.3,
+          "pan": [
+            0.5,
+            -0.4
+          ]
+        },
+        {
+          "at": 6.14,
+          "kind": "blow",
+          "weight": 1.26,
+          "gain": 0.42
+        },
+        {
+          "at": 6.18,
+          "kind": "scatter",
+          "n": 23,
+          "dur": 0.5,
+          "lo": 620,
+          "hi": 2800,
+          "gain": 0.063
+        },
+        {
+          "at": 9.09,
+          "kind": "knock",
+          "pitch": 95,
+          "gain": 0.24
+        },
+        {
+          "at": 9.97,
+          "kind": "knock",
+          "pitch": 95,
+          "gain": 0.17
+        },
+        {
+          "at": 10.73,
+          "kind": "sub",
+          "weight": 1.51,
+          "gain": 0.33
+        },
+        {
+          "at": 10.78,
+          "kind": "scatter",
+          "n": 23,
+          "dur": 1.12,
+          "lo": 620,
+          "hi": 2800,
+          "gain": 0.063
+        },
+        {
+          "at": 13.71,
+          "kind": "whoosh",
+          "f0": 130,
+          "f1": 720,
+          "dur": 1.26,
+          "gain": 0.26,
+          "pan": [
+            -0.42,
+            0.42
+          ]
+        },
+        {
+          "at": 16.45,
+          "kind": "whoosh",
+          "f0": 130,
+          "f1": 720,
+          "dur": 1.04,
+          "gain": 0.36,
+          "pan": [
+            -0.42,
+            0.42
+          ]
+        },
+        {
+          "at": 17.52,
+          "kind": "blow",
+          "weight": 1.4,
+          "gain": 0.4
+        },
+        {
+          "at": 17.55,
+          "kind": "scatter",
+          "n": 23,
+          "dur": 0.5,
+          "lo": 620,
+          "hi": 2800,
+          "gain": 0.063
+        },
+        {
+          "at": 20.73,
+          "kind": "sub",
+          "weight": 0.87,
+          "gain": 0.38
+        },
+        {
+          "at": 20.76,
+          "kind": "scatter",
+          "n": 23,
+          "dur": 1,
+          "lo": 620,
+          "hi": 2800,
+          "gain": 0.063
+        },
+        {
+          "at": 22.7,
+          "kind": "whoosh",
+          "f0": 122,
+          "f1": 620,
+          "dur": 2.4,
+          "gain": 0.25,
+          "pan": [
+            0.45,
+            -0.53
+          ]
+        },
+        {
+          "at": 29.35,
+          "kind": "whoosh",
+          "f0": 406,
+          "f1": 82,
+          "dur": 3.54,
+          "gain": 0.22,
+          "pan": [
+            -0.57,
+            0.54
+          ]
+        }
+      ]
+    }
+  ]
+}

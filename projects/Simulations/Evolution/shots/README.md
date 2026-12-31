@@ -1,6 +1,18 @@
 # Evolution · Montage guide
 
-[Play the 82-second assembly](Evolution.mp4)
+[Watch Evolution Lab · 10:25](feature/Evolution-Lab.mp4) · [Smaller copy](feature/Evolution-Lab-30fps.mp4) · [All 28 shots and three replays](feature/README.md) · [Spoken script](feature/voiceover.md) · [Editing kit](../output/Evolution-Lab-feature.zip)
+
+Five illustrated species give way to a school of 176 fish. The camera follows them into the reef, then zooms into each of four rules and three experiments. The complete 25× replays start at **03:25**, **07:02** and **09:10**. The first keeps all 64 reefs in view. Both exports are subtitle-free.
+
+## Earlier cuts
+
+[Revised four-minute cut](recut/Evolution-Lab-readthrough.mp4) · [Voiceover table](recut/voiceover.md) · [Shot-by-shot direction and eight clips](recut/direction.md) · [Revised editing kit](../output/Evolution-Lab-recut.zip)
+
+The earlier readthrough shows the narration as captions below the picture. The audio contains underwater ambience and effects. The original narrated film remains available below.
+
+[Watch Evolution Lab](Evolution-Lab.mp4) · [Four-minute demo and 11 shot guides](tech-demo.md) · [Editing kit](../output/Evolution-Lab.zip)
+
+[Play the 82-second assembly](Evolution.mp4) · [Chapter two](chapter-two.md) · [Chapters one and two](Evolution-Full.mp4) · [Chapter three](chapter-three.md) · [Watch The Last Hunter](Evolution-III.mp4)
 
 The five silent H.264 clips share a 1920 × 1080 frame at 30 fps. The times
 below refer to the assembly. Each explanation uses time relative to its own
