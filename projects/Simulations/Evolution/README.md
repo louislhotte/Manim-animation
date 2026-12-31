@@ -3,9 +3,15 @@
 A Python aquarium for testing how body shape, behaviour, food and breeding
 limits affect which fish leave descendants.
 
+[Watch Evolution Lab · 10:23](shots/feature/Evolution-Lab.mp4) · [Smaller copy](shots/feature/Evolution-Lab-30fps.mp4) · [All 28 shots and three replays](shots/feature/README.md) · [Spoken script](shots/feature/voiceover.md) · [Editing kit](output/Evolution-Lab-feature.zip)
+
+The narrated cut introduces four rules and three experiments, then zooms into each one. The complete 25× replays start at **03:23**, **07:00** and **09:08**. The first keeps all 64 reefs in view. Both exports are subtitle-free.
+
+## Earlier cuts
+
 [Revised four-minute cut](shots/recut/Evolution-Lab-readthrough.mp4) · [Voiceover table](shots/recut/voiceover.md) · [Shot-by-shot direction and eight clips](shots/recut/direction.md) · [Revised editing kit](output/Evolution-Lab-recut.zip)
 
-The revised cut shows the new narration as captions below the picture. The audio contains underwater ambience and effects. The original narrated film remains available below.
+The earlier readthrough shows the narration as captions below the picture. The audio contains underwater ambience and effects. The original narrated film remains available below.
 
 [Watch Evolution Lab](shots/Evolution-Lab.mp4) · [Montage guide](shots/tech-demo.md) · [English captions](shots/Evolution-Lab.srt) · [Editing kit](output/Evolution-Lab.zip)
 

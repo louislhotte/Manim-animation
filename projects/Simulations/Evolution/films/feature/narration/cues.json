@@ -1,0 +1,848 @@
+{
+  "scenes": [
+    {
+      "scene": "race",
+      "seconds": 16,
+      "view": "opening",
+      "source": [
+        [
+          0,
+          0
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "lines": [
+        {
+          "at": 0.24,
+          "text": "The red fish in the middle is about to overtake both its parents."
+        },
+        {
+          "at": 4.9,
+          "text": "So how fast will its grandchildren be?"
+        },
+        {
+          "at": 8.47,
+          "text": "This is Evolution Lab. A hundred and seventy-six fish, five species, and one reef."
+        }
+      ]
+    },
+    {
+      "scene": "rules",
+      "seconds": 10,
+      "view": "rules",
+      "source": 0,
+      "lines": [
+        {
+          "at": 0.25,
+          "text": "Four rules decide what happens in that water. Food, hunting, swimming, and breeding."
+        },
+        {
+          "at": 6.74,
+          "text": "Rule one. Everybody has to eat."
+        }
+      ]
+    },
+    {
+      "scene": "food",
+      "seconds": 46,
+      "view": "feeding",
+      "source": [
+        [
+          0,
+          16
+        ],
+        [
+          8,
+          23
+        ],
+        [
+          14,
+          28
+        ],
+        [
+          23,
+          36
+        ],
+        [
+          34,
+          45
+        ],
+        [
+          46,
+          55
+        ]
+      ],
+      "lines": [
+        {
+          "at": 0.38,
+          "text": "The green fish, Shoal, graze on algae. Even at rest they burn energy. If their tank runs dry, they starve."
+        },
+        {
+          "at": 8.39,
+          "text": "Watch them bunch up. It's hard for a hunter to pick one fish out of that crowd."
+        },
+        {
+          "at": 14.35,
+          "text": "Ember eats the same algae. Different defense. It's small enough to slip between the kelp blades, where a strike often misses."
+        },
+        {
+          "at": 23.53,
+          "text": "Oracle remembers where it last found algae. Watch where it turns."
+        },
+        {
+          "at": 28.65,
+          "text": "That dotted line leads back to its last meal. Memory costs energy."
+        },
+        {
+          "at": 34.4,
+          "text": "The big blue one, Baleen, filters plankton. It turns like a bus."
+        },
+        {
+          "at": 40.02,
+          "text": "But that body can store enough energy to go a long time between meals."
+        }
+      ]
+    },
+    {
+      "scene": "hunt-map",
+      "seconds": 5,
+      "view": "rules",
+      "source": 1,
+      "lines": [
+        {
+          "at": 0.68,
+          "text": "Rule two. What if dinner swims away?"
+        }
+      ]
+    },
+    {
+      "scene": "hunt",
+      "seconds": 17,
+      "view": "feeding",
+      "source": [
+        [
+          0,
+          55
+        ],
+        [
+          10,
+          63
+        ],
+        [
+          17,
+          68
+        ]
+      ],
+      "lines": [
+        {
+          "at": 0.33,
+          "text": "Lance is the predator. It can only swallow smaller fish."
+        },
+        {
+          "at": 5.18,
+          "text": "Follow the purple one. See where the hunter's aiming? Just ahead."
+        },
+        {
+          "at": 10.33,
+          "text": "Got it. Lance has to wait at least thirteen seconds before it can hunt again."
+        }
+      ]
+    },
+    {
+      "scene": "swim-map",
+      "seconds": 5,
+      "view": "rules",
+      "source": 2,
+      "lines": [
+        {
+          "at": 0.61,
+          "text": "Rule three. Speed has a price."
+        }
+      ]
+    },
+    {
+      "scene": "swim",
+      "seconds": 12,
+      "view": "family",
+      "source": [
+        [
+          0,
+          68
+        ],
+        [
+          5.5,
+          72
+        ],
+        [
+          12,
+          76
+        ]
+      ],
+      "lines": [
+        {
+          "at": 0.4,
+          "text": "A bigger tail adds thrust. A deeper body adds drag."
+        },
+        {
+          "at": 5.85,
+          "text": "Swim twice as fast, and swimming alone burns four times the energy per second."
+        }
+      ]
+    },
+    {
+      "scene": "breed-map",
+      "seconds": 5,
+      "view": "rules",
+      "source": 3,
+      "lines": [
+        {
+          "at": 0.4,
+          "text": "Rule four. Breeding takes energy too."
+        }
+      ]
+    },
+    {
+      "scene": "breed",
+      "seconds": 34,
+      "view": "family",
+      "source": [
+        [
+          0,
+          76
+        ],
+        [
+          6,
+          81
+        ],
+        [
+          13.2,
+          86
+        ],
+        [
+          19.1,
+          90
+        ],
+        [
+          26.3,
+          95
+        ],
+        [
+          34,
+          100
+        ]
+      ],
+      "lines": [
+        {
+          "at": 0.42,
+          "text": "Two adults of the same species have to meet. Those rings show their energy reserves."
+        },
+        {
+          "at": 6.6,
+          "text": "Check the white marks. Both parents need at least seventy-three percent of a full tank."
+        },
+        {
+          "at": 13.56,
+          "text": "Each spends thirty-four percent of its capacity on a single youngster."
+        },
+        {
+          "at": 19.35,
+          "text": "Flip a coin for each trait. This fish gets one parent's fins and tail, and the other's body depth."
+        },
+        {
+          "at": 26.76,
+          "text": "Then a mutation made it slimmer. That's our fast swimmer. Less drag, but less room to store energy."
+        }
+      ]
+    },
+    {
+      "scene": "experiments",
+      "seconds": 10,
+      "view": "experiments",
+      "source": 0,
+      "lines": [
+        {
+          "at": 0.31,
+          "text": "Three experiments. Who takes over? Can hunters and prey coexist? And which traits get passed on?"
+        },
+        {
+          "at": 7.25,
+          "text": "Experiment one. Who wins?"
+        }
+      ]
+    },
+    {
+      "scene": "majority",
+      "seconds": 36,
+      "view": "setup",
+      "source": [
+        [
+          0,
+          100
+        ],
+        [
+          8,
+          107
+        ],
+        [
+          18,
+          114
+        ],
+        [
+          26,
+          121
+        ],
+        [
+          36,
+          128
+        ]
+      ],
+      "lines": [
+        {
+          "at": 0.4,
+          "text": "If the rules alone decide who wins, then running the same reef twice should give the same winner."
+        },
+        {
+          "at": 8.3,
+          "text": "On this smaller reef, hunters rest for twelve seconds after a catch. Same random seed on both sides."
+        },
+        {
+          "at": 15.74,
+          "text": "Same bite. Same instant."
+        },
+        {
+          "at": 18.4,
+          "text": "Change just the seed. Sixty-four reefs, one hour each. Same starting counts, same food supply."
+        },
+        {
+          "at": 26.45,
+          "text": "To win, a species needs more than half the fish at each of the last four counts. See green clear the line every time?"
+        }
+      ]
+    },
+    {
+      "scene": "start-delta",
+      "seconds": 7,
+      "view": "launch",
+      "source": "delta",
+      "lines": [
+        {
+          "at": 0.33,
+          "text": "Each second on screen covers twenty-five seconds in the water. Watch the red hunters."
+        }
+      ]
+    },
+    {
+      "scene": "delta",
+      "seconds": 144,
+      "view": "live",
+      "source": "delta",
+      "lines": [
+        {
+          "at": 0.25,
+          "text": "The red count jumps. That's the total number of hunters across all sixty-four reefs."
+        },
+        {
+          "at": 6.22,
+          "text": "And just as quickly, it crashes."
+        },
+        {
+          "at": 12.44,
+          "text": "Five minutes in, and there isn't a single hunter left. So much for speed."
+        },
+        {
+          "at": 18.5,
+          "text": "See those five blue reefs? Only Baleen survived there. But look at this one."
+        },
+        {
+          "at": 24.6,
+          "text": "Fourth row, fourth reef. Green had a comfortable lead. Purple's already passed it."
+        },
+        {
+          "at": 31.3,
+          "text": "That's Oracle. To win, it still needs more fish than green and blue put together."
+        },
+        {
+          "at": 38.5,
+          "text": "That gives purple a majority."
+        },
+        {
+          "at": 42.45,
+          "text": "Compare the top left pair. Both reefs started with seventy-two green fish."
+        },
+        {
+          "at": 49.45,
+          "text": "On the left, orange Ember have taken over. The green fish are gone."
+        },
+        {
+          "at": 55.6,
+          "text": "Next door, green's making a comeback. Watch the purple count fall."
+        },
+        {
+          "at": 61.35,
+          "text": "Same food supply. Same starting numbers. What did that seed change?"
+        },
+        {
+          "at": 66.22,
+          "text": "Where the fish start, for one thing. That changes who meets a mate, and who meets a predator."
+        },
+        {
+          "at": 72.41,
+          "text": "Look at the second reef from the left in row seven. Would you bet on green?"
+        },
+        {
+          "at": 79.4,
+          "text": "I'd take that bet. Just look at the size of that lead."
+        },
+        {
+          "at": 85.35,
+          "text": "Watch the two counts. That gap's closing awfully fast."
+        },
+        {
+          "at": 90.3,
+          "text": "Purple just passed green. Bad bet."
+        },
+        {
+          "at": 94.42,
+          "text": "Passing green puts purple in first place. A majority's harder. Count the blue fish, too."
+        },
+        {
+          "at": 102.35,
+          "text": "There it is. A purple majority, four counts in a row."
+        },
+        {
+          "at": 108.45,
+          "text": "Pull back. Each border shows which species held a majority at the last check."
+        },
+        {
+          "at": 114.34,
+          "text": "Stop at thirty-five minutes, and that last reef goes to green. Seven and a half minutes later, purple wins."
+        },
+        {
+          "at": 123.25,
+          "text": "Try a different question."
+        },
+        {
+          "at": 126.2,
+          "text": "How many reefs still have a blue fish? Watch what happens to the borders."
+        },
+        {
+          "at": 132.7,
+          "text": "Every last one. Even where green, orange, or purple took over."
+        },
+        {
+          "at": 139.4,
+          "text": "Back to the majority colors. Nearly an hour."
+        }
+      ]
+    },
+    {
+      "scene": "finish-delta",
+      "seconds": 4,
+      "view": "finish",
+      "source": "delta",
+      "lines": [
+        {
+          "at": 0.23,
+          "text": "An hour's up. One vote per reef."
+        }
+      ]
+    },
+    {
+      "scene": "winners",
+      "seconds": 30,
+      "view": "majority",
+      "source": [
+        [
+          0,
+          128
+        ],
+        [
+          7,
+          134
+        ],
+        [
+          14,
+          140
+        ],
+        [
+          22,
+          146
+        ],
+        [
+          30,
+          152
+        ]
+      ],
+      "lines": [
+        {
+          "at": 0.32,
+          "text": "Shoal wins thirty-six reefs. Oracle takes fifteen. Same rules, different winners."
+        },
+        {
+          "at": 7.34,
+          "text": "Ember wins eight. Baleen wins five. Lance, the predator, gets a grand total of zero."
+        },
+        {
+          "at": 14.48,
+          "text": "If the goal's simply to survive, I'd pick Baleen. It lasted the hour in all sixty-four reefs."
+        },
+        {
+          "at": 22.36,
+          "text": "Lance didn't make it past five minutes. Did the hunters eat their way out of a job?"
+        }
+      ]
+    },
+    {
+      "scene": "cove-map",
+      "seconds": 5,
+      "view": "experiments",
+      "source": 1,
+      "lines": [
+        {
+          "at": 0.38,
+          "text": "Experiment two. Can hunters and prey keep breeding together?"
+        }
+      ]
+    },
+    {
+      "scene": "cove-founders",
+      "seconds": 25,
+      "view": "coves",
+      "source": [
+        [
+          0,
+          152
+        ],
+        [
+          9,
+          159
+        ],
+        [
+          18,
+          166
+        ],
+        [
+          25,
+          171
+        ]
+      ],
+      "lines": [
+        {
+          "at": 0.31,
+          "text": "Give the prey more time between attacks, and they might breed fast enough to replace their losses. How long can a hungry predator wait?"
+        },
+        {
+          "at": 9.37,
+          "text": "Strip the reef down to two species. Twelve Lance are the hunters. A hundred and forty Ember are their only prey."
+        },
+        {
+          "at": 18.6,
+          "text": "Run the same twenty-four coves three times. Change only the time between hunts."
+        }
+      ]
+    },
+    {
+      "scene": "start-coves",
+      "seconds": 9,
+      "view": "launch",
+      "source": "coves",
+      "lines": [
+        {
+          "at": 0.42,
+          "text": "Thirteen seconds on the left. Fourteen point seven in the middle. Sixteen on the right. All at twenty-five times speed."
+        }
+      ]
+    },
+    {
+      "scene": "coves",
+      "seconds": 72,
+      "view": "live",
+      "source": "coves",
+      "lines": [
+        {
+          "at": 0.27,
+          "text": "Watch the orange prey on the left. The hunters make short work of them."
+        },
+        {
+          "at": 7.1,
+          "text": "Out of prey. Out of time."
+        },
+        {
+          "at": 12.36,
+          "text": "Five minutes in. All twenty-four coves on the left are empty."
+        },
+        {
+          "at": 16.68,
+          "text": "On the right, the orange fish survive. It's the hunters that disappear."
+        },
+        {
+          "at": 23.1,
+          "text": "The longer wait saved the prey. Only the middle column still has coves with both species."
+        },
+        {
+          "at": 30.02,
+          "text": "That middle number counts coves with both species. At fifteen minutes, there are three."
+        },
+        {
+          "at": 36.32,
+          "text": "Down to two. And then, just one."
+        },
+        {
+          "at": 40.88,
+          "text": "Right edge, fourth row. That's the last cove with hunters."
+        },
+        {
+          "at": 46.2,
+          "text": "Gone. There's still a full third of the experiment left to run."
+        },
+        {
+          "at": 53,
+          "text": "An empty cove stays empty. No fish can swim in from next door. Once a species is gone, it's gone for good."
+        },
+        {
+          "at": 62.6,
+          "text": "Count the coves that still have Ember. All twenty-four on the right, eleven in the middle. And no hunters anywhere."
+        }
+      ]
+    },
+    {
+      "scene": "finish-coves",
+      "seconds": 6,
+      "view": "finish",
+      "source": "coves",
+      "lines": [
+        {
+          "at": 0.26,
+          "text": "Go back to fifteen minutes. Did all three of those coves still have breeding pairs?"
+        }
+      ]
+    },
+    {
+      "scene": "breeding-test",
+      "seconds": 20,
+      "view": "coves",
+      "source": [
+        [
+          0,
+          185.87
+        ],
+        [
+          11,
+          189
+        ],
+        [
+          20,
+          196
+        ]
+      ],
+      "lines": [
+        {
+          "at": 0.38,
+          "text": "Only two. The gold rings mark where both species could still breed."
+        },
+        {
+          "at": 5.53,
+          "text": "The coral ring marks a cove with just one hunter. Good luck finding a mate."
+        },
+        {
+          "at": 11.41,
+          "text": "Thirty minutes in, every hunter's gone. The delay buys time. None of these settings keeps both species breeding."
+        }
+      ]
+    },
+    {
+      "scene": "tail-map",
+      "seconds": 5,
+      "view": "experiments",
+      "source": 2,
+      "lines": [
+        {
+          "at": 0.27,
+          "text": "Experiment three. What exactly gets passed on?"
+        }
+      ]
+    },
+    {
+      "scene": "founders",
+      "seconds": 18,
+      "view": "tails",
+      "source": [
+        [
+          0,
+          196
+        ],
+        [
+          8,
+          202
+        ],
+        [
+          18,
+          207.61
+        ]
+      ],
+      "lines": [
+        {
+          "at": 0.17,
+          "text": "Can a population evolve without a single new mutation? There's an easy way to check. Switch mutation off."
+        },
+        {
+          "at": 8.22,
+          "text": "Start two reefs with the same forty-eight Shoal. No predators. The fish on the left can form a school. On the right, they can't."
+        }
+      ]
+    },
+    {
+      "scene": "start-tails",
+      "seconds": 7,
+      "view": "launch",
+      "source": "tails",
+      "lines": [
+        {
+          "at": 0.4,
+          "text": "Sixty-four matched pairs. This time, track average tail size in the living fish."
+        }
+      ]
+    },
+    {
+      "scene": "tails",
+      "seconds": 18,
+      "view": "live",
+      "source": "tails",
+      "lines": [
+        {
+          "at": 0.26,
+          "text": "Each pair starts with exactly the same fish. The green line tracks the groups that can school."
+        },
+        {
+          "at": 6.85,
+          "text": "The other groups start at the very same point. Watch the gap open up."
+        },
+        {
+          "at": 13.12,
+          "text": "What do their young inherit?"
+        }
+      ]
+    },
+    {
+      "scene": "finish-tails",
+      "seconds": 5,
+      "view": "finish",
+      "source": "tails",
+      "lines": [
+        {
+          "at": 0.25,
+          "text": "Count the newborns, including those that didn't survive."
+        }
+      ]
+    },
+    {
+      "scene": "inheritance",
+      "seconds": 32,
+      "view": "tails",
+      "source": [
+        [
+          0,
+          207.61
+        ],
+        [
+          3,
+          209
+        ],
+        [
+          12,
+          216
+        ],
+        [
+          21,
+          222
+        ],
+        [
+          32,
+          228
+        ]
+      ],
+      "lines": [
+        {
+          "at": 0.18,
+          "text": "Both lines start at the founders' average."
+        },
+        {
+          "at": 3.72,
+          "text": "For the newborns, the average rises with schooling. Without schooling, it falls. But averages hide a lot."
+        },
+        {
+          "at": 12.33,
+          "text": "Each bar compares the last batch of newborns. In forty-seven of sixty-four pairs, their tails were bigger with schooling."
+        },
+        {
+          "at": 21.25,
+          "text": "In one school, all one hundred and twenty-three newborns inherited the same founder's tail size."
+        },
+        {
+          "at": 27.98,
+          "text": "No new mutation. Just a shift in which tails got copied."
+        }
+      ]
+    },
+    {
+      "scene": "return",
+      "seconds": 20,
+      "view": "ending",
+      "source": [
+        [
+          0,
+          228
+        ],
+        [
+          5.3,
+          231.63
+        ],
+        [
+          8.65,
+          233.41
+        ],
+        [
+          10.5,
+          234
+        ],
+        [
+          14.5,
+          236.16
+        ],
+        [
+          17.78,
+          237.9
+        ],
+        [
+          20,
+          240
+        ]
+      ],
+      "lines": [
+        {
+          "at": 0.19,
+          "text": "Remember that fast youngster? Five catches. Quite a run."
+        },
+        {
+          "at": 4.6,
+          "text": "After that fifth catch, it has to wait thirteen seconds."
+        },
+        {
+          "at": 8.8,
+          "text": "It starves with one point three seconds to go."
+        },
+        {
+          "at": 12.21,
+          "text": "So how fast were its grandchildren?"
+        },
+        {
+          "at": 15.33,
+          "text": "It never had kids."
+        }
+      ]
+    }
+  ]
+}

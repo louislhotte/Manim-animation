@@ -58,6 +58,8 @@ def place_lines(scene, takes, offset, captions, media):
             raise ValueError(f"Speech overlap at {scene['scene']} line {take['n']}")
         voice[:, begin:finish] = signal
         last = finish
+        if captions is None:
+            continue
         words = take["words"]
         for group in balanced(line["text"], 68):
             part, words = words[: len(group.split())], words[len(group.split()) :]
