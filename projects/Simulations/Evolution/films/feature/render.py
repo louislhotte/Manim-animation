@@ -8,6 +8,7 @@ import pygame
 from evolution.record import encode
 from films.demo import FPS, ROOT, SIZE
 from films.demo.layout import PEARL, linger, word
+from films.demo.opening import Overture
 from films.predators.camera import ramp
 from films.recut.coves import Coves
 from films.recut.delta import Delta, count_overlay
@@ -16,7 +17,6 @@ from films.recut.ending import Ending
 from films.recut.family import Family
 from films.recut.feeding import Feeding
 from films.recut.majority import Majority
-from films.recut.opening import Opening
 from films.recut.tails import Tails
 from films.recut.transitions import MOVES, Transition
 
@@ -44,7 +44,7 @@ class Example(Delta):
 
 
 VIEWS = {
-    "opening": Opening,
+    "overture": Overture,
     "feeding": Feeding,
     "family": Family,
     "setup": Example,
@@ -64,7 +64,13 @@ def still(name, edge):
 
 
 def animation(scene):
-    camera = VIEWS[scene["view"]]()
+    camera_type = VIEWS[scene["view"]]
+    if camera_type is Overture:
+        camera = camera_type(fade_out=False)
+        for i in range(scene["seconds"] * FPS):
+            yield camera(i / FPS)
+        return
+    camera = camera_type()
     keys = scene["source"]
     first = keys[0][1]
     previous = still("inheritance", "last") if first == 228 else None

@@ -116,7 +116,8 @@ def formation(p, t):
 
 
 class Overture:
-    def __init__(self):
+    def __init__(self, *, fade_out=True):
+        self.fade_out = fade_out
         self.cam = Reef()
         self.frame = pygame.Surface(SIZE)
         self.members = self.cam.world.fish.copy()
@@ -226,7 +227,8 @@ class Overture:
             front=mix(0.1, 1, z),
             haze=round(mix(1570, 488, z)),
         )
-        fade(frame, ease(t, 17.51, 18))
+        if self.fade_out:
+            fade(frame, ease(t, 17.51, 18))
         return frame
 
     def __call__(self, t):

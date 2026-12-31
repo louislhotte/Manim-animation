@@ -1,31 +1,26 @@
 {
   "scenes": [
     {
-      "scene": "race",
-      "seconds": 16,
-      "view": "opening",
-      "source": [
-        [
-          0,
-          0
-        ],
-        [
-          16,
-          16
-        ]
-      ],
+      "scene": "overture",
+      "seconds": 18,
+      "view": "overture",
+      "source": "21-overture",
       "lines": [
         {
-          "at": 0.24,
-          "text": "The red fish in the middle is about to overtake both its parents."
+          "at": 2.4,
+          "text": "Introducing Evolution Lab."
         },
         {
-          "at": 4.9,
-          "text": "So how fast will its grandchildren be?"
+          "at": 5.06,
+          "text": "A hundred and seventy-six fish. Five species."
         },
         {
-          "at": 8.47,
-          "text": "This is Evolution Lab. A hundred and seventy-six fish, five species, and one reef."
+          "at": 9.36,
+          "text": "Every one of them has to eat, stay alive, and find a mate."
+        },
+        {
+          "at": 14,
+          "text": "Run the same reef twice. Does the same species win?"
         }
       ]
     },
@@ -253,7 +248,7 @@
         },
         {
           "at": 26.76,
-          "text": "Then a mutation made it slimmer. That's our fast swimmer. Less drag, but less room to store energy."
+          "text": "Then a mutation made it slimmer. Less drag, more speed, but less room to store energy."
         }
       ]
     },
@@ -824,7 +819,7 @@
       "lines": [
         {
           "at": 0.19,
-          "text": "Remember that fast youngster? Five catches. Quite a run."
+          "text": "That slimmer hunter from the breeding test? It caught five fish."
         },
         {
           "at": 4.6,
@@ -836,11 +831,11 @@
         },
         {
           "at": 12.21,
-          "text": "So how fast were its grandchildren?"
+          "text": "How many fish inherited that speed?"
         },
         {
           "at": 15.33,
-          "text": "It never had kids."
+          "text": "None. It never had kids."
         }
       ]
     }

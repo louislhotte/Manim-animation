@@ -14,7 +14,7 @@ MEDIA = ROOT / "output/feature"
 MASTER = ROOT / "shots/feature/Evolution-Lab.mp4"
 SCRIPT = Path(__file__).parent / "narration/cues.json"
 CHAPTERS = {
-    "race": "The fastest in the family",
+    "overture": "Evolution Lab · Five species, one reef",
     "rules": "Four rules · 1. Food",
     "hunt-map": "2. Hunting",
     "swim-map": "3. Swimming",

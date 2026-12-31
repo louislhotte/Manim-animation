@@ -9,7 +9,7 @@ import numpy as np
 import sfx
 from films.demo import ROOT
 from films.demo.foley import RATE, render
-from films.demo.score import cue, dots, shaker, sonar, sweep, water
+from films.demo.score import cue, dots, opening, shaker, sonar, sweep, water
 from films.recut import sound
 
 SCRIPT = Path(__file__).parent / "narration" / "cues.json"
@@ -162,7 +162,9 @@ def timeline(scenes):
     start = 0
     for scene in scenes:
         view, source, seconds = scene["view"], scene["source"], scene["seconds"]
-        if isinstance(source, list):
+        if view == "overture":
+            sounds = opening()
+        elif isinstance(source, list):
             sounds = remap(original, source)
         elif view in ("rules", "experiments"):
             sounds = chapter(view, source, seconds)
@@ -174,12 +176,14 @@ def timeline(scenes):
             events.append({**effect, "at": start + effect["at"]})
         level = {
             "feeding": 0.082,
-            "opening": 0.074,
+            "overture": 0.0,
             "live": 0.078,
             "ending": 0.082,
         }.get(view, 0.064)
         levels.append((start + 0.8, level))
-        if view == "ending":
+        if view == "overture":
+            levels.extend([(start + 13, 0), (start + seconds, 0.064)])
+        elif view == "ending":
             levels.extend(
                 [(start + 5.3, 0.053), (start + 9.1, 0.029), (start + 16, 0.048)]
             )

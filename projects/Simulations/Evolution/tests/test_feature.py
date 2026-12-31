@@ -6,6 +6,8 @@ from fractions import Fraction
 import numpy as np
 import pytest
 from evolution import constants as c
+from films.demo import SCRIPT as DEMO_SCRIPT
+from films.demo.opening import Overture
 from films.feature import capture, delta, render
 from films.feature.atlas import LABELS
 from films.feature.comparison import TREATMENTS, Coves, Tails
@@ -75,6 +77,20 @@ def test_extinction_preserves_empty_frames_and_does_not_repeat_the_last_swimmer(
     for index in (-5, 4):
         with pytest.raises(IndexError):
             track.pose(index)
+
+
+def test_the_original_overture_leads_into_all_four_rules():
+    original = json.loads(DEMO_SCRIPT.read_text(encoding="utf-8"))["scenes"][0]
+    intro, gallery, first_rule, *_ = render.read()
+    assert render.VIEWS[intro["view"]] is Overture
+    assert intro["source"] == original["scene"]
+    assert intro["seconds"] == original["seconds"]
+    assert intro["lines"] == original["lines"]
+    assert (gallery["view"], gallery["source"], first_rule["view"]) == (
+        "rules",
+        0,
+        "feeding",
+    )
 
 
 def test_gallery_returns_before_each_topic_and_preserves_every_live_window():
